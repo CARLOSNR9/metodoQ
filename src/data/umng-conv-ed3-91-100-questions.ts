@@ -291,7 +291,8 @@ export const UMNG_CONV_ED3_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "A",
         "label": "A",
-        "text": "Realizar Biopsia Percutánea por punción transescrotal para confirmar histología / Está prohibida la cirugía radical sin biopsia previa."
+        "text": "Realizar Biopsia Percutánea por punción transescrotal para confirmar histología / Está prohibida la cirugía radical sin biopsia previa.",
+        "incorrectFeedback": "La biopsia percutánea transescrotal está contraindicada en la sospecha de cáncer testicular: puede sembrar el tumor en la piel del escroto y cambiar su drenaje linfático. El diagnóstico se hace con la orquiectomía inguinal."
       },
       {
         "id": "B",
@@ -307,7 +308,8 @@ export const UMNG_CONV_ED3_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "D",
         "label": "D",
-        "text": "Realizar incisión del escroto para biopsia en cuña del testículo a cielo abierto / Está prohibido el abordaje inguinal alto en jóvenes."
+        "text": "Realizar incisión del escroto para biopsia en cuña del testículo a cielo abierto / Está prohibido el abordaje inguinal alto en jóvenes.",
+        "incorrectFeedback": "Abrir el escroto para biopsiar el testículo está prohibido en la sospecha de cáncer: altera el drenaje linfático y puede sembrar el tumor. El abordaje correcto es inguinal, no escrotal."
       }
     ],
     "correctOptionId": "B",

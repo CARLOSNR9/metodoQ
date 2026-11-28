@@ -379,7 +379,8 @@ export const UMNG_CONV_ED3_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "A",
         "label": "A",
-        "text": "Uretra prostática."
+        "text": "Uretra prostática.",
+        "incorrectFeedback": "La uretra prostática se lesiona con las fracturas de pelvis, por encima del diafragma urogenital. En la caída a horcajadas el golpe aplasta la uretra bulbar contra el pubis, y el contraste queda en el periné."
       },
       {
         "id": "B",
@@ -395,7 +396,8 @@ export const UMNG_CONV_ED3_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "D",
         "label": "D",
-        "text": "Cuello vesical y esfínter interno."
+        "text": "Cuello vesical y esfínter interno.",
+        "incorrectFeedback": "El cuello vesical y el esfínter interno están dentro de la pelvis y se lesionan en fracturas pélvicas graves. Un contraste que queda en el periné y el escroto, sin entrar a la pelvis, indica lesión de la uretra anterior."
       }
     ],
     "correctOptionId": "C",

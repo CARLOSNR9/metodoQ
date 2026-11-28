@@ -426,7 +426,8 @@ export const UMNG_CONV_ED3_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "A",
         "label": "A",
-        "text": "La Víctima 1 y la Víctima 4, porque el paro respiratorio y el dolor extremo son la mayor prioridad."
+        "text": "La Víctima 1 y la Víctima 4, porque el paro respiratorio y el dolor extremo son la mayor prioridad.",
+        "incorrectFeedback": "En START, la víctima 1 sigue en apnea tras abrir la vía aérea: recibe tarjeta negra. La víctima 4 respira bien, tiene buena perfusión y obedece órdenes: es amarilla, aunque grite de dolor."
       },
       {
         "id": "B",
@@ -436,12 +437,14 @@ export const UMNG_CONV_ED3_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         "id": "C",
         "label": "C",
-        "text": "Las cuatro víctimas deben ser tarjeta ROJA por estar postradas, por lo que el traslado se decide por orden de llegada."
+        "text": "Las cuatro víctimas deben ser tarjeta ROJA por estar postradas, por lo que el traslado se decide por orden de llegada.",
+        "incorrectFeedback": "No todas son rojas: START clasifica por respiración, perfusión y estado mental. La víctima 1 es negra (apnea tras abrir la vía aérea) y la víctima 4 es amarilla."
       },
       {
         "id": "D",
         "label": "D",
-        "text": "La Víctima 4 exclusivamente, porque la fractura de fémur es una emergencia de exanguinación de la A a la C."
+        "text": "La Víctima 4 exclusivamente, porque la fractura de fémur es una emergencia de exanguinación de la A a la C.",
+        "incorrectFeedback": "La víctima 4 tiene respiración menor de 30, pulso radial y llenado capilar normal y obedece órdenes: en START es amarilla (diferida). El dolor y la fractura no la hacen roja si no hay alteración de esos parámetros."
       }
     ],
     "correctOptionId": "B",
