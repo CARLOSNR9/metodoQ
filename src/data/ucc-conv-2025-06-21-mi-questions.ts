@@ -297,7 +297,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "B",
     explanation:
-      "Sepsis/shock séptico: bundle de primera hora con medición de lactato, hemocultivos, antibiótico empírico IV precoz, cristaloides 30 mL/kg y vasopresores si hipotensión refractaria. Apendicitis complicada requerirá cirugía source control cuando estabilice.",
+      "La paciente tiene una **sepsis de origen abdominal con choque**: foco probable en fosa ilíaca derecha (apendicitis complicada), hipotensión (88/52), taquicardia, taquipnea y **lactato de 4,2 mmol/L**. Un lactato de 4 o más ya define hipoperfusión grave.\n\nEl **paquete de la primera hora** (Surviving Sepsis Campaign) incluye, todo en paralelo:\n1. Medir **lactato** (y repetirlo si está elevado).\n2. Tomar **hemocultivos** antes del antibiótico, sin retrasarlo.\n3. Iniciar **antibiótico de amplio espectro** en la primera hora: cada hora de retraso en el choque séptico aumenta la mortalidad.\n4. Administrar **30 mL/kg de cristaloide** si hay hipotensión o lactato ≥ 4.\n5. Iniciar **vasopresor (noradrenalina)** si la presión arterial media sigue por debajo de 65 mmHg pese a los líquidos.\n\nDespués de estabilizar se hace el **control del foco**: tomografía si hace falta y cirugía de la apendicitis complicada.\n\n**TRAMPA DEL EXAMEN:** Pedir primero la tomografía para \"confirmar\" el foco. En el choque séptico, la reanimación y el antibiótico van antes que la imagen.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en el choque séptico el reloj manda: cultivos, antibiótico, líquidos y, si no sube la presión, noradrenalina, todo en la primera hora. La tomografía y el cirujano vienen después, cuando la paciente esté estable.",
     keyPoints: [
       "Sepsis: antibiótico en la primera hora.",
       "Cristaloides 30 mL/kg antes de escalar vasopresores.",
@@ -627,7 +627,7 @@ Referencias
     ],
     correctOptionId: "B",
     explanation:
-      "Dengue con signos de alarma (dolor abdominal, hepatomegalia, plaquetopenia, incremento de hematocrito): hospitalizar, hidratación IV titulada, paracetamol (no AINE), monitorizar hematocrito y signos de choque por extravasación plasmática.",
+      "El NS1 positivo confirma **dengue**, y la paciente tiene **signos de alarma** (clasificación OMS 2009):\n- **Dolor abdominal** intenso y **hepatomegalia dolorosa**.\n- **Hematocrito en aumento** (de 40 a 46 %) junto con **plaquetas en descenso** (95.000): indica fuga de plasma.\n- Está en el **día 4**, el inicio de la **fase crítica**, cuando la fiebre cede y aparece la extravasación.\n\nEl dengue con signos de alarma se **hospitaliza**:\n- **Cristaloides IV** (lactato de Ringer o salina) a 5–7 mL/kg/h, ajustando según signos vitales, diuresis y **hematocrito seriado**.\n- **Acetaminofén** para la fiebre y el dolor. **No se usan AINE ni aspirina** por el riesgo de sangrado.\n- Vigilar los signos de **choque** (pulso débil, llenado capilar lento, presión diferencial menor de 20 mmHg) y de sobrecarga.\n\n**TRAMPA DEL EXAMEN:** Mandar a la paciente a casa porque la presión está normal. En el día 4 del dengue, con dolor abdominal y hematocrito que sube, el choque puede aparecer en horas.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en el dengue el peligro llega cuando baja la fiebre. Dolor abdominal, vómito, hígado grande o hematocrito que sube con plaquetas que bajan: hospitalice, hidrate por vena y nada de ibuprofeno.",
     keyPoints: [
       "Signos de alarma → hospitalización.",
       "No AINE en dengue; usar acetaminofén.",

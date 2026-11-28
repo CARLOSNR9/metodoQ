@@ -96,7 +96,7 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "A",
     explanation:
-      "Tamizaje neonatal obligatorio en Colombia: muestra en papel filtro (heel stick) entre 48 h y 7 días, incluyendo TSH y fenilcetonuria entre otras, según Res. 3280 y lineamientos MSP.",
+      "En Colombia, el **tamizaje neonatal** es obligatorio (Resolución 3280 de 2018 y Ley 1980 de 2019). Se toma una muestra de **sangre del talón en papel de filtro**:\n- Idealmente entre las **48 y 72 horas de vida** (o antes del alta), y siempre en la **primera semana**.\n- Incluye **TSH** para **hipotiroidismo congénito** (la enfermedad más frecuente del panel) y otras enfermedades metabólicas y genéticas, como la fenilcetonuria, según el panel nacional que se amplía de forma progresiva.\n- También se tamizan **audición** y **cardiopatías congénitas críticas** (oximetría de pulso).\n\nDetectar y tratar el hipotiroidismo congénito en las primeras 2 semanas evita la discapacidad intelectual. Por eso la muestra no puede esperar.\n\n**TRAMPA DEL EXAMEN:** Pensar que el tamizaje se puede diferir a los controles de crecimiento. El hipotiroidismo congénito no tratado en las primeras semanas causa daño neurológico irreversible.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ningún recién nacido se va sin su gota de sangre en el papel filtro. Una TSH alta detectada a tiempo es la diferencia entre un niño sano y uno con discapacidad intelectual.",
     keyPoints: [
       "Tamizaje metabólico: 48–72 h de vida ideal.",
       "TSH y fenilcetonuria en panel nacional.",
@@ -145,7 +145,7 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "A",
     explanation:
-      "Ruta cáncer de mama Res. 3280: tamizaje con mamografía bianual en mujeres 50–69 años asintomáticas, más examen clínico de mamas; educación en autoexploración como complemento.",
+      "La **ruta de detección temprana del cáncer de mama** (Resolución 3280 de 2018) indica para mujeres **asintomáticas de riesgo promedio**:\n- **Mamografía de tamizaje cada 2 años** entre los **50 y 69 años**.\n- **Examen clínico de la mama** por un profesional, desde los 40 años, como parte de la consulta.\n- Educación sobre el conocimiento de las propias mamas (autoexploración), que **complementa pero no reemplaza** la mamografía.\n\nSi la mamografía muestra hallazgos sospechosos (BI-RADS 4 o 5), se completa el estudio y se hace **biopsia**. Las mujeres con alto riesgo (mutación BRCA, antecedente familiar fuerte, radioterapia de tórax) tienen un esquema distinto.\n\n**TRAMPA DEL EXAMEN:** Pensar que la autoexploración basta o que el tamizaje empieza a los 70 años. La mamografía es la prueba que reduce la mortalidad, y la ventana es de 50 a 69 años.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., a la mujer de 50 a 69 años sin síntomas: mamografía cada 2 años y examen clínico. La autoexploración ayuda a que la mujer conozca sus mamas, pero no reemplaza la mamografía.",
     keyPoints: [
       "Tamizaje mamografía: 50–69 años cada 2 años.",
       "Examen clínico de mamas complementario.",
@@ -181,7 +181,7 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
         text: "No tamizar hasta los 50 años porque el cáncer cervicouterino es raro en jóvenes.",
         distractorProfile: "tamizaje_tardio_cervix",
         incorrectFeedback:
-          "El tamizaje inicia a los 21 años o 3 años después de inicio de relaciones sexuales según ruta nacional.",
+          "El cáncer de cuello uterino aparece desde edades jóvenes. En Colombia el tamizaje empieza a los 25 años con citología, y desde los 30 se hace con prueba de VPH; esperar a los 50 deja sin detectar lesiones tratables.",
       },
       {
         id: "D",
@@ -194,10 +194,10 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "A",
     explanation:
-      "Ruta cáncer cervicouterino: citología cada 3 años (21–69 años) o estrategia VPH según guía MSP; colposcopia y biopsia si resultado anormal.",
+      "La **ruta de detección temprana del cáncer de cuello uterino** en Colombia (Resolución 3280 de 2018) define el tamizaje según la edad:\n- **25 a 29 años**: **citología** con esquema 1-3-3 (si la primera es normal, se repite al año, y luego cada 3 años).\n- **30 a 65 años**: **prueba de ADN-VPH** cada **5 años** si es negativa. Si es positiva, se hace citología de triaje y, según el resultado, colposcopia.\n- En zonas de difícil acceso se usa la inspección visual (VIA-VILI) con tratamiento inmediato.\n\nEsta paciente tiene **32 años**: le corresponde la **prueba de VPH**. La **colposcopia** no es tamizaje: se usa cuando una prueba de tamizaje sale alterada. La vacunación contra el VPH (niñas desde los 9 años) es prevención primaria y no reemplaza el tamizaje.\n\n**TRAMPA DEL EXAMEN:** Aplicar esquemas de otros países (empezar a los 21 años) o pensar que la colposcopia es tamizaje. En Colombia se empieza a los 25 con citología y desde los 30 con VPH.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en Colombia: de 25 a 29 citología, de 30 a 65 prueba de VPH cada 5 años. La colposcopia es para cuando algo sale alterado.",
     keyPoints: [
-      "Tamizaje desde 21 años o 3 años post inicio sexual.",
-      "Citología cada 3 años si normal.",
+      "Colombia (Res. 3280): citología de 25 a 29 años; prueba de VPH de 30 a 65 años.",
+      "Citología con esquema 1-3-3; VPH negativo se repite cada 5 años.",
       "Colposcopia ante alteración, no de rutina.",
     ],
   },
@@ -243,7 +243,7 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "A",
     explanation:
-      "RIAS enfermedad crónica (Res. 3280): mínimo 1 control médico anual con evaluación integral de riesgo cardiovascular, metabólico y tamizaje de complicaciones según guías.",
+      "La **ruta de atención para personas con riesgo o enfermedad cardiovascular y metabólica** (Resolución 3280) busca que la atención primaria resuelva la mayoría de las necesidades de estos pacientes. Incluye **controles programados**, aunque el paciente no tenga síntomas, con:\n- Medición de **presión arterial**, peso e índice de masa corporal.\n- **Control metabólico**: HbA1c, perfil lipídico, creatinina y relación albúmina/creatinina en orina.\n- **Tamizaje de complicaciones**: fondo de ojo, examen de los pies, función renal.\n- Evaluación de la **adherencia** a los medicamentos y al estilo de vida.\n- Estimación del **riesgo cardiovascular** y ajuste del plan de manejo.\n\nSe remite al especialista según la complejidad (mal control a pesar del tratamiento, complicaciones), no de forma automática.\n\n**TRAMPA DEL EXAMEN:** Pensar que el paciente crónico solo debe consultar cuando tenga síntomas. La hipertensión y la diabetes dañan en silencio; por eso los controles son programados.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., al hipertenso y diabético se le ve aunque esté bien: presión, glucosa, colesterol, riñón, ojos y pies. Si espera a que tenga síntomas, ya llega con la complicación.",
     keyPoints: [
       "Crónicos: mínimo 1 control médico anual en APS.",
       "Evaluar PA, glucemia, lípidos, pie, ojos.",
@@ -390,7 +390,7 @@ export const UCC_CONV_2025_06_21_3280_LECTURA_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "A",
     explanation:
-      "Violencia intrafamiliar: valoración médica, documentación forense si procede, activación ruta institucional ( trabajo social, psicología, comisaría), evaluación de riesgo y contrarreferencia según Res. 3280 y Ley 1257.",
+      "La paciente refiere **violencia física repetida por su pareja**. El médico tiene obligaciones concretas según la Ley 1257 de 2008 y los protocolos de atención en salud a víctimas de violencia:\n1. **Atender las lesiones** y **documentarlas** con detalle en la historia clínica (pueden servir como prueba).\n2. **Valorar el riesgo** para su vida (escalada de la violencia, amenazas, armas, intento de estrangulamiento) y construir un plan de seguridad.\n3. **Activar la ruta**: trabajo social, psicología, información sobre sus derechos y remisión a comisaría de familia, Fiscalía o Medicina Legal según el caso.\n4. **Notificar** al SIVIGILA (evento de violencia de género e intrafamiliar).\n\nLa atención médica **no se condiciona** a que la paciente denuncie. Y la **conciliación o mediación con el agresor no procede** en violencia intrafamiliar: pone en riesgo a la víctima.\n\n**TRAMPA DEL EXAMEN:** Tratar solo la contusión y dar de alta. Una agresión repetida tiene alto riesgo de volver a ocurrir y de escalar, y el médico es muchas veces la única puerta de entrada a la protección.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ante una mujer agredida por su pareja: cure, documente, pregunte por su seguridad y active la ruta. Nunca la obligue a conciliar con el agresor ni le niegue atención por no denunciar.",
     keyPoints: [
       "Detectar, documentar y activar ruta de violencia.",
       "No mediación con agresor presente.",
@@ -469,7 +469,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Planificación familiar en APS: oferta de métodos según elegibilidad OMS; en lactancia <6 meses, progestágeno solo, implante o DIU cobre son opciones seguras; combinados evitados inicialmente.",
+      "La elección del anticonceptivo se basa en los **criterios médicos de elegibilidad de la OMS** y en la preferencia informada de la paciente. Durante la **lactancia**:\n- **Métodos con progestágeno solo** (implante de etonogestrel, píldora de solo progestágeno, inyectable trimestral) y el **DIU de levonorgestrel**: no afectan la producción de leche y son seguros.\n- **DIU de cobre**: sin hormonas, muy eficaz y de larga duración.\n- **Anticonceptivos combinados con estrógeno**: se evitan en los primeros 6 meses de lactancia exclusiva (categoría 3 de la OMS en ese periodo, 4 antes de las 6 semanas), porque pueden disminuir la producción de leche y en el posparto temprano aumentan el riesgo de trombosis.\n\nComo la paciente quiere un método de **larga duración**, las mejores opciones son el **implante** o el **DIU** (de cobre o de levonorgestrel). La planificación familiar se ofrece en la atención primaria, sin necesidad de remitir.\n\n**TRAMPA DEL EXAMEN:** Ofrecer anticonceptivos combinados por ser los más conocidos. En la lactancia se prefieren los métodos sin estrógeno.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en la mujer que lacta: progestágeno solo o DIU. Si quiere algo de larga duración, implante o DIU, que además son los métodos más eficaces.",
     keyPoints: [
       "PF es competencia de APS (Res. 3280).",
       "Lactancia <6 meses: evitar estrógenos.",
@@ -518,7 +518,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Res. 3280: referencia oportuna cuando se supera capacidad resolutiva o hay criterios de gravedad (HSA probable). Estabilización, traslado urgente y contrarreferencia al regreso para continuidad.",
+      "Cefalea **súbita y muy intensa** (\"la peor de mi vida\") con vómito y **rigidez de nuca**: es una **hemorragia subaracnoidea** hasta que se demuestre lo contrario, casi siempre por la ruptura de un aneurisma. El riesgo de **resangrado** es mayor en las primeras 24 horas y es muy letal.\n\nEn un centro de **baja complejidad** sin tomografía ni neurocirugía, la conducta es:\n1. **Estabilizar**: vía aérea (Glasgow 14, vigilar el deterioro), acceso venoso, analgesia, antiemético y control de la presión arterial (meta habitual sistólica menor de 160 mmHg) para reducir el riesgo de resangrado.\n2. **Referir de urgencia** a una institución con tomografía, neurocirugía y UCI. En una urgencia vital la remisión **no se condiciona a autorizaciones** administrativas.\n3. Garantizar la **contrarreferencia** para el seguimiento posterior.\n\n**TRAMPA DEL EXAMEN:** Observar al paciente o esperar trámites antes de remitirlo. En la hemorragia subaracnoidea el tiempo hasta asegurar el aneurisma define la supervivencia.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., la peor cefalea de la vida con nuca rígida es un aneurisma roto hasta que se demuestre lo contrario. Si su centro no tiene tomógrafo ni neurocirujano, estabilice y remita ya, sin esperar autorizaciones.",
     keyPoints: [
       "Referencia urgente si excede capacidad resolutiva.",
       "HSA probable: no observación prolongada en rural.",
@@ -667,7 +667,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Anemia de ERC: principalmente déficit de EPO renal, más supervivencia eritrocitaria reducida (uremia) y disfunción del hierro por inflamación.",
+      "La **anemia de la enfermedad renal crónica** es normocítica y normocrómica, y tiene varios mecanismos. Según el texto:\n1. **Mecanismo principal**: el riñón dañado produce **poca eritropoyetina** (se fabrica en las células peritubulares), y sin ella la médula produce menos glóbulos rojos.\n2. La **uremia** acorta la vida de los glóbulos rojos y genera **resistencia** a la eritropoyetina.\n3. La **inflamación crónica** aumenta la hepcidina, que bloquea la absorción y la liberación del hierro: el hierro está \"atrapado\" aunque los depósitos parezcan normales (déficit funcional de hierro).\n\nPor eso el tratamiento combina **reponer el hierro** (según ferritina y saturación de transferrina) y **agentes estimulantes de la eritropoyesis**, con meta de hemoglobina de 10–11,5 g/dL.\n\n**TRAMPA DEL EXAMEN:** Pensar en una sola causa (pérdidas por hematuria o hemólisis autoinmune). El texto describe un déficit de producción, al que se suman la uremia y la inflamación.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el riñón enfermo deja de fabricar eritropoyetina: esa es la causa principal de la anemia. Antes de darla, revise el hierro, porque sin hierro la eritropoyetina no funciona.",
     keyPoints: [
       "ERC → ↓ eritropoyetina renal.",
       "Uremia acorta vida eritrocitaria.",
@@ -748,7 +748,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "IAMCEST anterior (supra ST V1–V4) con hipotensión: reperfusión inmediata, antiagregación y anticoagulación; troponina confirma pero no retrasa manejo.",
+      "Dolor torácico opresivo de 1 hora con **elevación del ST de 3 mm en V1–V4**: es un **infarto agudo de miocardio con elevación del ST (IAMCEST) de cara anterior**, probablemente por oclusión de la arteria descendente anterior. Además tiene **hipotensión y taquicardia**, lo que sugiere un infarto extenso con riesgo de choque cardiogénico.\n\nEl diagnóstico es **clínico y electrocardiográfico**: no se espera la troponina. Conducta:\n- **Reperfusión urgente**: angioplastia primaria si se puede hacer en menos de 120 minutos desde el primer contacto; si no, **fibrinólisis** en los primeros 30 minutos.\n- **Aspirina** (dosis de carga), **inhibidor P2Y12** (clopidogrel, ticagrelor o prasugrel) y **anticoagulación** (heparina).\n- Con hipotensión, evitar nitratos y morfina, y vigilar signos de choque. En choque cardiogénico se prefiere la angioplastia.\n\n**TRAMPA DEL EXAMEN:** Esperar la troponina o un ecocardiograma antes de reperfundir. En el IAMCEST, cada minuto sin reperfusión es músculo cardíaco perdido.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., dolor típico con ST elevado es infarto, y el tiempo es miocardio. Active la reperfusión con el electrocardiograma en la mano; la troponina llega después.",
     keyPoints: [
       "Supra ST = reperfusión urgente.",
       "No esperar troponina en STEMI claro.",
@@ -847,7 +847,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "RR ajustado 2.1 (IC excluye 1): fumadores tienen ~doble riesgo de mortalidad CV que no fumadores en la cohorte, independiente de confusores ajustados.",
+      "El abstract describe una **cohorte** (se sigue a fumadores y no fumadores en el tiempo), así que la medida de asociación es el **riesgo relativo (RR)**:\n- **Riesgo crudo**: 8 % en fumadores frente a 3 % en no fumadores. RR crudo = 8 / 3 ≈ **2,7**.\n- **RR ajustado** por edad, sexo e hipertensión = **2,1**: después de controlar esos posibles confusores, los fumadores tienen **el doble del riesgo** de morir por enfermedad cardiovascular.\n- **IC 95 % de 1,6 a 2,8**: no incluye el 1, así que la asociación es **estadísticamente significativa**.\n\nQue el RR baje de 2,7 a 2,1 al ajustar indica que parte de la asociación cruda se explicaba por las otras variables. El RR describe el riesgo en grupos: no predice qué persona en particular va a morir.\n\n**TRAMPA DEL EXAMEN:** Confundir el riesgo absoluto (8 %) con una predicción individual, o pensar que un intervalo \"amplio\" quita la significancia. Lo que importa es si el intervalo incluye el 1.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en una cohorte el RR dice cuántas veces más riesgo tiene el expuesto. Un RR ajustado de 2,1 con intervalo que no toca el 1 significa que fumar duplica el riesgo de morir del corazón.",
     keyPoints: [
       "RR >1 → mayor riesgo en expuestos.",
       "IC sin 1 → significancia.",
@@ -1100,7 +1100,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Paciente con capacidad decisional puede rechazar transfusión; el médico documenta, respeta autonomía y ofrece alternativas (hierro, EPO) con seguimiento estrecho.",
+      "El paciente está **consciente, orientado y con capacidad de decidir**, y rechaza la transfusión por sus creencias. El principio de **autonomía** protege su derecho a rechazar un tratamiento, incluso si eso aumenta su riesgo, siempre que la decisión sea **informada**.\n\nConducta:\n1. **Confirmar la capacidad** de decisión y que entiende las consecuencias del rechazo.\n2. **Informar** de forma clara los riesgos y las alternativas.\n3. **Documentar** en la historia clínica el proceso y el **disentimiento informado**.\n4. **Optimizar las alternativas** que acepta: hierro IV, eritropoyetina, reducir las extracciones de sangre, controlar el sangrado.\n5. **Vigilar** de cerca y respetar la decisión aunque el cuadro empeore.\n\nDistinto es el **paciente inconsciente sin directriz conocida** en una urgencia vital: ahí se aplica la beneficencia y se transfunde para salvar la vida. No se requiere orden judicial para respetar el rechazo de un adulto capaz.\n\n**TRAMPA DEL EXAMEN:** Pensar que la beneficencia está siempre por encima de la autonomía. En un adulto capaz y bien informado, su decisión prevalece.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el adulto capaz puede decir que no, aunque usted no esté de acuerdo. Su trabajo es informar, documentar, ofrecer todas las alternativas que acepte y no abandonarlo.",
     keyPoints: [
       "Autonomía del paciente con capacidad decisional.",
       "Documentar rechazo informado.",
