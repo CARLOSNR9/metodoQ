@@ -11,10 +11,10 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Una mujer de 19 años, estudiante, consulta en el día 4 de un cuadro febril que inició con fiebre alta de 39.5°C, cefalea retroocular, mialgias y artralgias generalizadas. Hoy refiere que la fiebre \"bajó sola\" desde ayer, pero en lugar de sentirse mejor está más decaída, con dolor abdominal intenso y continuo, vómito persistente (4 episodios en las últimas 2 horas) y sangrado de encías al cepillarse los dientes. Al examen: PA 100/70 mmHg, FC 102 lpm, llenado capilar de 2 segundos, hepatomegalia dolorosa a la palpación. El hemograma muestra Hematocrito de 46% (basal conocido de 38%) y plaquetas de 78.000/mm3. Según la clasificación de la OMS 2009, ¿cuál es la clasificación de este caso y cuál es la conducta inmediata?",
     options: [
-      { id: "A", label: "A", text: "Dengue sin signos de alarma; manejo ambulatorio con acetaminofén y control por consulta externa en 48 horas." },
-      { id: "B", label: "B", text: "Dengue grave por extravasación masiva de plasma; iniciar de inmediato reanimación con coloides en bolo." },
+      { id: "A", label: "A", text: "Dengue sin signos de alarma; manejo ambulatorio con acetaminofén y control por consulta externa en 48 horas.", incorrectFeedback: "La paciente tiene signos de alarma: dolor abdominal intenso, vómito persistente, sangrado de mucosas, hepatomegalia y hematocrito que sube mientras bajan las plaquetas. Con eso no se maneja en casa: se hospitaliza." },
+      { id: "B", label: "B", text: "Dengue grave por extravasación masiva de plasma; iniciar de inmediato reanimación con coloides en bolo.", incorrectFeedback: "No hay criterios de dengue grave: no hay choque (presión y llenado capilar conservados), sangrado grave ni falla de órganos. Además, en el dengue la reanimación se hace con cristaloides, no con coloides." },
       { id: "C", label: "C", text: "Dengue con signos de alarma; hospitalizar para inicio de reposición de líquidos endovenosos con cristaloides y vigilancia estrecha de hematocrito, diuresis y signos vitales." },
-      { id: "D", label: "D", text: "Fiebre tifoidea con perforación intestinal; manejo quirúrgico de urgencia sin más estudios." },
+      { id: "D", label: "D", text: "Fiebre tifoidea con perforación intestinal; manejo quirúrgico de urgencia sin más estudios.", incorrectFeedback: "Fiebre alta con dolor retroocular, mialgias, plaquetas bajas y hematocrito en aumento en la defervescencia es dengue. La tifoidea no produce hemoconcentración, y no hay signos de perforación." },
     ],
     correctOptionId: "C",
     explanation:
@@ -35,10 +35,10 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Un hombre de 34 años, minero, procedente del Chocó, consulta por fiebre intermitente de 5 días, escalofríos y sudoración profusa. Al examen está confuso, orientado solo en persona, con temperatura de 39.8°C, ictericia leve y esplenomegalia. Los paraclínicos muestran: gota gruesa positiva para Plasmodium falciparum con parasitemia de 6%, glucemia de 48 mg/dL, creatinina de 2.8 mg/dL (previa normal), y bilirrubina total de 4.2 mg/dL. ¿Cuál es la clasificación de este cuadro y cuál es el tratamiento de elección según las guías vigentes?",
     options: [
-      { id: "A", label: "A", text: "Malaria no complicada; tratamiento ambulatorio con Cloroquina oral por 3 días." },
+      { id: "A", label: "A", text: "Malaria no complicada; tratamiento ambulatorio con Cloroquina oral por 3 días.", incorrectFeedback: "Con confusión, hipoglucemia, falla renal, ictericia y parasitemia de 6 % la malaria es grave, no complicada. Además, P. falciparum en Colombia es resistente a la cloroquina." },
       { id: "B", label: "B", text: "Malaria complicada (grave) por Plasmodium falciparum, con criterios de compromiso de conciencia, hipoglicemia, falla renal aguda e hiperparasitemia; tratamiento de elección con Artesunato intravenoso." },
-      { id: "C", label: "C", text: "Malaria complicada; tratamiento de elección con Primaquina intravenosa como esquizonticida hemático de primera línea." },
-      { id: "D", label: "D", text: "Fiebre tifoidea complicada con falla renal; tratamiento con Ceftriaxona intravenosa exclusivamente." },
+      { id: "C", label: "C", text: "Malaria complicada; tratamiento de elección con Primaquina intravenosa como esquizonticida hemático de primera línea.", incorrectFeedback: "La primaquina no se usa para tratar la malaria grave: actúa contra los gametocitos y las formas hepáticas, y no existe en presentación IV. El tratamiento de elección es el artesunato IV." },
+      { id: "D", label: "D", text: "Fiebre tifoidea complicada con falla renal; tratamiento con Ceftriaxona intravenosa exclusivamente.", incorrectFeedback: "La gota gruesa positiva para P. falciparum con 6 % de parasitemia confirma la malaria; la tifoidea no explica la parasitemia ni la hipoglucemia. La ceftriaxona no trata la malaria." },
     ],
     correctOptionId: "B",
     explanation:
@@ -60,9 +60,9 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
       "Un hombre de 40 años, agricultor, consulta por fiebre alta de inicio súbito, cefalea intensa, mialgias severas (particularmente en pantorrillas) e inyección conjuntival bilateral sin secreción, de 4 días de evolución. Refiere que hace una semana trabajó varios días con el agua estancada de una inundación reciente en su finca. Progresivamente ha desarrollado ictericia franca, oliguria y hoy presenta hemoptisis leve. Los laboratorios muestran: Bilirrubina total 12 mg/dL (predominio directo), Creatinina 3.5 mg/dL, CPK elevada, y leucocitosis con neutrofilia. ¿Cuál es el diagnóstico más probable y cuál es el tratamiento antibiótico de elección en esta presentación grave?",
     options: [
       { id: "A", label: "A", text: "Leptospirosis grave (Enfermedad de Weil); tratamiento de elección con Penicilina cristalina intravenosa (o Ceftriaxona IV como alternativa)." },
-      { id: "B", label: "B", text: "Hepatitis viral aguda fulminante; manejo de soporte exclusivamente, sin antibiótico." },
-      { id: "C", label: "C", text: "Fiebre amarilla; tratamiento de soporte y notificación, sin antibiótico específico disponible." },
-      { id: "D", label: "D", text: "Leptospirosis grave; tratamiento de elección con Doxiciclina oral ambulatoria." },
+      { id: "B", label: "B", text: "Hepatitis viral aguda fulminante; manejo de soporte exclusivamente, sin antibiótico.", incorrectFeedback: "La hepatitis viral no explica la exposición a agua de inundación, las mialgias en pantorrillas, la sufusión conjuntival, la CPK alta ni la hemoptisis. Además, la leptospirosis sí tiene tratamiento antibiótico." },
+      { id: "C", label: "C", text: "Fiebre amarilla; tratamiento de soporte y notificación, sin antibiótico específico disponible.", incorrectFeedback: "La fiebre amarilla puede dar ictericia, sangrado y falla renal, pero el antecedente de agua de inundación, las mialgias en pantorrillas y la CPK alta orientan a leptospirosis, que se trata con antibiótico." },
+      { id: "D", label: "D", text: "Leptospirosis grave; tratamiento de elección con Doxiciclina oral ambulatoria.", incorrectFeedback: "El diagnóstico es correcto, pero la doxiciclina oral es para formas leves. Con ictericia, falla renal y hemoptisis, la leptospirosis es grave y requiere hospitalización con penicilina o ceftriaxona IV." },
     ],
     correctOptionId: "A",
     explanation:
@@ -83,9 +83,9 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Un hombre de 45 años, sin comorbilidades conocidas, consulta por tos productiva de 4 semanas de evolución, hemoptisis leve ocasional, pérdida de peso de 6 kg y sudoración nocturna profusa. La radiografía de tórax muestra un infiltrado cavitado en el lóbulo superior derecho. La baciloscopia de esputo (BAAR) es positiva (2+) y el GeneXpert MTB/RIF confirma la presencia de *Mycobacterium tuberculosis* sin resistencia detectada a Rifampicina. Se decide iniciar tratamiento antituberculoso de primera línea. ¿Cuál es el esquema de tratamiento estándar recomendado y su duración total?",
     options: [
-      { id: "A", label: "A", text: "Isoniazida + Rifampicina + Pirazinamida + Etambutol + Estreptomicina durante 12 meses continuos sin fases diferenciadas." },
-      { id: "B", label: "B", text: "Isoniazida en monoterapia durante 9 meses continuos, sin necesidad de combinar otros fármacos." },
-      { id: "C", label: "C", text: "Rifampicina + Pirazinamida durante 2 meses únicamente, sin fase de continuación posterior." },
+      { id: "A", label: "A", text: "Isoniazida + Rifampicina + Pirazinamida + Etambutol + Estreptomicina durante 12 meses continuos sin fases diferenciadas.", incorrectFeedback: "La estreptomicina ya no forma parte del esquema estándar, y la tuberculosis sensible no se trata 12 meses sin fases. El esquema es de 6 meses: 2 meses con cuatro fármacos y 4 con isoniazida y rifampicina." },
+      { id: "B", label: "B", text: "Isoniazida en monoterapia durante 9 meses continuos, sin necesidad de combinar otros fármacos.", incorrectFeedback: "La isoniazida sola es el tratamiento de la infección latente, no de la tuberculosis activa. En la enfermedad activa la monoterapia genera resistencia." },
+      { id: "C", label: "C", text: "Rifampicina + Pirazinamida durante 2 meses únicamente, sin fase de continuación posterior.", incorrectFeedback: "Dos meses de rifampicina y pirazinamida no curan la tuberculosis: faltan fármacos en la fase intensiva y la fase de continuación, lo que lleva a recaídas y resistencia." },
       { id: "D", label: "D", text: "Isoniazida + Rifampicina + Pirazinamida + Etambutol durante 2 meses (fase intensiva), seguido de Isoniazida + Rifampicina durante 4 meses (fase de continuación); duración total de 6 meses." },
     ],
     correctOptionId: "D",
@@ -107,10 +107,10 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Un hombre de 36 años, con diagnóstico de VIH conocido desde hace 3 años pero sin adherencia a la terapia antirretroviral en el último año, consulta por disnea progresiva de 3 semanas, tos seca persistente y fiebre de bajo grado. Al examen está taquipneico, con saturación de oxígeno de 89% al aire ambiente que desciende marcadamente con la deambulación. La radiografía de tórax muestra infiltrados intersticiales bilaterales en \"vidrio esmerilado\", sin consolidación lobar franca. El conteo de linfocitos CD4 es de 110 células/mm3. La LDH sérica está marcadamente elevada. ¿Cuál es el diagnóstico más probable y cuál es el tratamiento de primera línea?",
     options: [
-      { id: "A", label: "A", text: "Neumonía bacteriana típica por Streptococcus pneumoniae; tratamiento con Ampicilina-Sulbactam exclusivamente." },
+      { id: "A", label: "A", text: "Neumonía bacteriana típica por Streptococcus pneumoniae; tratamiento con Ampicilina-Sulbactam exclusivamente.", incorrectFeedback: "La neumonía neumocócica da fiebre alta e infiltrado lobar con consolidación. Con CD4 de 110, disnea progresiva, desaturación al caminar, infiltrado intersticial bilateral y LDH alta, el cuadro es de Pneumocystis." },
       { id: "B", label: "B", text: "Neumonía por Pneumocystis jirovecii; tratamiento de primera línea con Trimetoprim-Sulfametoxazol a dosis altas, asociando corticoide sistémico si hay hipoxemia significativa." },
-      { id: "C", label: "C", text: "Tuberculosis miliar; tratamiento inmediato con esquema HRZE sin necesidad de más estudios." },
-      { id: "D", label: "D", text: "Sarcoma de Kaposi pulmonar; manejo con quimioterapia sistémica de primera línea." },
+      { id: "C", label: "C", text: "Tuberculosis miliar; tratamiento inmediato con esquema HRZE sin necesidad de más estudios.", incorrectFeedback: "La tuberculosis miliar da un patrón micronodular difuso, no vidrio esmerilado. Además, no se inicia tratamiento sin más estudios ante un cuadro tan sugestivo de Pneumocystis." },
+      { id: "D", label: "D", text: "Sarcoma de Kaposi pulmonar; manejo con quimioterapia sistémica de primera línea.", incorrectFeedback: "El sarcoma de Kaposi pulmonar suele acompañarse de lesiones en piel o mucosas y da infiltrados nodulares con derrame. No explica el cuadro subagudo con hipoxemia y LDH alta." },
     ],
     correctOptionId: "B",
     explanation:
@@ -131,9 +131,9 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Una mujer de 26 años, sin comorbilidades, consulta por fiebre de 8 días de evolución, de carácter progresivo (\"en escalera\", cada vez más alta), acompañada de cefalea, dolor abdominal difuso, estreñimiento y marcada astenia. Al examen físico llama la atención una frecuencia cardíaca de 88 lpm a pesar de una temperatura de 39.5°C (relativamente baja para el grado de fiebre), y se palpan lesiones maculopapulares tenues, escasas, en el abdomen (\"manchas rosadas\"), además de hepatoesplenomegalia leve. Los hemocultivos se encuentran en proceso. ¿Cuál es el diagnóstico más probable, el signo clínico distintivo mencionado, y el tratamiento antibiótico de elección?",
     options: [
-      { id: "A", label: "A", text: "Brucelosis; el signo es la fiebre ondulante; tratamiento de elección con Doxiciclina en monoterapia por 6 semanas." },
-      { id: "B", label: "B", text: "Dengue clásico; el signo es el exantema petequial típico; tratamiento de soporte exclusivamente, sin antibiótico." },
-      { id: "C", label: "C", text: "Fiebre Tifoidea; el signo es la taquicardia paradójica; tratamiento de elección con Penicilina Benzatínica intramuscular única dosis." },
+      { id: "A", label: "A", text: "Brucelosis; el signo es la fiebre ondulante; tratamiento de elección con Doxiciclina en monoterapia por 6 semanas.", incorrectFeedback: "La brucelosis da fiebre ondulante tras contacto con animales o lácteos sin pasteurizar, y no produce manchas rosadas. Su tratamiento es combinado, no doxiciclina sola." },
+      { id: "B", label: "B", text: "Dengue clásico; el signo es el exantema petequial típico; tratamiento de soporte exclusivamente, sin antibiótico.", incorrectFeedback: "El dengue cursa con fiebre de 2–7 días, dolor retroocular y plaquetas bajas; no da fiebre en escalera de 8 días, estreñimiento, manchas rosadas ni bradicardia relativa." },
+      { id: "C", label: "C", text: "Fiebre Tifoidea; el signo es la taquicardia paradójica; tratamiento de elección con Penicilina Benzatínica intramuscular única dosis.", incorrectFeedback: "El diagnóstico es correcto, pero el signo es la bradicardia relativa, no taquicardia. Y la penicilina benzatínica no trata la Salmonella: se usa ceftriaxona o una fluoroquinolona." },
       { id: "D", label: "D", text: "Fiebre Tifoidea (Salmonella entérica serotipo Typhi); el signo es la disociación esfigmotérmica (bradicardia relativa); tratamiento de elección con Ceftriaxona intravenosa o Fluoroquinolona según sensibilidad local." },
     ],
     correctOptionId: "D",
@@ -155,10 +155,10 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Una mujer de 30 años consulta por fiebre de 3 días, exantema maculopapular pruriginoso generalizado, y **poliartralgias severas, simétricas y de predominio distal (manos, muñecas, tobillos)**, tan intensas que le impiden empuñar las manos y le dificultan caminar. No refiere dolor retroocular significativo ni sangrado. Vive en zona endémica para arbovirosis transmitidas por *Aedes aegypti*. El hemograma no muestra leucopenia ni trombocitopenia significativas. ¿Cuál es el diagnóstico más probable entre las tres arbovirosis endémicas, y cuál es la característica clínica que mejor las diferencia entre sí?",
     options: [
-      { id: "A", label: "A", text: "Zika; la característica diferencial es la conjuntivitis no purulenta con exantema pruriginoso predominante sobre la artralgia." },
+      { id: "A", label: "A", text: "Zika; la característica diferencial es la conjuntivitis no purulenta con exantema pruriginoso predominante sobre la artralgia.", incorrectFeedback: "El zika sí da conjuntivitis y exantema pruriginoso, pero con artralgias leves. Unas artralgias que impiden empuñar las manos y caminar orientan a chikungunya." },
       { id: "B", label: "B", text: "Chikungunya; la característica diferencial clave es la artralgia INCAPACITANTE, simétrica y de predominio distal, mucho más intensa y prolongada que en dengue o zika." },
-      { id: "C", label: "C", text: "Dengue clásico; la característica diferencial es la trombocitopenia marcada, presente universalmente desde el inicio del cuadro." },
-      { id: "D", label: "D", text: "Todas cursan con el mismo cuadro clínico idéntico y no existe ninguna característica que permita diferenciarlas clínicamente." },
+      { id: "C", label: "C", text: "Dengue clásico; la característica diferencial es la trombocitopenia marcada, presente universalmente desde el inicio del cuadro.", incorrectFeedback: "La trombocitopenia es característica del dengue, pero no está presente desde el inicio en todos los casos. Además, esta paciente no tiene trombocitopenia ni dolor retroocular, y predomina la artralgia incapacitante." },
+      { id: "D", label: "D", text: "Todas cursan con el mismo cuadro clínico idéntico y no existe ninguna característica que permita diferenciarlas clínicamente.", incorrectFeedback: "Aunque se parecen, cada una tiene un rasgo que orienta: dengue (dolor retroocular, plaquetas bajas), chikungunya (artralgia incapacitante) y zika (conjuntivitis y exantema pruriginoso)." },
     ],
     correctOptionId: "B",
     explanation:
@@ -180,9 +180,9 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
       "Un hombre de 27 años, soldado, procedente de una zona rural selvática donde estuvo en entrenamiento militar hace 6 semanas, consulta por una lesión única en el antebrazo derecho que inició como una pápula pequeña y ha evolucionado progresivamente hasta convertirse en una **úlcera de bordes indurados, sobreelevados y bien definidos**, de fondo limpio y granulomatoso, indolora, sin secreción purulenta significativa. Niega fiebre u otros síntomas sistémicos. Refiere haber sido picado por insectos en repetidas ocasiones durante su estadía en la selva. ¿Cuál es el diagnóstico más probable, cómo se confirma, y cuál es el tratamiento de primera línea en Colombia?",
     options: [
       { id: "A", label: "A", text: "Leishmaniasis cutánea; se confirma con frotis directo o biopsia de piel para visualizar amastigotes, y/o cultivo; tratamiento de primera línea con Antimoniales pentavalentes (Meglumina antimoniato) intramusculares." },
-      { id: "B", label: "B", text: "Ectima estafilocócico; se confirma con cultivo de secreción purulenta; tratamiento con Cefalexina oral." },
-      { id: "C", label: "C", text: "Miasis cutánea; se confirma por visualización directa de la larva; tratamiento con extracción mecánica exclusivamente." },
-      { id: "D", label: "D", text: "Esporotricosis cutánea; se confirma con cultivo de hongos; tratamiento de primera línea con Itraconazol oral." },
+      { id: "B", label: "B", text: "Ectima estafilocócico; se confirma con cultivo de secreción purulenta; tratamiento con Cefalexina oral.", incorrectFeedback: "El ectima es una úlcera con costra y secreción purulenta, dolorosa y de evolución rápida. Esta úlcera es indolora, de fondo limpio y de 6 semanas en un soldado que estuvo en la selva: es leishmaniasis." },
+      { id: "C", label: "C", text: "Miasis cutánea; se confirma por visualización directa de la larva; tratamiento con extracción mecánica exclusivamente.", incorrectFeedback: "En la miasis se ven las larvas y el paciente siente movimiento en la lesión. Esta úlcera de bordes elevados y fondo limpio no tiene larvas." },
+      { id: "D", label: "D", text: "Esporotricosis cutánea; se confirma con cultivo de hongos; tratamiento de primera línea con Itraconazol oral.", incorrectFeedback: "La esporotricosis da nódulos que siguen el trayecto de los linfáticos tras una herida con plantas o tierra. Una úlcera única de bordes elevados tras picaduras en la selva es leishmaniasis." },
     ],
     correctOptionId: "A",
     explanation:
@@ -203,10 +203,10 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
     statement:
       "Un hombre de 68 años, con antecedente de diabetes mellitus tipo 2, es traído a urgencias por su familia por fiebre, confusión aguda y disminución de la producción de orina en las últimas horas. Se documenta un foco urinario probable (pielonefritis). Al ingreso: PA 82/50 mmHg, FC 118 lpm, FR 26 rpm, temperatura 38.9°C, lactato sérico de 4.8 mmol/L. A pesar de la administración de 30 mL/kg de cristaloides en la primera hora, la PA persiste en 84/52 mmHg. ¿Cuál es la clasificación de este cuadro según los criterios Sepsis-3, y cuál es el siguiente paso terapéutico prioritario tras la reanimación inicial con líquidos?",
     options: [
-      { id: "A", label: "A", text: "Sepsis sin choque; continuar exclusivamente con más bolos de cristaloides sin límite, sin necesidad de vasopresores." },
-      { id: "B", label: "B", text: "Choque cardiogénico; el tratamiento prioritario es la angioplastia coronaria de urgencia." },
+      { id: "A", label: "A", text: "Sepsis sin choque; continuar exclusivamente con más bolos de cristaloides sin límite, sin necesidad de vasopresores.", incorrectFeedback: "La paciente ya está en choque séptico: hipotensión que persiste tras 30 mL/kg y lactato de 4,8. Seguir con líquidos sin límite causa sobrecarga; hay que iniciar noradrenalina." },
+      { id: "B", label: "B", text: "Choque cardiogénico; el tratamiento prioritario es la angioplastia coronaria de urgencia.", incorrectFeedback: "El foco es urinario, con fiebre y lactato alto: es un choque séptico, no cardiogénico. No hay dolor torácico, cambios en el ECG ni signos de falla cardíaca que sugieran un infarto." },
       { id: "C", label: "C", text: "Choque séptico (hipotensión persistente que requiere vasopresores para mantener PAM ≥65 mmHg, más lactato >2 mmol/L, a pesar de reanimación con líquidos adecuada); iniciar Noradrenalina como vasopresor de primera línea." },
-      { id: "D", label: "D", text: "Síndrome de Respuesta Inflamatoria Sistémica (SIRS) simple; manejo ambulatorio con antibiótico oral." },
+      { id: "D", label: "D", text: "Síndrome de Respuesta Inflamatoria Sistémica (SIRS) simple; manejo ambulatorio con antibiótico oral.", incorrectFeedback: "Con hipotensión persistente, confusión, oliguria y lactato alto, el paciente está en choque séptico, no en un SIRS simple. Requiere UCI, antibiótico IV y vasopresor." },
     ],
     correctOptionId: "C",
     explanation:
@@ -228,9 +228,9 @@ export const UMNG_CONV_ED7_61_70_QUESTIONS: TrainingQuestion[] = [
       "Una enfermera de 29 años sufre un pinchazo accidental con una aguja hueca de gran calibre que había sido utilizada minutos antes para canalizar una vía en un paciente con VIH conocido, con carga viral detectable y sin tratamiento antirretroviral actual. La lesión fue profunda, con sangrado visible espontáneo del sitio de punción. La enfermera consulta al servicio de urgencias 40 minutos después del accidente, angustiada, preguntando qué se debe hacer. ¿Cuál es la conducta INMEDIATA y el plazo máximo para iniciar la profilaxis postexposición ocupacional a VIH?",
     options: [
       { id: "A", label: "A", text: "Iniciar profilaxis postexposición con esquema antirretroviral de al menos 3 fármacos lo antes posible, idealmente dentro de las primeras 2 horas, y siempre antes de que transcurran 72 horas del accidente." },
-      { id: "B", label: "B", text: "Esperar el resultado de la prueba de VIH de la enfermera antes de decidir si se inicia algún tratamiento, sin apuro en el tiempo." },
-      { id: "C", label: "C", text: "No se requiere ninguna profilaxis si la enfermera se lavó bien la herida con agua y jabón inmediatamente después del accidente." },
-      { id: "D", label: "D", text: "Iniciar profilaxis únicamente si han transcurrido menos de 7 días desde el accidente, ya que ese es el plazo estándar reconocido." },
+      { id: "B", label: "B", text: "Esperar el resultado de la prueba de VIH de la enfermera antes de decidir si se inicia algún tratamiento, sin apuro en el tiempo.", incorrectFeedback: "La profilaxis debe iniciarse en las primeras horas: su eficacia disminuye con cada hora de retraso. Se toman las pruebas basales y se empieza el tratamiento sin esperar los resultados." },
+      { id: "C", label: "C", text: "No se requiere ninguna profilaxis si la enfermera se lavó bien la herida con agua y jabón inmediatamente después del accidente.", incorrectFeedback: "Lavar la herida es necesario, pero no elimina el riesgo de un pinchazo profundo con aguja hueca y sangre de un paciente con carga viral detectable. Esta exposición de alto riesgo requiere profilaxis." },
+      { id: "D", label: "D", text: "Iniciar profilaxis únicamente si han transcurrido menos de 7 días desde el accidente, ya que ese es el plazo estándar reconocido.", incorrectFeedback: "El plazo máximo para iniciar la profilaxis es de 72 horas, no 7 días. Después de 72 horas ya no se considera eficaz." },
     ],
     correctOptionId: "A",
     explanation:
