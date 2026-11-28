@@ -202,7 +202,7 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión endovenosa de Amiodarona o Procainamida, prefiriendo la Procainamida si se dispone de ella.",
+        text: "Iniciar infusión endovenosa de Procainamida (o Ibutilida como alternativa), con monitoreo continuo.",
       },
       {
         id: "C",
@@ -220,7 +220,7 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       },
     ],
     correctOptionId: "B",
-    explanation: "La paciente presenta una Fibrilación Auricular Preexcitada (FA en el contexto de un Síndrome de Wolff-Parkinson-White). Se reconoce electrocardiográficamente por ser una taquicardia de QRS ancho irregular con morfologías variables (tasa de preexcitación variable). Dado que la paciente se encuentra hemodinámicamente estable (PA normal, sensorio preservado), el manejo es farmacológico. El fármaco de elección por guías (AHA/ESC) es la Procainamida endovenosa (o Ibutilide/Amiodarona como alternativa), ya que prolonga el periodo refractario de la vía accesoria. Está estrictamente PROHIBIDO el uso de bloqueadores del nodo AV (Adenosina, Betabloqueadores, Verapamilo, Digoxina).",
+    explanation: "El electrocardiograma muestra una **taquicardia de QRS ancho, irregular, muy rápida (hasta 230 lpm) y con morfología del QRS que cambia latido a latido**: es una **fibrilación auricular preexcitada**, es decir, fibrilación auricular en un paciente con **Wolff-Parkinson-White**. Los impulsos de la aurícula bajan por la **vía accesoria**, que no tiene el \"freno\" del nodo AV, y pueden degenerar en fibrilación ventricular.\n\nLa paciente está **estable** (presión normal, sin alteración neurológica ni congestión), así que el manejo es farmacológico:\n- **Procainamida IV**: fármaco de elección, porque enlentece la conducción por la vía accesoria.\n- **Ibutilida IV**: alternativa aceptada.\n- **Cardioversión eléctrica sincronizada** si se inestabiliza o si los fármacos fallan.\n\n**Contraindicados**: todos los que bloquean el **nodo AV**, porque desvían toda la conducción hacia la vía accesoria: **adenosina, betabloqueadores, verapamilo o diltiazem, digoxina** y también la **amiodarona IV** (las guías la desaconsejan en la FA preexcitada).\n\nEl tratamiento definitivo es la **ablación de la vía accesoria** con catéter.\n\n**TRAMPA DEL EXAMEN:** Tratarla como una fibrilación auricular común con betabloqueador o calcioantagonista. En la FA preexcitada, frenar el nodo AV puede causar fibrilación ventricular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., QRS ancho, irregular y muy rápido en un joven es WPW con fibrilación auricular. Si está estable, procainamida; si está inestable, electricidad. Nunca bloquee el nodo AV.",
     keyPoints: [
       "Taquicardia de QRS ancho marcadamente IRREGULAR con FC muy elevada (>200 lpm por zonas).; Paciente joven sin cardiopatía estructural previa.; Criterios de estabilidad hemodinámica conservados.",
       "Fibrilación Auricular Preexcitada (WPW + FA). El tratamiento es Procainamida IV. Los bloqueadores del nodo AV están absolutamente contraindicados.",

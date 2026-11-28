@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BookOpen, Sparkles, Info, Lock, ArrowRight, ExternalLink, ChevronRight, Flag } from "lucide-react";
+import { ExplanationText } from "./explanation-text";
 import Link from "next/link";
 import { buildFallbackTheoryContent } from "@/lib/questions/fallback-theory";
 import { isExternalTheoryLink } from "@/lib/questions/theory-link";
@@ -247,14 +248,10 @@ export function QuestionCard({
                   })}
                 </p>
               )}
-              <p className="mt-4 text-base leading-relaxed text-slate-700">
-                {explanation.split(/(\*\*.*?\*\*)/g).map((part, index) => {
-                  if (part.startsWith("**") && part.endsWith("**")) {
-                    return <strong key={index} className="font-bold text-slate-900">{part.slice(2, -2)}</strong>;
-                  }
-                  return part;
-                })}
-              </p>
+              <ExplanationText
+                text={explanation}
+                className="mt-4 text-base leading-relaxed text-slate-700"
+              />
 
               {showTheoryPill && (
                 <div className="mt-5">
