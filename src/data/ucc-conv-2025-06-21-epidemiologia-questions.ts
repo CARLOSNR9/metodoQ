@@ -46,7 +46,7 @@ export const UCC_CONV_2025_06_21_EPI_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "B",
     explanation:
-      "Prevalencia = casos existentes (800 en estudio transversal). Incidencia = casos nuevos en un periodo (120 en 2025).",
+      "Dos medidas de frecuencia que se confunden con facilidad:\n- **Prevalencia**: proporción de personas que **tienen** la enfermedad en un momento (prevalencia puntual) o periodo. Se obtiene con estudios **transversales**. Aquí: 800 / 100.000 = **0,8 %**.\n- **Incidencia**: casos **nuevos** que aparecen en un periodo en la población en riesgo. Aquí: 120 casos nuevos en 2025, es decir, unos **120 por 100.000** habitantes al año (en rigor, el denominador es la población sin la enfermedad).\n\nRelación entre ambas: **prevalencia ≈ incidencia × duración de la enfermedad**. En enfermedades crónicas como la diabetes, la prevalencia es mucho mayor que la incidencia, porque los casos se acumulan.\n\n**TRAMPA DEL EXAMEN:** Pensar que los casos diagnosticados en consulta son la prevalencia. Los casos nuevos de un periodo son incidencia; los existentes son prevalencia.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., prevalencia es una foto: cuántos tienen la enfermedad hoy. Incidencia es una película: cuántos se enferman en un tiempo. Las crónicas acumulan casos, por eso su prevalencia es alta.",
     keyPoints: [
       "Prevalencia: casos existentes / población.",
       "Incidencia: casos nuevos / población en riesgo / tiempo.",
@@ -150,7 +150,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "OR = 8.5 indica que las odds de exposición entre casos son 8.5 veces las de controles. IC excluye 1 → asociación significativa, no implica causalidad por sí sola.",
+      "En un **estudio de casos y controles** se parte de la enfermedad (casos con cáncer de pulmón y controles sin él) y se mira hacia atrás la exposición. Por eso no se puede calcular la incidencia ni el riesgo relativo: la medida de asociación es el **odds ratio (OR)**.\n\nInterpretación:\n- **OR de 8,5**: las odds de haber fumado son 8,5 veces mayores en los casos que en los controles. Como el cáncer de pulmón es raro, el OR se aproxima al riesgo relativo: los fumadores tienen unas 8,5 veces más riesgo.\n- **IC 95 % de 4,2 a 17,1**: **no incluye el 1**, así que la asociación es estadísticamente significativa. Que sea amplio solo indica menos precisión.\n- **Asociación no es causalidad**: para hablar de causa se necesitan otros criterios (Bradford Hill: temporalidad, fuerza, gradiente dosis-respuesta, consistencia, plausibilidad).\n\n**TRAMPA DEL EXAMEN:** Leer el OR como un porcentaje de riesgo absoluto. El OR es una medida relativa: compara grupos, no dice qué porcentaje de fumadores enfermará.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ante un OR, mire si el intervalo de confianza toca el 1. Si no lo toca, la asociación es significativa. Pero recuerde: un estudio de casos y controles muestra asociación, no prueba causa.",
     keyPoints: [
       "OR compara odds de exposición en casos vs controles.",
       "IC que no incluye 1 → significancia estadística.",
@@ -257,7 +257,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "RAR = 5% − 2% = 3%. RR = 2%/5% = 0.4 (reducción relativa 60%). RAR es clínicamente útil para NNT.",
+      "Las medidas de efecto de un ensayo se calculan a partir del riesgo en cada grupo:\n- **Riesgo en tratamiento (Rt)** = 2 % y **riesgo en control (Rc)** = 5 %.\n- **Reducción absoluta del riesgo (RAR)** = Rc − Rt = 5 % − 2 % = **3 %**.\n- **Riesgo relativo (RR)** = Rt / Rc = 0,02 / 0,05 = **0,4**: los tratados tienen el 40 % del riesgo de los no tratados.\n- **Reducción relativa del riesgo (RRR)** = 1 − RR = **60 %** (o RAR / Rc = 3 / 5).\n- **NNT** = 1 / RAR = 1 / 0,03 ≈ **33** pacientes tratados para evitar un infarto.\n\nLa RAR y el NNT dicen cuánto beneficio real obtiene el paciente; la RRR suena más impresionante (60 %) aunque el beneficio absoluto sea pequeño.\n\n**TRAMPA DEL EXAMEN:** Invertir el riesgo relativo (dividir control entre tratamiento y obtener 2,5) o confundir la reducción relativa (60 %) con la absoluta (3 %).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el riesgo relativo es siempre \"tratados sobre controles\". Si es menor de 1, el tratamiento protege. Y para saber cuánto ayuda de verdad, mire la RAR y el NNT, no la reducción relativa.",
     keyPoints: [
       "RAR = riesgo control − riesgo tratamiento.",
       "RR = riesgo tratamiento / riesgo control.",
@@ -306,7 +306,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "RAR = 4% − 1% = 3% = 0.03. NNT = 1/0.03 ≈ 33 pacientes tratados 5 años para prevenir un stroke.",
+      "El **número necesario a tratar (NNT)** indica cuántos pacientes hay que tratar durante el tiempo del estudio para evitar un evento:\n- **RAR** = riesgo sin tratamiento − riesgo con tratamiento = 4 % − 1 % = **3 %** = 0,03.\n- **NNT** = 1 / RAR = 1 / 0,03 ≈ **33** pacientes tratados durante 5 años para evitar un ACV.\n\nDos detalles importantes:\n- El NNT siempre se refiere a un **periodo** (aquí, 5 años).\n- Se redondea **hacia arriba** (33,3 → 34 en sentido estricto).\n\nUn NNT bajo indica una intervención muy eficaz; un NNT alto, que se necesita tratar a muchos para beneficiar a uno.\n\n**TRAMPA DEL EXAMEN:** Restar mal los riesgos o dividir directamente los porcentajes (4 entre 1 da 4, que es el riesgo relativo inverso, no el NNT).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., NNT es uno sobre la reducción absoluta, en decimales. Del 4 % al 1 % hay 3 %, es decir 0,03: unos 33 pacientes tratados 5 años para evitar un ACV.",
     keyPoints: [
       "NNT = 1 / RAR.",
       "RAR = riesgo control − riesgo intervención.",
@@ -557,7 +557,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Casos y controles es eficiente para enfermedades raras; se parte del desenlace. Limitación clásica: sesgo de memoria al indagar exposiciones pasadas.",
+      "Para una enfermedad **rara** con **latencia larga** (leucemia tras años de exposición a pesticidas), el diseño más eficiente es el **estudio de casos y controles**:\n- Se parte del desenlace: se reúnen personas **con** leucemia (casos) y **sin** ella (controles), y se compara su exposición pasada.\n- No hay que esperar años ni seguir a miles de personas, como en una cohorte.\n- La medida de asociación es el **odds ratio**.\n\nSu limitación clásica es el **sesgo de memoria (recuerdo)**: los casos, buscando una explicación a su enfermedad, recuerdan y reportan más sus exposiciones que los controles, lo que exagera la asociación. Se reduce usando registros objetivos de exposición (historias laborales, registros de compras de pesticidas).\n\nOtros diseños: la **cohorte** sería ideal para la temporalidad, pero es inviable por la rareza y la latencia; el **transversal** no establece temporalidad; la **serie de casos** no tiene grupo de comparación.\n\n**TRAMPA DEL EXAMEN:** Elegir la cohorte por ser \"mejor evidencia\". Para una enfermedad rara con latencia larga, la cohorte requeriría décadas y una muestra enorme.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., enfermedad rara: casos y controles. Exposición rara: cohorte. Y en casos y controles, siempre pregunte por el sesgo de memoria.",
     keyPoints: [
       "Casos-controles: eficiente para enfermedades raras.",
       "Retrospectivo en exposición → recall bias.",
@@ -662,7 +662,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Tabaquismo confunde la relación sílice-silicosis (asociado a ambos). Solución: estratificación, regresión multivariable o matching en diseño.",
+      "El **tabaquismo** es un **factor de confusión** en la relación entre sílice y silicosis, porque cumple las tres condiciones:\n1. Se asocia con la **exposición** (los expuestos a sílice fuman más).\n2. Es un factor de riesgo del **desenlace** (daña el pulmón).\n3. **No está en la vía causal** entre la sílice y la silicosis.\n\nSi no se controla, parte del exceso de enfermedad atribuido a la sílice puede deberse en realidad al tabaco.\n\nLa confusión se controla:\n- **En el diseño**: aleatorización (en ensayos), **restricción** (solo no fumadores) o **pareamiento** por tabaquismo.\n- **En el análisis**: **estratificación** (fumadores y no fumadores por separado) o **regresión multivariable** ajustando por tabaco.\n\nAumentar el tamaño de la muestra mejora la precisión, pero **no elimina** la confusión ni otros sesgos.\n\n**TRAMPA DEL EXAMEN:** Pensar que, por ser una cohorte prospectiva, el estudio está libre de confusión. Solo la aleatorización reparte por igual los factores de confusión conocidos y desconocidos.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., un confusor va de la mano con la exposición y también causa la enfermedad. Se combate en el diseño (restringir, parear) o en el análisis (estratificar, ajustar), nunca solo con más pacientes.",
     keyPoints: [
       "Confusión: factor asociado a exposición y desenlace.",
       "Cohorte observacional no elimina confusión automáticamente.",
@@ -760,7 +760,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Reclutamiento en gimnasio de barrio alto selecciona personas más activas y de mayor SES, probablemente menos obesas/diabéticas → sesgo de selección que subestima la asociación.",
+      "El **sesgo de selección** ocurre cuando la forma de reclutar a los participantes hace que la muestra no represente a la población de interés, y eso distorsiona la asociación.\n\nAquí se reclutó mediante un anuncio en un **gimnasio de barrio alto**: los participantes son más activos, con mejor nivel socioeconómico, mejor acceso a salud y hábitos más saludables. En ellos, la obesidad y la diabetes son menos frecuentes y menos graves, y la relación entre ambas se ve **más débil** que en la población general. El resultado: **subestimación** de la asociación.\n\nDiferencias con otros sesgos:\n- **Sesgo de información**: error al **medir** la exposición o el desenlace (por ejemplo, autorreporte del peso).\n- **Confusión**: una tercera variable que distorsiona la relación.\n- **Sesgo de publicación**: afecta a las revisiones, porque los estudios con resultados negativos se publican menos.\n\n**TRAMPA DEL EXAMEN:** Pensar en un sesgo de medición. El problema no es cómo se midió, sino a quién se incluyó.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., cuando el problema está en quién entra al estudio, es sesgo de selección. Si recluta en un gimnasio, va a encontrar gente más sana que la población general.",
     keyPoints: [
       "Sesgo de selección: muestra no representativa.",
       "Voluntarios en gimnasio ≠ población general.",
@@ -859,7 +859,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Asbesto y mesotelioma cumplen criterios de Hill: fuerza, consistencia, temporalidad, gradiente biológico, plausibilidad. Causalidad aceptada sin ECA por razones éticas.",
+      "Los **criterios de Bradford Hill** ayudan a juzgar si una asociación observacional es causal:\n- **Fuerza** de la asociación.\n- **Consistencia** entre estudios.\n- **Especificidad** (una exposición, un efecto).\n- **Temporalidad**: la exposición precede al efecto (el único criterio indispensable).\n- **Gradiente biológico** (dosis-respuesta).\n- **Plausibilidad** biológica y **coherencia** con lo conocido.\n- **Evidencia experimental** y **analogía**.\n\nLa relación entre **asbesto y mesotelioma** cumple casi todos: asociación muy fuerte, temporalidad, dosis-respuesta, mecanismo biológico y gran especificidad (el mesotelioma es raro en no expuestos). Por eso se acepta como **causal**, aunque nunca se haya hecho un ensayo clínico: sería antiético exponer personas a un carcinógeno.\n\n**TRAMPA DEL EXAMEN:** Pensar que la causalidad solo se demuestra con un ensayo aleatorizado. Para exposiciones dañinas, la causalidad se establece con estudios observacionales consistentes que cumplen los criterios de Hill.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., nadie va a aleatorizar personas a respirar asbesto. Cuando la asociación es fuerte, la exposición va primero, hay dosis-respuesta y un mecanismo, se acepta la causa sin ensayo clínico.",
     keyPoints: [
       "Hill: fuerza, temporalidad, dosis-respuesta, plausibilidad.",
       "ECA no es único camino a causalidad.",
@@ -908,7 +908,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Primer paso en investigación de brotes (10 pasos CDC): verificar existencia, establecer definición de caso operativa, identificar y contar casos, luego caracterizar en tiempo/lugar/persona.",
+      "La investigación de un brote sigue una secuencia (CDC):\n1. Prepararse para el trabajo de campo.\n2. **Confirmar que existe un brote** (más casos de los esperados) y **verificar el diagnóstico**.\n3. **Establecer una definición de caso**: criterios de persona, lugar, tiempo y clínica (por ejemplo, \"persona que asistió al almuerzo y presentó diarrea y fiebre en las 72 horas siguientes\"), con categorías de caso sospechoso, probable y confirmado.\n4. **Buscar y contar los casos** que cumplen la definición.\n5. Describir los casos en **tiempo, lugar y persona** (curva epidémica).\n6. Formular y **probar hipótesis** (encuesta de exposición alimentaria a todos los asistentes, estudio analítico).\n7. Aplicar **medidas de control** y comunicar los resultados.\n\nSin una definición de caso no se puede contar, comparar ni analizar. Por eso, entre las opciones, es el primer paso metodológico.\n\n**TRAMPA DEL EXAMEN:** Saltar directamente a tratar a todos o a encuestar solo a los casos graves. Sin definir y contar los casos, el resto del análisis no tiene base.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en un brote primero se define qué es un caso y se cuentan todos. Con eso se arma la curva epidémica y se busca el alimento culpable.",
     keyPoints: [
       "Definición de caso = primer paso operativo.",
       "Luego: línea temporal, curva epidémica, hipótesis.",
@@ -957,7 +957,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Pico estrecho único = exposición simultánea o casi simultánea a fuente común (banquete, agua contaminada puntual). Toxinas preformadas (S. aureus, B. cereus) tienen incubación corta.",
+      "La **curva epidémica** (casos según el tiempo de inicio de síntomas) permite inferir el tipo de transmisión:\n- **Fuente común puntual**: todos se exponen a la vez (un almuerzo). La curva tiene **un solo pico, estrecho**, que dura aproximadamente un periodo de incubación.\n- **Fuente común continua**: la exposición se mantiene (agua contaminada durante semanas). La curva sube y se mantiene en meseta.\n- **Propagada (persona a persona)**: varios picos sucesivos separados por un periodo de incubación.\n\nUn pico único con todos los casos en **6 horas** indica fuente común puntual y un periodo de incubación **muy corto**, típico de **toxinas preformadas** en el alimento: *Staphylococcus aureus* (1–6 horas) o *Bacillus cereus* (forma emética, 1–6 horas).\n\n**TRAMPA DEL EXAMEN:** Confundir un pico único estrecho con transmisión de persona a persona. La transmisión propagada da varios picos, cada uno separado por un periodo de incubación.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., un pico único y estrecho es una sola fuente en un solo momento. Si además los síntomas aparecen en pocas horas, piense en una toxina preformada, como la del estafilococo.",
     keyPoints: [
       "Pico estrecho → fuente común puntual.",
       "Curva propagada → múltiples generaciones de casos.",
@@ -1006,7 +1006,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Dengue es enfermedad de notificación obligatoria en Colombia (SIVIGILA). El prestador debe registrar y notificar oportunamente según Resolución 3280/2018 y normas MSP vigentes.",
+      "El **dengue** es un **evento de interés en salud pública de notificación obligatoria** en Colombia. El **Sistema de Vigilancia en Salud Pública (SIVIGILA)**, reglamentado por el Decreto 3518 de 2006 (compilado en el Decreto 780 de 2016), obliga a **todo prestador** que diagnostique el evento a:\n- **Diligenciar la ficha de notificación** del evento.\n- **Notificarlo en los plazos establecidos**: de forma **semanal** en el dengue sin signos de alarma, e **inmediata** en el dengue grave y las muertes probables por dengue.\n- Hacerlo **independientemente de la gravedad** o de que el paciente se hospitalice.\n\nLa notificación no viola la confidencialidad: es un deber legal que permite detectar brotes, orientar el control del vector y asignar recursos.\n\n**TRAMPA DEL EXAMEN:** Pensar que solo se notifican los casos hospitalizados o graves. Todos los casos de dengue se notifican; lo que cambia según la gravedad es la periodicidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el dengue se notifica siempre: el leve cada semana y el grave de inmediato. Esa ficha es la que le permite a la secretaría de salud fumigar y prevenir el siguiente brote.",
     keyPoints: [
       "SIVIGILA: sistema de vigilancia en salud pública Colombia.",
       "Dengue = notificación obligatoria oportuna.",
@@ -1055,7 +1055,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Endemia: nivel habitual en área. Epidemia: exceso de casos sobre endémico esperado. Pandemia: epidemia en escala global.",
+      "Tres términos que describen la frecuencia de una enfermedad en una población:\n- **Endemia**: presencia **constante** o habitual de una enfermedad en un área geográfica (por ejemplo, la malaria en el Pacífico colombiano).\n- **Epidemia**: aumento de casos **claramente por encima de lo esperado** para un lugar y un tiempo. Un **brote** es una epidemia localizada (un colegio, un barrio).\n- **Pandemia**: epidemia que se extiende a **varios países o continentes**, con transmisión sostenida (por ejemplo, la COVID-19).\n\nNinguno de estos términos habla de **gravedad**: una enfermedad endémica puede ser más mortal que una pandémica. Tampoco existe un número fijo de casos que defina una epidemia; se compara con lo esperado (canal endémico).\n\n**TRAMPA DEL EXAMEN:** Pensar que la pandemia se define por el número de casos o por su gravedad. Lo que la define es la extensión geográfica.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., endemia es lo de siempre, epidemia es más de lo esperado y pandemia es una epidemia que cruzó fronteras. Ninguna de las tres palabras dice qué tan grave es la enfermedad.",
     keyPoints: [
       "Endemia = línea basal regional.",
       "Epidemia = exceso sobre lo esperado.",
@@ -1104,7 +1104,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Hacinamiento, acceso al agua y empleo informal son determinantes sociales que aumentan exposición y gravedad (comorbilidades, retraso en atención) → disparidad en mortalidad.",
+      "Los **determinantes sociales de la salud** (OMS) son las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen: vivienda, empleo, ingresos, educación, acceso a agua y a servicios de salud.\n\nEn este caso explican la mayor mortalidad por COVID-19:\n- El **hacinamiento** aumenta la **exposición** y la transmisión dentro del hogar.\n- La **falta de agua potable** dificulta la higiene.\n- El **trabajo informal** impide quedarse en casa y obliga a usar transporte masivo.\n- Estas poblaciones tienen más **comorbilidades** (diabetes, obesidad, hipertensión) y **acceso tardío** a la atención.\n\nEstas diferencias evitables e injustas son **inequidades en salud**. No se explican por diferencias genéticas entre barrios ni por errores de registro.\n\n**TRAMPA DEL EXAMEN:** Buscar una explicación biológica o de registro. Cuando la mortalidad cambia con el barrio, el empleo y el acceso al agua, la causa está en las condiciones sociales.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el virus es el mismo en todos los barrios; lo que cambia es cómo vive la gente. Hacinamiento, trabajo informal y falta de agua son determinantes sociales, y explican por qué unos mueren más que otros.",
     keyPoints: [
       "Determinantes sociales: estructurales, no solo individuales.",
       "Modulan exposición, acceso y desenlace.",
@@ -1415,7 +1415,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "En DM2 establecida, tamizaje de retinopatía, nefropatía (microalbuminuria) y pie diabético es prevención secundaria (detección precoz) para evitar progresión a ceguera, ERC terminal o amputación (terciaria).",
+      "Los **niveles de prevención** según la historia natural de la enfermedad:\n- **Primaria**: evitar que la enfermedad aparezca (vacunas, alimentación saludable en población sana).\n- **Secundaria**: detectar la enfermedad o sus complicaciones en **fase preclínica** para tratarlas a tiempo (tamizaje).\n- **Terciaria**: limitar el daño y la discapacidad de una enfermedad o complicación ya establecida (rehabilitación, cuidado del pie amputado).\n\nEn un paciente con diabetes ya diagnosticada, sin complicaciones, el **tamizaje anual de complicaciones** es prevención secundaria de esas complicaciones:\n- **Fondo de ojo** (retinopatía).\n- **Relación albúmina/creatinina en orina** y creatinina (nefropatía).\n- **Examen de los pies** con monofilamento (neuropatía y riesgo de úlcera).\n\nDetectarlas temprano permite intervenir antes de que lleguen a la ceguera, la enfermedad renal terminal o la amputación.\n\n**TRAMPA DEL EXAMEN:** Confundir la educación de población sana (prevención primaria) con la prevención de complicaciones en quien ya tiene diabetes.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., al diabético se le buscan las complicaciones antes de que den síntomas: ojo, riñón y pie, cada año. Eso es prevención secundaria y evita ceguera, diálisis y amputaciones.",
     keyPoints: [
       "DM2: tamizaje anual ojo, riñón, pie.",
       "Detectar complicaciones antes de síntomas.",
@@ -1464,7 +1464,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Prevención secundaria en HTA: control sostenido de PA, estratificación de riesgo CV, estatinas/antiagregación según indicación, cambios de estilo de vida para prevenir ACV e IAM.",
+      "Paciente con **hipertensión arterial** (158/96 mmHg) sin eventos cardiovasculares previos. El objetivo es **prevenir el ACV y el infarto**, que son las complicaciones de una hipertensión no controlada (prevención primaria de eventos cardiovasculares).\n\nEstrategia:\n- **Confirmar** el diagnóstico con mediciones repetidas o monitoreo ambulatorio.\n- **Estimar el riesgo cardiovascular global** (edad, tabaquismo, lípidos, diabetes, función renal) para definir la intensidad del tratamiento y la necesidad de estatina.\n- **Cambios en el estilo de vida**: reducir sal, dieta DASH, actividad física, control de peso, moderar el alcohol, dejar de fumar.\n- **Tratamiento farmacológico** (IECA o ARA II, calcioantagonista o tiazida), con meta habitual de **menos de 130/80 mmHg** si se tolera.\n\nLa hipertensión casi nunca da síntomas, y precisamente por eso se trata: cada 10 mmHg de reducción de la sistólica disminuye cerca de un 20 % los eventos cardiovasculares.\n\n**TRAMPA DEL EXAMEN:** No tratar porque el paciente se siente bien. La hipertensión es asintomática hasta que produce un ACV o un infarto.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., la hipertensión no duele, pero mata. Calcule el riesgo global, cambie los hábitos y dé medicamento para llevar la presión por debajo de 130/80.",
     keyPoints: [
       "HTA asintomática requiere tratamiento.",
       "Meta PA según guías reduce eventos CV.",
@@ -1492,7 +1492,7 @@ Referencias
         text: "No iniciar PEP porque el paciente fuente tiene carga viral indetectable; solo observar.",
         distractorProfile: "no_pep_vl_indetectable",
         incorrectFeedback:
-          "Carga indetectable reduce riesgo pero no elimina transmisión; PEP sigue indicada en exposición percutánea de alto riesgo según protocolo.",
+          "La carga viral indetectable reduce mucho el riesgo, pero en el momento del accidente rara vez se tiene confirmada una carga reciente y sostenida. La conducta es iniciar la profilaxis de inmediato y reevaluarla con el especialista cuando se confirme la carga de la fuente.",
       },
       {
         id: "C",
@@ -1513,7 +1513,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Exposición percutánea a sangre de paciente VIH: PEP ARV dentro de 72 h (ideal <4 h) por 28 días, evaluación de riesgo, serologías basales y seguimiento. Carga indetectable reduce pero no anula riesgo.",
+      "Es una **exposición ocupacional de alto riesgo** al VIH: pinchazo con **aguja hueca** con sangre de un paciente con VIH. Aunque la carga viral de la fuente sea indetectable, la conducta habitual es:\n1. **Lavar** la herida con agua y jabón, sin exprimir ni usar antisépticos agresivos.\n2. **Iniciar la profilaxis postexposición (PEP)** lo antes posible, idealmente en las **primeras 2–4 horas** y siempre antes de 72 horas, con un esquema de 3 antirretrovirales durante **28 días**. Se inicia sin esperar resultados.\n3. Tomar **pruebas basales** al expuesto (VIH, hepatitis B y C) y verificar su vacunación contra hepatitis B.\n4. **Seguimiento** con pruebas de VIH a las 6 semanas y a los 3–4 meses.\n\nUna **carga viral indetectable** en la fuente reduce mucho el riesgo de transmisión. Algunas guías permiten suspender la profilaxis si se confirma que la carga viral es indetectable de forma sostenida y reciente; mientras eso se verifica, se inicia.\n\n**TRAMPA DEL EXAMEN:** Decidir no dar profilaxis por la carga viral indetectable sin verificarla, o esperar días para iniciarla. La eficacia de la PEP cae con cada hora de retraso.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en un pinchazo con sangre de paciente con VIH se lava, se inicia la profilaxis ya y se pregunta después. Si luego confirma que la fuente está indetectable de forma sostenida, se puede reevaluar con el especialista.",
     keyPoints: [
       "PEP VIH: iniciar <72 h, ideal <4 h.",
       "Duración 28 días en exposición de riesgo.",
@@ -1620,7 +1620,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Para OR/RR, IC 95% que excluye 1 implica p<0.05. Aquí 1.1–5.2 no incluye 1 → asociación significativa, aunque imprecisa (amplio IC).",
+      "Para interpretar un **odds ratio (OR)** o un riesgo relativo con su **intervalo de confianza del 95 %**:\n- El valor que indica **ausencia de asociación** es **1**.\n- Si el IC **no incluye el 1**, la asociación es **estadísticamente significativa** (p < 0,05).\n- Si el IC **incluye el 1**, no es significativa.\n\nAquí el OR es de **2,4** con IC de **1,1 a 5,2**: el intervalo no toca el 1, así que el sedentarismo se asocia significativamente con diabetes (unas 2,4 veces más odds).\n\nEl intervalo es **amplio** (de 1,1 a 5,2): el estimado es **poco preciso**, probablemente por una muestra pequeña. El efecto real podría ser casi nulo (1,1) o muy grande (5,2).\n\n**TRAMPA DEL EXAMEN:** Juzgar la significancia por el tamaño del OR, o pensar que un límite inferior cercano a 1 la invalida. Lo que importa es si el intervalo cruza el 1.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., para saber si un OR es significativo no mire el número, mire el intervalo: si no toca el 1, es significativo. Y si es muy ancho, desconfíe de la precisión.",
     keyPoints: [
       "IC de OR/RR: significativo si no incluye 1.",
       "IC amplio = estimación imprecisa.",
@@ -1776,7 +1776,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "No detectar diferencia real = error tipo II (β). p=0.12 no demuestra equivalencia; puede ser muestra pequeña o efecto pequeño con potencia 80%.",
+      "En una prueba de hipótesis hay dos errores posibles:\n- **Error tipo I (α)**: rechazar la hipótesis nula cuando es verdadera. Es un **falso positivo**: concluir que el fármaco funciona cuando no funciona. Se fija habitualmente en 5 %.\n- **Error tipo II (β)**: no rechazar la hipótesis nula cuando es falsa. Es un **falso negativo**: concluir que el fármaco no funciona cuando sí funciona.\n- **Potencia** = 1 − β: la probabilidad de detectar un efecto que existe. Con potencia del 80 %, hay un 20 % de probabilidad de cometer un error tipo II.\n\nAquí el ensayo no encontró diferencia (p = 0,12), pero el fármaco sí reduce eventos: es un **error tipo II**. Suele deberse a una **muestra pequeña**, a un **efecto real menor** que el que se planeó detectar o a muchos abandonos.\n\nUn p mayor de 0,05 **no prueba que no haya efecto**: solo indica que el estudio no tuvo evidencia suficiente para demostrarlo.\n\n**TRAMPA DEL EXAMEN:** Leer un p no significativo como prueba de que el fármaco no sirve. \"Ausencia de evidencia no es evidencia de ausencia\".\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., error tipo I es ver un efecto que no existe; error tipo II es no ver un efecto que sí existe. Cuando un ensayo pequeño sale negativo, piense en falta de potencia antes de descartar el tratamiento.",
     keyPoints: [
       "Error tipo I: falso positivo (α).",
       "Error tipo II: falso negativo (β).",
@@ -1875,7 +1875,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "OR = (40/10)/(20/30) = 4/0.667 ≈ 6. También (a×d)/(b×c) = (40×30)/(10×20) = 6. Mayor odds de exposición en casos.",
+      "Se arma la **tabla 2×2** (filas: exposición; columnas: enfermedad):\n- **a** = expuestos con la enfermedad (casos expuestos) = 40.\n- **b** = expuestos sin la enfermedad (controles expuestos) = 20.\n- **c** = no expuestos con la enfermedad (casos no expuestos) = 10.\n- **d** = no expuestos sin la enfermedad (controles no expuestos) = 30.\n\nEl **odds ratio** en casos y controles compara las odds de exposición:\n- Odds de exposición en **casos** = a / c = 40 / 10 = **4**.\n- Odds de exposición en **controles** = b / d = 20 / 30 = **0,67**.\n- **OR** = 4 / 0,67 = **6**. Atajo: OR = (a × d) / (b × c) = (40 × 30) / (20 × 10) = 1200 / 200 = **6**.\n\nInterpretación: las odds de haber estado expuesto son 6 veces mayores en los enfermos que en los sanos. Un OR mayor de 1 indica que la exposición se asocia con la enfermedad.\n\n**TRAMPA DEL EXAMEN:** Ubicar mal las celdas de la tabla o invertir el cociente. Organice siempre expuestos y no expuestos en filas, y casos y controles en columnas, y use (a × d) / (b × c).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ante cualquier tabla 2×2, dibújela antes de calcular. El odds ratio es \"producto cruzado\": a por d, sobre b por c.",
     keyPoints: [
       "OR casos-controles: (a/b)/(c/d) o (a×d)/(b×c).",
       "Tabla 2×2: a,b casos; c,d controles.",
@@ -1983,7 +1983,7 @@ Referencias
     ],
     correctOptionId: "A",
     explanation:
-      "Publication bias: estudios pequeños con resultados no significativos/negativos menos likely publicados → funnel plot asimétrico → metaanálisis puede sobreestimar beneficio.",
+      "El **sesgo de publicación** ocurre porque los estudios con resultados positivos o significativos se publican más, más rápido y en mejores revistas que los negativos, sobre todo cuando son estudios pequeños. Si un metaanálisis solo incluye la literatura publicada, le faltan los estudios pequeños negativos y el **efecto combinado se sobreestima**.\n\nSe detecta con el **gráfico de embudo (funnel plot)**: cada estudio se ubica según su efecto y su tamaño. Sin sesgo, los puntos forman un embudo **simétrico** (los estudios pequeños se dispersan a ambos lados). Si faltan los estudios pequeños de un lado, el embudo queda **asimétrico**. También se usan pruebas estadísticas (Egger) y la búsqueda de estudios no publicados (registros de ensayos, tesis, congresos).\n\nUn test de heterogeneidad no significativo **no descarta** el sesgo de publicación: son problemas distintos.\n\n**TRAMPA DEL EXAMEN:** Confundirlo con el sesgo de selección de participantes. Aquí lo que falta no son pacientes, sino estudios completos que no se publicaron.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., si en el funnel plot falta una esquina, alguien dejó estudios sin publicar. Y casi siempre son los negativos: por eso el metaanálisis termina mostrando un efecto mayor que el real.",
     keyPoints: [
       "Publication bias: resultados positivos más publicados.",
       "Funnel plot asimétrico sugiere sesgo.",

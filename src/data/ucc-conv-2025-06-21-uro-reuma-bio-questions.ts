@@ -493,7 +493,7 @@ Referencias
     ],
     correctOptionId: "B",
     explanation:
-      "Acidosis metabólica con brecha aniónica elevada (22), pH 7.18, hiperglucemia y aliento cetósico: cetoacidosis diabética. Manejo: cristaloides 0.9%, evaluar K⁺ e iniciar insulina IV cuando K⁺ ≥3.3 mEq/L.",
+      "Diabético con hiperglucemia (420 mg/dL), respiración de Kussmaul, aliento cetósico y **acidosis metabólica con brecha aniónica elevada**: **cetoacidosis diabética**.\n- **Brecha aniónica** = Na − (Cl + HCO₃) = 132 − (100 + 10) = **22** (normal 8–12). Una brecha alta indica ácidos no medidos: aquí, los cuerpos cetónicos.\n- La PaCO₂ de 28 es la compensación respiratoria esperada.\n\nManejo, en orden:\n1. **Solución salina 0,9 %**: 15–20 mL/kg en la primera hora; es el pilar inicial.\n2. **Potasio**: aunque está en 5,2, el potasio corporal total está bajo. Se inicia la insulina si el K es de 3,3 o más; si es menor de 3,3 se repone primero.\n3. **Insulina regular IV** a 0,1 U/kg/h.\n4. Agregar **dextrosa** cuando la glucosa baje a unos 200–250 mg/dL, y seguir la insulina hasta cerrar la brecha aniónica.\n5. **Bicarbonato** solo si el pH es menor de 6,9.\n\n**TRAMPA DEL EXAMEN:** Tratar la acidosis con bicarbonato. En la cetoacidosis se corrige con líquidos e insulina, que frenan la producción de cetonas.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en la cetoacidosis piense en el orden: líquidos, potasio, insulina. La glucosa baja rápido; lo que importa es cerrar la brecha aniónica.",
     keyPoints: [
       "Brecha aniónica >12 → acidosis con gap (CAD, lactato, tóxicos).",
       "CAD: cetosis + hiperglucemia + aliento cetósico.",

@@ -147,7 +147,7 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
     ],
     correctOptionId: "C",
     explanation:
-      "Obstrucción intestinal mecánica (vómito fecaloideo, niveles hidroaéreos, sin gas en colon) con signos de alarma (fiebre, taquicardia, defensa, leucocitosis): SNG, líquidos IV, ATB y evaluación quirúrgica urgente. Enemas y laxantes contraindicados.",
+      "La paciente tiene una **obstrucción intestinal mecánica** (dolor cólico, distensión, ausencia de deposiciones y flatos, **vómito fecaloide**, niveles hidroaéreos en intestino delgado sin gas en colon). La causa más probable son **bridas** por la histerectomía previa.\n\nAdemás tiene **signos de alarma de estrangulación**: fiebre, taquicardia, **defensa involuntaria** y leucocitosis de 18.000. Eso sugiere isquemia intestinal, que obliga a cirugía.\n\nManejo:\n1. **Sonda nasogástrica** para descomprimir y evitar la aspiración.\n2. **Líquidos IV** y corrección de electrolitos.\n3. **Antibiótico** por la posible translocación bacteriana o perforación.\n4. **Valoración quirúrgica urgente**: con signos de estrangulación no se intenta manejo conservador prolongado.\n\n**TRAMPA DEL EXAMEN:** Usar enemas o laxantes. En la obstrucción mecánica completa aumentan la presión sobre un intestino que puede estar isquémico y favorecen la perforación.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., obstrucción con fiebre, taquicardia y defensa es una obstrucción que se está estrangulando. Sonda, líquidos, antibiótico y cirujano ya; no espere a que el intestino se perfore.",
     keyPoints: [
       "Obstrucción mecánica + peritonismo + leucocitosis → sospecha de estrangulación.",
       "SNG + líquidos IV + ATB; cirugía si alarma o no resolución.",
@@ -217,7 +217,7 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Continuar observación con monitoreo hemodinámico estricto y repetir FAST o realizar TAC abdominal si hay cambios clínicos.",
+        text: "Mantener monitoreo hemodinámico estricto y realizar TAC de abdomen y pelvis con contraste para caracterizar la lesión, con manejo no operatorio si no hay sangrado activo.",
       },
       {
         id: "B",
@@ -225,7 +225,7 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
         text: "Realizar laparotomía exploratoria inmediata por FAST positivo.",
         distractorProfile: "laparotomia_todos_fast_positivo",
         incorrectFeedback:
-          "FAST positivo en paciente estable no obliga laparotomía inmediata; se observa o se realiza TAC selectiva para caracterizar lesión.",
+          "Un FAST positivo en un paciente hemodinámicamente estable no obliga a la laparotomía: se caracteriza la lesión con tomografía, y muchas lesiones de órganos sólidos se manejan sin cirugía.",
       },
       {
         id: "C",
@@ -233,23 +233,23 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
         text: "Repetir FAST inmediatamente y si persiste positivo, realizar laparotomía.",
         distractorProfile: "repetir_fast_sin_reevaluar",
         incorrectFeedback:
-          "La decisión debe basarse en evolución hemodinámica y examen físico, no solo en repetir FAST de inmediato.",
+          "Repetir el FAST no define qué órgano está lesionado ni su gravedad. En el paciente estable el estudio indicado es la tomografía; la laparotomía se reserva para la inestabilidad o la peritonitis.",
       },
       {
         id: "D",
         label: "D",
-        text: "Realizar tomografía computarizada de abdomen y pelvis con contraste de inmediato en todos los casos, sin observación.",
+        text: "Dar de alta con analgesia y control ambulatorio en 24 horas, dado que la hemoglobina es normal.",
         distractorProfile: "tac_obligatoria_estable",
         incorrectFeedback:
-          "En trauma estable con FAST positivo leve, observación seriada con TAC selectiva si empeora es conducta aceptada; la TAC inmediata no es la única opción correcta.",
+          "Un FAST positivo tras un trauma de alta energía indica sangrado intraabdominal de causa aún no definida, que puede progresar. La hemoglobina inicial puede ser normal aunque haya sangrado; el paciente se hospitaliza y se estudia con tomografía.",
       },
     ],
     correctOptionId: "A",
     explanation:
-      "Trauma abdominal cerrado, FAST positivo con escaso líquido libre pero hemodinámicamente estable y hemoglobina normal: observación con monitoreo estricto, repetir FAST o TAC si hay deterioro clínico. Laparotomía si inestabilidad o peritonitis.",
+      "Trauma abdominal cerrado de alta energía con **FAST positivo** (líquido en el espacio de Morrison y en el Douglas), pero el paciente está **hemodinámicamente normal** y se mantiene estable tras 2 horas de observación con reanimación.\n\nSegún ATLS, la conducta depende de la estabilidad:\n- **Inestable con FAST positivo**: laparotomía inmediata.\n- **Estable con FAST positivo**: **tomografía de abdomen y pelvis con contraste** para identificar la lesión (hígado, bazo, víscera hueca) y su grado, con **monitoreo hemodinámico estricto**. La mayoría de las lesiones de órganos sólidos en pacientes estables se manejan sin cirugía (observación, angioembolización si hay sangrado activo).\n\nSe opera si aparecen inestabilidad, peritonitis, aire libre o sangrado activo que no se controla.\n\n**TRAMPA DEL EXAMEN:** Pensar que un FAST positivo obliga a operar. En el paciente estable, el FAST positivo indica tomografía, no laparotomía.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en el trauma abdominal la estabilidad decide: inestable con FAST positivo va al quirófano; estable con FAST positivo va al tomógrafo, con monitoreo estricto.",
     keyPoints: [
       "FAST positivo + estable ≠ laparotomía automática.",
-      "Observación seriada o TAC selectiva según evolución.",
+      "Estable con FAST positivo: TAC de abdomen y pelvis con contraste y monitoreo estricto.",
       "Cirugía si inestabilidad hemodinámica o peritonitis.",
     ],
     theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q
@@ -271,8 +271,8 @@ Llevar a un paciente estable a cirugía genera morbilidad innecesaria (laparotom
 1. FAST positivo + Inestabilidad hemodinámica (choque).
 2. Signos francos de peritonitis.
 3. Neumoperitoneo (lesión de víscera hueca).
-¿Por qué NO la TAC como única opción obligatoria (Opción D)?
-Aunque la TAC es el gold standard en el paciente estable, la opción A ("observación seriada o TAC selectiva") es un enfoque quirúrgico válido y más completo. Además, la Opción D descarta la observación de plano.
+¿Por qué NO dar de alta (Opción D)?
+Una hemoglobina normal al ingreso no descarta un sangrado activo: tarda horas en bajar. Con FAST positivo tras un trauma de alta energía, el paciente se hospitaliza, se monitoriza y se estudia con TAC.
 ¿Cuál es la trampa del examen?
 Muchos estudiantes asocian automáticamente:
 "Líquido libre en FAST = Quirófano de urgencia."
@@ -329,7 +329,7 @@ Referencias
     ],
     correctOptionId: "B",
     explanation:
-      "Hernia inguinal estrangulada (no reductible, dolor intensa, cambios cutáneos, obstrucción, peritonismo, leucocitosis): cirugía de urgencia con exploración de viabilidad intestinal y resección si hay necrosis. No reducción manual ciega.",
+      "Hernia inguinal que **ya no se reduce**, con dolor intenso, **cambios de coloración en la piel**, signos de obstrucción (náuseas, vómito, distensión), fiebre, taquicardia, **defensa** y leucocitosis: es una **hernia estrangulada**, es decir, el contenido herniado tiene compromiso de su irrigación.\n\nEs una **urgencia quirúrgica**:\n- Reanimación con líquidos, sonda nasogástrica y antibiótico.\n- **Herniorrafia urgente** con **exploración del contenido**: se evalúa la viabilidad del intestino (color, peristalsis, pulso del mesenterio) y se **reseca** si hay necrosis.\n\nDiferencias clave:\n- **Hernia encarcelada**: no se reduce, pero sin signos de isquemia; puede intentarse reducción suave en algunos casos.\n- **Hernia estrangulada**: con signos de isquemia o toxicidad; **la reducción manual está contraindicada**, porque se podría devolver al abdomen un intestino necrótico.\n\n**TRAMPA DEL EXAMEN:** Intentar reducir la hernia bajo sedación. Con signos de estrangulación, reducirla puede meter al abdomen un asa necrótica que luego se perfora.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., hernia que no entra, con piel roja, fiebre y abdomen tenso: está estrangulada. No la empuje; llévela al quirófano y mire el intestino.",
     keyPoints: [
       "Hernia estrangulada: no reductible + dolor + cambios cutáneos + peritonismo.",
       "Cirugía urgente + explorar viabilidad intestinal.",
@@ -360,12 +360,12 @@ Referencias
         text: "Iniciar restricción hídrica agresiva y analgesia, y programar colecistectomía en el mismo ingreso.",
         distractorProfile: "restriccion_hidrica_y_cirugia_precoz",
         incorrectFeedback:
-          "La restricción hídrica está contraindicada; se recomienda reanimación vigorosa con cristaloides. La colecistectomía se difiere hasta resolución del cuadro agudo.",
+          "La restricción hídrica está contraindicada: la pancreatitis secuestra líquido y la hipovolemia empeora la necrosis. Se reponen cristaloides guiados por metas. La colecistectomía se difiere hasta que se resuelvan las colecciones.",
       },
       {
         id: "C",
         label: "C",
-        text: "Iniciar reanimación hídrica agresiva con cristaloides, analgesia, ayuno, monitorización en cuidados intermedios y reevaluar antibióticos según evolución.",
+        text: "Iniciar reanimación hídrica con cristaloides guiada por metas, analgesia, ayuno con nutrición enteral temprana según tolerancia, monitorización en cuidados intermedios y reevaluar antibióticos según evolución.",
       },
       {
         id: "D",
@@ -378,9 +378,9 @@ Referencias
     ],
     correctOptionId: "C",
     explanation:
-      "Pancreatitis aguda biliar grave (necrosis ~30%, taquicardia, leucocitosis): reanimación hídrica agresiva, analgesia, ayuno, monitorización en UCI/intermedios. ATB solo si necrosis infectada; CPRE si colangitis; no cirugía precoz en necrosis estéril.",
+      "Dolor epigástrico irradiado a la espalda, con **lipasa más de 3 veces el valor normal** y antecedente de cálculos biliares: **pancreatitis aguda biliar**. La tomografía muestra **necrosis del 30 %**, una complicación local que la clasifica al menos como **moderadamente grave** (será grave si aparece falla orgánica persistente más de 48 horas).\n\nManejo inicial:\n- **Reanimación con cristaloides** (preferiblemente lactato de Ringer) **guiada por metas** (frecuencia cardíaca, diuresis, BUN). Desde el estudio WATERFALL (2022) se prefiere una reanimación moderada sobre la \"agresiva\", que aumentó la sobrecarga sin mejorar el pronóstico.\n- **Analgesia** adecuada y **nutrición enteral temprana** en cuanto se tolere.\n- **Monitoreo** en cuidados intermedios o UCI.\n- **Antibióticos solo si se sospecha necrosis infectada** (gas en la tomografía, deterioro clínico). No se dan como profilaxis.\n- **CPRE solo si hay colangitis** u obstrucción biliar persistente.\n- La **colecistectomía** se difiere hasta que se resuelvan las colecciones.\n\n**TRAMPA DEL EXAMEN:** Dar antibiótico profiláctico por la necrosis. En la necrosis estéril no previene infecciones y favorece la resistencia.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en la pancreatitis con necrosis: líquidos bien dosificados, analgesia, comida por la boca o sonda pronto y vigilancia estrecha. Antibiótico solo si la necrosis se infecta, y CPRE solo si hay colangitis.",
     keyPoints: [
-      "Pancreatitis grave: líquidos IV agresivos + analgesia + ayuno.",
+      "Pancreatitis con necrosis: cristaloides guiados por metas + analgesia + nutrición enteral temprana.",
       "ATB solo si necrosis infectada; CPRE si colangitis.",
       "No cirugía precoz en necrosis estéril.",
     ],
@@ -427,7 +427,7 @@ Referencias
     ],
     correctOptionId: "B",
     explanation:
-      "Cólico biliar simple: dolor autolimitado, sin fiebre, Murphy negativo, leucocitos normales, ecografía con pared fina sin líquido perivesicular. Analgesia, alta y colecistectomía laparoscópica electiva en 4–6 semanas.",
+      "Paciente con cálculos conocidos, dolor tipo cólico en hipocondrio derecho de pocas horas que **cede con analgesia**, **sin fiebre**, **Murphy negativo**, **leucocitos normales** y ecografía con **pared vesicular fina sin líquido perivesicular**: es un **cólico biliar simple**. El cálculo obstruye de forma transitoria el conducto cístico, sin inflamación ni infección.\n\nManejo:\n- **Analgesia** (AINE, como diclofenaco o ketorolaco).\n- **Alta** con indicaciones de alarma: fiebre, dolor que no cede más de 6 horas, ictericia, orina oscura.\n- **Colecistectomía laparoscópica electiva**, porque los cólicos recurren y pueden complicarse (colecistitis, coledocolitiasis, pancreatitis).\n\nNo requiere antibiótico ni CPRE: no hay infección, la bilirrubina es normal y la vía biliar no está dilatada.\n\n**TRAMPA DEL EXAMEN:** Confundirlo con colecistitis. La colecistitis da dolor de más de 6 horas, fiebre, Murphy positivo, leucocitosis y pared engrosada con líquido perivesicular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., cólico biliar es dolor que se va; colecistitis es dolor que se queda, con fiebre y Murphy. El cólico se va para la casa con analgesia y cita para cirugía.",
     keyPoints: [
       "Cólico biliar: sin fiebre, Murphy negativo, pared fina, leucocitos normales.",
       "Analgesia + colecistectomía electiva (4–6 semanas).",
