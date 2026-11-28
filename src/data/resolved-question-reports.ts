@@ -101,10 +101,6 @@ export const RESOLVED_QUESTION_REPORTS: Record<string, ResolvedQuestionReport> =
     resolvedAt: "2026-11-28T15:00:00.000Z",
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
   },
-  "ucc-conv-2025-07-05-55": {
-    resolvedAt: "2026-11-28T15:00:00.000Z",
-    note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
-  },
   "ucc-conv-2025-07-05-93": {
     resolvedAt: "2026-11-28T15:00:00.000Z",
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
@@ -493,5 +489,38 @@ export const RESOLVED_QUESTION_REPORTS: Record<string, ResolvedQuestionReport> =
   "dr-q-244": {
     resolvedAt: "2026-11-28T15:22:48.000Z",
     note: "Reportada como desactualizada: contenido vigente (ganglio de Virchow = cáncer gástrico); explicación ampliada en formato MIR y retroalimentación por opción.",
+  },
+  // Lote 3 · reportes de Juanjo (8) · 28 nov 2026
+  "univalle-derm-18": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "La explicación se veía como un bloque corrido en el simulacro; ahora se muestra con párrafos, listas y bloques de trampa y profe. Contenido revisado: correcto.",
+  },
+  "univalle-diag-07": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "La explicación se veía como un bloque corrido en el simulacro; ahora se muestra con párrafos, listas y bloques de trampa y profe. Contenido revisado: correcto.",
+  },
+  "univalle-derm-29": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "La explicación se veía como un bloque corrido en el simulacro; ahora se muestra con párrafos, listas y bloques de trampa y profe. Contenido revisado: correcto.",
+  },
+  "univalle-norma-12": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "La explicación se veía como un bloque corrido en el simulacro; ahora se muestra con párrafos, listas y bloques de trampa y profe. Contenido revisado: correcto.",
+  },
+  "ucc-conv-2025-07-05-02": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "Explicación reescrita en formato MIR (límite de corrección del sodio, diuresis acuosa y re-descenso con desmopresina y DAD 5 %); además se arregló la visualización de las explicaciones.",
+  },
+  "ucc-conv-2025-06-21-71": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "Explicación reescrita en formato MIR (influenza anual, neumococo, Td); además se arregló la visualización de las explicaciones.",
+  },
+  "ucc-conv-2025-07-05-46": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "Explicación reescrita en formato MIR (síndrome pulmón-riñón con vía aérea superior = GPA, c-ANCA anti-PR3); además se arregló la visualización de las explicaciones.",
+  },
+  "ucc-conv-2025-07-05-55": {
+    resolvedAt: "2026-11-28T22:27:35.000Z",
+    note: "La opción correcta incluía amiodarona, que está contraindicada en la FA preexcitada; ahora es procainamida (o ibutilida). Explicación reescrita en formato MIR y visualización arreglada.",
   },
 };

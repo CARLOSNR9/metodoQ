@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { ExplanationText } from "./explanation-text";
 import {
   ArrowRight,
   CheckCircle2,
@@ -195,14 +196,10 @@ function ReviewQuestionCard({
                     })}
                   </p>
                 ) : null}
-                <p className="mt-3 text-sm leading-relaxed text-slate-700">
-                  {question.explanation.split(/(\*\*.*?\*\*)/g).map((part, index) => {
-                    if (part.startsWith("**") && part.endsWith("**")) {
-                      return <strong key={index} className="font-bold text-slate-900">{part.slice(2, -2)}</strong>;
-                    }
-                    return part;
-                  })}
-                </p>
+                <ExplanationText
+                  text={question.explanation}
+                  className="mt-3 text-sm leading-relaxed text-slate-700"
+                />
                 {question.keyPoints.length > 0 ? (
                   <ul className="mt-4 space-y-2">
                     {question.keyPoints.map((point) => (
