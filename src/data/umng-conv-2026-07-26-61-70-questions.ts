@@ -213,7 +213,7 @@ export const UMNG_CONV_2026_07_26_61_70_QUESTIONS: TrainingQuestion[] = [
         label: "D",
         text: "Administración de surfactante pulmonar a través de tubo endotraqueal.",
         distractorProfile: "neutral_but_not_contraindicated_first_step",
-        incorrectFeedback: "Aunque la etiología primaria es hipoplasia y no déficit de surfactante en un término, no es una contraindicación letal aguda frente a la VPP."
+        incorrectFeedback: "El surfactante no es la medida inicial en la hernia diafragmática (el problema es la hipoplasia pulmonar, no la falta de surfactante en un recién nacido a término), pero no está contraindicado. Lo contraindicado es la ventilación con bolsa-mascarilla, que infla el intestino dentro del tórax."
       }
     ],
     correctOptionId: "C",

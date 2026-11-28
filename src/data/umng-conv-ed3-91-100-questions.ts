@@ -76,13 +76,13 @@ export const UMNG_CONV_ED3_91_100_QUESTIONS: TrainingQuestion[] = [
         "id": "C",
         "label": "C",
         "text": "Ruptura de músculo papilar con edema agudo de pulmón silente / Balón de Contrapulsación Intraaórtico.",
-        "incorrectFeedback": "La ruptura del músculo papilar vimos que inunda los pulmones de sangre hacia atrás. Tendrías un paciente ahogándose con crepitantes hasta los ápices, no pulmones \"completamente limpios\"."
+        "incorrectFeedback": "La ruptura del músculo papilar produce insuficiencia mitral aguda con edema pulmonar franco: el paciente tendría estertores hasta los ápices, no pulmones limpios. Hipotensión con yugulares ingurgitadas y pulmones limpios tras la nitroglicerina es infarto del ventrículo derecho."
       },
       {
         "id": "D",
         "label": "D",
         "text": "Vasodilatación paradójica vagal (Reflejo de Bezold-Jarisch) / Administrar Atropina a altas dosis.",
-        "incorrectFeedback": "El reflejo vagal asocia bradicardia extrema, no explica el cuadro clásico mecánico tras la nitroglicerina."
+        "incorrectFeedback": "El reflejo de Bezold-Jarisch produce bradicardia e hipotensión, pero no ingurgitación yugular. La hipotensión con yugulares ingurgitadas y pulmones limpios tras la nitroglicerina indica un infarto del ventrículo derecho dependiente de la precarga."
       }
     ],
     "correctOptionId": "B",

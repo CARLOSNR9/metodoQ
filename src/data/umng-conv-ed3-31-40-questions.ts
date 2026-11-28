@@ -198,13 +198,13 @@ export const UMNG_CONV_ED3_31_40_QUESTIONS: TrainingQuestion[] = [
       "convocatoria",
       "ed3"
     ],
-    "statement": "Un paciente de 60 años con Enfermedad Renal Crónica en diálisis faltó a sus tres últimas sesiones. Es traído a urgencias severamente astenico. Usted toma un Electrocardiograma (ECG) de 12 derivaciones de manera inmediata y observa: Desaparición total de la onda P, ensanchamiento aberrante y monstruoso del complejo QRS, y ondas T picudas y en tienda de campaña que se fusionan con el QRS formando un patrón sinusoidal (\"onda sinusoidal\"). El paciente está perdiendo el estado de conciencia y su presión es de 70/40 mmHg. Sabiendo que se encuentra al borde de la fibrilación ventricular por una Hiperkalemia extrema (>8.0 mEq/L), ¿cuál de los siguientes medicamentos está ESTRICTAMENTE CONTRAINDICADO administrar a través de la vía venosa periférica, por su futilidad y riesgo de empeorar la letalidad en el minuto cero?",
+    "statement": "Un paciente de 60 años con Enfermedad Renal Crónica en diálisis faltó a sus tres últimas sesiones. Es traído a urgencias severamente astenico. Usted toma un Electrocardiograma (ECG) de 12 derivaciones de manera inmediata y observa: Desaparición total de la onda P, ensanchamiento aberrante y monstruoso del complejo QRS, y ondas T picudas y en tienda de campaña que se fusionan con el QRS formando un patrón sinusoidal (\"onda sinusoidal\"). El paciente está perdiendo el estado de conciencia y su presión es de 70/40 mmHg. Sabiendo que se encuentra al borde de la fibrilación ventricular por una Hiperkalemia extrema (>8.0 mEq/L), ¿cuál de los siguientes medicamentos está ESTRICTAMENTE CONTRAINDICADO administrar a través de la vía venosa periférica, por el riesgo de necrosis tisular grave si se extravasa?",
     "options": [
       {
         "id": "A",
         "label": "A",
         "text": "Gluconato de Calcio intravenoso en bolo directo.",
-        "incorrectFeedback": "El Gluconato de Calcio ES LA RESPUESTA CORRECTA SALVAVIDAS en este paciente y es ideal para ser administrado por una VÍA VENOSA PERIFÉRICA. Estabiliza el potencial de umbral del miocito en 2 minutos, encogiendo el QRS monstruoso y salvando la vida."
+        "incorrectFeedback": "El gluconato de calcio no está contraindicado por vía periférica: es justamente la sal de calcio de elección para una vena periférica, porque irrita mucho menos que el cloruro. Es el tratamiento que protege el corazón de este paciente, por eso no es la respuesta."
       },
       {
         "id": "B",
