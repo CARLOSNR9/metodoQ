@@ -38,7 +38,7 @@ export const UMNG_CONV_ED3_11_20_QUESTIONS: TrainingQuestion[] = [
         "id": "D",
         "label": "D",
         "text": "Se debió utilizar el peso real del paciente, pero calculando a 4 mL/kg debido a la obesidad mórbida.",
-        "incorrectFeedback": "Nunca se usa el peso real en pacientes obesos para ventilar volumen."
+        "incorrectFeedback": "El peso real no se usa para calcular el volumen en el SDRA, y menos en el obeso, porque sobrestima el tamaño de los pulmones. La regla es 6 mL/kg del peso predicho por la talla; 4 mL/kg de peso real no es el cálculo recomendado."
       }
     ],
     "correctOptionId": "B",

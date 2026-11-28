@@ -63,7 +63,7 @@ export const UCC_CONV_2026_09_06_21_30_QUESTIONS: TrainingQuestion[] = [
         label: "A",
         text: "Antiarrítmicos de clase IC (como Procainamida), que deben evitarse en cualquier taquiarritmia de complejo ancho.",
         distractorProfile: "overgeneralized_wrong_contraindication",
-        incorrectFeedback: "La Procainamida es en realidad uno de los fármacos de elección en la fibrilación auricular preexcitada estable, porque actúa enlenteciendo la conducción por la vía accesoria misma, a diferencia de los bloqueadores del nodo AV que son los verdaderamente peligrosos en este contexto.",
+        incorrectFeedback: "La procainamida (que es clase IA, no IC) no está contraindicada: es de elección en la fibrilación auricular preexcitada estable, porque enlentece la conducción por la vía accesoria. Por eso no es la respuesta.",
       },
       {
         id: "B",
@@ -82,7 +82,7 @@ export const UCC_CONV_2026_09_06_21_30_QUESTIONS: TrainingQuestion[] = [
         label: "D",
         text: "Amiodarona intravenosa, que está formalmente contraindicada en todas las taquiarritmias con QRS ancho.",
         distractorProfile: "overgeneralized_wrong_contraindication",
-        incorrectFeedback: "Aunque la Amiodarona intravenosa tiene cierto efecto bloqueador del nodo AV (y por eso algunos expertos también la evitan en preexcitación, prefiriendo Procainamida), no es la opción con el riesgo más claro y absoluto de precipitar fibrilación ventricular como sí lo son los bloqueadores puros del nodo AV (Adenosina, Betabloqueadores, Calcioantagonistas no-DHP y Digoxina).",
+        incorrectFeedback: "La amiodarona IV sí debe evitarse en la fibrilación auricular preexcitada, porque puede favorecer la conducción por la vía accesoria. Pero la opción es falsa al decir que está contraindicada en todas las taquicardias de QRS ancho: en la taquicardia ventricular monomórfica estable es de elección.",
       },
     ],
     correctOptionId: "B",

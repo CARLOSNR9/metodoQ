@@ -1224,7 +1224,7 @@ Referencias
     difficulty: "medium",
     tags: ["ucc", "convocatoria", "2025_06_21", "epidemiologia", "tamizaje", "wilson_jung"],
     statement:
-      "Al evaluar si implementar tamizaje poblacional de una enfermedad rara pero grave, ¿cuál criterio de Wilson-Jung NO se cumple si la prueba disponible tiene baja especificidad y alta tasa de falsos positivos en población joven de bajo riesgo?",
+      "Al evaluar si implementar tamizaje poblacional de una enfermedad rara pero grave, ¿cuál criterio de Wilson y Jungner NO se cumple si la prueba disponible tiene baja especificidad y alta tasa de falsos positivos en población joven de bajo riesgo?",
     options: [
       {
         id: "A",
@@ -1237,15 +1237,15 @@ Referencias
         text: "Debe existir tratamiento efectivo para la fase preclínica.",
         distractorProfile: "tratamiento_efectivo_criterio",
         incorrectFeedback:
-          "El enunciado se refiere a baja especificidad y bajo riesgo poblacional, que afecta balance beneficio/daño y frecuencia, no necesariamente ausencia de tratamiento.",
+          "Nada en el escenario indica que falte un tratamiento eficaz para la fase preclínica: este criterio no es el que falla. Lo que no se cumple es el balance entre beneficio y daño en una enfermedad rara con una prueba poco específica.",
       },
       {
         id: "C",
         label: "C",
-        text: "Debe existir prueba aceptable con alta sensibilidad y especificidad razonable para la población objetivo.",
+        text: "La enfermedad buscada debe ser un problema de salud importante.",
         distractorProfile: "prueba_aceptable_no_mencionada",
         incorrectFeedback:
-          "El escenario describe baja especificidad, incumpliendo el criterio de prueba aceptable y balance riesgo/beneficio.",
+          "Este criterio sí se cumple: la enfermedad es grave, así que es un problema de salud importante. Lo que no se cumple es que el beneficio supere los daños, porque en una población de bajo riesgo la baja especificidad genera muchos falsos positivos.",
       },
       {
         id: "D",
@@ -1253,14 +1253,14 @@ Referencias
         text: "El costo del tamizaje nunca importa en salud pública.",
         distractorProfile: "costo_irrelevante",
         incorrectFeedback:
-          "Costo-efectividad es consideración en tamizaje; no es el foco del escenario pero sí importa.",
+          "No es un criterio de Wilson y Jungner y además es falso: el costo del tamizaje debe ser razonable frente al gasto total en atención. No describe lo que falla en este escenario.",
       },
     ],
     correctOptionId: "A",
     explanation:
-      "En enfermedad rara en población joven de bajo riesgo con prueba poco específica, el tamizaje genera muchos falsos positivos y daño (ansiedad, procedimientos) sin beneficio poblacional claro → falla criterio de beneficio neto y frecuencia suficiente.",
+      "Los **criterios de Wilson y Jungner** (OMS, 1968) definen cuándo vale la pena tamizar una enfermedad. Entre ellos:\n- La enfermedad debe ser un **problema de salud importante**.\n- Debe tener una **fase preclínica detectable** y un **tratamiento eficaz** en esa fase.\n- Debe existir una **prueba aceptable**, con buena sensibilidad y especificidad.\n- El **costo** debe ser razonable y el **beneficio debe superar los daños**.\n\nEn este escenario la enfermedad es **grave** (sí es un problema importante), pero es **rara** y se tamizaría a **jóvenes de bajo riesgo** con una prueba de **baja especificidad**. Con prevalencia tan baja, casi todos los positivos serán **falsos positivos**: el valor predictivo positivo cae, y miles de personas sanas recibirán estudios confirmatorios, procedimientos invasivos y ansiedad, mientras se detectan muy pocos casos reales. El daño supera al beneficio, y ese es el criterio que no se cumple.\n\n**TRAMPA DEL EXAMEN:** Pensar que basta con que la enfermedad sea grave para tamizarla. Una enfermedad grave pero rara, tamizada con una prueba poco específica en población de bajo riesgo, produce más daño que beneficio.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el tamizaje no se mide por lo grave de la enfermedad, sino por el balance final. Si la enfermedad es rara y la prueba se equivoca mucho, va a asustar y pinchar a muchos sanos para encontrar a muy pocos enfermos. Ahí el tamizaje no se justifica.",
     keyPoints: [
-      "Wilson-Jung: beneficio tamizaje > daños.",
+      "Wilson y Jungner: el beneficio del tamizaje debe superar los daños.",
       "Baja especificidad + baja prevalencia = muchos falsos positivos.",
       "Enfermedad rara en bajo riesgo cuestiona tamizaje universal.",
     ],
