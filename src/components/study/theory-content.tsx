@@ -171,7 +171,7 @@ function QuestionBlock({ text }: { text: string }) {
         <div className="min-w-0 flex-1 space-y-3">
           <p className="text-[15px] font-bold leading-snug text-slate-900">{header}</p>
           {proseLines.length > 0 ? (
-            <p className="text-[15px] leading-7 text-slate-700">{proseLines.join("\n")}</p>
+            <p className="whitespace-pre-line text-[15px] leading-7 text-slate-700">{proseLines.join("\n")}</p>
           ) : null}
           {bulletLines.length > 0 ? (
             <ul className="space-y-2">
@@ -304,7 +304,8 @@ function renderBlock(block: string, index: number) {
 }
 
 export function TheoryContent({ content }: TheoryContentProps) {
-  const trimmed = content.trim();
+  // Encabezados markdown («### …») de algunos bancos: se muestran sin los «#».
+  const trimmed = content.replace(/^[ \t]*#{1,6}[ \t]+/gm, "").trim();
   if (!trimmed) {
     return (
       <p className="text-sm italic text-mq-muted">
