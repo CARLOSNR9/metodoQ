@@ -1,13 +1,53 @@
 type FallbackTheoryOption = {
   id: string;
   label: string;
+  text?: string;
   incorrectFeedback?: string;
 };
 
+const TRAP_MARKER = /^\s*\*{0,2}\s*trampa del examen\s*:?\s*\*{0,2}\s*:?\s*/i;
+const PROFESSOR_LINE = /^\s*\*{0,2}\s*explicaci[oó]n del profe(?: by dr\.? q)?\.?\s*:?\s*\*{0,2}\s*:?\s*/i;
+
+const plain = (text: string) => text.replace(/\*\*(.+?)\*\*/g, "$1").trim();
+
+/** Separa la explicación del banco en cuerpo, trampa y explicación del profe. */
+function splitExplanation(explanation: string) {
+  const body: string[] = [];
+  let trap = "";
+  let professor = "";
+  for (const chunk of explanation.trim().split(/\n\s*\n+/)) {
+    if (TRAP_MARKER.test(chunk)) trap = plain(chunk.replace(TRAP_MARKER, ""));
+    else if (PROFESSOR_LINE.test(chunk)) professor = plain(chunk.replace(PROFESSOR_LINE, ""));
+    else if (chunk.trim()) body.push(plain(chunk));
+  }
+  return { body, trap, professor };
+}
+
+/** Viñetas «• », «* » y numeradas pasan a «- » para que la píldora las pinte como lista. */
+const asBullets = (text: string) =>
+  text
+    .split("\n")
+    .map((line) => line.replace(/^\s*(?:[•*]|\d+[.)])\s+/, "- "))
+    .join("\n");
+
+/** Separa en bloques distintos el texto corrido y las listas que lo siguen. */
+function splitRuns(chunk: string): string[] {
+  const runs: string[][] = [];
+  for (const line of chunk.split("\n").filter((l) => l.trim())) {
+    const isBullet = line.trim().startsWith("- ");
+    const last = runs[runs.length - 1];
+    const lastIsBullet = last?.[0]?.trim().startsWith("- ");
+    if (last && lastIsBullet === isBullet) last.push(line.trim());
+    else runs.push([line.trim()]);
+  }
+  return runs.map((run) => run.join("\n"));
+}
+
 /**
- * Píldora de respaldo para preguntas sin `theoryContent`: arma la lectura con
- * la explicación, los puntos clave y la retroalimentación de cada distractor,
- * para que la pregunta siempre se pueda abrir y guardar en Mi Estudio.
+ * Píldora de respaldo para preguntas sin `theoryContent`. Usa la misma
+ * estructura que la teoría del profe (qué está ocurriendo, la clave, por qué
+ * fallan las otras opciones, la trampa y las perlas) armada con la
+ * explicación, la retroalimentación por opción y los puntos clave.
  */
 export function buildFallbackTheoryContent(input: {
   explanation?: string;
@@ -18,25 +58,41 @@ export function buildFallbackTheoryContent(input: {
   const explanation = input.explanation?.trim();
   if (!explanation) return undefined;
 
-  const sections = [formatExplanationForTheory(explanation)];
+  const { body, trap, professor } = splitExplanation(explanation);
+  const blocks: string[] = [];
 
-  const keyPoints = (input.keyPoints ?? []).map((point) => point.trim()).filter(Boolean);
-  if (keyPoints.length > 0) {
-    sections.push(`### Puntos clave\n${keyPoints.map((point) => `• ${point}`).join("\n")}`);
+  blocks.push(professor ? `EXPLICACIÓN DEL PROFE BY DR Q.\n${professor}` : "EXPLICACIÓN DEL PROFE BY DR Q.");
+
+  if (body.length > 0) {
+    blocks.push("¿Qué está ocurriendo realmente?");
+    for (const chunk of body) blocks.push(...splitRuns(asBullets(chunk)));
+  }
+
+  const correct = (input.options ?? []).find((option) => option.id === input.correctOptionId);
+  if (correct?.text?.trim()) {
+    blocks.push(`Clave: La respuesta correcta es la opción ${correct.label}: ${plain(correct.text)}`);
   }
 
   const distractors = (input.options ?? []).filter(
     (option) => option.id !== input.correctOptionId && option.incorrectFeedback?.trim(),
   );
   if (distractors.length > 0) {
-    sections.push(
-      `### ¿Por qué fallan las otras opciones?\n${distractors
-        .map((option) => `• Opción ${option.label}: ${option.incorrectFeedback!.trim()}`)
+    blocks.push(
+      `¿Por qué fallan las otras opciones?\n${distractors
+        .map((option) => `- Opción ${option.label}: ${plain(option.incorrectFeedback!)}`)
         .join("\n")}`,
     );
   }
 
-  return sections.join("\n\n");
+  if (trap) blocks.push(`Trampa del examen:\n${trap}`);
+
+  const keyPoints = (input.keyPoints ?? []).map((point) => plain(point)).filter(Boolean);
+  if (keyPoints.length > 0) {
+    blocks.push("PERLAS DE EXAMEN");
+    blocks.push(keyPoints.map((point) => `- ${point}`).join("\n"));
+  }
+
+  return blocks.join("\n\n");
 }
 
 const PROFESSOR_MARKER = /\*\*\s*EXPLICACI[OÓ]N DEL PROFE BY DR\.? Q\s*:?\s*\*\*/i;
