@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BookOpen, Sparkles, Info, Lock, ArrowRight, ExternalLink, ChevronRight, Flag } from "lucide-react";
-import { ExplanationText } from "./explanation-text";
+import { ExplanationText, summarizeExplanation } from "./explanation-text";
 import Link from "next/link";
 import { buildFallbackTheoryContent } from "@/lib/questions/fallback-theory";
 import { isExternalTheoryLink } from "@/lib/questions/theory-link";
@@ -104,6 +104,7 @@ export function QuestionCard({
       : buildFallbackTheoryContent({ explanation, keyPoints, options, correctOptionId }));
   const showTheoryPill =
     hasAnswered && Boolean(trimmedTheoryContent || theoryHref);
+  const hasTheoryPillContent = Boolean(trimmedTheoryContent && questionId);
 
   return (
     <article
@@ -248,8 +249,10 @@ export function QuestionCard({
                   })}
                 </p>
               )}
+              {/* Con píldora, afuera va solo el resumen: la explicación completa
+                  (trampa, profe, opciones) se lee dentro de la píldora. */}
               <ExplanationText
-                text={explanation}
+                text={hasTheoryPillContent ? summarizeExplanation(explanation) : explanation}
                 className="mt-4 text-base leading-relaxed text-slate-700"
               />
 
