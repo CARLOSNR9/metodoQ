@@ -143,3 +143,54 @@ export function ExplanationText({
     </div>
   );
 }
+
+/** Oraciones de un párrafo, sin partir abreviaturas como «ej.» o cifras. */
+function splitSentences(text: string): string[] {
+  return text.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡(*"«\d])/).filter(Boolean);
+}
+
+const SUMMARY_BUDGET = 320;
+
+/**
+ * Resumen corto de la explicación para mostrar fuera de la píldora: lo primero
+ * del cuerpo (sin trampa ni profe), como mucho dos bloques y unos 320
+ * caracteres, cortado al final de una oración. Siempre conserva al menos la primera oración. La versión
+ * completa vive en la píldora.
+ */
+export function summarizeExplanation(text: string): string {
+  const blocks = parseExplanation(text ?? "")
+    .filter((section) => section.tone === "default")
+    .flatMap((section) => section.blocks);
+  const out: string[] = [];
+  let used = 0;
+
+  for (const block of blocks) {
+    if (used >= SUMMARY_BUDGET || out.length >= 2) break;
+    if (block.kind === "paragraph") {
+      const kept: string[] = [];
+      for (const sentence of splitSentences(block.lines.join(" "))) {
+        const isFirst = out.length === 0 && kept.length === 0;
+        if (!isFirst && used + sentence.length > SUMMARY_BUDGET) break;
+        kept.push(sentence);
+        used += sentence.length;
+      }
+      if (kept.length === 0) break;
+      out.push(kept.join(" "));
+      if (used >= SUMMARY_BUDGET) break;
+    } else {
+      const items: string[] = [];
+      for (const item of block.items) {
+        if (used + item.length > SUMMARY_BUDGET) break;
+        items.push(item);
+        used += item.length;
+      }
+      if (items.length === 0) break;
+      out.push(items.map((item, index) => (block.ordered ? `${index + 1}. ${item}` : `- ${item}`)).join("\n"));
+    }
+  }
+
+  // Una frase que solo presenta una lista que no cupo («Manejo:») sobra al final.
+  while (out.length > 1 && /:\s*$/.test(out[out.length - 1])) out.pop();
+  if (out.length === 1 && /:\s*$/.test(out[0])) out[0] = out[0].replace(/:\s*$/, ".");
+  return out.join("\n\n") || (text ?? "").trim();
+}

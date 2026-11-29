@@ -46,3 +46,28 @@ describe("ExplanationText", () => {
     expect(html).not.toContain("**");
   });
 });
+
+import { summarizeExplanation } from "@/components/demo/explanation-text";
+
+describe("summarizeExplanation", () => {
+  it("deja el inicio del cuerpo (como mucho dos bloques), sin trampa ni profe", () => {
+    expect(summarizeExplanation(MIR)).toBe("La paciente tiene **sepsis**:\n\n- Lactato alto.\n- Hipotensión.");
+  });
+
+  it("corta un párrafo largo al final de una oración", () => {
+    const long = `Primera oración corta. ${"Segunda oración muy larga ".repeat(20)}fin. Tercera.`;
+    expect(summarizeExplanation(long)).toBe("Primera oración corta.");
+  });
+
+  it("si el primer párrafo es muy corto, suma el segundo", () => {
+    const univalle =
+      "Enfermedad sospechada: Pénfigo vulgar.\n\nDato decisivo: inicio en la mucosa oral + ampollas flácidas.\n\nLos anticuerpos IgG contra la desmogleína 3 rompen la unión entre queratinocitos.\n\n**Trampa del examen:** x.";
+    expect(summarizeExplanation(univalle)).toBe(
+      "Enfermedad sospechada: Pénfigo vulgar.\n\nDato decisivo: inicio en la mucosa oral + ampollas flácidas.",
+    );
+  });
+
+  it("una explicación de un solo párrafo queda igual", () => {
+    expect(summarizeExplanation("Texto corto y completo.")).toBe("Texto corto y completo.");
+  });
+});
