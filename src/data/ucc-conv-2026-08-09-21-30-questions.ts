@@ -309,7 +309,7 @@ export const UCC_CONV_2026_08_09_21_30_QUESTIONS: TrainingQuestion[] = [
         label: "A",
         text: "Administrar Glucocorticoides intravenosos (Hidrocortisona) inmediatamente, antes de dar soporte de yodo, para evitar crisis adrenal concomitante.",
         distractorProfile: "adult_myxedema_coma_protocol_misapplied",
-        incorrectFeedback: "Esta regla salva vidas en el Coma Mixematoso del anciano con fallo del eje pituitario. En el neonato, el hipotiroidismo primario (por disgenesia anatómica de la tiroides) no se asocia al fallo hipofisiario de la ACTH ni amenaza con crisis adrenal al recibir la levotiroxina.",
+        incorrectFeedback: "Esta regla salva vidas en el Coma Mixedematoso del anciano con fallo del eje pituitario. En el neonato, el hipotiroidismo primario (por disgenesia anatómica de la tiroides) no se asocia al fallo hipofisiario de la ACTH ni amenaza con crisis adrenal al recibir la levotiroxina.",
       },
       {
         id: "B",
