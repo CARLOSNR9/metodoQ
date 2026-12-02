@@ -217,7 +217,7 @@ export const UMNG_CONV_ED6_81_90_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-90",
     university: "UMNG",
-    examArea: "LEGISLACIÓN COLOMBIANA - ¡RECTA FINAL!",
+    examArea: "LEGISLACIÓN COLOMBIANA",
     topic: "MUERTE DIGNA Y EUTANASIA EN COLOMBIA",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],

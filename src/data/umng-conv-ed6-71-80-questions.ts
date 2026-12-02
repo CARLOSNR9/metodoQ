@@ -217,7 +217,7 @@ export const UMNG_CONV_ED6_71_80_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-80",
     university: "UMNG",
-    examArea: "CIRUGÍA PEDIÁTRICA - ¡CIERRE DEL LOTE!",
+    examArea: "CIRUGÍA PEDIÁTRICA",
     topic: "HERNIA INGUINAL ENCARCELADA EN EL LACTANTE",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],

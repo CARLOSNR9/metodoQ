@@ -220,7 +220,7 @@ export const UMNG_CONV_ED7_91_100_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed7-100",
     university: "UMNG",
-    examArea: "CIRUGÍA DE TRAUMA - ¡EL CIERRE ABSOLUTO DEL SIMULACRO #7!",
+    examArea: "CIRUGÍA DE TRAUMA",
     topic: "TAPONAMIENTO CARDÍACO",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed7"],

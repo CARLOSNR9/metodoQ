@@ -210,7 +210,7 @@ export const UMNG_CONV_ED4_91_100_QUESTIONS: TrainingQuestion[] = [
     id: "umng-conv-ed4-100",
     university: "UMNG",
     examArea: "BIOÉTICA Y LEGISLACIÓN COLOMBIANA",
-    topic: "CUIDADO PALIATIVO - ¡LA LEYENDA DEL ÚLTIMO CASO!",
+    topic: "CUIDADO PALIATIVO",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed4"],
     statement: "Usted es el médico de planta en una sala de medicina interna oncológica. Se encuentra frente al caso de un paciente varón de 75 años con diagnóstico de Cáncer de Pulmón (Mesotelioma metastásico difuso) en fase terminal irreversible, con pronóstico de vida de escasas horas. El paciente sufre de Disnea Refractaria masiva, asfixia agónica (estertores de muerte) y un dolor oncológico intratable que le causa angustia, agitación y un sufrimiento abrumador frente a su familia, siendo refractario a todas las medidas estándar oxigenatorias y analgésicas basales. Sabiendo que no hay posibilidad de curación, y tras discutir el caso con la familia que implora \"que no lo dejen sufrir más asfixiándose\", usted decide instaurar el protocolo de Sedación Paliativa Terminal. Usted prescribe de forma pautada una infusión continua intravenosa a dosis tituladas muy altas de Midazolam (Benzodiacepina para sedación profunda) combinada con Morfina (Opioide potente para dolor y sed de aire). Usted sabe perfectamente que, debido a la depresión respiratoria, esta intervención acelerará previsiblemente el momento final del fallecimiento del paciente en las próximas horas. Teniendo en cuenta la Bioética Mundial y el Código de Ética de Colombia, ¿este acto médico es éticamente lícito, o incurre en Eutanasia Activa / Homicidio por piedad sancionable por la ley?",

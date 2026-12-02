@@ -217,7 +217,7 @@ export const UMNG_CONV_ED6_41_50_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-50",
     university: "UMNG",
-    examArea: "LEGISLACIÓN COLOMBIANA - ¡MITAD DEL SIMULACRO!",
+    examArea: "LEGISLACIÓN COLOMBIANA",
     topic: "SECRETO PROFESIONAL MÉDICO Y SUS EXCEPCIONES",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],

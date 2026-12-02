@@ -217,7 +217,7 @@ export const UMNG_CONV_ED6_91_100_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-100",
     university: "UMNG",
-    examArea: "LEGISLACIÓN COLOMBIANA - ¡EL CIERRE ABSOLUTO DEL SIMULACRO!",
+    examArea: "LEGISLACIÓN COLOMBIANA",
     topic: "CONSENTIMIENTO INFORMADO EN MENORES DE EDAD",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],

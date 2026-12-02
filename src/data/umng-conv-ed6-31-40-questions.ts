@@ -216,7 +216,7 @@ export const UMNG_CONV_ED6_31_40_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-40",
     university: "UMNG",
-    examArea: "PEDIATRÍA URGENCIAS - ¡EL CIERRE DEL LOTE!",
+    examArea: "PEDIATRÍA URGENCIAS",
     topic: "CUERPO EXTRAÑO EN VÍA AÉREA",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],
