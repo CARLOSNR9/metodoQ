@@ -209,7 +209,7 @@ export const UMNG_CONV_ED4_61_70_QUESTIONS: TrainingQuestion[] = [
     id: "umng-conv-ed4-70",
     university: "UMNG",
     examArea: "ÉTICA MÉDICA Y JURISPRUDENCIA",
-    topic: "PEDIATRÍA URGENCIAS - ¡EL CLÍMAX DEL LOTE!",
+    topic: "PEDIATRÍA URGENCIAS",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed4"],
     statement: "Un niño de 6 años es llevado en código rojo a la sala de trauma del hospital universitario tras sufrir un choque frontal violento en el automóvil familiar donde iba como pasajero sin cinturón de seguridad. En la evaluación primaria por el cirujano general, se diagnostica un traumatismo abdominal cerrado masivo con estallido del bazo y hemoperitoneo grado IV. El niño está profundamente hipotenso (PA 60/30 mmHg), pálido, y su hemoglobina ingresó en 4.5 g/dL y cayendo rápidamente (choque hemorrágico exanguinante). Usted ordena la transfusión masiva inmediata de 2 unidades de Glóbulos Rojos Empaquetados O negativo y el traslado directo a quirófano para salvar su vida. En ese instante, ambos padres (quienes sufrieron rasguños menores en el accidente) se interponen físicamente entre usted y el niño. Gritos mediante, declaran: \"¡No permitimos que le inyecten esa sangre impura! Somos Testigos de Jehová, preferimos que nuestro hijo muera bajo las leyes de Dios antes que contaminar su alma con sangre de otro humano\". Según la jurisprudencia de la Corte Constitucional de Colombia y los deberes del médico, ¿cuál es la única conducta jurídico-clínica obligatoria que el médico debe tomar en este instante crítico y caótico?",

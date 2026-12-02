@@ -213,7 +213,7 @@ export const UMNG_CONV_ED4_71_80_QUESTIONS: TrainingQuestion[] = [
     id: "umng-conv-ed4-80",
     university: "UMNG",
     examArea: "GINECOLOGÍA Y OBSTETRICIA",
-    topic: "URGENCIAS INFECCIOSAS - CIERRE DEL LOTE",
+    topic: "URGENCIAS INFECCIOSAS",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed4"],
     statement: "Una joven de 19 años asiste a su consulta de urgencias hospitalarias refiriendo dolor pélvico bajo (\"en el bajo vientre\") constante y sordo desde hace 5 días, acompañado de flujo vaginal amarillento muy fétido, dispareunia profunda (dolor al tener relaciones sexuales profundas) y sensación febril anoche. Al realizar el examen ginecológico bimanual, usted encuentra una exquisita sensibilidad y dolor al movilizar lateralmente el cuello uterino (Signo del candelabro positivo) y dolor a la palpación de los anexos, lo que confirma clínicamente una Enfermedad Pélvica Inflamatoria (EPI). Sus signos vitales son: PA 115/75 mmHg, Frecuencia Cardíaca 95 lpm, Temperatura en urgencias de 37.8°C. En el cuadro hemático reporta 9.500 leucocitos. Sin embargo, mientras usted se dispone a recetarle tratamiento antibiótico intramuscular y oral para ir a casa (Ceftriaxona IM dosis única + Doxiciclina oral), la paciente le comenta: \"Doctor, me preocupa mucho tomarme esas pastillas porque en las mañanas he vomitado todo, no tolero ni siquiera el agua, y además tengo una duda: mi prueba de embarazo de orina casera que me hice ayer me salió positiva\". ¿Cuál es la conducta y el cambio RADICAL Y ABSOLUTO de plan terapéutico dictado por los manuales ante este nuevo dato revelado?",

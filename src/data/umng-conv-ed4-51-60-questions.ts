@@ -207,7 +207,7 @@ export const UMNG_CONV_ED4_51_60_QUESTIONS: TrainingQuestion[] = [
     id: "umng-conv-ed4-60",
     university: "UMNG",
     examArea: "ÉTICA MÉDICA Y SALUD SEXUAL",
-    topic: "LEGISLACIÓN COLOMBIANA - ¡EL CIERRE!",
+    topic: "LEGISLACIÓN COLOMBIANA",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed4"],
     statement: "Usted es el médico de consulta externa en un centro de salud del nivel primario. A su consultorio ingresa sola y sin acompañante una adolescente mujer de 14 años de edad. Durante la consulta, la paciente relata que tiene vida sexual activa desde hace 6 meses. Le manifiesta con evidente angustia que, a pesar de usar preservativo a veces, teme quedar embarazada porque se le rompió uno recientemente (sin embarazo actual confirmado). Ella le solicita de manera directa, consciente e informada, la inserción de un Implante Subdérmico Anticonceptivo (tipo Jadelle o Implanon) para planificación familiar de largo plazo a partir de hoy mismo. Sin embargo, ella le advierte de manera vehemente: \"Doctor, le prohíbo terminantemente llamar a mis papás. Si usted los llama o si me obliga a venir con mi mamá para que ella firme, ellos me matan a golpes o me echan de la casa porque no saben que tengo novio\". Teniendo en cuenta el juramento de Beneficencia, las leyes de menores y la Resolución 3280 de 2018 del Ministerio de Salud (Colombia) sobre derechos sexuales y reproductivos de la infancia y adolescencia, ¿cuál es su conducta inquebrantable OBLIGATORIA y blindada legalmente en este escenario de consultorio?",

@@ -217,7 +217,7 @@ export const UMNG_CONV_ED6_51_60_QUESTIONS: TrainingQuestion[] = [
   {
     id: "umng-conv-ed6-60",
     university: "UMNG",
-    examArea: "CUIDADO PALIATIVO - ¡EL CIERRE DEL LOTE!",
+    examArea: "CUIDADO PALIATIVO",
     topic: "MANEJO DEL DOLOR ONCOLÓGICO - ESCALERA ANALGÉSICA DE LA OMS",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed6"],
