@@ -13,6 +13,8 @@ import {
   Target,
   XCircle,
   Flag,
+  BookOpen,
+  ChevronRight,
 } from "lucide-react";
 import {
   buildSessionErrorsTrainingHref,
@@ -24,6 +26,8 @@ import {
 } from "@/lib/session-review";
 import type { TrainingQuestion } from "@/lib/questions/types";
 import { ReportQuestionModal } from "@/components/demo/report-question-modal";
+import { TheoryDeepDivePanel } from "@/components/demo/theory-deep-dive-panel";
+import { buildFallbackTheoryContent } from "@/lib/questions/fallback-theory";
 
 type FilterMode = "all" | "correct" | "wrong";
 
@@ -35,6 +39,8 @@ type SessionQuestionReviewProps = {
   defaultExpandedIndex?: number | null;
   savedResultId?: string | null;
   defaultFilter?: FilterMode;
+  /** Usuario para guardar la píldora de teoría en Mi Estudio. */
+  userId?: string | null;
 };
 
 function ReviewFilterButton({
@@ -67,13 +73,29 @@ function ReviewQuestionCard({
   item,
   isOpen,
   onToggle,
+  userId,
 }: {
   item: SessionReviewItem;
   isOpen: boolean;
   onToggle: () => void;
+  userId?: string | null;
 }) {
   const { question, isCorrect } = item;
   const [isReportModalOpen, setIsReportModalOpen] = useState(false);
+  const [isTheoryPanelOpen, setIsTheoryPanelOpen] = useState(false);
+  // La teoría del profe (o, si no hay, una píldora armada con la explicación)
+  // también se lee y se guarda en Mi Estudio desde el repaso del simulacro.
+  const theoryContent = useMemo(
+    () =>
+      question.theoryContent?.trim() ||
+      buildFallbackTheoryContent({
+        explanation: question.explanation,
+        keyPoints: question.keyPoints,
+        options: question.options,
+        correctOptionId: question.correctOptionId,
+      }),
+    [question],
+  );
 
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
@@ -213,6 +235,41 @@ function ReviewQuestionCard({
                     ))}
                   </ul>
                 ) : null}
+                {theoryContent ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => setIsTheoryPanelOpen(true)}
+                      className="group mt-4 flex w-full items-center gap-4 rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 to-mq-accent/10 p-4 text-left transition hover:border-mq-accent/35 hover:from-slate-100 hover:to-mq-accent/15"
+                    >
+                      <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-mq-accent/15 text-mq-accent ring-1 ring-mq-accent/20">
+                        <BookOpen className="h-5 w-5" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-[10px] font-black uppercase tracking-[0.18em] text-mq-accent">
+                          {isCorrect ? "Repasar tema" : "Profundizar"}
+                        </span>
+                        <span className="mt-1 block text-sm font-bold text-slate-900">
+                          Explicación del profe
+                        </span>
+                        <span className="mt-1 block text-xs text-slate-500">
+                          Abre la píldora de teoría y guárdala en Mi Estudio
+                        </span>
+                      </span>
+                      <ChevronRight className="h-5 w-5 shrink-0 text-mq-accent/80 transition group-hover:translate-x-0.5 group-hover:text-mq-accent" />
+                    </button>
+                    <TheoryDeepDivePanel
+                      open={isTheoryPanelOpen}
+                      onClose={() => setIsTheoryPanelOpen(false)}
+                      questionId={question.id}
+                      topic={question.topic || "Tema"}
+                      statement={question.statement}
+                      theoryContent={theoryContent}
+                      examArea={question.examArea}
+                      userId={userId}
+                    />
+                  </>
+                ) : null}
               </div>
             </div>
           </motion.div>
@@ -237,6 +294,7 @@ export function SessionQuestionReview({
   defaultExpandedIndex = 1,
   savedResultId = null,
   defaultFilter = "all",
+  userId = null,
 }: SessionQuestionReviewProps) {
   const items = useMemo(
     () => buildSessionReviewItems(sessionQuestions, answersByQuestionId),
@@ -386,6 +444,7 @@ export function SessionQuestionReview({
             key={`${item.question.id}-${item.index}`}
             item={item}
             isOpen={openIndex === item.index}
+            userId={userId}
             onToggle={() =>
               setOpenIndex((current) => (current === item.index ? null : item.index))
             }

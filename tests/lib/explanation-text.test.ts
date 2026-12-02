@@ -55,8 +55,20 @@ describe("summarizeExplanation", () => {
   });
 
   it("corta un párrafo largo al final de una oración", () => {
-    const long = `Primera oración corta. ${"Segunda oración muy larga ".repeat(20)}fin. Tercera.`;
-    expect(summarizeExplanation(long)).toBe("Primera oración corta.");
+    const first = "Primera oración con suficiente contenido clínico para quedarse sola en el resumen, porque ya pasa del mínimo de caracteres.";
+    const long = `${first} ${first} ${"Tercera oración muy larga ".repeat(10)}fin. Cuarta.`;
+    expect(summarizeExplanation(long)).toBe(`${first} ${first}`);
+  });
+
+  it("si la primera oración es muy corta, suma la siguiente aunque pase el límite", () => {
+    const second = `Según las guías, ${"el tratamiento con macrólidos es inadecuado para el feto ".repeat(5)}y se trata.`;
+    const text = `Este es un escenario de alto riesgo para Sífilis Congénita. ${second} Tercera oración.`;
+    expect(summarizeExplanation(text)).toBe(`Este es un escenario de alto riesgo para Sífilis Congénita. ${second}`);
+  });
+
+  it("no suma una segunda oración desmesurada", () => {
+    const huge = `${"Segunda oración muy larga ".repeat(30)}fin.`;
+    expect(summarizeExplanation(`Primera oración corta. ${huge}`)).toBe("Primera oración corta.");
   });
 
   it("si el primer párrafo es muy corto, suma el segundo", () => {

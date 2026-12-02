@@ -265,9 +265,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con Crisis de Ausencia Infantil (Petit Mal), un síndrome epiléptico generalizado idiopático que debuta típicamente entre los 4 y 10 años de edad. Clínicamente, el sello es la desconexión hiperaguda y breve (segundos), sin pérdida del tono postural y, crucialmente, sin confusión postictal (el niño retoma su actividad instantáneamente, diferenciándolo de las crisis focales complejas). Dos perlas de oro diagnosticas en pediatría: las ausencias son fácilmente provocables mediante hiperventilación clínica en el consultorio, y el EEG muestra la legendaria descarga de \"Punta-onda a 3 Hz (ciclos por segundo)\". El tratamiento de primera línea estrecho, específico y de altísima eficacia bloqueando los canales de calcio tipo T en el tálamo es la Etosuximida. (El Ácido Valproico es la segunda línea o primera si coexisten crisis tónico-clónicas generalizadas).",
     keyPoints: [
-      "Niño en etapa escolar que \"se queda mirando al vacío\" por segundos y vuelve en sí sin sueño (no postictal). Desencadenado por hiperventilación.; EEG: Punta-onda a 3 Hz.",
+      "Niño en etapa escolar que \"se queda mirando al vacío\" por segundos y vuelve en sí sin sueño (no postictal). Desencadenado por hiperventilación.",
+      "EEG: Punta-onda a 3 Hz.",
       "Crisis de Ausencia Infantil. Antiepiléptico de oro: Etosuximida.",
-      "Neurología Pediátrica / Epilepsias Primarias.",
     ],
   },
   {
@@ -309,9 +309,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente presenta una Anemia Hemolítica Autoinmune (AHAI) por anticuerpos Calientes (IgG). Es la forma más común de AHAI en adultos (a menudo idiopática, o secundaria a LES o leucemia linfática crónica). Fisiopatológicamente, los autoanticuerpos IgG se pegan a los eritrocitos a temperatura corporal normal (37°C). Al pasar por el bazo, los macrófagos esplénicos detectan la IgG y \"arrancan\" pedazos de la membrana del eritrocito, transformándolo en un esferocito que luego es destruido. El test de Coombs directo positivo para IgG sella el diagnóstico y diferencia esta enfermedad de la Esferocitosis Hereditaria (donde el Coombs es negativo). El tratamiento de PRIMERA LÍNEA para apagar la producción de anticuerpos y deprimir la voracidad de los macrófagos esplénicos en la AHAI por anticuerpos calientes son los Corticosteroides a dosis altas (Prednisona). Más del 70% de los pacientes responden a los esteroides iniciales.",
     keyPoints: [
-      "Adulto con anemia hemolítica rápida + Esferocitosis en frotis.; Marcador Pivote: Coombs Directo Positivo (IgG) reactivo a 37°C.",
+      "Adulto con anemia hemolítica rápida + Esferocitosis en frotis.",
+      "Marcador Pivote: Coombs Directo Positivo (IgG) reactivo a 37°C.",
       "AHAI por Anticuerpos Calientes. Tratamiento de primera línea: Corticoides orales (Prednisona).",
-      "Anemias Hemolíticas Inmunes / Hematología.",
     ],
   },
   {
@@ -354,9 +354,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Púrpura de Henoch-Schönlein (Vasculitis por IgA), la vasculitis de pequeños vasos más común de la infancia. Su diagnóstico clínico es impecable con la Tétrada clásica: 1) Púrpura palpable simétrica dependiente de gravedad (glúteos y piernas); 2) Artralgias / Artritis; 3) Dolor abdominal (por vasculitis entérica, que puede llevar a intususcepción); y 4) Enfermedad Renal (Hematuria microscópica y proteinuria). Fisiopatológicamente, la Púrpura de Henoch-Schönlein es idéntica y representa la manifestación sistémica de la Nefropatía por IgA (Enfermedad de Berger). Ambas comparten el mismo defecto patognomónico: inmunocomplejos aberrantes de Inmunoglobulina A (IgA) mal glucosilada que se depositan masivamente en el mesangio de los glomérulos renales, provocando proliferación e inflamación. El pronóstico a largo plazo del niño depende de la severidad de esta nefritis por IgA.",
     keyPoints: [
-      "Niño post-infección respiratoria.; Tríada/Tétrada: Púrpura en piernas/glúteos (con PLAQUETAS NORMALES) + Dolor abdominal + Artritis + Hematuria.",
+      "Niño post-infección respiratoria.",
+      "Tríada/Tétrada: Púrpura en piernas/glúteos (con PLAQUETAS NORMALES) + Dolor abdominal + Artritis + Hematuria.",
       "Vasculitis por IgA (Púrpura de Henoch-Schönlein). Hallazgo histológico: Depósitos mesangiales de IgA. La enfermedad suele ser autolimitada (AINEs para dolor), los corticoides se usan solo para dolor abdominal severo o nefritis masiva.",
-      "Vasculitis Pediátricas / Nefritis.",
     ],
   },
   {
@@ -398,9 +398,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con un Estatus Asmático (Asma casi fatal o Crisis Asmática Severa). La interpretación fisiológica de la PaCO2 (Dióxido de Carbono) en el asma aguda es vital. Cuando un paciente asmático sano tiene una crisis, sus bronquios se cierran (hipoxia), lo que desencadena una hiperventilación compensatoria extrema gobernada por el tronco encefálico (FR de 40 rpm). Al hiperventilar a esa velocidad, un humano \"barre\" o exhala todo su CO2 rápidamente, por lo que el patrón de gases normal de un ataque de asma leve/moderado es una Alcalosis Respiratoria pura (PaCO2 baja, p.ej. 25-30 mmHg). Si un asmático que se está ahogando (taquipneico) presenta en los gases una PaCO2 \"normal\" (35-45 mmHg) o elevada, esto no es señal de mejoría; es el preludio de la muerte. Significa que los músculos respiratorios del paciente (diafragma e intercostales) se han agotado (fatiga muscular) o que la vía aérea está tan severamente obstruida (\"tórax silente\") que ya no logran sacar el aire suficiente ni siquiera para mantener el CO2 bajo. La gasometría \"pseudonormal\" es indicación de deterioro inminente hacia el paro respiratorio.",
     keyPoints: [
-      "Paciente con crisis asmática severa clínica (diaforesis, uso de accesorios, taquipnea).; Gasometría reporta PCO2 Normal (35-45 mmHg) o Alta.",
+      "Paciente con crisis asmática severa clínica (diaforesis, uso de accesorios, taquipnea).",
+      "Gasometría reporta PCO2 Normal (35-45 mmHg) o Alta.",
       "Paro respiratorio inminente por Fatiga Muscular o Tórax Silente. El cuerpo ya no puede hiperventilar para compensar. Hay que alertar a UCI y preparar el tubo endotraqueal.",
-      "Urgencias Respiratorias / Crisis Asmática.",
     ],
   },
   {
@@ -442,9 +442,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con Hiperplasia Suprarrenal Congénita (HSC). Como aprendimos en una pregunta anterior, la deficiencia de 21-hidroxilasa (Opción A) es la más común (90%), viriliza a las niñas y causa pérdida de sal por falta de aldosterona, lo que genera HIPOTENSIÓN e HIPERKALEMIA. Sin embargo, en el 5-8% de los casos de HSC, el defecto se encuentra \"un piso más abajo\" en la cascada metabólica: la deficiencia de 11-beta-hidroxilasa. Al fallar esta enzima, la glándula suprarrenal tampoco puede fabricar cortisol, lo que eleva la ACTH y viriliza al feto femenino 46,XX llenándolo de andrógenos. PERO, el metabolito que se acumula masivamente justo antes del bloqueo es la 11-desoxicorticosterona (DOCA). La DOCA es un potente mineralocorticoide que actúa igual que la aldosterona en el riñón. Por lo tanto, estos pacientes retienen cantidades inmensas de sodio y agua (causando Hipertensión Arterial Severa) y botan todo el potasio y los protones a la orina (causando Hipokalemia y Alcalosis).",
     keyPoints: [
-      "Recién nacido niña (46,XX) con ambigüedad genital (virilización).; Síntomas pivote de urgencia: Hipertensión Arterial (HTA) y Potasio Bajo (Hipokalemia).",
+      "Recién nacido niña (46,XX) con ambigüedad genital (virilización).",
+      "Síntomas pivote de urgencia: Hipertensión Arterial (HTA) y Potasio Bajo (Hipokalemia).",
       "Déficit de 11-beta-hidroxilasa (Acumulación de DOCA que actúa como aldosterona hiperactiva). Contrasta brutalmente con el Déficit de 21-hidroxilasa, que causa Choque/Hipotensión y Potasio Alto.",
-      "Endocrinología Pediátrica / Hiperplasia Suprarrenal Congénita.",
     ],
   }
 ];

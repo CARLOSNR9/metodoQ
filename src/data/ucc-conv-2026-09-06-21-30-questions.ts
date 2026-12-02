@@ -267,10 +267,10 @@ export const UCC_CONV_2026_09_06_21_30_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un **Síndrome Compartimental Agudo**, una emergencia ortopédica en la que el aumento de la presión dentro de un compartimento muscular cerrado e inextensible (frecuentemente tras fracturas, especialmente de tibia) compromete progresivamente la perfusión tisular, pudiendo llevar a necrosis muscular y nerviosa irreversible en pocas horas. La clave clínica más importante y frecuentemente subestimada es el **dolor desproporcionado** a la lesión aparente, que se exacerba con el **estiramiento pasivo** de los músculos del compartimento afectado (en este caso, la extensión pasiva de los dedos exacerba el dolor del compartimento anterior). Es fundamental entender que los **pulsos distales palpables NO descartan el síndrome compartimental**, ya que la presión necesaria para colapsar arterias de mediano/gran calibre es mucho mayor que la presión que ya compromete la microcirculación capilar y venular, causando isquemia tisular progresiva mucho antes de que los pulsos desaparezcan. La conducta inmediata es **retirar toda inmovilización circunferencial** (que puede estar contribuyendo a la presión) y medir la presión intracompartimental; si se confirma el diagnóstico (clínicamente o por presión elevada), se requiere **fasciotomía quirúrgica urgente** para descomprimir el compartimento y salvar el tejido.",
     keyPoints: [
-    "Dolor DESPROPORCIONADO a la lesión, que empeora con el estiramiento PASIVO de los músculos del compartimento.; Pulsos distales AÚN PALPABLES (esto NO descarta el diagnóstico).",
-    "Síndrome Compartimental Agudo. Regla de oro: los pulsos palpables NO excluyen el diagnóstico; la presión que compromete la microcirculación es mucho menor que la necesaria para ocluir pulsos mayores. Conducta: Retirar inmovilización + medir presión + Fasciotomía urgente si se confirma.",
-    "Urgencias Ortopédicas / Síndrome Compartimental Agudo."
-],
+      "Dolor DESPROPORCIONADO a la lesión, que empeora con el estiramiento PASIVO de los músculos del compartimento.",
+      "Pulsos distales AÚN PALPABLES (esto NO descarta el diagnóstico).",
+      "Síndrome Compartimental Agudo. Regla de oro: los pulsos palpables NO excluyen el diagnóstico; la presión que compromete la microcirculación es mucho menor que la necesaria para ocluir pulsos mayores. Conducta: Retirar inmovilización + medir presión + Fasciotomía urgente si se confirma.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-27",
@@ -444,9 +444,9 @@ export const UCC_CONV_2026_09_06_21_30_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Hepatitis Autoinmune**, una enfermedad hepática crónica inflamatoria mediada por mecanismos inmunológicos, que predomina en mujeres y frecuentemente se asocia a otras enfermedades autoinmunes concomitantes (como la Tiroiditis de Hashimoto en este caso). El cuadro típico incluye elevación de transaminasas, hipergammaglobulinemia, autoanticuerpos característicos (ANA y/o Anti-Músculo Liso en el tipo 1, el más frecuente; Anti-LKM1 en el tipo 2), y el hallazgo histológico característico de **hepatitis de interfase** con infiltrado linfoplasmocitario, tras haber excluido causas virales, tóxicas y otras etiologías. El tratamiento de primera línea es la **inmunosupresión con Corticoides sistémicos (Prednisona)**, frecuentemente combinados con **Azatioprina** como ahorrador de esteroides para el mantenimiento a largo plazo, logrando remisión bioquímica e histológica en la mayoría de los pacientes cuando se diagnostica y trata oportunamente, evitando así la progresión a cirrosis.",
     keyPoints: [
-    "Mujer con hepatitis crónica + hipergammaglobulinemia + ANA y/o Anti-Músculo Liso positivos + otra enfermedad autoinmune asociada.; Serologías virales negativas, sin causa tóxica identificable.",
-    "Hepatitis Autoinmune. Hallazgo histológico clave: Hepatitis de interfase con infiltrado linfoplasmocitario. Tratamiento de primera línea: Corticoides (Prednisona) +/- Azatioprina.",
-    "Hepatología / Hepatitis Autoinmune."
-],
+      "Mujer con hepatitis crónica + hipergammaglobulinemia + ANA y/o Anti-Músculo Liso positivos + otra enfermedad autoinmune asociada.",
+      "Serologías virales negativas, sin causa tóxica identificable.",
+      "Hepatitis Autoinmune. Hallazgo histológico clave: Hepatitis de interfase con infiltrado linfoplasmocitario. Tratamiento de primera línea: Corticoides (Prednisona) +/- Azatioprina.",
+    ],
   }
 ];

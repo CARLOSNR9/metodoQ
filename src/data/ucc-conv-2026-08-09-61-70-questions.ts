@@ -45,9 +45,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente presenta un Carcinoma Medular de Tiroides (CMT) en el contexto de una historia familiar altamente sugestiva del síndrome de Neoplasia Endocrina Múltiple tipo 2A (MEN 2A). El MEN 2A se caracteriza por la tríada clínica de: CMT (100% de los casos), Hiperparatiroidismo primario y Feocromocitoma (presente hasta en el 50% de los pacientes). La mutación responsable es en el protooncogén RET. La regla de oro, legal y médica, en endocrinología quirúrgica establece que TODO paciente con diagnóstico de Carcinoma Medular de Tiroides DEBE ser tamizado para Feocromocitoma ANTES de ser sometido a cualquier cirugía. Si el cirujano opera el cuello (tiroidectomía) de un paciente que tiene un feocromocitoma silente oculto en la glándula suprarrenal, el estrés quirúrgico y la anestesia provocarán una descarga masiva de catecolaminas, induciendo una crisis hipertensiva fulminante y paro cardíaco en la mesa de operaciones. Si se confirma el feocromocitoma, este DEBE operarse primero, previo bloqueo alfa-adrenérgico.",
     keyPoints: [
-      "Paciente con Carcinoma Medular de Tiroides (Calcitonina alta).; Antecedentes familiares de muerte súbita, hipertensión severa o cirugías de paratiroides (MEN 2A / MEN 2B).",
+      "Paciente con Carcinoma Medular de Tiroides (Calcitonina alta).",
+      "Antecedentes familiares de muerte súbita, hipertensión severa o cirugías de paratiroides (MEN 2A / MEN 2B).",
       "Descartar siempre Feocromocitoma (midiendo metanefrinas) ANTES de tocar el cuello. La adrenalectomía siempre precede a la tiroidectomía si ambos tumores coexisten.",
-      "Endocrinología Quirúrgica / Síndromes MEN.",
     ],
   },
   {
@@ -89,9 +89,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Derrame Paraneumónico Complicado / Empiema temprano. En el contexto de una neumonía, el líquido pleural pasa por tres fases: exudativo simple (estéril), fibropurulento (complicado) y organizado. Los Criterios de Light ya nos dicen que es un exudado, pero las guías de la American Thoracic Society (ATS) exigen el drenaje con tubo de tórax obligatorio cuando el derrame paraneumónico cumple Criterios de Complicación de alto riesgo. Estos criterios absolutos para colocar un tubo son: 1) Presencia de pus franco en el espacio pleural (Empiema); 2) Tinción de Gram o cultivo positivo en el líquido; 3) pH del líquido pleural < 7.20; o 4) Glucosa en el líquido pleural < 60 mg/dL. Este paciente tiene un pH de 7.05 y glucosa de 30 mg/dL. Si se intenta tratar solo con antibióticos (Opción C) o con punciones con aguja (Opción A), el líquido ácido y viscoso se organizará rápidamente en gruesos tabiques de fibrina (loculaciones), atrapando el pulmón y obligando a una cirugía mayor torácica.",
     keyPoints: [
-      "Paciente con neumonía que desarrolla derrame pleural.; Líquido con: pH < 7.20, Glucosa < 60 mg/dL o Pus/Gram positivo.",
+      "Paciente con neumonía que desarrolla derrame pleural.",
+      "Líquido con: pH < 7.20, Glucosa < 60 mg/dL o Pus/Gram positivo.",
       "Derrame Paraneumónico Complicado. Acción obligatoria: Colocar un Tubo a Tórax (Toracostomía) de inmediato para drenar el líquido antes de que se tabique/organice, además de los antibióticos intravenosos.",
-      "Urgencias Neumológicas / Derrame Pleural.",
     ],
   },
   {
@@ -134,8 +134,10 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con el Síndrome Perdedor de Sal Cerebral (CSWS - Cerebral Salt Wasting Syndrome). Esta es una complicación clásica y engañosa de los pacientes con trauma craneoencefálico, tumores cerebrales y, muy característicamente, Hemorragia Subaracnoidea (HSA). El CSWS simula laboratorialmente al SIADH (ambos dan hiponatremia, sodio urinario alto y osmolaridad urinaria alta). SIN EMBARGO, la diferencia de vida o muerte radica en el estado de la Volemia. En el SIADH, el cuerpo retiene agua pura (el paciente está euvolémico o hipervolémico y oligúrico/normoúrico). En el Síndrome Perdedor de Sal Cerebral, el cerebro lesionado libera masivamente Péptido Natriurético Cerebral (BNP), lo que fuerza al riñón a botar \"toneladas\" de Sodio y, con el sodio, bota \"toneladas\" de agua. El resultado es un paciente con hiponatremia pero severamente deshidratado, poliúrico e hipotenso (hipovolémico franco). El tratamiento es diametralmente opuesto al del SIADH: si restringes líquidos a este paciente, morirá de choque hipovolémico e isquemia cerebral. El tratamiento OBLIGATORIO es aportar volumen agresivo (Salina 0.9% o 3% por el sodio bajo sintomático) y retener la sal usando un mineralocorticoide (Fludrocortisona).",
     keyPoints: [
-      "Paciente neurocrítico (HSA, TEC).; Hiponatremia profunda + Sodio Urinario ALTO.; Diferencial vital: Si está SECO, HIPOTENSO y POLIÚRICO = CSWS (Síndrome Perdedor de Sal Cerebral) -> Tratamiento: Líquidos a chorro + Fludrocortisona.; Si está EUVOLÉMICO y ORINA POCO/NORMAL = SIADH -> Tratamiento: Restricción Hídrica.",
-      "Urgencias Neurocríticas / Hiponatremia.",
+      "Paciente neurocrítico (HSA, TEC).",
+      "Hiponatremia profunda + Sodio Urinario ALTO.",
+      "Diferencial vital: Si está SECO, HIPOTENSO y POLIÚRICO = CSWS (Síndrome Perdedor de Sal Cerebral) -> Tratamiento: Líquidos a chorro + Fludrocortisona.",
+      "Si está EUVOLÉMICO y ORINA POCO/NORMAL = SIADH -> Tratamiento: Restricción Hídrica.",
     ],
   },
   {
@@ -177,9 +179,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Osteosarcoma, el tumor óseo primario maligno más frecuente en niños y adolescentes (pico de incidencia durante el estirón puberal). Su ubicación clásica es en las metáfisis de los huesos largos (fémur distal, tibia proximal). La clínica de dolor nocturno refractario y la radiografía con destrucción cortical y reacción perióstica agresiva (Triángulo de Codman y patrón de sol naciente) son el \"santo grial\" del diagnóstico. A diferencia del Sarcoma de Ewing (que asienta en diáfisis, tiene patrón en \"capas de cebolla\" y es extremadamente radiosensible), el Osteosarcoma es radiorresistente. El protocolo de supervivencia moderno (que logró elevar la sobrevida de 20% a 70%) prohíbe la amputación primaria inmediata. El estándar de oro es la Quimioterapia Neoadyuvante por aproximadamente 10 semanas (Metotrexato, Doxorrubicina, Cisplatino) para reducir el tamaño del tumor y erradicar micrometástasis pulmonares tempranas. Posteriormente, se procede a la cirugía de resección tumoral (con salvamento de la extremidad en el >85% de los casos usando endoprótesis), seguida de Quimioterapia Adyuvante basada en el porcentaje de necrosis tumoral reportado por el patólogo en la pieza resecada.",
     keyPoints: [
-      "Adolescente (10-15 años) con dolor óseo profundo y nocturno en la rodilla (fémur distal / tibia proximal).; Rx: Lesión en Metáfisis + Triángulo de Codman + Patrón de \"Sol Naciente\" (Sunburst).",
+      "Adolescente (10-15 años) con dolor óseo profundo y nocturno en la rodilla (fémur distal / tibia proximal).",
+      "Rx: Lesión en Metáfisis + Triángulo de Codman + Patrón de \"Sol Naciente\" (Sunburst).",
       "Osteosarcoma. Tumor radiorresistente. Secuencia terapéutica de oro: Quimioterapia Neoadyuvante -> Cirugía (salvamento de extremidad) -> Quimioterapia Adyuvante.",
-      "Oncología Pediátrica / Tumores Óseos.",
     ],
   },
   {
@@ -221,9 +223,10 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Enfermedad de Crohn, la Enfermedad Inflamatoria Intestinal (EII) que puede afectar cualquier parte del tracto GI (desde la boca al ano), pero con predilección por el íleon terminal. Sus firmas inconfundibles son: inflamación transmural (todo el grosor de la pared, lo que explica la alta tasa de abscesos, estenosis y fístulas perianales), lesiones salteadas, aspecto de \"empedrado\" endoscópico y los granulomas no caseificantes en la biopsia. A diferencia de la Colitis Ulcerativa leve donde los derivados del 5-ASA (Mesalazina) son útiles, en la Enfermedad de Crohn (especialmente los fenotipos agresivos, estructurantes o fistulizantes como en el caso de la viñeta), los Aminosalicilatos tienen eficacia casi nula para curar fístulas. Las guías mundiales exigen un enfoque agresivo \"Top-Down\" para la enfermedad fistulizante: iniciar tempranamente terapia biológica anti-Factor de Necrosis Tumoral (Anti-TNF-α) como el Infliximab o Adalimumab. Estos fármacos son los únicos con la potencia demostrada para cicatrizar el intestino profundamente, inducir remisión libre de esteroides y cerrar las trayectorias fistulosas crónicas perianales.",
     keyPoints: [
-      "Joven con dolor en FID, diarrea y complicaciones perianales (fístulas/abscesos).; Endoscopia: Lesiones SALTEADAS, Empedrado.; Biopsia: Inflamación TRANSMURAL + Granulomas NO caseificantes.",
+      "Joven con dolor en FID, diarrea y complicaciones perianales (fístulas/abscesos).",
+      "Endoscopia: Lesiones SALTEADAS, Empedrado.",
+      "Biopsia: Inflamación TRANSMURAL + Granulomas NO caseificantes.",
       "Enfermedad de Crohn. El fenotipo fistulizante/severo requiere Terapia Biológica temprana (Anti-TNF, Infliximab) como pilar de tratamiento. Los esteroides son solo para el brote, jamás para mantenimiento crónico.",
-      "Enfermedad Inflamatoria Intestinal / Enfermedad de Crohn.",
     ],
   },
   {
@@ -266,9 +269,10 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con un cuadro de libro de Dermatomiositis, una miopatía inflamatoria idiopática que cursa con destrucción del músculo estriado mediada por complemento (debilidad proximal, CPK alta) asociada a hallazgos cutáneos patognomónicos: Eritema Heliotropo, Pápulas de Gottron (en los nudillos) y el Signo del Chal/V. El pilar médico subyacente que JAMÁS debe olvidarse en un paciente adulto (>40 años) que debuta con Dermatomiositis es su brutal asociación con Neoplasias Malignas Ocultas (Síndrome Paraneoplásico). Hasta el 25-30% de los adultos con dermatomiositis tienen o desarrollarán un cáncer de órgano sólido dentro del primer a tercer año del diagnóstico reumatológico. (Los más fuertemente asociados son el cáncer de ovario, pulmón, mama, gástrico y colorrectal). Especialmente los pacientes con anticuerpos Anti-TIF1-gamma positivos tienen el riesgo oncológico por las nubes. Por lo tanto, curar la piel y el músculo no basta; las guías exigen un Cribado Oncológico Completo \"Ciego\" y riguroso para encontrar y extirpar el tumor que está gatillando la respuesta autoinmune cruzada.",
     keyPoints: [
-      "Paciente adulta (>40-50 años) con debilidad muscular proximal pura (no puede subir escaleras).; Piel: Pápulas de Gottron en las manos, Eritema heliotropo en párpados.; Marcador Pivote: Enzimas musculares en miles (CPK alta).",
+      "Paciente adulta (>40-50 años) con debilidad muscular proximal pura (no puede subir escaleras).",
+      "Piel: Pápulas de Gottron en las manos, Eritema heliotropo en párpados.",
+      "Marcador Pivote: Enzimas musculares en miles (CPK alta).",
       "Dermatomiositis. Riesgo crítico asociado: Cáncer oculto subyacente. Acción mandatoria: Tamizaje oncológico pan-sistémico profundo (TC total, mamografía, papanicolaou, colonoscopia, etc.).",
-      "Miopatías Inflamatorias / Síndromes Paraneoplásicos.",
     ],
   },
   {
@@ -310,9 +314,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente cursa con un Reflujo Vesicoureteral (RVU) severo, una patología congénita caracterizada por incompetencia del mecanismo valvular de la unión ureterovesical. El peligro supremo del RVU no es el reflujo per se, sino que al retroceder orina infectada hacia los riñones (Pielonefritis recurrente), se desencadena una intensa respuesta inflamatoria que culmina en Cicatrices Renales (Nefropatía por Reflujo). Estas cicatrices corticales son zonas de tejido muerto que, a largo plazo, son la principal causa de hipertensión arterial secundaria grave en la infancia e insuficiencia renal crónica terminal en la juventud. Para \"ver\" y cuantificar estas cicatrices o defectos de perfusión focal del parénquima, la ecografía o la TAC son insuficientes y pobres. El estudio Gold Standard absoluto mundial es la Gammagrafía Renal estática con isótopo DMSA Tc-99m. El DMSA se fija exquisitamente a los túbulos proximales sanos de la corteza renal; las áreas donde el riñón ha sufrido fibrosis o cicatrices no captan el isótopo y se observan como \"defectos fríos\" o \"mordiscos\" en el contorno del riñón radiactivo, brindando además el cálculo exacto de la función diferencial entre ambos riñones.",
     keyPoints: [
-      "Niño con IVU febril recurrente y/o Reflujo Vesicoureteral conocido.; Pregunta dirigida a buscar \"Cicatrices Renales\", \"Nefropatía por Reflujo\" o evaluar la \"Masa Renal Funcionante / Corteza\".",
+      "Niño con IVU febril recurrente y/o Reflujo Vesicoureteral conocido.",
+      "Pregunta dirigida a buscar \"Cicatrices Renales\", \"Nefropatía por Reflujo\" o evaluar la \"Masa Renal Funcionante / Corteza\".",
       "Gammagrafía Renal con DMSA (Ácido Dimercaptosuccínico). Es una foto \"estática\" de la corteza. (No confundir con MAG3, que es un video para ver obstrucción).",
-      "Urología Pediátrica / Reflujo Vesicoureteral.",
     ],
   },
   {
@@ -354,9 +358,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con Cardiotoxicidad severa inducida por Antraciclinas (Doxorrubicina), desarrollando una típica Miocardiopatía Dilatada. En la medicina cardio-oncológica, los fármacos se dividen clásicamente en dos tipos de veneno para el corazón:\nToxicidad Tipo I (La Doxorrubicina / Antraciclinas): Es un daño ESTRUCTURAL y DIRECTO. El fármaco se intercala en el ADN del miocardiocito e inhibe la topoisomerasa II, creando radicales libres de hierro que \"explotan\" a la célula miocárdica, causándole muerte celular, necrosis y apoptosis. Por ende, la cardiotoxicidad es irreversible, ocurre en pacientes añosos o con riesgo, y depende matemáticamente de la dosis total acumulada en la vida del paciente (existe un límite de toxicidad de ~500 mg/m² o menos si hay factores de riesgo). Si el paciente desarrolla falla cardíaca, el miocardio perdido no se regenera de forma natural.\nToxicidad Tipo II (El Trastuzumab / Anti-HER2): Es un daño FUNCIONAL de los receptores de reparación. El músculo se \"duerme\" o \"aturde\", pero no muere. Por ende, la cardiotoxicidad Tipo II no depende de la dosis total acumulada, y la función del corazón (FEVI) suele ser altamente reversible al suspender temporalmente el fármaco y dar tratamiento neurohormonal.",
     keyPoints: [
-      "Paciente con antecedente de cáncer de mama/linfoma tratado con \"Adriamicina/Doxorrubicina/Epirrubicina\".; Cuadro de Falla Cardíaca (Disnea, S3, Ortopnea) con Corazón dilatado en el eco (FEVI <40%).",
+      "Paciente con antecedente de cáncer de mama/linfoma tratado con \"Adriamicina/Doxorrubicina/Epirrubicina\".",
+      "Cuadro de Falla Cardíaca (Disnea, S3, Ortopnea) con Corazón dilatado en el eco (FEVI <40%).",
       "Miocardiopatía Dilatada por Antraciclinas (Cardiotoxicidad Tipo I). Fisiopatología: Depende de la Dosis Máxima Acumulada, produce destrucción celular (Necrosis/Muerte miocárdica) y es inherentemente IRREVERSIBLE. Se debe manejar con el pilar de falla cardíaca (ARNI, Betabloqueadores, SGLT2, ARM).",
-      "Cardio-Oncología / Falla Cardíaca.",
     ],
   },
   {
@@ -399,9 +403,9 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente presenta el signo físico y la ubicación topográfica irrefutable de un Quiste del Conducto Tirogloso. Es la masa congénita más común de la línea media cervical anterior en la infancia. Embriológicamente, la glándula tiroides se forma en la base de la lengua (foramen caecum / agujero ciego) en la 3-4ta semana fetal y \"baja\" o migra como un ascensor por la línea media del cuello hasta su posición final delante de la tráquea inferior, arrastrando tras de sí un canal epitelial continuo (el conducto tirogloso). Si ese conducto no se cierra y desaparece (involución normal), se acumula secreción en su trayecto formando un quiste. El dato semiológico estelar y casi infalible es que, como el conducto residual sigue atado físicamente al hueso hioides y a la base de la lengua, la masa siempre SE ELEVA y sube cuando el paciente saca/protruye la lengua o cuando traga (deglute). El tratamiento quirúrgico curativo exige el procedimiento de Sistrunk (resecando el quiste en bloque junto con la porción media del hueso hioides) para evitar la recurrencia altísima que tendrían las resecciones simples.",
     keyPoints: [
-      "Niño o adolescente con masa en el CUELLO.; Regla de Anatomía Mágica: Ubicada en la Línea media (encima del cartílago tiroides / bajo el mentón) + Se mueve hacia arriba al SACAR LA LENGUA.",
+      "Niño o adolescente con masa en el CUELLO.",
+      "Regla de Anatomía Mágica: Ubicada en la Línea media (encima del cartílago tiroides / bajo el mentón) + Se mueve hacia arriba al SACAR LA LENGUA.",
       "Quiste del Conducto Tirogloso. Embriología: Falla de obliteración del trayecto tiroideo desde el Agujero ciego. Cirugía mandatoria: Técnica de Sistrunk (quitar cuerpo hioides incluido).",
-      "Cirugía Pediátrica / Masas Cervicales.",
     ],
   },
   {
@@ -443,9 +447,10 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Nefropatía Asociada al VIH (HIVAN). Es una patología devastadora e implacable que ocurre frecuentemente en pacientes de ascendencia afroamericana con infección por VIH no controlada y alta carga viral, producto de la susceptibilidad genética (variantes de riesgo APOL1). Fisiopatológicamente, el virus VIH infecta de forma directa a la célula epitelial visceral (el podocito) y a los túbulos renales sin usar inmunocomplejos. En respuesta al virus, los podocitos se vuelven locos: se hipertrofian, se agrandan de manera grotesca y \"aplastan/estrangulan\" los capilares del glomérulo subyacente. A esto se le conoce como Glomeruloesclerosis Focal y Segmentaria (GEFS) de variante Colapsante. El resultado clínico es catastrófico: Síndrome Nefrótico Masivo (>10-15 g/día), rápida progresión a la insuficiencia renal terminal anúrica en pocas semanas o meses si no se trata el VIH, y un hallazgo ecográfico contraintuitivo y espectacular: a pesar del fallo renal crónico agresivo, los riñones NO SE ENCOGEN, sino que están AGRANDADOS y muy ecogénicos debido a la masiva dilatación microquística tubular y el edema inflamatorio por la agresión del VIH. El único tratamiento eficaz que enlentece la diálisis es el inicio inmediato de la Terapia Antirretroviral (TARV).",
     keyPoints: [
-      "Paciente VIH+ (con viremia alta o mal controlado), frecuentemente afrodescendiente.; Síndrome Nefrótico MASIVO (>10 g/día) + Falla renal avanzada y rápida.; Ecografía paradojal: Riñones agrandados e hiperecogénicos (lo normal en una falla renal terminal es que los riñones sean chiquitos y atrofiados).",
+      "Paciente VIH+ (con viremia alta o mal controlado), frecuentemente afrodescendiente.",
+      "Síndrome Nefrótico MASIVO (>10 g/día) + Falla renal avanzada y rápida.",
+      "Ecografía paradojal: Riñones agrandados e hiperecogénicos (lo normal en una falla renal terminal es que los riñones sean chiquitos y atrofiados).",
       "Nefropatía Asociada al VIH (HIVAN). Hallazgo patológico rey: GEFS Variante Colapsante. (El virus hipertrofia el podocito hasta aplastar y asfixiar el glomérulo).",
-      "Glomerulopatías Secundarias / Nefrología en VIH.",
     ],
   }
 ];

@@ -89,10 +89,10 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El recién nacido presenta una **Enfermedad de Hirschsprung (Megacolon Agangliónico Congénito)**, causada por la ausencia congénita de células ganglionares parasimpáticas en los plexos mientérico (Auerbach) y submucoso (Meissner) de un segmento distal del colon (más frecuentemente el rectosigmoides), resultando en la incapacidad de ese segmento para relajarse y permitir el paso normal de las heces, generando una obstrucción funcional. La clave diagnóstica clásica es el **retraso en la eliminación del meconio más allá de las primeras 48 horas de vida**, junto con el característico \"signo del disparo\" al tacto rectal (la descompresión súbita y explosiva de gas y heces retenidas tras la estimulación digital del segmento agangliónico contraído). El diagnóstico se confirma mediante **biopsia rectal por succión**, que demuestra la ausencia de células ganglionares. El tratamiento **definitivo es quirúrgico**: la resección del segmento intestinal agangliónico (que no tiene capacidad funcional normal) con el descenso (\"pull-through\") del intestino proximal sano hasta el ano, restaurando la continuidad y función intestinal normal.",
     keyPoints: [
-    "RN sin eliminar meconio en las primeras 48 horas + distensión abdominal + \"signo del disparo\" al tacto rectal.; Biopsia rectal: AUSENCIA de células ganglionares.",
-    "Enfermedad de Hirschsprung. Tratamiento DEFINITIVO: Cirugía (resección del segmento agangliónico + descenso del intestino sano/\"pull-through\"). No se resuelve con manejo médico o enemas exclusivamente.",
-    "Cirugía Pediátrica Neonatal / Enfermedad de Hirschsprung."
-],
+      "RN sin eliminar meconio en las primeras 48 horas + distensión abdominal + \"signo del disparo\" al tacto rectal.",
+      "Biopsia rectal: AUSENCIA de células ganglionares.",
+      "Enfermedad de Hirschsprung. Tratamiento DEFINITIVO: Cirugía (resección del segmento agangliónico + descenso del intestino sano/\"pull-through\"). No se resuelve con manejo médico o enemas exclusivamente.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-53",
@@ -310,10 +310,10 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente presenta **Distrofia Muscular de Duchenne**, una enfermedad genética ligada al cromosoma X (por lo que afecta predominantemente a varones), causada por mutaciones en el gen de la **distrofina**, una proteína estructural esencial para la integridad de la membrana de la fibra muscular. Sin distrofina funcional, las fibras musculares se degeneran progresivamente y son reemplazadas por tejido fibroadiposo, generando la característica **pseudohipertrofia de pantorrillas** (que se sienten firmes al tacto, pero corresponden a tejido graso/fibroso infiltrando el músculo dañado, no a músculo funcional verdadero) y debilidad muscular **proximal simétrica progresiva**, típicamente evidente entre los 2 y 5 años de edad. La maniobra clínica clásica y patognomónica es el **Signo de Gowers**: al intentar levantarse del suelo, el niño, incapaz de usar directamente la musculatura débil de sus muslos y caderas, utiliza sus manos para \"trepar\" progresivamente por sus propias piernas (apoyándose primero en las rodillas, luego en los muslos) hasta lograr la posición erguida, compensando la debilidad de la musculatura de cinturas pélvica y del tronco.",
     keyPoints: [
-    "Niño varón de 2-5 años con debilidad muscular proximal progresiva + pseudohipertrofia de pantorrillas + CPK marcadamente elevada.; Necesidad de \"treparse sobre sí mismo\" para levantarse del suelo.",
-    "Distrofia Muscular de Duchenne. Maniobra característica: Signo de Gowers. Herencia recesiva ligada al X (déficit de distrofina). CPK marcadamente elevada es un hallazgo clave de apoyo diagnóstico.",
-    "Enfermedades Neuromusculares Pediátricas / Distrofia Muscular de Duchenne."
-],
+      "Niño varón de 2-5 años con debilidad muscular proximal progresiva + pseudohipertrofia de pantorrillas + CPK marcadamente elevada.",
+      "Necesidad de \"treparse sobre sí mismo\" para levantarse del suelo.",
+      "Distrofia Muscular de Duchenne. Maniobra característica: Signo de Gowers. Herencia recesiva ligada al X (déficit de distrofina). CPK marcadamente elevada es un hallazgo clave de apoyo diagnóstico.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-58",

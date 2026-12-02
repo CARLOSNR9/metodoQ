@@ -150,11 +150,15 @@ function splitSentences(text: string): string[] {
 }
 
 const SUMMARY_BUDGET = 320;
+/** Por debajo de esto el resumen se queda corto: se admite una oración más aunque pase el límite. */
+const SUMMARY_MIN = 160;
 
 /**
  * Resumen corto de la explicación para mostrar fuera de la píldora: lo primero
  * del cuerpo (sin trampa ni profe), como mucho dos bloques y unos 320
- * caracteres, cortado al final de una oración. Siempre conserva al menos la primera oración. La versión
+ * caracteres, cortado al final de una oración. Siempre conserva al menos la primera oración
+ * y, si esta es muy corta (p. ej. «Este es un escenario de alto riesgo…»), también la
+ * siguiente, para que el resumen diga algo más que el título del tema. La versión
  * completa vive en la píldora.
  */
 export function summarizeExplanation(text: string): string {
@@ -170,7 +174,8 @@ export function summarizeExplanation(text: string): string {
       const kept: string[] = [];
       for (const sentence of splitSentences(block.lines.join(" "))) {
         const isFirst = out.length === 0 && kept.length === 0;
-        if (!isFirst && used + sentence.length > SUMMARY_BUDGET) break;
+        const overBudget = used + sentence.length > SUMMARY_BUDGET;
+        if (!isFirst && overBudget && (used >= SUMMARY_MIN || used + sentence.length > SUMMARY_BUDGET * 2)) break;
         kept.push(sentence);
         used += sentence.length;
       }

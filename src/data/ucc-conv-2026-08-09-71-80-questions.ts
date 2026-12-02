@@ -44,9 +44,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una complicación mecánica letal post-infarto (típica entre el día 3 y 7): la Ruptura del Músculo Papilar, que genera una Insuficiencia Mitral Aguda Severa. A diferencia de la insuficiencia mitral crónica (donde la aurícula está dilatada y acomoda el volumen), aquí la aurícula izquierda es de tamaño normal y no puede soportar el chorro de sangre a alta presión, lo que la transmite inmediatamente a las venas pulmonares causando un edema pulmonar asfixiante y choque cardiogénico. La cirugía de reemplazo valvular es la única cura. El puente de rescate farmacológico/mecánico busca \"facilitar la salida de sangre hacia la aorta\" (disminuir postcarga) para que la sangre no regrese a la aurícula. Esto se logra con Vasodilatadores (Nitroprusiato), Inotrópicos (Dobutamina) y, de manera estelar, el Balón de Contrapulsación Intraaórtico (BCIA), el cual se infla en diástole (mejorando el flujo coronario) y se desinfla bruscamente en sístole, creando un \"vacío\" que succiona la sangre hacia la aorta, aliviando la regurgitación mitral.",
     keyPoints: [
-      "Paciente entre el día 3 y 7 post-IAM (usualmente de cara inferior).; Edema pulmonar súbito + Choque + Soplo sistólico NUEVO en ápex que irradia a axila.",
+      "Paciente entre el día 3 y 7 post-IAM (usualmente de cara inferior).",
+      "Edema pulmonar súbito + Choque + Soplo sistólico NUEVO en ápex que irradia a axila.",
       "Ruptura de Músculo Papilar (Insuficiencia Mitral Aguda). Rescate hemodinámico innegociable: Reducción de postcarga con BCIA + Vasodilatadores, y cirugía urgente.",
-      "Complicaciones del Infarto / Cardiología de Urgencias.",
     ],
   },
   {
@@ -89,9 +89,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El neonato cursa con un cuadro clásico, severo y florido de Síndrome de Sífilis Congénita Temprana. Las claves diagnósticas patognomónicas incluyen la coriza serosanguinolenta, el exantema palmo-plantar (un hallazgo muy específico en neonatos), la hepatoesplenomegalia y el dolor óseo profundo por inflamación del periostio (osteocondritis), lo que causa que el bebé se niegue a mover la extremidad (Pseudoparálisis de Parrot). Ante un neonato con sífilis congénita probada sintomática (o asintomático pero con madre no tratada o mal tratada), el estándar de cuidado de los CDC y la OMS es estricto: el tratamiento curativo exige garantizar niveles treponemicidas altos en sangre y líquido cefalorraquídeo. Esto solo se logra con Penicilina G Acuosa (Cristalina) intravenosa durante 10 a 14 días continuos. La penicilina es el único fármaco que previene la progresión a la temida neurosífilis congénita y la sífilis tardía (dientes de Hutchinson, queratitis intersticial, sordera).",
     keyPoints: [
-      "Neonato de madre sin control prenatal.; Rinitis sanguinolenta (snuffles) + Rash en Palmas y Plantas.; Pseudoparálisis (llora al moverlo por periostitis ósea).",
+      "Neonato de madre sin control prenatal.",
+      "Rinitis sanguinolenta (snuffles) + Rash en Palmas y Plantas.",
+      "Pseudoparálisis (llora al moverlo por periostitis ósea).",
       "Sífilis Congénita Temprana. El tratamiento universal y único validado para curar al neonato es la Penicilina G Cristalina IV por 10-14 días. Si el paciente es alérgico, ¡se desensibiliza y se le da penicilina de todos modos!",
-      "Infectología Perinatal (TORCH) / Sífilis Congénita.",
     ],
   },
   {
@@ -133,9 +134,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con un Síndrome Antifosfolípido (SAF), el desorden trombofílico adquirido más importante. El SAF se diagnostica clínica y laboratorialmente. Clínicamente: Trombosis (venosa o arterial) y/o Morbilidad en el Embarazo (muerte fetal > 10 semanas, o nacimientos prematuros por eclampsia). Bioquímicamente, los autoanticuerpos (Anticoagulante Lúpico, Anticardiolipinas, Anti-beta-2-glicoproteína 1) causan un estado hipercoagulable en el cuerpo, pero paradójicamente prolongan el TPTa en el tubo de ensayo del laboratorio (porque los anticuerpos se pegan a los fosfolípidos de la prueba de coagulación impidiendo que funcione). Al ser un anticuerpo inhibidor, la prueba de mezcla NO corrige. Además, el reactivo del VDRL contiene cardiolipina, por lo que los anticuerpos anticardiolipina del SAF reaccionan cruzado dando un \"VDRL falsamente positivo\". En pacientes con SAF que cursan un embarazo y tienen antecedente de trombosis (como ella con su TVP), la anticoagulación plena es innegociable. La Warfarina es altamente teratogénica y está prohibida; la droga de elección es la Heparina de Bajo Peso Molecular (HBPM) combinada con Aspirina a bajas dosis.",
     keyPoints: [
-      "Mujer joven con abortos de repetición o muerte fetal tardía + Trombosis (DVT, TEP, ACV).; Laboratorio PARADÓJICO: TPTa prolongado que NO corrige en mezcla, pero la paciente hace TROMBOS (no sangra).; (Opcional: VDRL falso positivo).",
+      "Mujer joven con abortos de repetición o muerte fetal tardía + Trombosis (DVT, TEP, ACV).",
+      "Laboratorio PARADÓJICO: TPTa prolongado que NO corrige en mezcla, pero la paciente hace TROMBOS (no sangra).",
+      "(Opcional: VDRL falso positivo).",
       "Síndrome Antifosfolípido (Anticoagulante Lúpico). Terapia en embarazo: HBPM (Enoxaparina) + ASA a dosis bajas. NUNCA dar Warfarina ni DOACs en embarazo.",
-      "Trombofilias / Patología del Embarazo.",
     ],
   },
   {
@@ -177,9 +179,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con una Invaginación Intestinal (Intususcepción), la urgencia abdominal obstructiva más frecuente en niños entre 6 y 36 meses. El íleon se introduce (\"telescopia\") dentro del ciego, arrastrando sus vasos sanguíneos, lo que genera isquemia venosa y el característico sangrado mucoso en jalea de grosella. Si el paciente se encuentra ESTABLE, sin signos de peritonitis, choque, neumoperitoneo o perforación intestinal (como en la viñeta), la conducta innegociable y de primera línea es la Reducción no quirúrgica guiada por imagen. Se introduce una sonda en el recto y se infunde aire (reducción neumática, preferida por ser más limpia y segura si hay perforación accidental) o líquido (solución salina/bario) a presión controlada, lo que \"empuja\" el íleon invaginado de vuelta a su posición normal (como inflar un guante invertido). La cirugía se reserva ÚNICAMENTE si la reducción hidrostática/neumática fracasa (hasta en 3 intentos) o si el niño llega en franco estado de choque séptico/perforación.",
     keyPoints: [
-      "Lactante (6-36 meses) con llanto cólico paroxístico intermitente, palidez y encogimiento de piernas.; Deposiciones en \"jalea de grosella\".; Masa abdominal palpable en salchicha y Ecografía con Signo de Diana.",
+      "Lactante (6-36 meses) con llanto cólico paroxístico intermitente, palidez y encogimiento de piernas.",
+      "Deposiciones en \"jalea de grosella\".",
+      "Masa abdominal palpable en salchicha y Ecografía con Signo de Diana.",
       "Invaginación Intestinal. El manejo en niño ESTABLE es siempre el Enema Neumático o Hidrostático bajo radiología/ecografía. La cirugía directa es un error a menos que haya peritonitis/choque.",
-      "Cirugía Pediátrica / Invaginación.",
     ],
   },
   {
@@ -222,9 +225,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con la tríada perfecta del Hiperaldosteronismo Primario (Síndrome de Conn): Hipertensión arterial refractaria/severa + Hipokalemia profunda + Alcalosis metabólica. La glándula suprarrenal (ya sea por un adenoma solitario o hiperplasia bilateral) produce Aldosterona de forma masiva y autónoma. La aldosterona ataca el túbulo distal renal, forzándolo a retener muchísimo Sodio y Agua (causando la HTA extrema) y botando a cambio hacia la orina todo el Potasio y los hidrogeniones (causando hipokalemia y alcalosis). Como el cuerpo \"siente\" que la presión está por los cielos y hay mucho volumen, el riñón normal apaga o suprime la secreción de RENINA en un intento de frenar la cascada. El test de cribado (screening) internacional de elección OBLIGATORIO es el índice o Relación Aldosterona/Renina (ARR): se encontrará un cociente matemáticamente altísimo (> 20 a 30) producto de un numerador gigante (Aldosterona alta) y un denominador en el piso (Renina suprimida).",
     keyPoints: [
-      "Paciente joven/adulto con Hipertensión Arterial Severa / Resistente.; Laboratorio patognomónico: Hipokalemia profunda espontánea + Alcalosis Metabólica.",
+      "Paciente joven/adulto con Hipertensión Arterial Severa / Resistente.",
+      "Laboratorio patognomónico: Hipokalemia profunda espontánea + Alcalosis Metabólica.",
       "Hiperaldosteronismo Primario (Sx de Conn). Prueba de tamizaje: Relación Aldosterona/Renina (ARR). Perfil clásico: Aldosterona ALTA, Renina BAJA.",
-      "HTA Secundaria / Endocrinología.",
     ],
   },
   {
@@ -266,9 +269,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El lactante presenta el cuadro clínico estelar de una Bronquiolitis Viral aguda severa (primer episodio de sibilancias y crépitos en un lactante menor, típicamente < 2 años, usualmente causado por el Virus Sincitial Respiratorio - VSR). Fisiopatológicamente, la obstrucción de la bronquiolitis NO es causada por un espasmo del músculo liso bronquial (como ocurre en el asma), sino por el edema inflamatorio de la mucosa, descamación de células epiteliales muertas y tapones de moco espeso que bloquean los bronquiolos terminales. Es por esta razón que los broncodilatadores (Salbutamol) y los corticosteroides sistémicos carecen de eficacia demostrada y están explícitamente DESACONSEJADOS en las guías de la AAP. El tratamiento que verdaderamente mejora el pronóstico y disminuye la mortalidad es puramente de SOPORTE FISIOLÓGICO: garantizar una oxigenación óptima (mediante cánulas nasales simples o, en casos de alto trabajo respiratorio como este, Cánula Nasal de Alto Flujo - CNAF, que provee O2 y una leve presión positiva) y asegurar el estado de hidratación (sueros IV si el paciente tiene taquipnea severa que impide la lactancia sin riesgo de broncoaspiración).",
     keyPoints: [
-      "Lactante (< 2 años) en invierno con coriza inicial seguida de dificultad respiratoria, SIBILANCIAS y CRÉPITOS.; Falta de respuesta a beta-agonistas (Salbutamol).",
+      "Lactante (< 2 años) en invierno con coriza inicial seguida de dificultad respiratoria, SIBILANCIAS y CRÉPITOS.",
+      "Falta de respuesta a beta-agonistas (Salbutamol).",
       "Bronquiolitis Aguda (VSR). Tratamiento universal guiado por la evidencia: NO Salbutamol, NO Esteroides, NO Antibióticos. Solo Oxígeno (CNAF si es necesario), Hidratación y despeje nasal.",
-      "Urgencias Neumológicas Pediátricas / Bronquiolitis.",
     ],
   },
   {
@@ -310,9 +313,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Infarto Maligno de la Arteria Cerebral Media (ACM), una de las catástrofes neurológicas de mayor mortalidad. En el contexto de un aneurisma tratado, los vasos adyacentes pueden sufrir oclusiones trombóticas severas. Al necrosarse un territorio tan inmenso del cerebro (>50% de la ACM), las células muertas se hinchan (edema citotóxico masivo) entre el día 2 y 5. Al estar encerrado en una caja rígida (el cráneo), el cerebro hinchado no tiene hacia dónde ir, por lo que empuja y aplasta al tronco encefálico (Herniación Uncal/Transtentorial), evidenciado por la pupila soplada y la respuesta de Cushing (bradicardia/hipertensión). Los medicamentos osmóticos (Manitol) son solo temporales. La intervención heroica de oro que la evidencia (estudios DESTINY, DECIMAL, HAMLET) dictamina para SALVAR LA VIDA (reducir la mortalidad del 80% a <30%) en pacientes menores de 60 años con infarto maligno de la ACM es la Hemicraniectomía Descompresiva. El neurocirujano literalmente \"quita\" o retira la mitad del hueso del cráneo temporalmente para permitir que el cerebro hinchado se expanda hacia afuera sin aplastar el tallo cerebral, guardando el hueso en el abdomen para reimplantarlo meses después.",
     keyPoints: [
-      "Paciente < 60 años con ACV isquémico masivo de todo un hemisferio (Infarto Maligno ACM).; A los 2-5 días: Deterioro neurológico brusco, pupila dilatada, signos de enclavamiento.",
+      "Paciente < 60 años con ACV isquémico masivo de todo un hemisferio (Infarto Maligno ACM).",
+      "A los 2-5 días: Deterioro neurológico brusco, pupila dilatada, signos de enclavamiento.",
       "Falla de tratamiento médico. La vida se salva única y exclusivamente \"abriendo la caja\": Craniectomía Descompresiva. (El Manitol solo \"compra horas\" para llegar al quirófano).",
-      "Neurocirugía de Urgencias / Infarto Maligno de la ACM.",
     ],
   },
   {
@@ -355,9 +358,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con una Pancreatitis Aguda Severa necrotizante. El cambio de paradigma más grande en gastroenterología de las últimas décadas es el abordaje nutricional de la pancreatitis. Históricamente, se creía que darle comida al intestino \"despertaba\" a las enzimas pancreáticas empeorando la enfermedad (reposo pancreático / ayuno prolongado, NPT). Sin embargo, múltiples metaanálisis comprobaron que dejar al intestino en ayuno absoluto debilita la mucosa intestinal; esto provoca que las bacterias del colon rompan las barreras mucosas y viajen por la sangre hasta el páncreas muerto, colonizándolo (Translocación Bacteriana, lo que desencadena Necrosis Pancreática Infectada, la mayor causa de muerte). La intervención médica de ORO para evitar esta sepsis es la Nutrición Enteral Temprana (iniciada en las primeras 24-72 horas). Usar el intestino (incluso con pequeñas dosis tróficas de alimento por tubo digestivo) alimenta a los enterocitos, sella las uniones celulares de la barrera mucosa y reduce drásticamente la mortalidad, la sepsis y las fallas multiorgánicas. La nutrición puede pasarse por Sonda Nasogástrica o Nasoyeyunal (ambas demostraron seguridad), prefiriendo la nasoyeyunal si hay íleo gástrico o vómito incontrolable, pero el paciente actual está estable, con ruidos intestinales presentes, haciendo la nutrición enteral inminente.",
     keyPoints: [
-      "Paciente con Pancreatitis Aguda Grave en UCI.; Hemodinámicamente reanimado (Estable).; Decisión sobre cuándo y cómo alimentar.",
+      "Paciente con Pancreatitis Aguda Grave en UCI.",
+      "Hemodinámicamente reanimado (Estable).",
+      "Decisión sobre cuándo y cómo alimentar.",
       "Nutrición Enteral Temprana (Sonda nasogástrica o nasoyeyunal). El ayuno estricto es perjudicial. La Nutrición Parenteral (NPT) es la última opción si el intestino falla o está isquémico. \"Usar el intestino salva el páncreas\" al prevenir translocación de bacterias.",
-      "Soporte Nutricional en Paciente Crítico / Pancreatitis Severa.",
     ],
   },
   {
@@ -399,9 +403,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con el trágico final natural de los cortocircuitos cardíacos grandes no corregidos: el Síndrome de Eisenmenger. Fisiopatológicamente, un defecto como la CIV grande genera inicialmente un shunt de sangre oxigenada desde el ventrículo izquierdo al ventrículo derecho (de izquierda a derecha), sin causar cianosis. Pero esa sangre adicional, bombeada a alta presión, golpea la red vascular pulmonar durante años, provocando daño irreversible, engrosamiento y fibrosis de las arterias pulmonares (Hipertensión Arterial Pulmonar irreversible extrema). Eventualmente, la presión en el pulmón y el ventrículo derecho supera la presión de la aorta. En este punto de quiebre, el flujo de sangre se invierte (shunt de derecha a izquierda), enviando sangre sin oxigenar al cuerpo entero (marcado por la aparición tardía de cianosis, dedos en palillo de tambor y acropaquias). La regla quirúrgica universal e innegociable es: una vez que se establece el Síndrome de Eisenmenger, el agujero NO SE DEBE CERRAR JAMÁS. En este estadio letal, el ventrículo derecho sobrevive solo porque puede \"desfogar\" la altísima presión pulmonar empujando la sangre al lado izquierdo a través de la CIV. Si un cirujano imprudente pone un parche y tapa el hueco (Opciones B y C), el ventrículo derecho se ahogará contra la presión pulmonar infinita y estallará inmediatamente, matando al niño en el quirófano. El único tratamiento definitivo curativo es un complejo trasplante en bloque Corazón-Pulmón, mantenido con vasodilatadores pulmonares paliativos.",
     keyPoints: [
-      "Niño mayor o adolescente con antecedente de una cardiopatía acianótica base (CIV, CIA, PDA).; Que ahora se volvió cianótico, con cianosis distal franca y dedos en palillo de tambor.; Soplo original desaparecido, P2 hiperfuerte (Hipertensión pulmonar severa).",
+      "Niño mayor o adolescente con antecedente de una cardiopatía acianótica base (CIV, CIA, PDA).",
+      "Que ahora se volvió cianótico, con cianosis distal franca y dedos en palillo de tambor.",
+      "Soplo original desaparecido, P2 hiperfuerte (Hipertensión pulmonar severa).",
       "Síndrome de Eisenmenger (Reversión del Shunt a Derecha -> Izquierda). Contraindicación ABSOLUTA de cirugía de cierre del defecto (cerrar el agujero mata al paciente). Único escape: Trasplante en bloque corazón-pulmón.",
-      "Cardiopatías Congénitas Evolutivas / Síndrome de Eisenmenger.",
     ],
   },
   {
@@ -443,9 +448,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con una severa Intoxicación por Sulfato de Magnesio. El Sulfato de Magnesio es el pilar de oro en la prevención y tratamiento de las convulsiones eclámpticas, actuando como un potente depresor del sistema nervioso central y relajante neuromuscular (antagoniza al calcio en la placa motora). Como la excreción del magnesio es exclusivamente renal, una paciente preeclámptica con falla renal (oliguria) acumulará rápidamente niveles tóxicos de magnesio. La secuencia de toxicidad clínica es matemáticamente predecible: a los 8-10 mEq/L se pierde el reflejo rotuliano (arreflexia, el primer signo de alarma); a los >10 mEq/L inicia la depresión respiratoria severa; y por encima de 12-15 mEq/L ocurre el temido paro cardíaco. La conducta mandatoria es suspender la infusión de magnesio e inyectar inmediatamente Gluconato de Calcio al 10% (1 gramo IV lento), ya que el calcio es el antagonista fisiológico directo y reestablece de inmediato la conducción eléctrica cardíaca y el tono muscular respiratorio.",
     keyPoints: [
-      "Gestante preeclámptica recibiendo Sulfato de Magnesio.; Signos de alarma secuencial: 1° Arreflexia (se pierden los reflejos patelares) -> 2° Depresión respiratoria (<12 rpm) -> 3° Paro cardíaco. (Factores de riesgo: Oliguria o falla renal aguda concurrente).",
+      "Gestante preeclámptica recibiendo Sulfato de Magnesio.",
+      "Signos de alarma secuencial: 1° Arreflexia (se pierden los reflejos patelares) -> 2° Depresión respiratoria (<12 rpm) -> 3° Paro cardíaco. (Factores de riesgo: Oliguria o falla renal aguda concurrente).",
       "Intoxicación por Sulfato de Magnesio. Antídoto Inmediato: Gluconato de Calcio al 10% IV lento.",
-      "Complicaciones del Embarazo / Preeclampsia severa.",
     ],
   }
 ];

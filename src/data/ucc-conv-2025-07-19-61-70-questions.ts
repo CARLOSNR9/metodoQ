@@ -57,7 +57,7 @@ export const UCC_CONV_2025_07_19_61_70_QUESTIONS: TrainingQuestion[] = [
     topic: "Reumatología",
     difficulty: "hard",
     tags: ["ucc", "convocatoria", "2025_07_19", "reumatologia"],
-    statement: "Hombre de 68 años con antecedente de Enfermedad Renal Crónica estadio 4 (Tasa de Filtrado Glomerular 22 mL/min). Consulta a urgencias por presentar instauración súbita de dolor 10/10, edema, calor y eritema en la rodilla derecha de 12 horas de evolución. Al examen físico: rodilla a tensión, con impotencia funcional absoluta; febrícula de 37.8°C. Una radiografía de rodilla revela una fina línea radiopaca calcificada que dibuja el contorno del cartílago articular (condrocalcinosis). Se realiza una artrocentesis diagnóstica que extrae líquido sinovial turbio; el citoquímico reporta 35.000 Leucocitos/mm³ con 85% de polimorfonucleares. La microscopía de luz polarizada evidencia la presencia de cristales romboidales con birrefringencia débilmente positiva. Ante este cuadro, ¿cuál es el tratamiento intraarticular o sistémico MÁS apropiado y seguro para resolver la crisis actual?",
+    statement: "Hombre de 68 años con antecedente de Enfermedad Renal Crónica estadio 4 (Tasa de Filtrado Glomerular 22 mL/min). Consulta a urgencias por presentar instauración súbita de dolor 10/10, edema, calor y eritema en la rodilla derecha de 12 horas de evolución. Al examen físico: rodilla a tensión, con impotencia funcional absoluta; febrícula de 37.8°C. Una radiografía de rodilla revela una fina línea radiopaca calcificada que dibuja el contorno del cartílago articular (condrocalcinosis). Se realiza una artrocentesis diagnóstica que extrae líquido sinovial turbio; el citoquímico reporta 35.000 Leucocitos/mm³ con 85% de polimorfonucleares. La microscopía de luz polarizada evidencia la presencia de cristales romboidales con birrefringencia débilmente positiva; la tinción de Gram no muestra gérmenes y el cultivo está en curso. Ante este cuadro, ¿cuál es el tratamiento intraarticular o sistémico MÁS apropiado y seguro para resolver la crisis actual?",
     options: [
       {
         id: "A",
@@ -83,11 +83,11 @@ export const UCC_CONV_2025_07_19_61_70_QUESTIONS: TrainingQuestion[] = [
         label: "D",
         text: "Instaurar Ceftriaxona y Vancomicina intravenosas inmediatamente por diagnóstico de Artritis Séptica, seguido de lavado quirúrgico.",
         distractorProfile: "false_septic_arthritis_alarm",
-        incorrectFeedback: "Aunque los cristales y la infección pueden coexistir, la clínica clásica de cristales romboidales y el recuento celular inflamatorio (<50,000) apuntan primariamente a pseudogota; la cirugía es un sobretratamiento masivo."
+        incorrectFeedback: "Cristales e infección pueden coexistir, por eso siempre se pide Gram y cultivo del líquido. Pero con cristales romboidales, condrocalcinosis y 35.000 leucocitos, sin gérmenes en el Gram, el cuadro es pseudogota: antibióticos de amplio espectro y lavado quirúrgico empíricos son un sobretratamiento."
       }
     ],
     correctOptionId: "A",
-    explanation: "El paciente presenta una crisis aguda de Pseudogota (Enfermedad por depósito de cristales de Pirofosfato de Calcio Dihidratado - CPPD). Las claves del diagnóstico son: la afectación de una articulación grande (típicamente la rodilla), la radiografía con condrocalcinosis, y el líquido articular confirmatorio (cristales ROMBOIDALES con birrefringencia POSITIVA débil). Aunque la celularidad de 35,000 sugiere un proceso inflamatorio intenso, no cruza el umbral purulento de la artritis séptica (>50k-100k). El dilema aquí es terapéutico: en un paciente con Enfermedad Renal Crónica Estadio 4 (TFGe 22 mL/min), los AINEs y la Colchicina sistémica están **contraindicados** o conllevan toxicidad inaceptable. Al ser una monoartritis pura, la intervención más segura, rápida y efectiva (recomendada por las guías ACR/EULAR) es el vaciamiento del líquido inflamatorio seguido de una inyección intraarticular de glucocorticoides, evitando la toxicidad sistémica en un riñón frágil.",
+    explanation: "El paciente presenta una crisis aguda de Pseudogota (Enfermedad por depósito de cristales de Pirofosfato de Calcio Dihidratado - CPPD). Las claves del diagnóstico son: la afectación de una articulación grande (típicamente la rodilla), la radiografía con condrocalcinosis, y el líquido articular confirmatorio (cristales ROMBOIDALES con birrefringencia POSITIVA débil). Aunque la celularidad de 35,000 sugiere un proceso inflamatorio intenso, no cruza el umbral purulento de la artritis séptica (>50k-100k). Ese umbral no descarta infección por sí solo (cristales e infección pueden coexistir, y hay febrícula), así que el Gram y el cultivo del líquido son obligatorios antes de infiltrar. El dilema aquí es terapéutico: en un paciente con Enfermedad Renal Crónica Estadio 4 (TFGe 22 mL/min), los AINEs y la Colchicina sistémica están **contraindicados** o conllevan toxicidad inaceptable. Al ser una monoartritis pura, la intervención más segura, rápida y efectiva (recomendada por las guías ACR/EULAR), con el Gram negativo, es el vaciamiento del líquido inflamatorio seguido de una inyección intraarticular de glucocorticoides, evitando la toxicidad sistémica en un riñón frágil.",
     keyPoints: [
       "Anciano con monoartritis aguda en rodilla o muñeca.",
       "RX: Condrocalcinosis (calcificación del cartílago).",
@@ -114,12 +114,12 @@ La Colchicina se excreta por el riñón. En depuraciones <30 mL/min, usar dosis 
 Por tanto, las terapias sistémicas convencionales están contraindicadas. Al ser 1 sola articulación (rodilla), evacuar el líquido a tensión e inyectar un corticoide de depósito (triamcinolona) intraarticular apaga el fuego localmente sin exposición sistémica significativa.
 
 ### ¿Por qué la opción A es la respuesta correcta?
-La inyección intraarticular de esteroides (tras descartar fehacientemente infección) es la intervención más segura y de elección para monoartritis aguda por cristales en pacientes con insuficiencia renal severa.
+La inyección intraarticular de esteroides, una vez que el Gram del líquido sea negativo y con el cultivo en curso, es la intervención más segura y de elección para monoartritis aguda por cristales en pacientes con insuficiencia renal severa.
 
 ### ¿Por qué fallan las otras opciones?
 • Opción B (AINEs a dosis altas): Provocarán necrosis papilar o fracaso renal agudo inmediato en una TFG de 22 mL/min por inhibición de prostaglandinas.
 • Opción C (Colchicina oral dosis carga): Causará toxicidad neuromuscular y hematológica potencialmente mortal al no poder ser excretada por el riñón insuficiente.
-• Opción D (Antibióticos IV y lavado quirúrgico): El cuadro es por cristales (35.000 cél). Someter al paciente a cirugía y antibióticos sistémicos de amplio espectro es un sobretratamiento peligroso e innecesario.
+• Opción D (Antibióticos IV y lavado quirúrgico): El cuadro es por cristales (35.000 cél, cristales en el líquido, Gram sin gérmenes). Someter al paciente a cirugía y antibióticos sistémicos de amplio espectro es un sobretratamiento peligroso e innecesario.
 
 ### La trampa del examen
 Muchos estudiantes piensan:
@@ -129,6 +129,7 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
 ### Perlas de examen
 • Diferencia de cristales: Gota (Ácido Úrico) = Agujas, birrefringencia Negativa. Pseudogota (CPPD) = Romboides, birrefringencia Positiva débil.
 • Signo radiológico de CPPD: Condrocalcinosis (calcificación fina del cartílago, típico en rodillas o sínfisis púbica).
+• Cristales no excluyen infección: siempre Gram y cultivo del líquido sinovial, sobre todo si hay fiebre.
 • Tratamiento en ERC severa: Infiltración intraarticular de corticosteroides (si es mono u oligoarticular) o Corticosteroides sistémicos orales (si es poliarticular). Nunca AINEs.
 
 ### Referencias

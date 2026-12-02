@@ -89,10 +89,10 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente presenta un **Síndrome Neuroléptico Maligno**, una reacción idiosincrática potencialmente mortal al uso de antipsicóticos (bloqueadores de receptores dopaminérgicos, como el Haloperidol), caracterizada por la tétrada clásica de **fiebre alta**, **rigidez muscular generalizada \"en tubo de plomo\"**, **alteración del estado mental**, e **inestabilidad autonómica** (diaforesis, taquicardia, presión arterial lábil), con **CPK marcadamente elevada** reflejando la rigidez muscular sostenida y el daño muscular asociado (con riesgo de rabdomiólisis secundaria). Como se estableció previamente en esta edición, la clave diferencial fundamental frente al Síndrome Serotoninérgico es el **examen neurológico**: en el Síndrome Neuroléptico Maligno, los **reflejos osteotendinosos son normales o están DISMINUIDOS**, sin clonus ni hiperreflexia (el sistema nervioso está \"congelado\" por el bloqueo dopaminérgico), y la instalación es característicamente **más lenta**, desarrollándose a lo largo de **días** tras el inicio o aumento de dosis del antipsicótico (a diferencia de las horas del Síndrome Serotoninérgico). El tratamiento específico, además de la suspensión inmediata del antipsicótico causal y medidas de soporte (hidratación, enfriamiento), incluye el **Dantroleno** (relajante muscular directo que reduce la liberación de calcio del retículo sarcoplásmico) y/o la **Bromocriptina** (agonista dopaminérgico que contrarresta el bloqueo dopaminérgico causal).",
     keyPoints: [
-    "Paciente en tratamiento con Antipsicótico (o suspensión de agonista dopaminérgico) + Fiebre alta + Rigidez \"en tubo de plomo\" + Alteración mental, de instalación en DÍAS.; Reflejos NORMALES/DISMINUIDOS (sin clonus).",
-    "Síndrome Neuroléptico Maligno. Diferencia clave con Síndrome Serotoninérgico: SNM tiene rigidez + reflejos DISMINUIDOS + instalación en DÍAS; Serotoninérgico tiene clonus/hiperreflexia + instalación en HORAS. Tratamiento: Dantroleno +/- Bromocriptina + suspender el antipsicótico.",
-    "Urgencias Neuropsiquiátricas / Síndrome Neuroléptico Maligno."
-],
+      "Paciente en tratamiento con Antipsicótico (o suspensión de agonista dopaminérgico) + Fiebre alta + Rigidez \"en tubo de plomo\" + Alteración mental, de instalación en DÍAS.",
+      "Reflejos NORMALES/DISMINUIDOS (sin clonus).",
+      "Síndrome Neuroléptico Maligno. Diferencia clave con Síndrome Serotoninérgico: SNM tiene rigidez + reflejos DISMINUIDOS + instalación en DÍAS; Serotoninérgico tiene clonus/hiperreflexia + instalación en HORAS. Tratamiento: Dantroleno +/- Bromocriptina + suspender el antipsicótico.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-93",
@@ -177,10 +177,10 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente presenta **Sarcoidosis**, una enfermedad granulomatosa multisistémica de causa no completamente esclarecida, que predomina en mujeres afrodescendientes jóvenes-adultas y afecta clásicamente los pulmones y el sistema linfático torácico. El hallazgo radiográfico de **adenopatías hiliares bilaterales simétricas** es altamente característico, junto con las manifestaciones extrapulmonares clásicas: **Eritema Nodoso** (nódulos subcutáneos dolorosos, frecuentemente en las piernas), artralgias, y adenopatías periféricas. El diagnóstico se confirma mediante biopsia que demuestra **granulomas NO caseificantes** (bien formados, sin la necrosis central característica de los granulomas tuberculosos), tras excluir infecciones (como tuberculosis) mediante tinciones y cultivos apropiados. La **hipercalcemia**, presente en un subgrupo de pacientes con sarcoidosis, tiene un mecanismo fisiopatológico fascinante y distintivo: los **macrófagos activados dentro de los granulomas sarcoideos expresan de forma autónoma y no regulada la enzima 1-alfa-hidroxilasa**, que convierte la vitamina D inactiva en su forma activa, el **Calcitriol**, de forma **independiente del control fisiológico normal** que ejerce la PTH sobre esta conversión (que normalmente ocurre solo en el riñón, bajo estricta regulación). Este exceso de Calcitriol aumenta la absorción intestinal de calcio, causando hipercalcemia, mientras que la **PTH permanece suprimida** (respuesta fisiológica normal y apropiada a la hipercalcemia resultante).",
     keyPoints: [
-    "Mujer joven (frecuentemente afrodescendiente) con Tos seca crónica + Adenopatías hiliares BILATERALES simétricas + Eritema Nodoso + Artralgias.; Biopsia: Granulomas NO caseificantes. Hipercalcemia con PTH SUPRIMIDA.",
-    "Sarcoidosis. Mecanismo de la hipercalcemia: producción EXTRARRENAL y autónoma de Calcitriol por los macrófagos del granuloma (vía 1-alfa-hidroxilasa), independiente de la PTH (que está apropiadamente suprimida).",
-    "Enfermedades Granulomatosas / Sarcoidosis."
-],
+      "Mujer joven (frecuentemente afrodescendiente) con Tos seca crónica + Adenopatías hiliares BILATERALES simétricas + Eritema Nodoso + Artralgias.",
+      "Biopsia: Granulomas NO caseificantes. Hipercalcemia con PTH SUPRIMIDA.",
+      "Sarcoidosis. Mecanismo de la hipercalcemia: producción EXTRARRENAL y autónoma de Calcitriol por los macrófagos del granuloma (vía 1-alfa-hidroxilasa), independiente de la PTH (que está apropiadamente suprimida).",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-95",
@@ -266,10 +266,10 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente presenta una **Isquemia Mesentérica Aguda** de origen **embólico**, precipitada por su Fibrilación Auricular no anticoagulada adecuadamente (fuente clásica de émbolos, frecuentemente originados en la aurícula izquierda, que viajan hacia la arteria mesentérica superior, la cual tiene un origen aórtico relativamente directo que favorece la embolización hacia ese territorio). La clave clínica **más importante en las etapas tempranas**, y que representa una de las \"perlas\" más repetidas en toda la medicina de urgencias, es el **dolor abdominal desproporcionado en relación con los hallazgos relativamente benignos del examen físico**: esto ocurre porque, en las primeras horas, el intestino isquémico duele intensamente (el dolor visceral por isquemia es extremo) pero **aún no ha progresado a necrosis transmural**, que es precisamente lo que genera los signos de irritación peritoneal (rigidez, rebote, defensa) al comprometer también la serosa; por eso, un abdomen que se examina \"relativamente blando\" en un paciente que grita de dolor NO debe tranquilizar al clínico, sino alarmarlo aún más sobre la posibilidad de isquemia mesentérica en etapa temprana, potencialmente reversible. El lactato elevado y la acidosis metabólica reflejan el sufrimiento tisular isquémico ya en curso. Ante la confirmación angiográfica, la conducta es la **laparotomía exploratoria urgente**, con el objetivo de restaurar el flujo sanguíneo (embolectomía quirúrgica o revascularización) y resecar cualquier segmento intestinal ya necrótico e irreversiblemente dañado.",
     keyPoints: [
-    "Paciente con factor de riesgo embólico (Fibrilación Auricular) + Dolor abdominal SÚBITO e intenso, DESPROPORCIONADO a un examen físico relativamente benigno (sin peritonismo claro en etapa temprana).; Lactato elevado + Acidosis metabólica.",
-    "Isquemia Mesentérica Aguda embólica. Regla de oro: el dolor desproporcionado PRECEDE a los signos peritoneales, que solo aparecen con necrosis transmural ya establecida. Sospechar tempranamente es clave para revascularizar ANTES de que el intestino se necrose. Conducta: Laparotomía urgente.",
-    "Emergencias Vasculares Abdominales / Isquemia Mesentérica Aguda."
-],
+      "Paciente con factor de riesgo embólico (Fibrilación Auricular) + Dolor abdominal SÚBITO e intenso, DESPROPORCIONADO a un examen físico relativamente benigno (sin peritonismo claro en etapa temprana).",
+      "Lactato elevado + Acidosis metabólica.",
+      "Isquemia Mesentérica Aguda embólica. Regla de oro: el dolor desproporcionado PRECEDE a los signos peritoneales, que solo aparecen con necrosis transmural ya establecida. Sospechar tempranamente es clave para revascularizar ANTES de que el intestino se necrose. Conducta: Laparotomía urgente.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-97",
@@ -443,9 +443,9 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente presenta un **Síndrome de Budd-Chiari**, causado por la **obstrucción del flujo venoso de salida hepático** (trombosis de las venas hepáticas y/o de la vena cava inferior en su porción suprahepática), generando congestión hepática retrógrada. La causa subyacente más frecuente e importante a identificar es un **estado de hipercoagulabilidad**, siendo las **neoplasias mieloproliferativas** (particularmente la **Policitemia Vera**, como en esta paciente) una de las asociaciones más clásicas y frecuentes, debido al estado protrombótico intrínseco de estas condiciones hematológicas (frecuentemente relacionado con la mutación JAK2). El cuadro clínico clásico de la tríada **dolor abdominal, hepatomegalia dolorosa, y ascitis** (con o sin ictericia asociada), confirmado por la ecografía Doppler que demuestra ausencia o alteración del flujo en las venas hepáticas, establece el diagnóstico. El manejo requiere un abordaje dual: **anticoagulación sistémica** (para prevenir la progresión trombótica y tratar la causa subyacente), y una evaluación urgente para **restaurar el flujo venoso hepático** mediante técnicas escalonadas según la severidad y la anatomía (angioplastia con o sin colocación de stent en obstrucciones focales, derivación portosistémica intrahepática transyugular -TIPS- en casos más extensos, y trasplante hepático en casos de falla hepática fulminante o cirrosis ya establecida), además del tratamiento específico y optimizado de la Policitemia Vera subyacente para controlar el estado protrombótico de base.",
     keyPoints: [
-    "Paciente con estado de hipercoagulabilidad conocido (especialmente Neoplasias Mieloproliferativas como Policitemia Vera) + Tríada: Dolor abdominal + Hepatomegalia dolorosa + Ascitis.; Doppler hepático: ausencia/alteración de flujo en venas hepáticas.",
-    "Síndrome de Budd-Chiari (Trombosis de venas hepáticas). Causa clásica a buscar: Estados de hipercoagulabilidad (Neoplasias Mieloproliferativas, Síndrome Antifosfolípido, entre otros). Manejo: Anticoagulación + Restauración del flujo venoso (angioplastia/stent/TIPS/trasplante según severidad) + Tratar la causa subyacente.",
-    "Hepatología Vascular / Síndrome de Budd-Chiari."
-],
+      "Paciente con estado de hipercoagulabilidad conocido (especialmente Neoplasias Mieloproliferativas como Policitemia Vera) + Tríada: Dolor abdominal + Hepatomegalia dolorosa + Ascitis.",
+      "Doppler hepático: ausencia/alteración de flujo en venas hepáticas.",
+      "Síndrome de Budd-Chiari (Trombosis de venas hepáticas). Causa clásica a buscar: Estados de hipercoagulabilidad (Neoplasias Mieloproliferativas, Síndrome Antifosfolípido, entre otros). Manejo: Anticoagulación + Restauración del flujo venoso (angioplastia/stent/TIPS/trasplante según severidad) + Tratar la causa subyacente.",
+    ],
   }
 ];
