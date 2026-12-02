@@ -216,7 +216,7 @@ export const UMNG_CONV_ED4_81_90_QUESTIONS: TrainingQuestion[] = [
     id: "umng-conv-ed4-90",
     university: "UMNG",
     examArea: "UROLOGÍA",
-    topic: "CIRUGÍA GENERAL Y MEDICINA INTERNA - CIERRE LOTE 9",
+    topic: "CIRUGÍA GENERAL Y MEDICINA INTERNA",
     difficulty: "hard",
     tags: ["umng", "convocatoria", "ed4"],
     statement: "Un hombre obeso y diabético de 65 años consulta a urgencias de un hospital periférico por referir un dolor sordo y ardor perianal de 3 días de evolución, asociado a picos febriles altísimos que hoy progresaron a escalofríos severos. Al interrogarlo, no reporta sangrado rectal previo, pero sí dificultad para orinar en el último día. En el box de revisión clínica, usted desviste al paciente para el examen físico perineal. A la inspección visual, usted detecta un hallazgo alarmante: una inmensa placa necrótica y eritemato-violácea que abarca toda la piel del perineo, el escroto (que está gigante y edematizado) y se extiende hasta la base del pene y la región inferior de la pared abdominal. Al palpar el escroto engrosado con el dedo enguantado, usted siente y escucha un crujido asqueroso como si estuviera apretando \"nieve fresca\" o envoltorio de burbujas (crepitación por enfisema subcutáneo) debajo de la piel. El paciente gime de dolor con solo rozarlo. Signos vitales: PA 85/50 mmHg, FC 120 lpm. ¿Cuál es el diagnóstico de esta catástrofe quirúrgica urológica y cuál es el único pilar de tratamiento que reducirá su alta mortalidad inminente?",
