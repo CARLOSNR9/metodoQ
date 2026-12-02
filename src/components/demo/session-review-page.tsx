@@ -162,6 +162,7 @@ export default function SessionReviewPage({ resultId }: SessionReviewPageProps) 
             sessionQuestions={sessionQuestions}
             answersByQuestionId={result.answersByQuestionId}
             savedResultId={resultId}
+            userId={user?.uid ?? null}
             title={`Retroalimentación de ${sessionQuestions.length} preguntas`}
             className="mt-0"
             defaultFilter={defaultFilter}

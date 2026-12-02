@@ -41,9 +41,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Ateroembolia por Cristales de Colesterol, una complicación iatrogénica clásica y devastadora posterior a procedimientos endovasculares invasivos (cateterismo, angiografías, cirugía aórtica). Al manipular catéteres dentro de una aorta severamente ateroesclerótica, el cardiólogo \"raspa\" accidentalmente las placas de ateroma, liberando una lluvia de cristales de colesterol hacia la circulación sistémica. Estos cristales viajan hacia las arteriolas distales, impactando en los riñones (Falla Renal Aguda) y en la piel de las extremidades inferiores. La tríada clínica patognomónica es: Falla renal aguda de instauración subaguda (días a semanas post-cateterismo), lesiones isquémicas distales (\"Síndrome del dedo azul\" y livedo reticularis con pulsos normales, ya que el tapón es microvascular), y un hallazgo de laboratorio pivote: Eosinofilia sérica y Eosinofiluria, producto de la fuerte reacción inmunológica contra el material lipídico extraño expuesto en la sangre. No existe tratamiento curativo, el manejo es puramente de soporte.",
     keyPoints: [
-      "Paciente sometido a Cateterismo Cardíaco o cirugía de aorta en los últimos días/semanas.; Livedo reticularis + Dedo azul con pulsos conservados.; Falla renal aguda asociada a Eosinofilia.",
+      "Paciente sometido a Cateterismo Cardíaco o cirugía de aorta en los últimos días/semanas.",
+      "Livedo reticularis + Dedo azul con pulsos conservados.",
+      "Falla renal aguda asociada a Eosinofilia.",
       "Embolismo de Cristales de Colesterol (Enfermedad ateroembólica). La diferencia clave con la nefropatía por contraste es el TIEMPO (el contraste daña en 24-48h, el ateroembolismo tarda de 5 a 15 días) y los signos cutáneos eosinofílicos.",
-      "Complicaciones Endovasculares / Lesión Renal Aguda.",
     ],
   },
   {
@@ -83,9 +84,9 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con un Estatus Epiléptico Convulsivo Refractario Temprano. El algoritmo de reanimación pediátrica y neurológica es estricto y tiene fases temporales.\nFase 1 (0-10 min): Benzodiacepinas de primera línea (Diazepam, Lorazepam, Midazolam). Las guías prohíben dar más de DOS dosis de benzodiacepinas por el inaceptable riesgo de depresión respiratoria y porque el cerebro \"internaliza\" los receptores GABA en una convulsión prolongada, haciéndose resistente al fármaco.\nFase 2 (10-30 min): Si las dos dosis de benzodiacepinas fallan, se pasa inmediatamente a la SEGUNDA LÍNEA. Esta consiste en \"impregnar\" el cerebro con un fármaco antiepiléptico de acción prolongada. Las tres opciones con el mismo nivel de evidencia son: Fenitoína (o Fosfenitoína), Ácido Valproico IV o Levetiracetam IV.\nFase 3 (>30 min): Si falla la segunda línea, el estatus es refractario y exige inducción de coma con anestésicos (Midazolam en infusión, Propofol o Tiopental) más intubación endotraqueal.",
     keyPoints: [
-      "Niño en convulsión continua que NO cede a dos dosis de Diazepam/Midazolam.; Minutos 15 a 30 del Estatus Epiléptico.",
+      "Niño en convulsión continua que NO cede a dos dosis de Diazepam/Midazolam.",
+      "Minutos 15 a 30 del Estatus Epiléptico.",
       "Segunda línea antiepiléptica OBLIGATORIA: Carga de Fenitoína, Ácido Valproico o Levetiracetam. NUNCA dar una tercera dosis de benzodiacepina de forma empírica en esta fase.",
-      "Urgencias Pediátricas / Estatus Epiléptico.",
     ],
   },
   {
@@ -124,9 +125,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente tiene historia de un episodio previo confirmado de Peritonitis Bacteriana Espontánea (PBE). En el paciente cirrótico, la PBE es una complicación letal mediada por translocación bacteriana (usualmente enterobacterias como E. coli o Klebsiella) desde el intestino hacia el líquido ascítico. Las estadísticas dictan que un paciente que sobrevive a un episodio de PBE tiene una tasa de recurrencia del 70% en el primer año, con una mortalidad acumulada casi prohibitiva. Por lo tanto, las directrices de la AASLD y EASL obligan a instaurar una Profilaxis Secundaria universal e INDEFINIDA en todo paciente cirrótico que haya tenido al menos un episodio de PBE. El régimen de oro consiste en la descontaminación intestinal selectiva crónica utilizando dosis bajas de Ciprofloxacino, Norfloxacino o TMP-SMX todos los días, para frenar la translocación de Gram negativos. Esta terapia solo se suspende si la ascitis desaparece permanentemente o si el paciente recibe un trasplante hepático.",
     keyPoints: [
-      "Cirrótico con Ascitis.; Antecedente de un episodio previo de PBE resuelto.; Decisión de manejo ambulatorio al alta.",
+      "Cirrótico con Ascitis.",
+      "Antecedente de un episodio previo de PBE resuelto.",
+      "Decisión de manejo ambulatorio al alta.",
       "Profilaxis Secundaria para PBE. OBLIGATORIA DE POR VIDA (o hasta trasplante). Antibióticos de elección: Quinolonas (Cipro/Norfloxacino) o TMP-SMX diario.",
-      "Complicaciones de Cirrosis / PBE.",
     ],
   },
   {
@@ -165,9 +167,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una neumonía / exacerbación pulmonar aguda en el contexto de Fibrosis Quística (FQ). La clave de esta pregunta radica en el reloj biológico de la enfermedad. El moco espeso y deshidratado del pulmón fibroquístico cambia de \"dueño bacteriano\" a medida que el niño crece. En la edad de la lactancia y preescolar (0 a 5 años), el agente patógeno abrumadoramente más frecuente y el colonizador primario inicial de la vía aérea es el Staphylococcus aureus (a menudo asociado temporalmente con Haemophilus influenzae). Por esta razón, el tratamiento inicial de una exacerbación en un niño de 2 años sin aislamientos previos debe priorizar cobertura agresiva anti-estafilocócica. A medida que el tejido pulmonar se daña, el ambiente cambia; es solo en la preadolescencia y adultez temprana cuando la temida Pseudomonas aeruginosa desplaza al estafilococo y se convierte en el patógeno rey, indomable y letal de la vía aérea de la FQ.",
     keyPoints: [
-      "Paciente con Fibrosis Quística con exacerbación respiratoria.; Edad < 5 años (Lactantes/Preescolares) -> Patógeno principal: S. aureus.; Edad > 15 años (Adolescentes/Adultos) -> Patógeno principal: Pseudomonas aeruginosa.",
+      "Paciente con Fibrosis Quística con exacerbación respiratoria.",
+      "Edad < 5 años (Lactantes/Preescolares) -> Patógeno principal: S. aureus.",
+      "Edad > 15 años (Adolescentes/Adultos) -> Patógeno principal: Pseudomonas aeruginosa.",
       "El cambio de guardia bacteriano. El tratamiento empírico debe cubrir estafilococo en el niño pequeño, y antipseudomónicos duales en el adulto.",
-      "Infecciones en Fibrosis Quística / Epidemiología Pediátrica.",
     ],
   },
   {
@@ -207,9 +210,9 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente presenta el trazado diagnóstico inconfundible de una Taquicardia Auricular Multifocal (TAM). Esta arritmia se caracteriza por ser irregularmente irregular, de QRS estrecho y, la perla de oro, presentar ≥ 3 morfologías distintas de la onda P en una misma derivación electrocardiográfica. La TAM no es una enfermedad cardíaca primaria; es casi exclusivamente una arritmia secundaria a hipoxia tisular severa, cor pulmonale y tensión de las cavidades derechas, siendo el paciente con reagudización de EPOC su víctima clásica. A diferencia de la Fibrilación Auricular (con la cual se confunde por ser ambas irregulares), la TAM es extremadamente refractaria a los antiarrítmicos, la cardioversión eléctrica y la digoxina. La única forma validada por las guías para \"curar\" la TAM es tratar la causa subyacente: oxigenar el pulmón isquémico y revertir el broncoespasmo (mejorando la hipoxemia y la sobrecarga derecha, el automatismo auricular caótico desaparecerá espontáneamente). Si fuera estrictamente necesario un freno cardíaco, el único aceptado (si la presión lo tolera y no hay asma) es el Verapamilo, pero tratar el pulmón sigue siendo la prioridad absoluta.",
     keyPoints: [
-      "Paciente con EPOC severo exacerbado.; ECG: Arritmia Irregular + QRS estrecho + 3 tipos diferentes de onda P en la misma tira.",
+      "Paciente con EPOC severo exacerbado.",
+      "ECG: Arritmia Irregular + QRS estrecho + 3 tipos diferentes de onda P en la misma tira.",
       "Taquicardia Auricular Multifocal (TAM). NO SE CHOCA, NO RESPONDE A ADENOSINA NI AMIODARONA. El tratamiento de la arritmia es arreglar los pulmones (O2 y broncodilatadores).",
-      "Arritmias / Neumología.",
     ],
   },
   {
@@ -248,9 +251,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Intolerancia Hereditaria a la Fructosa, un grave error innato del metabolismo autosómico recesivo. El patrón temporal de esta enfermedad es un \"gatillo\" diagnóstico irrefutable para exámenes médicos: los bebés son completa y absolutamente sanos mientras toman leche materna o fórmula exclusiva (pues estas contienen lactosa/galactosa, pero no fructosa). La catástrofe tóxica empieza súbitamente a los 5-6 meses, exactamente en el momento en que inician la ablactación y prueban su primera compota, papilla de frutas, miel o jugo dulce. Fisiológicamente, al carecer de la enzima Aldolasa B, la fructosa se atasca dentro de la célula hepática en forma de fructosa-1-fosfato. Este tóxico intracelular consume todo el fosfato libre del hígado, paralizando por completo la producción de glucosa (glucogenólisis y gluconeogénesis). El resultado clínico es un debut fulminante de: Vómitos repetitivos, Hepatomegalia tóxica (ictericia/cirrosis temprana) e Hipoglucemia letal tras ingerir frutas. El tratamiento es retirar de por vida la fructosa, la sacarosa y el sorbitol de la dieta.",
     keyPoints: [
-      "Lactante completamente SANO en la etapa de lactancia exclusiva.; A los 6 meses (Ablactación) prueba purés de fruta o jugo y colapsa: Vómito, Hepatomegalia, Ictericia.; Laboratorio: Hipoglucemia severa sin respuesta a glucagón.",
+      "Lactante completamente SANO en la etapa de lactancia exclusiva.",
+      "A los 6 meses (Ablactación) prueba purés de fruta o jugo y colapsa: Vómito, Hepatomegalia, Ictericia.",
+      "Laboratorio: Hipoglucemia severa sin respuesta a glucagón.",
       "Intolerancia Hereditaria a la Fructosa. Enzima defectuosa: ALDOLASA B. (No confundir con Galactosemia, que mata al bebé en la primera semana de vida solo con la leche de su madre).",
-      "Errores Innatos del Metabolismo Pediátrico.",
     ],
   },
   {
@@ -289,9 +293,9 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con una Crisis Renal Esclerodérmica, la complicación visceral más temida y de mayor mortalidad aguda de la Esclerosis Sistémica difusa. La fisiopatología radica en un engrosamiento proliferativo de las arterias arqueadas interlobulillares del riñón que genera una isquemia cortical abrupta. Esta isquemia hace \"entrar en pánico\" a las células yuxtaglomerulares, provocando una liberación astronómica e incontrolada de Renina, la cual hiperactiva el eje Angiotensina II, causando una Hipertensión Arterial Maligna (daño de órgano blanco, esquizocitos, LRA). Antes de la llegada del Captopril (un IECA), la mortalidad a un año de esta crisis era del 90%. La regla inquebrantable y sagrada de reumatología dicta que el único tratamiento curativo que frena este ciclo letal es la administración de IECAs. Aquí se rompe un dogma médico de estudiantes: en un paciente sin esclerodermia, dar IECAs con una creatinina disparándose asusta. ¡En la esclerodermia, el IECA es el salvavidas absoluto, y SE DEBE DAR Y CONTINUAR A PESAR de que la creatinina siga subiendo en los primeros días! (No usar ARA-II, la evidencia sólida es estrictamente con IECAs de acción corta como Captopril).",
     keyPoints: [
-      "Mujer con Esclerodermia Difusa (Piel dura).; Instauración de Hipertensión Arterial Maligna (>200/120) + Falla Renal Aguda rápida + Microangiopatía (esquizocitos).",
+      "Mujer con Esclerodermia Difusa (Piel dura).",
+      "Instauración de Hipertensión Arterial Maligna (>200/120) + Falla Renal Aguda rápida + Microangiopatía (esquizocitos).",
       "Crisis Renal Esclerodérmica. Fármaco OBLIGATORIO: Inhibidores de la ECA (Captopril). Prohibido cambiar de esquema aunque el riñón parezca estar fallando.",
-      "Urgencias Reumatológicas / Esclerodermia.",
     ],
   },
   {
@@ -331,9 +335,9 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Divertículo de Meckel sangrante. El divertículo de Meckel es el remanente embriológico del conducto onfalomesentérico (la anomalía congénita más común del tracto GI, regla de los 2: ocurre en el 2% de la población, 2 pulgadas de largo, a 2 pies de la válvula ileocecal, y debuta clásicamente alrededor de los 2 años de edad). Su presentación patognomónica es una hemorragia digestiva baja MASIVA, profusa y, fundamentalmente, TOTALMENTE INDOLORA, de color rojo oscuro o alquitranado, en un niño sin compromiso sistémico previo (hasta que se anenmiza). La hemorragia ocurre porque el divertículo contiene, de manera ectópica, tejido gástrico que secreta ácido clorhídrico. Este ácido cae directamente sobre la mucosa del íleon subyacente (que no está protegida), ulcerándola y causando el sangrado arterial severo. El test diagnóstico no invasivo de elección indiscutida es la Gammagrafía con Tecnecio-99m Pertecnetato (Scan de Meckel). El isótopo Tc-99m tiene una afinidad química única: es captado ávidamente por las células de la mucosa gástrica. Así, la máquina de rayos gamma mostrará el estómago (normal) y, sorpresivamente, un \"punto caliente\" extra en la fosa ilíaca derecha (el tejido gástrico rebelde ectópico dentro del divertículo).",
     keyPoints: [
-      "Niño preescolar o lactante (típicamente 2 años).; Rectorragia / Hematoquecia profusa pero indolora y abdomen blando sano.",
+      "Niño preescolar o lactante (típicamente 2 años).",
+      "Rectorragia / Hematoquecia profusa pero indolora y abdomen blando sano.",
       "Divertículo de Meckel sangrante. Fisiopatología: Tejido gástrico ectópico que ulcera el intestino. Diagnóstico: Gammagrafía con Tc-99m.",
-      "Cirugía Pediátrica / Sangrado Gastrointestinal en Niños.",
     ],
   },
   {
@@ -372,9 +376,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Neurotoxoplasmosis (Toxoplasmosis Cerebral), la infección oportunista neurológica MÁS FRECUENTE en pacientes con SIDA avanzado (CD4 estrictamente < 100 y clásicamente < 50 cél/mm³). La presentación clínica de fiebre, focalización motora nueva (hemiparesia) y convulsiones, sumada al hallazgo de imagen patognomónico: múltiples masas con realce en anillo localizadas en ganglios basales, establece un alto nivel de sospecha de reactivación de toxoplasma. A diferencia de las reglas en neurología de pacientes sanos (donde se biopsia antes de tratar para no borrar los márgenes tumorales), la regla de oro internacional en pacientes con VIH y masa cerebral es el Ensayo Terapéutico Empírico. Si el paciente tiene lesiones que realzan en anillo, SE ASUME siempre Toxoplasmosis y se instaura tratamiento antiprotozoario inmediato con Pirimetamina y Sulfadiazina (con Leucovorina para proteger la médula). Se reevalúa clínica e imagenológicamente a los 10-14 días; si la masa se \"derrite\" o reduce su tamaño, el diagnóstico queda sellado. La biopsia cerebral se reserva EXCLUSIVAMENTE si el paciente falla a este régimen tras dos semanas (haciendo sospechar fuertemente del segundo diferencial, el Linfoma Primario del SNC, que suele ser lesión única periventricular).",
     keyPoints: [
-      "Paciente VIH (+) severamente suprimido (CD4 < 50).; Convulsión / focalización motora.; TC de cráneo: MÚLTIPLES lesiones con REALCE EN ANILLO en ganglios basales/unión cortico-subcortical.",
+      "Paciente VIH (+) severamente suprimido (CD4 < 50).",
+      "Convulsión / focalización motora.",
+      "TC de cráneo: MÚLTIPLES lesiones con REALCE EN ANILLO en ganglios basales/unión cortico-subcortical.",
       "Toxoplasmosis Cerebral. La directriz innegociable es tratar primero a ciegas: Pirimetamina + Sulfadiazina empírica. Biopsia cerebral solo en caso de falla al tratamiento (para buscar Linfoma).",
-      "Infecciones Oportunistas del VIH / Neurotoxoplasmosis.",
     ],
   },
   {
@@ -413,9 +418,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Crisis Hipóxica (o Crisis Cianótica / \"Tet Spell\"), la emergencia médica característica de la Tetralogía de Fallot no corregida. Durante el llanto o el dolor, la taquicardia y la liberación de catecolaminas causan un espasmo del infundíbulo del ventrículo derecho (empeorando la estenosis pulmonar subvalvular). Al mismo tiempo, la sangre desoxigenada del ventrículo derecho, que ya no puede salir hacia los pulmones por el espasmo, busca el camino de menor resistencia y se escapa masivamente hacia la aorta (a través de la Comunicación Interventricular o CIV). Esto produce un cortocircuito (shunt) masivo de derecha a izquierda, enviando sangre desoxigenada al cuerpo (SatO2 65%). La maniobra inicial innegociable en el soporte vital es colocar al niño en posición Genupectoral (rodillas al pecho). Al flexionar fuertemente las caderas, se \"estrangulan\" las arterias femorales e ilíacas, lo que genera un aumento brusco de la Resistencia Vascular Sistémica (RVS). Al aumentar la presión en la aorta (por la resistencia distal), se le hace más difícil a la sangre del ventrículo derecho escapar por la CIV, obligándola a vencer el espasmo pulmonar e ir a oxigenarse a los pulmones, rompiendo así el ciclo de la crisis.",
     keyPoints: [
-      "Lactante con cardiopatía cianógena (Tetralogía de Fallot).; Crisis desencadenada por llanto, dolor o fiebre: cianosis extrema repentina e hiperpnea.; Disminución de la intensidad del soplo sistólico habitual (porque hay menos sangre pasando por la válvula pulmonar).",
+      "Lactante con cardiopatía cianógena (Tetralogía de Fallot).",
+      "Crisis desencadenada por llanto, dolor o fiebre: cianosis extrema repentina e hiperpnea.",
+      "Disminución de la intensidad del soplo sistólico habitual (porque hay menos sangre pasando por la válvula pulmonar).",
       "Crisis Hipóxica (Tet Spell). Manejo inicial: Posición Genupectoral (aumenta RVS). Manejo farmacológico: Oxígeno, Morfina (calma el llanto y la hiperpnea), Betabloqueadores (Esmolol/Propranolol para relajar el espasmo infundibular) y líquidos intravenosos.",
-      "Cardiopatías Congénitas Cianosantes / Emergencias Pediátricas.",
     ],
   }
 ];

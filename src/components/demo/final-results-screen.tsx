@@ -693,6 +693,7 @@ export function FinalResultsScreen({
           sessionQuestions={sessionQuestions}
           answersByQuestionId={answersByQuestionId}
           savedResultId={savedResultId}
+          userId={userId}
           title={
             isConvocatoria
               ? `Retroalimentación de tus ${sessionQuestions.length} preguntas`

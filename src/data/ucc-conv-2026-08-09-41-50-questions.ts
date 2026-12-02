@@ -42,9 +42,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con Toxicidad Pulmonar por Amiodarona, la reacción adversa más grave (y potencialmente fatal) de este antiarrítmico. Ocurre típicamente tras años de uso acumulativo. La amiodarona y sus metabolitos se acumulan en los lisosomas de los macrófagos y neumocitos, causando fosfolipidosis y una potente reacción inflamatoria/fibrótica (Neumonitis Intersticial). El hallazgo en la TCAR de zonas con \"alta atenuación\" (brillantes) se debe al alto contenido de Yodo del fármaco depositado en el pulmón. El tratamiento OBLIGATORIO es suspender el fármaco ofensor inmediatamente. Sin embargo, como la amiodarona es extremadamente lipofílica y tiene una vida media de eliminación gigantesca (hasta 6 meses o más), la inflamación pulmonar continuará progresando y destruyendo el tejido incluso meses después de haber dejado la pastilla. Por esto, la indicación innegociable es el uso de Corticosteroides sistémicos de forma prolongada (4 a 12 meses) para \"apagar\" la neumonitis mientras el cuerpo depura lentamente el fármaco de sus depósitos grasos.",
     keyPoints: [
-      "Paciente anciano en tratamiento crónico con Amiodarona.; Disnea progresiva, tos seca y crépitos tipo velcro (sin signos de falla cardíaca).; TAC de tórax con intersticiopatía y áreas densas (ricas en yodo).",
+      "Paciente anciano en tratamiento crónico con Amiodarona.",
+      "Disnea progresiva, tos seca y crépitos tipo velcro (sin signos de falla cardíaca).",
+      "TAC de tórax con intersticiopatía y áreas densas (ricas en yodo).",
       "Neumonitis por Amiodarona. Tratamiento dual obligatorio: Retirar el fármaco MÁS Corticoides sistémicos prolongados. El retiro aislado no frena el daño agudo por la larga vida media del tóxico.",
-      "Efectos Adversos Farmacológicos / Intersticiopatías.",
     ],
   },
   {
@@ -83,9 +84,9 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente es un candidato absoluto para recibir profilaxis con Palivizumab. Este fármaco es un anticuerpo monoclonal humanizado de clase IgG1, diseñado específicamente para neutralizar y unirse a la Proteína F (de Fusión) del Virus Sincitial Respiratorio (VSR). El VSR es la causa número uno de bronquiolitis y neumonía viral letal en lactantes. En pacientes con altísimo riesgo (como prematuros extremos < 29 semanas, niños con Displasia Broncopulmonar que requieren oxígeno, o cardiopatías congénitas hemodinámicamente significativas), la infección por VSR causa un colapso respiratorio catastrófico. Como no existe una vacuna activa universal para los bebés de esta edad, se les confiere \"inmunidad pasiva\" inyectándoles el anticuerpo monoclonal (Palivizumab) una vez al mes durante los 5 meses que dura la temporada de mayor circulación viral (otoño/invierno). La proteína F es la \"llave\" que usa el virus para fusionar su envoltura con la membrana de la célula respiratoria humana; al bloquearla, el virus no puede infectar.",
     keyPoints: [
-      "Lactante ex-prematuro severo (< 29 sem) o con enfermedad pulmonar/cardíaca crónica.; Indicación de inmunización mensual pasiva en época de invierno.",
+      "Lactante ex-prematuro severo (< 29 sem) o con enfermedad pulmonar/cardíaca crónica.",
+      "Indicación de inmunización mensual pasiva en época de invierno.",
       "Palivizumab. Anticuerpo monoclonal anti-VSR (bloquea la Proteína de Fusión F). Previene hospitalizaciones por bronquiolitis grave. No es un tratamiento agudo, es profilaxis estricta.",
-      "Infectología Preventiva Pediátrica / Virus Sincitial Respiratorio.",
     ],
   },
   {
@@ -125,9 +126,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con una Pseudoacalasia o Acalasia Secundaria inducida por la Enfermedad de Chagas. La infección crónica por el parásito protozoario Trypanosoma cruzi (transmitido por las heces de los insectos triatominos o \"chinches besuconas\" en áreas endémicas de Sudamérica) produce una destrucción inmunomediada y directa de los ganglios parasimpáticos (plexos mientéricos de Auerbach) del tracto gastrointestinal. Esto paraliza el esófago (Acalasia chagásica con megaesófago) y el colon (Megacolon chagásico). La clave espectacular de la viñeta es la asociación con el corazón: el parásito también destruye el sistema de conducción de His-Purkinje y el miocardio. El hallazgo electrocardiográfico más común y patognomónico de la miocardiopatía chagásica es el Bloqueo Completo de Rama Derecha (BCRD) asociado a Hemibloqueo Anterior Izquierdo (HBAI). Cuando un paciente sudamericano presenta disfagia por acalasia + bloqueo de rama en el corazón, la serología para Chagas es confirmatoria y obligatoria.",
     keyPoints: [
-      "Paciente procedente de zona endémica sudamericana.; Disfagia a líquidos/sólidos, regurgitación y Rx en \"pico de pájaro\" (Acalasia / Megaesófago) Y/O constipación severa (Megacolon).; ECG: BCRD + HBAI, arritmias ventriculares o miocardiopatía dilatada apical.",
+      "Paciente procedente de zona endémica sudamericana.",
+      "Disfagia a líquidos/sólidos, regurgitación y Rx en \"pico de pájaro\" (Acalasia / Megaesófago) Y/O constipación severa (Megacolon).",
+      "ECG: BCRD + HBAI, arritmias ventriculares o miocardiopatía dilatada apical.",
       "Enfermedad de Chagas crónica (Trypanosoma cruzi). Destruye nervios autónomos intestinales y fibras eléctricas cardíacas.",
-      "Enfermedades Tropicales / Acalasia Secundaria.",
     ],
   },
   {
@@ -167,9 +169,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente cursa con un debut hemorrágico clásico de Enfermedad de von Willebrand (EvW) (usualmente Tipo 1), el trastorno de la coagulación hereditario más frecuente en humanos. En las adolescentes, se diagnostica frecuentemente durante la menarquia debido a hemorragias uterinas anormales incontrolables. El Factor de von Willebrand (FvW) tiene dos funciones vitales: 1) Pegar las plaquetas al endotelio herido (hemostasia primaria, por eso la paciente tiene epistaxis y el Tiempo de Sangría prolongado, a pesar de tener un número de plaquetas normales); y 2) Proteger y transportar al Factor VIII en la sangre. Al faltar FvW, el Factor VIII se degrada rápidamente, lo que explica la prolongación del TPTa (hemostasia secundaria). El test de Ristocetina confirma la incapacidad de las plaquetas para aglutinarse. El tratamiento de rescate de oro para la EvW Tipo 1 es la Desmopresina (DDAVP). Este fármaco fuerza a las células endoteliales (cuerpos de Weibel-Palade) a exprimir masivamente a la sangre todas sus reservas almacenadas de FvW y Factor VIII, deteniendo el sangrado en minutos. Los antifibrinolíticos (Ácido Tranexámico) evitan que el coágulo mucoso se disuelva.",
     keyPoints: [
-      "Adolescente con menarquia hemorrágica brutal O persona con epistaxis crónicas / moretones.; Perfil: Plaquetas normales, pero Tiempo de Sangría ALTO y TPTa levemente ALTO.; Test de Cofactor de Ristocetina alterado.",
+      "Adolescente con menarquia hemorrágica brutal O persona con epistaxis crónicas / moretones.",
+      "Perfil: Plaquetas normales, pero Tiempo de Sangría ALTO y TPTa levemente ALTO.",
+      "Test de Cofactor de Ristocetina alterado.",
       "Enfermedad de von Willebrand. Tratamiento agudo (Tipo 1): DDAVP (Desmopresina). (Nota: en la EvW tipo 3 o 2B severa, la DDAVP no sirve y se deben dar concentrados plasmáticos de FvW/FVIII).",
-      "Trastornos de la Coagulación / Hemorragia Pediátrica.",
     ],
   },
   {
@@ -210,9 +213,9 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con un Feocromocitoma, un tumor neuroendocrino mortal que secreta toneladas de catecolaminas (adrenalina y noradrenalina). Durante la cirugía, al tocar el tumor, este exprimirá un lago de adrenalina a la sangre, lo que puede causar un ACV hemorrágico o un paro cardíaco por presión arterial de 300 mmHg. Para evitarlo, se debe \"sellar\" al sistema cardiovascular antes de operar. La REGLA SAGRADA y la secuencia de oro de la endocrinología exige que se debe iniciar el bloqueo en orden alfabético: Primero A (Alfa), luego B (Beta). Se debe saturar la vasculatura periférica con bloqueadores alfa-1 (Fenoxibenzamina o Doxazosina) durante 10 a 14 días. Esto dilata las arterias (que están crónicamente exprimidas por la adrenalina) y permite reponer el volumen sanguíneo contraído. SOLO una vez que se ha logrado un bloqueo Alfa completo y la presión está controlada, se puede introducir un bloqueador Beta (Propranolol/Atenolol) para frenar la taquicardia secundaria.",
     keyPoints: [
-      "Paciente con Tríada de Feocromocitoma (Cefalea + Diaforesis + Taquicardia) y masa adrenal.; Preparación para resección quirúrgica (Adrenalectomía).",
+      "Paciente con Tríada de Feocromocitoma (Cefalea + Diaforesis + Taquicardia) y masa adrenal.",
+      "Preparación para resección quirúrgica (Adrenalectomía).",
       "Bloqueo preoperatorio: ALFA antes que BETA (siempre en orden alfabético). Nunca iniciar el betabloqueador sin haber bloqueado el alfa primero.",
-      "Urgencias Endocrinológicas / Feocromocitoma.",
     ],
   },
   {
@@ -252,9 +255,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El niño presenta la clásica tríada de Aspiración de Cuerpo Extraño: episodio agudo presenciado de asfixia (choking), sibilancias UNILATERALES de inicio súbito, y disminución del ruido aéreo. Al tratarse de un cuerpo orgánico (maní/cacahuate), este es radiolúcido y jamás se verá en la radiografía de tórax como un punto blanco. Sin embargo, los signos indirectos radiográficos son la clave: el objeto orgánico se hincha en el bronquio (usualmente el bronquio principal derecho, por ser más vertical y ancho) creando un efecto de válvula unidireccional (ball-valve effect). El aire entra al inspirar, pero no puede salir al espirar. Esto causa hiperinsuflación unilateral (pulmón derecho grande y \"negro\") y empuja el mediastino hacia el lado sano. El tratamiento de ORO innegociable, ante la sospecha clínica clara, es la Broncoscopia Rígida en el quirófano. A diferencia de la broncoscopia flexible, el tubo rígido permite al cirujano/neumólogo pasar pinzas potentes para agarrar y triturar el cuerpo extraño de forma segura mientras se ventila continuamente al paciente por el mismo tubo.",
     keyPoints: [
-      "Niño preescolar (1 a 3 años) con episodio súbito de tos y ahogo mientras comía frutos secos/jugaba.; Sibilancias o silencio auscultatorio UNILATERAL.; Rx Tórax: Hiperinsuflación unilateral (o atelectasia), pero el objeto orgánico (maní) NO SE VE.",
+      "Niño preescolar (1 a 3 años) con episodio súbito de tos y ahogo mientras comía frutos secos/jugaba.",
+      "Sibilancias o silencio auscultatorio UNILATERAL.",
+      "Rx Tórax: Hiperinsuflación unilateral (o atelectasia), pero el objeto orgánico (maní) NO SE VE.",
       "Aspiración de Cuerpo Extraño orgánico (Radiolúcido). Tratamiento OBLIGATORIO: Broncoscopia Rígida de urgencia para extracción.",
-      "Neumología Pediátrica / Aspiración de Cuerpo Extraño.",
     ],
   },
   {
@@ -293,9 +297,9 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con un Síndrome de Cauda Equina (Cola de Caballo), una de las mayores emergencias absolutas de la neurología y ortopedia espinal. Fisiopatológicamente, ocurre por una compresión masiva (generalmente una hernia discal central gigantesca, trauma o tumor) de las raíces nerviosas espinales lumbosacras libres por debajo de L1/L2. Las \"banderas rojas\" clínicas que lo diferencian de una simple ciática o lumbago son inconfundibles: 1) Afectación de esfínteres (retención urinaria que gotea por rebosamiento, o pérdida del tono anal), 2) Anestesia en silla de montar (pérdida de sensibilidad en periné/genitales/glúteos internos), y 3) Debilidad flácida y asimétrica en miembros inferiores (parálisis de motoneurona inferior, arreflexia). La ventana neurológica es implacable: si las raíces no se liberan quirúrgicamente de la presión antes de 48 horas (idealmente < 24h), el paciente quedará con disfunción vesical, fecal y sexual permanente de por vida, además de parálisis en las piernas.",
     keyPoints: [
-      "Paciente con dolor lumbar súbito o trauma.; Banderas Rojas Supremas: Pérdida del control de orina/heces, Anestesia en silla de montar (no siente al limpiarse), hipotonía de miembros inferiores.",
+      "Paciente con dolor lumbar súbito o trauma.",
+      "Banderas Rojas Supremas: Pérdida del control de orina/heces, Anestesia en silla de montar (no siente al limpiarse), hipotonía de miembros inferiores.",
       "Síndrome de Cauda Equina. Es una emergencia neuroquirúrgica pura. Estudio obligatorio: RMN Lumbosacra inmediata. Tratamiento: Laminectomía descompresiva de urgencia (<48h).",
-      "Urgencias Neurológicas / Compresión Espinal.",
     ],
   },
   {
@@ -334,9 +338,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Síndrome Nefrítico agudo clásico (Hematuria macroscópica con cilindros, Edema e Hipertensión), con el antecedente cronológico perfecto de una infección cutánea previa (impétigo de 3 semanas, típico de Streptococcus pyogenes). Este cuadro sella el diagnóstico de una Glomerulonefritis Postestreptocócica (GNPE). El perfil inmunológico pivote es contundente: C3 consumido (bajo) por activación masiva de la vía alternativa del complemento, mientras que el C4 permanece normal. La GNPE es una enfermedad inmunomediada (depósitos subepiteliales de complejos inmunes en \"jorobas\" o humps) que es típicamente autolimitada y benigna a largo plazo; el riñón se desinflama solo en semanas. Por lo tanto, el uso de corticoides o inmunosupresores mayores está injustificado. El verdadero riesgo vital en la fase aguda es la Sobrecarga de Volumen extrema, la cual causa la hipertensión severa, edema agudo de pulmón y encefalopatía hipertensiva (convulsiones). El tratamiento de oro es puramente sintomático/soporte: restricción de agua y sal, y el uso agresivo de Diuréticos de Asa (Furosemida) para forzar al riñón a botar el exceso de agua extracelular retenida, normalizando la presión arterial de forma rápida y segura.",
     keyPoints: [
-      "Niño preescolar/escolar con Orina color \"Coca-cola\" (Hematuria glomerular) + Hinchazón de cara + Hipertensión.; Antecedente de Faringitis (1-2 semanas previas) o Impétigo de la piel (3-4 semanas previas).; Marcador Pivote: C3 muy bajo, C4 normal.",
+      "Niño preescolar/escolar con Orina color \"Coca-cola\" (Hematuria glomerular) + Hinchazón de cara + Hipertensión.",
+      "Antecedente de Faringitis (1-2 semanas previas) o Impétigo de la piel (3-4 semanas previas).",
+      "Marcador Pivote: C3 muy bajo, C4 normal.",
       "Glomerulonefritis Postestreptocócica (GNPE). Enfermedad autolimitada (no usar esteroides). El tratamiento vital es tratar la Hipertensión por sobrecarga de agua usando Furosemida (Diuréticos).",
-      "Glomerulopatías Pediátricas / GN Postinfecciosa.",
     ],
   },
   {
@@ -378,9 +383,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Neurosífilis Tardía (Sífilis Terciaria), manifestada específicamente como Tabes Dorsalis (desmielinización y degeneración de las columnas posteriores de la médula espinal y raíces dorsales por infección crónica por Treponema pallidum). El cuadro clínico es un museo de la semiología clásica: dolores fulgurantes (\"relámpagos\") en piernas, ataxia sensitiva profunda de base ancha, arreflexia y la legendaria Pupila de Argyll Robertson (pupilas con disociación luz-acomodación: reaccionan a la acomodación cercana, pero no a la luz pupilar). Para erradicar a la espiroqueta de los tejidos santuarios como el líquido cefalorraquídeo y el parénquima medular, el nivel de antibiótico en el SNC debe ser inmensamente alto. Las guías infecciosas (CDC/OMS) establecen como estándar innegociable el uso de Penicilina G Acuosa (Cristalina) por vía INTRAVENOSA (de acción corta pero de altísima concentración tisular) a dosis masivas de 18 a 24 millones de unidades al día, durante 10 a 14 días continuos.",
     keyPoints: [
-      "Paciente con antecedente incierto de ETS, que hace \"dolores como electricidad\" en piernas.; Romberg Positivo (no sabe dónde están sus piernas), Ataxia y falta de reflejos rotulianos (Tabes Dorsalis).; Ojos con Pupila de Argyll Robertson (Acomoda pero no reacciona a la luz).",
+      "Paciente con antecedente incierto de ETS, que hace \"dolores como electricidad\" en piernas.",
+      "Romberg Positivo (no sabe dónde están sus piernas), Ataxia y falta de reflejos rotulianos (Tabes Dorsalis).",
+      "Ojos con Pupila de Argyll Robertson (Acomoda pero no reacciona a la luz).",
       "Neurosífilis (Sífilis Terciaria). Exige tratamiento intravenoso con Penicilina G Cristalina / Acuosa a dosis millonarias por 14 días. La penicilina intramuscular está contraindicada porque no alcanza los niveles tóxicos para la espiroqueta dentro del cerebro.",
-      "Infecciones de Transmisión Sexual / Neurosífilis.",
     ],
   },
   {
@@ -419,9 +425,10 @@ export const UCC_CONV_2026_08_09_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con el Síndrome de Kallmann (un hipogonadismo hipogonadotrópico congénito asociado a anosmia/hiposmia). Esta es la respuesta clínica perfecta a la \"tríada\" evaluada en los boards de endocrinología: Ausencia de Pubertad + Gonadotropinas (LH/FSH) Bajas + Ausencia del sentido del Olfato (Anosmia). Fisiopatológicamente y de forma asombrosa, las neuronas que deben secretar la Hormona Liberadora de Gonadotropinas (GnRH) no nacen en el cerebro; nacen en la nariz del feto embrionario (en la placoda olfatoria) y tienen que migrar o \"trepar\" físicamente por los nervios olfatorios y los bulbos olfatorios para llegar hasta el hipotálamo. En el síndrome de Kallmann (frecuentemente ligado al gen KAL1 en cromosoma X), esta migración fracasa. Por lo tanto, los tractos olfatorios no se forman (el paciente no puede oler), y las neuronas de GnRH se quedan estancadas en la nariz sin llegar al hipotálamo. Al no haber GnRH, la hipófisis nunca recibe la orden de liberar LH/FSH, y los testículos (que están genéticamente sanos, solo están \"dormidos\") nunca reciben el estímulo para producir testosterona e iniciar la pubertad. El tratamiento consiste en inducción hormonal sustitutiva (testosterona o pulsos de GnRH si desea fertilidad).",
     keyPoints: [
-      "Adolescente varón (usualmente) con Retraso Puberal / Hipogonadismo.; Perfil Hormonal: Testosterona BAJA y Gonadotropinas (LH/FSH) BAJAS (Patrón Hipogonadotrópico = problema central).; Dato Pivote: Incapacidad para OLER (Anosmia).",
+      "Adolescente varón (usualmente) con Retraso Puberal / Hipogonadismo.",
+      "Perfil Hormonal: Testosterona BAJA y Gonadotropinas (LH/FSH) BAJAS (Patrón Hipogonadotrópico = problema central).",
+      "Dato Pivote: Incapacidad para OLER (Anosmia).",
       "Síndrome de Kallmann. El defecto es la falla de migración conjunta del nervio olfatorio y de las neuronas que producen GnRH hacia el hipotálamo.",
-      "Endocrinología / Retraso de la Pubertad.",
     ],
   }
 ];

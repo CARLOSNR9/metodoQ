@@ -178,10 +178,10 @@ export const UCC_CONV_2026_09_06_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El lactante presenta **Botulismo Infantil**, causado por la ingesta de **esporas de Clostridium botulinum** (a diferencia del botulismo del adulto, causado por la toxina preformada), que germinan y colonizan el intestino inmaduro del lactante (con flora intestinal aún no completamente desarrollada), produciendo **toxina botulínica in situ** de forma continua. La **miel** es una fuente clásica y bien reconocida de estas esporas, razón por la cual está formalmente contraindicada en menores de 12 meses. La toxina bloquea la liberación de acetilcolina en la unión neuromuscular, causando una **parálisis flácida descendente progresiva**: estreñimiento (frecuentemente el primer síntoma, por afectación del músculo liso intestinal), succión y llanto débiles, hipotonía generalizada, ptosis, y midriasis con respuesta pupilar lenta, con riesgo de progresar a **falla respiratoria** por compromiso de los músculos respiratorios. Un punto farmacológico crucial es que los **antibióticos aminoglucósidos (como Gentamicina)** deben evitarse estrictamente si se sospecha esta condición, ya que estos fármacos tienen un efecto bloqueador neuromuscular adicional propio, que puede **potenciar sinérgicamente** el bloqueo ya causado por la toxina botulínica, precipitando o empeorando dramáticamente la insuficiencia respiratoria.",
     keyPoints: [
-    "Lactante <6 meses con estreñimiento + succión/llanto débil + hipotonía progresiva (\"bebé flácido\") + ptosis/pupilas dilatadas.; Antecedente de ingesta de MIEL.",
-    "Botulismo Infantil. REGLA DE ORO farmacológica: EVITAR Aminoglucósidos (potencian el bloqueo neuromuscular y pueden precipitar falla respiratoria). Tratamiento específico: Inmunoglobulina Antibotulínica (BabyBIG).",
-    "Neurotoxinas Infantiles / Botulismo Infantil."
-],
+      "Lactante <6 meses con estreñimiento + succión/llanto débil + hipotonía progresiva (\"bebé flácido\") + ptosis/pupilas dilatadas.",
+      "Antecedente de ingesta de MIEL.",
+      "Botulismo Infantil. REGLA DE ORO farmacológica: EVITAR Aminoglucósidos (potencian el bloqueo neuromuscular y pueden precipitar falla respiratoria). Tratamiento específico: Inmunoglobulina Antibotulínica (BabyBIG).",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-65",
@@ -400,10 +400,10 @@ export const UCC_CONV_2026_09_06_61_70_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Enfermedad de Whipple**, una infección sistémica poco frecuente causada por la bacteria **Tropheryma whipplei**, que afecta predominantemente a hombres de mediana edad. La presentación clásica combina síntomas gastrointestinales (diarrea esteatorreica crónica con malabsorción y pérdida de peso significativa) con manifestaciones sistémicas extraintestinales: **artralgias migratorias** (frecuentemente el síntoma más temprano, precediendo los síntomas digestivos por años), **adenopatías**, **hiperpigmentación cutánea**, y compromiso neurológico (que puede incluir alteración cognitiva/confusión, y en casos característicos, mioritmia oculomasticatoria, un hallazgo patognomónico aunque poco frecuente). El diagnóstico se confirma mediante **biopsia de intestino delgado**, que muestra el hallazgo histopatológico característico y definitorio: infiltración de la lámina propia por **macrófagos espumosos con material intracelular PAS-positivo** (representando los restos bacterianos fagocitados). El tratamiento requiere **antibioticoterapia prolongada** para erradicar completamente la bacteria y prevenir recaídas (particularmente neurológicas, que pueden ser devastadoras): típicamente se inicia con un antibiótico de buena penetración al sistema nervioso central como **Ceftriaxona intravenosa** por 2 semanas, seguido de **Trimetoprim-Sulfametoxazol oral** durante aproximadamente **1 año**.",
     keyPoints: [
-    "Hombre de mediana edad con Diarrea esteatorreica crónica + Artralgias migratorias + Adenopatías + Hiperpigmentación + síntomas neurológicos.; Biopsia duodenal: macrófagos espumosos PAS-positivos en lámina propia.",
-    "Enfermedad de Whipple (Tropheryma whipplei). Tratamiento: Antibiótico prolongado (Ceftriaxona IV inicial → TMP-SMX oral por 1 año), NO es una enfermedad autoinmune ni maligna a pesar de su presentación multisistémica.",
-    "Infecciones Sistémicas Poco Frecuentes / Enfermedad de Whipple."
-],
+      "Hombre de mediana edad con Diarrea esteatorreica crónica + Artralgias migratorias + Adenopatías + Hiperpigmentación + síntomas neurológicos.",
+      "Biopsia duodenal: macrófagos espumosos PAS-positivos en lámina propia.",
+      "Enfermedad de Whipple (Tropheryma whipplei). Tratamiento: Antibiótico prolongado (Ceftriaxona IV inicial → TMP-SMX oral por 1 año), NO es una enfermedad autoinmune ni maligna a pesar de su presentación multisistémica.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-70",

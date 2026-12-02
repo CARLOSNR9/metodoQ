@@ -43,9 +43,9 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El neonato cursa con una Hernia Diafragmática Congénita (HDC) (usualmente tipo Bochdalek, en el lado posterolateral izquierdo). El defecto en el diafragma permite que las vísceras abdominales (estómago, intestinos) se metan al tórax durante el desarrollo fetal, comprimiendo los pulmones y causando hipoplasia pulmonar severa e hipertensión pulmonar. El abdomen se ve hundido (escafoide) porque está \"vacío\" de intestinos. En la sala de partos, la regla innegociable de reanimación dicta que si se sospecha HDC, se debe INTUBAR INMEDIATAMENTE al bebé. La ventilación con bolsa-mascarilla (Ambú) está ESTRICTAMENTE CONTRAINDICADA. Si se usa el Ambú, se empujará aire a presión hacia el estómago y los intestinos que están dentro del tórax; estos se inflarán como globos, aplastando el poco tejido pulmonar sano que le queda al bebé, desviando aún más el mediastino y causando un paro cardíaco obstructivo en cuestión de minutos.",
     keyPoints: [
-      "Neonato que debuta con asfixia en el minuto 1 de vida.; Abdomen escafoide (hundido) + Ruidos intestinales en el pulmón.",
+      "Neonato que debuta con asfixia en el minuto 1 de vida.",
+      "Abdomen escafoide (hundido) + Ruidos intestinales en el pulmón.",
       "Hernia Diafragmática Congénita. Maniobra prohibida: Ambusear (Ventilación bolsa-mascarilla). Maniobra salvavidas: Intubar de inmediato y pasar una sonda nasogástrica para desinflar el estómago.",
-      "Urgencias Quirúrgicas Neonatales / Reanimación.",
     ],
   },
   {
@@ -87,9 +87,9 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Intoxicación / Hipoglucemia por Sulfonilureas (Glibenclamida). Las sulfonilureas actúan como \"exprimidores\" del páncreas: bloquean los canales de potasio dependientes de ATP en las células beta, obligándolas a liberar insulina de forma masiva y continua, independientemente de si hay comida en el estómago o no. El gran problema de la Glibenclamida es su vida media larguísima en ancianos (hasta 24-48 horas). Al inyectar Dextrosa IV a un paciente intoxicado con sulfonilureas, el cuerpo del paciente detecta el \"pico\" de azúcar y reacciona de la peor manera: la propia dextrosa ESTIMULA al páncreas a liberar aún más insulina, creando un ciclo vicioso de hipoglucemias de rebote refractarias. Cuando la Dextrosa IV falla en mantener los niveles de glucosa, el antídoto absoluto es el Octreotide. Como análogo de la somatostatina, el Octreotide apaga físicamente y bloquea la secreción de insulina endógena en las células beta del páncreas, rompiendo el ciclo vicioso hasta que el riñón elimine la glibenclamida.",
     keyPoints: [
-      "Anciano diabético tomando Glibenclamida o Glimepirida.; Hipoglucemia que \"vuelve a caer\" a pesar de tener un suero glucosado continuo.",
+      "Anciano diabético tomando Glibenclamida o Glimepirida.",
+      "Hipoglucemia que \"vuelve a caer\" a pesar de tener un suero glucosado continuo.",
       "Hipoglucemia refractaria por Sulfonilureas. Tratamiento inicial: Dextrosa IV. Si hay rebote: Octreotide (apaga la secreción de insulina). El Glucagón no sirve aquí.",
-      "Urgencias Toxicológicas y Endocrinológicas / Hipoglucemia.",
     ],
   },
   {
@@ -130,9 +130,9 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Encefalitis por Virus Herpes Simple (VHS), la encefalitis viral esporádica fatal más frecuente en el mundo. La tríada clínica de fiebre, alteración psiquiátrica brusca (alucinaciones, psicosis, cambios de personalidad) y convulsiones focales, sumada a los hallazgos en la RMN, es el \"diagnóstico de oro\" de las urgencias neurológicas. El VHS tiene un tropismo selectivo, destructivo y casi exclusivo por los lóbulos temporales y frontobasales del cerebro, causando necrosis hemorrágica fulminante asimétrica (es la única infección viral que literalmente licúa el lóbulo temporal). La regla universal de infectología dicta que, ante cualquier sospecha clínica y/o radiológica de encefalitis herpética, el inicio de Aciclovir intravenoso debe ser INMEDIATO (dentro de las primeras 1-2 horas del ingreso). Retrasar el Aciclovir esperando los resultados de la PCR del líquido cefalorraquídeo aumenta exponencialmente el riesgo de muerte o de daño cognitivo y de memoria permanentes (ya que el hipocampo se destruye).",
     keyPoints: [
-      "Paciente de cualquier edad con fiebre, convulsiones o comportamiento psiquiátrico agudo nuevo.; RMN o TAC: Lesión hemorrágica/edema en los Lóbulos Temporales (asimétrica).",
+      "Paciente de cualquier edad con fiebre, convulsiones o comportamiento psiquiátrico agudo nuevo.",
+      "RMN o TAC: Lesión hemorrágica/edema en los Lóbulos Temporales (asimétrica).",
       "Encefalitis por Herpes Simple. El tratamiento empírico OBLIGATORIO inmediato es Aciclovir IV. La confirmación se hace por PCR para VHS en el LCR.",
-      "Infecciones del SNC / Encefalitis Viral.",
     ],
   },
   {
@@ -173,9 +173,10 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con la Enfermedad de Whipple, una rara infección bacteriana crónica, sistémica y potencialmente fatal causada por el actinomiceto Gram-positivo Tropheryma whipplei. El diagnóstico es un reto debido a su presentación vaga, pero la tétrada clásica en los boards es: Artralgias migratorias (que a menudo preceden por años a otros síntomas) + Diarrea/Pérdida de peso + Afectación Neurológica (demencia, nistagmo, oftalmoplejía) + Endocarditis con hemocultivos negativos. El sello diagnóstico absoluto es el estudio de patología del duodeno: Macrófagos espumosos llenos de material PAS-positivo que distorsionan las vellosidades. Para erradicar la infección, se requieren antibióticos que crucen formidablemente la barrera hematoencefálica (para eliminar la bacteria del cerebro y evitar recaídas neurológicas letales). El estándar es empezar con un curso intravenoso \"de ataque\" con Ceftriaxona o Penicilina G por 2 a 4 semanas, seguido de una terapia de mantenimiento abrumadoramente larga con TMP-SMX oral durante 1 a 2 años.",
     keyPoints: [
-      "Varón blanco de mediana edad.; Diarrea de mala absorción + Artritis migratoria + Síntomas neurológicos o soplos.; Biopsia duodenal: Macrófagos PAS-positivos.",
+      "Varón blanco de mediana edad.",
+      "Diarrea de mala absorción + Artritis migratoria + Síntomas neurológicos o soplos.",
+      "Biopsia duodenal: Macrófagos PAS-positivos.",
       "Enfermedad de Whipple (Tropheryma whipplei). Tratamiento largo: Inducción IV con Ceftriaxona, luego 1-2 años de TMP-SMX oral. Si no se trata, es fatal.",
-      "Enfermedades de Mala Absorción / Infectología Rara.",
     ],
   },
   {
@@ -217,9 +218,9 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con la presentación más clásica de un Tumor de Wilms (Nefroblastoma). Es el cáncer renal más frecuente de la infancia, y aparece en niños que por lo demás se ven \"saludables y felices\" (a diferencia del neuroblastoma, donde los niños se ven muy tóxicos, catecolaminérgicos y la masa cruza la línea media). La masa del Wilms es asintomática, lisa y unilateral. La hipertensión y la hematuria son causadas por la compresión de los vasos intrarrenales (isquemia focal y liberación de renina). El axioma mundial inquebrantable en oncología pediátrica exige que: UNA MASA ABDOMINAL SOSPECHOSA DE TUMOR DE WILMS NO DEBE SER PALPADA MÚLTIPLES VECES NI DE FORMA VIGOROSA. El tumor de Wilms está recubierto por una pseudocápsula sumamente delgada y frágil. Si un médico presiona fuerte o el abdomen es examinado rutinariamente por cinco residentes distintos para \"sentir la masa\", la cápsula se rasga. Esto provoca que millones de células malignas se derramen en la cavidad peritoneal libre, convirtiendo automáticamente un tumor en Estadío I (curable en 95% con nefrectomía simple) en un tumor Estadío III diseminado, obligando al niño a recibir radioterapia abdominal completa y quimioterapia intensiva con pronóstico ensombrecido.",
     keyPoints: [
-      "Niño de 2 a 5 años con gran masa abdominal que NO cruza la línea media + Niño de aspecto saludable.; Hematuria microscópica o Hipertensión asociada.",
+      "Niño de 2 a 5 años con gran masa abdominal que NO cruza la línea media + Niño de aspecto saludable.",
+      "Hematuria microscópica o Hipertensión asociada.",
       "Tumor de Wilms. Regla de Oro: Cartel en la cama del paciente que diga \"PROHIBIDO PALPAR EL ABDOMEN\" para evitar la ruptura capsular y siembra tumoral peritoneal (upstaging o siembra).",
-      "Oncología Pediátrica / Tumor de Wilms.",
     ],
   },
   {
@@ -260,9 +261,10 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con el Síndrome Miasténico de Lambert-Eaton (LEMS). Es un trastorno autoinmune presináptico que ocurre característicamente como síndrome paraneoplásico en aproximadamente el 50-60% de los casos (casi siempre asociado de manera inseparable al Cáncer de Pulmón de Células Pequeñas). La fisiopatología radica en anticuerpos que atacan y bloquean los Canales de Calcio dependientes de Voltaje (VGCC) en la neurona pre-sináptica. Sin calcio, la vesícula de acetilcolina no puede ser expulsada hacia la hendidura. Clínicamente, el paciente presenta debilidad muscular proximal, arreflexia y muchos síntomas de sequedad (disautonomía). La perla neurológica de oro del Lambert-Eaton (que lo diferencia diametralmente de la Miastenia Gravis) es el fenómeno de Facilitación Post-tetánica: el paciente es débil en el primer movimiento, pero si se esfuerza o repite el ejercicio varias veces, la estimulación continua logra forzar la entrada de suficiente calcio por los pocos canales que quedan vivos, resultando en una MEJORÍA temporal de la fuerza muscular y la reaparición de los reflejos.",
     keyPoints: [
-      "Paciente con Cáncer de Pulmón Microcítico.; Debilidad proximal + ARREFLEXIA + Síntomas autonómicos (boca seca/impotencia).; Perla Clínica: La debilidad MEJORA con el ejercicio o el uso repetido.",
+      "Paciente con Cáncer de Pulmón Microcítico.",
+      "Debilidad proximal + ARREFLEXIA + Síntomas autonómicos (boca seca/impotencia).",
+      "Perla Clínica: La debilidad MEJORA con el ejercicio o el uso repetido.",
       "Síndrome de Lambert-Eaton. Ataque autoinmune contra los canales PRE-sinápticos de Calcio (VGCC).",
-      "Trastornos Neuromusculares / Neurología Paraneoplásica.",
     ],
   },
   {
@@ -303,9 +305,10 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con un Deslizamiento Epifisario de la Cabeza Femoral (SCFE, por sus siglas en inglés). Esta es la patología de cadera más típica de los adolescentes tempranos en fase de estirón (10-14 años), especialmente en pacientes con obesidad (el exceso de estrés mecánico rompe la fisis o cartílago de crecimiento). Clínicamente, el dolor de cadera frecuentemente se irradia al muslo o la rodilla de forma pura y aislada (un niño con dolor de rodilla sano siempre requiere un examen profundo de la cadera). El signo patognomónico a la exploración es el Signo de Drehmann: al flexionar la cadera a 90 grados, el fémur asume obligatoriamente una rotación externa (el pie apunta hacia afuera) porque la cabeza del fémur se ha resbalado hacia atrás y abajo en el cuello femoral (como una bola de helado que se cae de su cono). La conducta al sospechar un SCFE es una emergencia ortopédica preventiva: se prohíbe el apoyo de peso de forma inmediata y se remite al quirófano para pasar un tornillo a través del cuello femoral y anclar la cabeza antes de que el resbalón termine arrancando los vasos sanguíneos retinaculares y cause necrosis avascular irreversible.",
     keyPoints: [
-      "Pre-adolescente / Adolescente obeso (10-14 años).; Dolor en rodilla, ingle o muslo con Cojera.; Examen físico: Rotación Externa obligada al flexionar la cadera.",
+      "Pre-adolescente / Adolescente obeso (10-14 años).",
+      "Dolor en rodilla, ingle o muslo con Cojera.",
+      "Examen físico: Rotación Externa obligada al flexionar la cadera.",
       "Deslizamiento Epifisario de la Cabeza Femoral (SCFE). Prohibir apoyo de peso inmediato y preparar fijación con tornillos in situ.",
-      "Ortopedia Pediátrica / Cadera.",
     ],
   },
   {
@@ -347,9 +350,10 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Neumonía por Pneumocystis jirovecii (PCP), la infección respiratoria oportunista más definitoria del SIDA (ocurre con recuentos de CD4 < 200 céls/mm³). El cuadro es de instauración subaguda (semanas, a diferencia de la neumonía bacteriana que es de días), con hipoxia severa, infiltrados en vidrio esmerilado/alas de mariposa y una LDH marcadamente alta. El tratamiento de oro curativo universal es el TMP-SMX a altas dosis durante 21 días. SIN EMBARGO, al empezar el TMP-SMX, los hongos mueren y se lisan masivamente en el alvéolo. El sistema inmune ataca esos restos y genera una inflamación alveolar tan brutal que el paciente se ahoga en su propio edema a los dos o tres días de empezada la pastilla, aumentando el riesgo de muerte intrahospitalaria. Para evitar este empeoramiento paradójico en pacientes graves, las guías clínicas dictaminan el Uso OBLIGATORIO de Corticosteroides adyuvantes (Prednisona) que DEBEN iniciarse al mismo tiempo o antes del antibiótico, ÚNICAMENTE SI la enfermedad es severa o moderada al ingreso. Los criterios absolutos para esteroides son: PaO2 en aire ambiente < 70 mmHg O Gradiente Alvéolo-Arterial de oxígeno ≥ 35 mmHg. (El paciente tenía PaO2 de 58 mmHg, califica sin dudas).",
     keyPoints: [
-      "Paciente con VIH avanzado (CD4 < 200). Neumonía bilateral subaguda (vidrio esmerilado).; Tratamiento inicial de PCP: Trimetoprima-Sulfametoxazol.; Condición para dar Corticoides: PaO2 ≤ 70 mmHg en gases de sangre ambiente o Gradiente A-a ≥ 35.",
+      "Paciente con VIH avanzado (CD4 < 200). Neumonía bilateral subaguda (vidrio esmerilado).",
+      "Tratamiento inicial de PCP: Trimetoprima-Sulfametoxazol.",
+      "Condición para dar Corticoides: PaO2 ≤ 70 mmHg en gases de sangre ambiente o Gradiente A-a ≥ 35.",
       "Pneumocystis jirovecii. Los esteroides salvan vidas aquí, previenen el empeoramiento agudo respiratorio por lisis fúngica. Nunca omitirlos si los gases son malos.",
-      "Infecciones Oportunistas en VIH / Neumología.",
     ],
   },
   {
@@ -391,9 +395,10 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "D",
     explanation: "El paciente cursa con un ataque agudo de Gota (depósito de cristales de urato monosódico en forma de aguja con birrefringencia negativa). Las opciones de primera línea clásica para abortar la tormenta inflamatoria de un ataque de gota aguda en un paciente sano son tres: AINEs (Indometacina), Colchicina, o Glucocorticoides (intraarticulares o sistémicos). Sin embargo, este paciente es un campo minado de contraindicaciones. Tiene Falla Renal Avanzada (TFG 22) y Úlcera Péptica Sangrante Activa.\n\nLos AINEs (Opción A) están absolutamente PROHIBIDOS: causarán una lesión renal aguda isquémica (cerrando la arteriola aferente) en su riñón ya moribundo y le provocarán una hemorragia gástrica exanguinante por inhibición de prostaglandinas.\n\nLa Colchicina (Opción C) depende del metabolismo y aclaramiento renal para no causar toxicidad medular neurológica; en falla renal severa (TFG <30), sus dosis de ataque pueden resultar en miopatía, rabdomiólisis o fallo de médula ósea.\n\nEl único armamento seguro, potente e inofensivo para su riñón y seguro para la úlcera (en un ciclo muy corto o inyección local pura) que nos queda en el arsenal de urgencias, y por ende la respuesta de primera línea en paciente nefrópata/sangrante, es la administración de Glucocorticoides (intraarticulares preferiblemente, u orales/IV si están muy inflamados).",
     keyPoints: [
-      "Ataque Agudo de Gota en podagra u otra articulación.; Paciente CON Falla Renal Aguda o Crónica.; Paciente con sangrado gastrointestinal, úlceras o falla cardíaca grave.",
+      "Ataque Agudo de Gota en podagra u otra articulación.",
+      "Paciente CON Falla Renal Aguda o Crónica.",
+      "Paciente con sangrado gastrointestinal, úlceras o falla cardíaca grave.",
       "Descartar AINEs y Colchicina inmediatamente. El paciente sólo puede recibir Corticoides (Prednisona oral, o infiltración intraarticular). NUNCA inicies Alopurinol durante un ataque agudo.",
-      "Urgencias Reumatológicas / Gota en poblaciones especiales.",
     ],
   },
   {
@@ -435,9 +440,9 @@ export const UCC_CONV_2026_08_09_91_100_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "Un broche de oro final derribando el mayor mito urbano de las salas de urgencias y UCIs del mundo. El paciente cursa con Choque Séptico con Hiperlactatemia Tisular Tipo A (el lactato alto es porque sus células están sin oxígeno y hacen metabolismo anaerobio, produciendo ácido láctico puro y los correspondientes hidrogeniones ácidos (H+) que tiran el pH al piso).\nEl mito dice: \"No le des Ringer Lactato a un paciente que tiene el Lactato alto\". Esto es un error garrafal de química básica. La bolsa de \"Ringer Lactato\" no contiene ácido láctico (H-Lactato), contiene Lactato de Sodio (Na-Lactato), que es la sal conjugada base. Cuando el lactato de sodio entra al torrente sanguíneo, NO aporta hidrogeniones (protones) ácidos. Todo lo contrario: el hígado lo consume en la gluconeogénesis y el ciclo de Cori produciendo Bicarbonato (HCO3-). Por lo tanto, el Ringer Lactato es una solución ALCALINIZANTE. De hecho, las guías internacionales recientes de Surviving Sepsis Campaign sugieren fuertemente los cristaloides balanceados (como el Ringer) sobre la Solución Salina 0.9% en reanimación masiva. ¿Por qué? Porque si le pasas litros de Salina Normal (0.9%), el exceso masivo de Cloro barrerá al bicarbonato, causándole al paciente una Acidosis Metabólica Hiperclorémica iatrogénica, que empeoraría su estado de choque y fracaso renal. El Ringer es seguro e incluso benéfico, y la cantidad de lactato exógeno de la bolsa nunca es capaz de \"engañar\" o alterar groseramente la lectura patológica verdadera de lactato sérico del laboratorio.",
     keyPoints: [
-      "Paciente en estado de choque séptico con Ácido Láctico ALTO (>4 mmol/L) y acidosis metabólica.; Controversia de cristaloides: Ringer vs. Salina.",
+      "Paciente en estado de choque séptico con Ácido Láctico ALTO (>4 mmol/L) y acidosis metabólica.",
+      "Controversia de cristaloides: Ringer vs. Salina.",
       "El Lactato de Ringer NO empeora la acidosis láctica; su composición es lactato de sodio, que el cuerpo convierte en Bicarbonato (Buffer base). Las soluciones balanceadas son recomendadas en sepsis masiva para evitar la toxicidad del cloro de la solución salina al 0.9%.",
-      "Fisiología Clínica en Cuidado Intensivo / Reanimación Hídrica.",
     ],
   }
 ];

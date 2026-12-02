@@ -45,9 +45,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con **Eclampsia**, definida como la aparición de convulsiones tónico-clónicas generalizadas en el contexto de preeclampsia (hipertensión + proteinuria, o hipertensión + disfunción de órgano blanco) sin otra causa que las explique. Los síntomas premonitorios clásicos —cefalea intensa persistente, alteraciones visuales (fosfenos, visión borrosa), epigastralgia o dolor en hipocondrio derecho, e hiperreflexia con clonus— anuncian el riesgo inminente de convulsión y deben alertar al clínico antes de que esta ocurra. El fármaco de elección, tanto para el TRATAMIENTO de la convulsión activa como para la PREVENCIÓN de convulsiones recurrentes, es el **sulfato de magnesio**, administrado con una dosis de impregnación (bolo) seguida de infusión continua de mantenimiento, manteniéndolo típicamente hasta 24 horas posparto o posconvulsión. Durante su administración es obligatorio vigilar signos de toxicidad por magnesio (pérdida de reflejos osteotendinosos, depresión respiratoria, oliguria), ya que el margen terapéutico es estrecho y el antídoto es el gluconato de calcio intravenoso. El control de la presión arterial (labetalol, nifedipino o hidralazina IV) se realiza en paralelo, pero nunca reemplaza al sulfato de magnesio.",
     keyPoints: [
-      "Preeclampsia con síntomas premonitorios de eclampsia: cefalea intensa, fosfenos/alteraciones visuales, epigastralgia en barra e hiperreflexia con clonus.; Convulsión tónico-clónica en el contexto de hipertensión gestacional confirma el diagnóstico de eclampsia.",
+      "Preeclampsia con síntomas premonitorios de eclampsia: cefalea intensa, fosfenos/alteraciones visuales, epigastralgia en barra e hiperreflexia con clonus.",
+      "Convulsión tónico-clónica en el contexto de hipertensión gestacional confirma el diagnóstico de eclampsia.",
       "Eclampsia. Tratamiento y prevención de recurrencia de primera línea: Sulfato de magnesio IV (impregnación + infusión de mantenimiento), con vigilancia de reflejos, diuresis y frecuencia respiratoria; antídoto: gluconato de calcio. El control antihipertensivo es complementario, no sustituto.",
-      "Preeclampsia Severa y Eclampsia / Urgencias Obstétricas.",
     ],
   },
   {
@@ -89,9 +89,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente presenta una **Hemorragia Posparto (HPP) por Atonía Uterina**, la causa más frecuente de HPP (representa hasta el 70-80% de los casos), favorecida en este caso por la sobredistensión uterina propia del embarazo gemelar. El hallazgo clave al examen físico —útero blando, aumentado de tamaño y que no se contrae adecuadamente a la palpación bimanual, sin laceraciones evidentes ni retención aparente de restos placentarios— orienta el diagnóstico dentro del marco mnemotécnico de las **\"4 T's\" de la HPP** (Tono, Trauma, Tejido, Trombina), ubicando al Tono como la causa más probable. El manejo escalonado inicia con medidas simples y rápidas: **masaje uterino bimanual** (que estimula la contracción miometrial y permite valorar la respuesta) asociado a **uterotónicos de primera línea, siendo la oxitocina IV en infusión continua el fármaco de elección** por su rapidez de acción y perfil de seguridad; si no hay respuesta adecuada se escala a uterotónicos de segunda línea (ergometrina, misoprostol, carboprost), luego a medidas mecánicas (balón de taponamiento uterino, suturas compresivas tipo B-Lynch) y, como último recurso ante falla de todo lo anterior, a la ligadura vascular o histerectomía. Todo esto en paralelo con reanimación hídrica y activación del protocolo de transfusión masiva si el sangrado y los signos vitales lo ameritan.",
     keyPoints: [
-      "Sangrado posparto abundante con útero blando, aumentado de tamaño y que no se contrae a la palpación bimanual, sin laceraciones evidentes.; Factor de riesgo identificable: sobredistensión uterina por embarazo múltiple.",
+      "Sangrado posparto abundante con útero blando, aumentado de tamaño y que no se contrae a la palpación bimanual, sin laceraciones evidentes.",
+      "Factor de riesgo identificable: sobredistensión uterina por embarazo múltiple.",
       "Hemorragia Posparto por Atonía Uterina. Manejo escalonado de primera línea: Masaje uterino bimanual + Oxitocina IV. Si no responde: uterotónicos de segunda línea → medidas mecánicas (balón, suturas compresivas) → ligadura vascular/histerectomía como último recurso.",
-      "Hemorragia Posparto / Atonía Uterina (Regla de las 4 T's).",
     ],
   },
   {
@@ -134,9 +134,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "D",
     explanation: "La paciente cursa con un **Desprendimiento Prematuro de Placenta Normoinserta (Abruptio Placentae)**, favorecido por su antecedente de hipertensión gestacional (el principal factor de riesgo modificable/asociado). El cuadro clínico clásico —dolor abdominal súbito y constante, útero hipertónico \"en tabla\" que no se relaja entre contracciones, y sangrado vaginal oscuro que puede ser escaso o incluso estar ausente si el hematoma queda retenido (desprendimiento oculto)— es diagnóstico por sí solo, sin necesidad de confirmación ecográfica. La presencia de **bradicardia fetal sostenida sin recuperación** indica compromiso severo del intercambio úteroplacentario y constituye una emergencia obstétrica que exige la **extracción fetal inmediata mediante cesárea de urgencia**, ya que cada minuto de retraso aumenta el riesgo de muerte fetal y de complicaciones maternas graves como la coagulación intravascular diseminada (por liberación masiva de tromboplastina desde el hematoma retroplacentario hacia la circulación materna) y el choque hipovolémico, que puede subestimarse porque buena parte de la sangre queda retenida detrás de la placenta.",
     keyPoints: [
-      "Dolor abdominal súbito y constante + útero hipertónico \"en tabla\" que no se relaja entre contracciones, con o sin sangrado vaginal franco.; Bradicardia fetal sostenida sin recuperación = compromiso fetal grave que exige extracción inmediata.",
+      "Dolor abdominal súbito y constante + útero hipertónico \"en tabla\" que no se relaja entre contracciones, con o sin sangrado vaginal franco.",
+      "Bradicardia fetal sostenida sin recuperación = compromiso fetal grave que exige extracción inmediata.",
       "Desprendimiento de Placenta (Abruptio Placentae). Diagnóstico CLÍNICO, no depende de la ecografía. Ante compromiso fetal: Cesárea de urgencia INMEDIATA, sin tocólisis ni espera de estudios adicionales. Vigilar coagulación intravascular diseminada por liberación de tromboplastina placentaria.",
-      "Desprendimiento de Placenta / Urgencias Obstétricas.",
     ],
   },
   {
@@ -178,9 +178,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Placenta Previa Oclusiva Total**, confirmada por ecografía transvaginal (el estudio de elección, seguro incluso en presencia de sangrado, a diferencia del tacto vaginal digital que está proscrito). El cuadro clínico característico es el sangrado vaginal indoloro, rojo rutilante, de aparición súbita en el segundo o tercer trimestre, sin actividad uterina asociada, en contraste con el desprendimiento de placenta (doloroso, con útero hipertónico). Ante un episodio hemorrágico con madre y feto estables y lejos del término, la conducta es el **manejo expectante hospitalario**: hospitalización para vigilancia estrecha, **corticosteroides antenatales** para acelerar la maduración pulmonar fetal ante el riesgo de parto pretérmino, disponibilidad de hemoderivados, y programación de una **cesárea electiva** (habitualmente entre las 36-37 semanas si la paciente permanece estable, o antes si hay hemorragia incontrolable, trabajo de parto o compromiso materno-fetal). El tacto vaginal digital debe evitarse siempre, y el parto vaginal está contraindicado en la placenta previa oclusiva por el riesgo de hemorragia catastrófica.",
     keyPoints: [
-      "Sangrado vaginal indoloro, rojo rutilante, de inicio súbito, sin actividad uterina, en el segundo o tercer trimestre.; El tacto vaginal digital está CONTRAINDICADO; el diagnóstico y seguimiento se hacen por ecografía transvaginal.",
+      "Sangrado vaginal indoloro, rojo rutilante, de inicio súbito, sin actividad uterina, en el segundo o tercer trimestre.",
+      "El tacto vaginal digital está CONTRAINDICADO; el diagnóstico y seguimiento se hacen por ecografía transvaginal.",
       "Placenta Previa Oclusiva. Manejo si madre/feto estables y pretérmino: Hospitalización + Corticosteroides para maduración pulmonar + vigilancia estrecha, con cesárea programada (nunca parto vaginal en previa oclusiva).",
-      "Placenta Previa / Hemorragia del Tercer Trimestre.",
     ],
   },
   {
@@ -222,9 +222,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente cumple criterios diagnósticos de **Diabetes Gestacional** según la estrategia de un solo paso (prueba de tolerancia oral a la glucosa con 75 g) de la IADPSG, que se considera positiva con UN SOLO valor alterado entre los puntos de corte establecidos (basal ≥92 mg/dL, 1 hora ≥180 mg/dL, 2 horas ≥153 mg/dL); en este caso, tanto el valor a la hora como a las 2 horas están alterados. El manejo terapéutico **INICIAL**, en ausencia de hiperglucemia severa franca al momento del diagnóstico, es siempre la **modificación del estilo de vida**: un plan de alimentación individualizado (fraccionado, con control de carbohidratos), actividad física regular acorde al embarazo, y **automonitoreo de glucemia capilar** (habitualmente basal y posprandial) para evaluar el control. Solo si, pese a estas medidas mantenidas durante 1-2 semanas, la paciente no logra las metas glucémicas establecidas, se escala a manejo farmacológico (insulina como primera opción farmacológica en la mayoría de las guías, o metformina según disponibilidad y preferencia). Un buen control glucémico reduce significativamente el riesgo de macrosomía fetal, distocia de hombros, hipoglucemia neonatal y otras complicaciones perinatales asociadas.",
     keyPoints: [
-      "Factores de riesgo: obesidad pregestacional, antecedente familiar de diabetes tipo 2.; Un solo valor alterado en la PTOG de 75 g (criterios IADPSG) confirma el diagnóstico de diabetes gestacional.",
+      "Factores de riesgo: obesidad pregestacional, antecedente familiar de diabetes tipo 2.",
+      "Un solo valor alterado en la PTOG de 75 g (criterios IADPSG) confirma el diagnóstico de diabetes gestacional.",
       "Diabetes Gestacional. Manejo inicial (sin hiperglucemia severa): Modificación del estilo de vida (dieta + ejercicio) + automonitoreo glucémico. Insulina/metformina se reservan para cuando no se logran las metas con medidas no farmacológicas.",
-      "Diabetes Gestacional / Medicina Materno-Fetal.",
     ],
   },
   {
@@ -267,9 +267,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "D",
     explanation: "La paciente cursa con **Enfermedad Pélvica Inflamatoria (EPI)**, diagnosticada clínicamente ante dolor pélvico/abdominal bajo asociado a dolor a la movilización cervical o dolor anexial (los criterios mínimos), reforzado aquí por fiebre y flujo purulento. La EPI es una infección polimicrobiana que típicamente involucra *Neisseria gonorrhoeae* y *Chlamydia trachomatis* como agentes iniciales, además de flora vaginal endógena y anaerobios que ascienden secundariamente. Dado que no cumple criterios de hospitalización (no hay absceso tuboovárico, no está embarazada, tolera la vía oral, no hay signos de sepsis ni abdomen agudo), el manejo apropiado es **ambulatorio** con un esquema que cubra ambos patógenos principales y, si se sospecha vaginosis concomitante, también anaerobios: **Ceftriaxona IM en dosis única (cobertura gonocócica) + Doxiciclina oral por 14 días (cobertura de clamidia, además de anaerobios y otros patógenos entéricos gramnegativos), añadiendo Metronidazol** cuando hay sospecha de vaginosis bacteriana o mayor riesgo de anaerobios. El tratamiento empírico debe iniciarse de inmediato ante la sospecha clínica razonable, sin esperar la confirmación por cultivo, para minimizar el riesgo de secuelas reproductivas.",
     keyPoints: [
-      "Dolor pélvico bajo + dolor a la movilización cervical (signo del candelero) y/o dolor anexial en mujer sexualmente activa = criterio mínimo para sospechar EPI.; El tratamiento empírico se inicia de inmediato, sin esperar cultivos.",
+      "Dolor pélvico bajo + dolor a la movilización cervical (signo del candelero) y/o dolor anexial en mujer sexualmente activa = criterio mínimo para sospechar EPI.",
+      "El tratamiento empírico se inicia de inmediato, sin esperar cultivos.",
       "Enfermedad Pélvica Inflamatoria leve-moderada (sin criterios de hospitalización). Tratamiento ambulatorio de elección: Ceftriaxona IM dosis única + Doxiciclina oral 14 días (+ Metronidazol si hay sospecha de anaerobios/vaginosis).",
-      "Enfermedad Pélvica Inflamatoria / Infectología Ginecológica.",
     ],
   },
   {
@@ -311,9 +311,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Torsión Ovárica**, una emergencia ginecológica tiempo-dependiente en la que el ovario (habitualmente sobre una masa o quiste preexistente que actúa como punto de apoyo, como en este caso) rota sobre su pedículo vascular, comprometiendo primero el retorno venoso y linfático (de menor presión) y, si progresa, finalmente el flujo arterial, llevando a infarto y necrosis del tejido ovárico. El diagnóstico es principalmente **clínico**: dolor pélvico unilateral súbito, intenso, de características cólicas, con náuseas y vómito, sobre una masa anexial conocida. La ecografía Doppler es un apoyo diagnóstico, pero tiene limitaciones importantes: la **presencia de flujo arterial NO descarta torsión**, ya que el ovario recibe doble irrigación (arteria ovárica y rama ovárica de la arteria uterina) y el compromiso venoso suele preceder al arterial; de hecho, la ausencia de flujo venoso, como se observa en esta paciente, es altamente sugestiva de torsión en evolución. Ante la sospecha clínica razonable, la conducta correcta es la **exploración quirúrgica urgente (preferiblemente laparoscópica)** para destorsionar el anexo y preservar la viabilidad ovárica siempre que sea posible, reservando la salpingooforectomía para los casos con necrosis franca e irreversible; retrasar la cirugía esperando estudios adicionales aumenta el riesgo de pérdida irreversible del ovario.",
     keyPoints: [
-      "Dolor pélvico unilateral súbito e intenso, cólico, con náuseas/vómito, sobre una masa o quiste ovárico conocido.; El flujo arterial preservado en el Doppler NO descarta torsión: el compromiso venoso suele ser el hallazgo más temprano y confiable.",
+      "Dolor pélvico unilateral súbito e intenso, cólico, con náuseas/vómito, sobre una masa o quiste ovárico conocido.",
+      "El flujo arterial preservado en el Doppler NO descarta torsión: el compromiso venoso suele ser el hallazgo más temprano y confiable.",
       "Torsión Ovárica. El diagnóstico es CLÍNICO; ante sospecha razonable: Exploración quirúrgica urgente (laparoscopia) para destorsión, sin esperar confirmación adicional que retrase la cirugía y comprometa la viabilidad del ovario.",
-      "Torsión Ovárica / Urgencias Ginecológicas.",
     ],
   },
   {
@@ -400,9 +400,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente presenta **Sangrado Uterino Anormal secundario a Miomatosis Uterina**, específicamente un **mioma submucoso tipo 0 de la clasificación FIGO** (completamente intracavitario, sin componente intramural), que es el subtipo de mioma con mayor impacto sobre el sangrado menstrual porque distorsiona directamente la superficie endometrial, aumenta el área de sangrado y altera la contractilidad uterina local necesaria para la hemostasia fisiológica normal. En una paciente con deseo reproductivo activo, el tratamiento de elección para un mioma submucoso tipo 0 sintomático es la **miomectomía histeroscópica (resección transcervical)**, un procedimiento mínimamente invasivo que aborda el mioma directamente desde la cavidad uterina sin necesidad de incisión miometrial, preservando la integridad de la pared uterina y, por tanto, la fertilidad y el pronóstico obstétrico futuro, con alta tasa de resolución del sangrado. Otras opciones como la histerectomía (definitiva pero incompatible con el deseo reproductivo), el manejo médico aislado (poco eficaz cuando hay distorsión anatómica de la cavidad) o la embolización de arterias uterinas (no recomendada como primera línea en deseo de fertilidad) quedan relegadas frente a la resección histeroscópica en este escenario específico.",
     keyPoints: [
-      "Sangrado uterino abundante y prolongado con anemia, y mioma submucoso (tipo FIGO 0) completamente intracavitario en la ecografía.; El deseo de fertilidad futura orienta hacia un manejo conservador del útero.",
+      "Sangrado uterino abundante y prolongado con anemia, y mioma submucoso (tipo FIGO 0) completamente intracavitario en la ecografía.",
+      "El deseo de fertilidad futura orienta hacia un manejo conservador del útero.",
       "Miomatosis Uterina con mioma submucoso sintomático. Tratamiento de primera línea si hay deseo reproductivo: Miomectomía histeroscópica (resección transcervical), mínimamente invasiva y que preserva la fertilidad.",
-      "Miomatosis Uterina / Sangrado Uterino Anormal.",
     ],
   },
   {
@@ -444,9 +444,9 @@ export const UCC_CONV_2026_09_20_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "D",
     explanation: "La paciente cursa con **Ruptura Prematura de Membranas Pretérmino (RPMP)**, confirmada clínicamente por la visualización directa de salida de líquido amniótico por el orificio cervical externo junto con pruebas complementarias positivas (nitrazina y cristalización en hojas de helecho), evitando de forma correcta el tacto vaginal digital para no aumentar el riesgo de infección ascendente. A las 30 semanas, en ausencia de corioamnionitis clínica (fiebre, taquicardia materna o fetal, dolor uterino, líquido fétido), trabajo de parto activo o compromiso del bienestar fetal, el manejo estándar es el **expectante hospitalario**, cuyos pilares son: **corticosteroides antenatales** (betametasona o dexametasona) para acelerar la maduración pulmonar fetal y reducir la morbimortalidad neonatal asociada a la prematuridad; **antibioticoterapia de latencia** (esquemas clásicos como ampicilina IV seguida de amoxicilina oral, combinada con azitromicina o eritromicina), que ha demostrado prolongar el periodo de latencia y reducir la morbilidad infecciosa materna y neonatal; y **vigilancia clínica estrecha** (signos vitales maternos, monitoreo fetal, recuento leucocitario, características del líquido) para detectar tempranamente signos de corioamnionitis o compromiso fetal que indiquen la necesidad de finalizar la gestación. El parto se indica de inmediato si aparecen signos de infección intraamniótica, compromiso del bienestar fetal, trabajo de parto establecido, o al alcanzar la edad gestacional límite definida por el protocolo institucional (habitualmente alrededor de las 34-37 semanas según el contexto clínico).",
     keyPoints: [
-      "Pérdida súbita de líquido claro confirmada por visualización directa + prueba de nitrazina y cristalización en \"hojas de helecho\" positivas, sin realizar tacto vaginal digital.; Ausencia actual de fiebre, taquicardia o líquido fétido no descarta el riesgo infeccioso a futuro.",
+      "Pérdida súbita de líquido claro confirmada por visualización directa + prueba de nitrazina y cristalización en \"hojas de helecho\" positivas, sin realizar tacto vaginal digital.",
+      "Ausencia actual de fiebre, taquicardia o líquido fétido no descarta el riesgo infeccioso a futuro.",
       "Ruptura Prematura de Membranas Pretérmino sin corioamnionitis. Manejo: Hospitalización + Corticosteroides para maduración pulmonar + Antibioticoterapia de latencia + vigilancia estrecha de signos de infección/compromiso fetal, con parto si estos aparecen o al alcanzar el límite de edad gestacional establecido.",
-      "Ruptura Prematura de Membranas Pretérmino / Urgencias Obstétricas.",
     ],
   },
 ];

@@ -89,10 +89,10 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con un **Síndrome de Shock Tóxico Estafilocócico**, causado por toxinas superantigénicas (típicamente la Toxina del Síndrome de Shock Tóxico-1, TSST-1) producidas por *Staphylococcus aureus*, clásicamente asociado al uso prolongado de tampones de alta absorción durante la menstruación, aunque también puede ocurrir por heridas quirúrgicas o cutáneas infectadas. El cuadro característico incluye fiebre alta súbita, hipotensión, un exantema eritematoso difuso \"similar a quemadura solar\", compromiso multiorgánico (renal, hepático, hematológico), y la **descamación característica de palmas y plantas 1-2 semanas después** de la fase aguda. El paso terapéutico crucial, además de la reanimación hemodinámica agresiva y los antibióticos antiestafilocócicos, es la **remoción inmediata de la fuente del foco toxígeno** (en este caso, el tampón retenido), ya que mientras la fuente de producción de toxina permanezca in situ, el shock puede persistir y ser refractario al tratamiento de soporte, independientemente de cuán agresivo sea este último.",
     keyPoints: [
-    "Mujer joven con uso de tampón de alta absorción + fiebre alta + hipotensión + exantema difuso \"quemadura solar\" + falla multiorgánica.; Descamación de palmas/plantas 1-2 semanas después de la fase aguda.",
-    "Síndrome de Shock Tóxico Estafilocócico. Paso terapéutico crucial: REMOVER inmediatamente la fuente del foco toxígeno (tampón, empaque quirúrgico, etc.), además de reanimación y antibióticos antiestafilocócicos.",
-    "Infectología / Síndrome de Shock Tóxico Estafilocócico."
-],
+      "Mujer joven con uso de tampón de alta absorción + fiebre alta + hipotensión + exantema difuso \"quemadura solar\" + falla multiorgánica.",
+      "Descamación de palmas/plantas 1-2 semanas después de la fase aguda.",
+      "Síndrome de Shock Tóxico Estafilocócico. Paso terapéutico crucial: REMOVER inmediatamente la fuente del foco toxígeno (tampón, empaque quirúrgico, etc.), además de reanimación y antibióticos antiestafilocócicos.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-43",
@@ -222,10 +222,10 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "Esta familia presenta una **Intoxicación por Monóxido de Carbono (CO)**, típicamente originada por combustión incompleta de gas en espacios cerrados y mal ventilados (calentadores, estufas, motores), una causa frecuente e importante de intoxicación accidental, especialmente en climas fríos. El CO se une a la hemoglobina con una afinidad aproximadamente 200 veces mayor que el oxígeno, formando **carboxihemoglobina**, que desplaza al oxígeno y además altera la curva de disociación de la hemoglobina, dificultando la liberación de oxígeno a los tejidos (hipoxia tisular real a pesar de \"saturación normal\"). La razón crítica por la que la **pulsioximetría convencional es engañosa** es que este dispositivo mide la absorción de luz a solo dos longitudes de onda, y **no puede distinguir entre oxihemoglobina y carboxihemoglobina**, interpretando erróneamente ambas como si fueran oxihemoglobina normal, generando lecturas falsamente normales o incluso elevadas mientras el paciente está gravemente hipóxico a nivel tisular. El estudio correcto es la **Cooximetría** (parte de una gasometría arterial o venosa con el equipo adecuado), que mide directamente el nivel de carboxihemoglobina.",
     keyPoints: [
-    "Múltiples personas de un mismo hogar con cefalea/confusión/síncope, exposición a fuente de combustión en espacio cerrado.; Saturación de oxígeno por pulsioximetría convencional FALSAMENTE NORMAL.",
-    "Intoxicación por Monóxido de Carbono. La pulsioximetría convencional NO sirve (no distingue carboxihemoglobina de oxihemoglobina). Estudio correcto: Cooximetría. Tratamiento: Oxígeno al 100% (considerar cámara hiperbárica en casos severos).",
-    "Toxicología / Intoxicación por Monóxido de Carbono."
-],
+      "Múltiples personas de un mismo hogar con cefalea/confusión/síncope, exposición a fuente de combustión en espacio cerrado.",
+      "Saturación de oxígeno por pulsioximetría convencional FALSAMENTE NORMAL.",
+      "Intoxicación por Monóxido de Carbono. La pulsioximetría convencional NO sirve (no distingue carboxihemoglobina de oxihemoglobina). Estudio correcto: Cooximetría. Tratamiento: Oxígeno al 100% (considerar cámara hiperbárica en casos severos).",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-46",
@@ -311,10 +311,10 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Cefalea en Racimos (Cluster Headache)**, una cefalea trigémino-autonómica caracterizada por episodios de dolor severo, estrictamente unilateral, periorbitario/temporal, de corta duración (15-180 minutos), que ocurren de forma agrupada (\"en racimo\") durante semanas o meses, frecuentemente con periodicidad circadiana notable (mismo horario cada día/noche). La clave diagnóstica es la asociación con **síntomas autonómicos ipsilaterales** (lagrimeo, congestión nasal, ptosis/miosis parcial) y la **agitación/inquietud** del paciente durante el episodio (contrastando marcadamente con la migraña, donde el paciente busca reposo en oscuridad y quietud). El tratamiento agudo de primera línea, para abortar rápidamente el episodio en curso, es el **Oxígeno al 100% con mascarilla de alto flujo** (típicamente 12-15 L/min durante 15-20 minutos) y/o el **Sumatriptán subcutáneo** (de acción más rápida que la vía oral), ambos con evidencia sólida de eficacia específicamente en esta entidad.",
     keyPoints: [
-    "Dolor UNILATERAL periorbitario/temporal severo, de corta duración, en \"racimos\" (agrupados en el tiempo, periodicidad circadiana).; Síntomas autonómicos ipsilaterales (lagrimeo, congestión nasal, Horner parcial) + AGITACIÓN (no reposo, a diferencia de la migraña).",
-    "Cefalea en Racimos (Cluster Headache). Tratamiento agudo de primera línea: Oxígeno al 100% alto flujo y/o Sumatriptán subcutáneo. Predomina en hombres.",
-    "Cefaleas Primarias / Cefalea en Racimos."
-],
+      "Dolor UNILATERAL periorbitario/temporal severo, de corta duración, en \"racimos\" (agrupados en el tiempo, periodicidad circadiana).",
+      "Síntomas autonómicos ipsilaterales (lagrimeo, congestión nasal, Horner parcial) + AGITACIÓN (no reposo, a diferencia de la migraña).",
+      "Cefalea en Racimos (Cluster Headache). Tratamiento agudo de primera línea: Oxígeno al 100% alto flujo y/o Sumatriptán subcutáneo. Predomina en hombres.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-48",

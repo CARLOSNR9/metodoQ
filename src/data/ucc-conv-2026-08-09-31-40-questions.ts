@@ -43,9 +43,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Hepatitis Alcohólica Aguda Severa, una entidad inflamatoria letal que ocurre tras episodios de ingesta masiva (binge drinking) crónica. El diagnóstico clínico-bioquímico es típico: AST > ALT (ratio > 2, pero raramente mayores a 500 U/L, a diferencia de las hepatitis virales), ictericia profunda y coagulopatía. Cuando el Índice de Maddrey es ≥ 32 (o el MELD > 20), la mortalidad a un mes supera el 30-50%, y está formalmente indicado el inicio de Prednisolona a dosis altas (40 mg/día por 28 días) para bloquear la tormenta de citoquinas hepáticas. SIN EMBARGO, el paciente alcohólico es severamente inmunosuprimido, y la causa número uno de mortalidad en la Hepatitis Alcohólica es la Infección / Sepsis. Las guías de la AASLD y EASL dictaminan que los esteroides están ESTRICTAMENTE CONTRAINDICADOS si el paciente cursa con sepsis, hemorragia gastrointestinal activa o falla renal. Antes de dar la pastilla de Prednisolona, es obligatorio hacer una \"búsqueda implacable\" de infecciones: hemocultivos, urocultivo, Rx de tórax y una Paracentesis diagnóstica para descartar Peritonitis Bacteriana Espontánea (PBE).",
     keyPoints: [
-      "Alcohólico crónico que debuta con Ictericia franca + Fiebre + Relación AST/ALT > 2.; Índice de Maddrey alto (> 32).",
+      "Alcohólico crónico que debuta con Ictericia franca + Fiebre + Relación AST/ALT > 2.",
+      "Índice de Maddrey alto (> 32).",
       "Hepatitis Alcohólica Severa. El tratamiento de oro es la Prednisolona. Requisito vital: DESCARTAR INFECCIÓN primero. Dar esteroides a un cirrótico/alcohólico que ya tiene una infección latente es una sentencia de muerte por choque séptico.",
-      "Hepatopatías Tóxicas / Hepatitis Alcohólica.",
     ],
   },
   {
@@ -87,9 +87,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con una severa Intoxicación por Organofosforados (insecticidas agrícolas). Estos venenos son potentes inhibidores irreversibles de la enzima Acetilcolinesterasa, lo que provoca una inundación masiva de Acetilcolina en las sinapsis. Esta sobredosis ataca a dos tipos de receptores: 1) Receptores Muscarínicos (parasimpáticos), causando el síndrome SLUDGE (Salivación, Lagrimeo, Urinación, Diarrea, GI cramps, Emesis), bradicardia y miosis. 2) Receptores Nicotínicos (placa neuromuscular), causando fasciculaciones musculares, seguidas de debilidad profunda y parálisis flácida mortal del diafragma. La Atropina es el antídoto vital inicial, pero OJO: solo bloquea los receptores muscarínicos. Seca el moco, acelera el corazón y dilata la pupila, pero NO TIENE NINGÚN EFECTO sobre los receptores nicotínicos del músculo. Para evitar que el niño muera por asfixia neuromuscular, es OBLIGATORIO administrar Pralidoxima (una oxima). Las oximas actúan como \"palancas químicas\" que arrancan el fósforo de la enzima colinesterasa, reactivándola. Al reactivar la enzima, esta destruye la acetilcolina en el músculo y la parálisis diafragmática y las fasciculaciones desaparecen.",
     keyPoints: [
-      "Paciente rural/agrícola con miosis, sialorrea (\"inundado en sus líquidos\") y bradicardia.; Fasciculaciones musculares difusas (temblor de la piel).",
+      "Paciente rural/agrícola con miosis, sialorrea (\"inundado en sus líquidos\") y bradicardia.",
+      "Fasciculaciones musculares difusas (temblor de la piel).",
       "Intoxicación por Organofosforados. La Atropina salva los bronquios (secando secreciones, revirtiendo lo muscarínico). La Pralidoxima salva el músculo y la respiración (revirtiendo lo nicotínico). Ambas son indispensables en intoxicación moderada a grave.",
-      "Toxicología Pediátrica / Organofosforados.",
     ],
   },
   {
@@ -130,9 +130,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una de las emergencias arrítmicas más traicioneras de la cardiología: una Fibrilación Auricular Preexcitada (Fibrilación Auricular en un paciente con Síndrome de Wolff-Parkinson-White - WPW). La clínica de \"Taquicardia ancha, irregular y EXTREMADAMENTE rápida (>200-250 lpm)\" es el grito de esta patología. Fisiológicamente, la aurícula está fibrilando (disparando a 400 lpm). En una persona normal, el Nodo AV actúa como \"portero\", dejando pasar solo unos 120-150 latidos. Pero este joven tiene una Vía Accesoria (Haz de Kent) anómala. La vía accesoria no tiene portero ni \"freno de velocidad\". Por lo tanto, los impulsos caóticos de la aurícula bajan por la vía accesoria directamente al ventrículo a velocidades de hasta 300 lpm. La REGLA DE ORO PROHIBITIVA (AHA/ACC): Cualquier medicamento que frene o bloquee el Nodo AV (Adenosina, Betabloqueadores, Verapamilo, Digoxina y hoy en día también la Amiodarona) está PROSCRITO. Si tú cierras la \"puerta normal\" (el nodo AV), el 100% de la energía eléctrica pasará obligatoriamente por la Vía Accesoria a velocidad de rayo, transformando el ritmo en una Fibrilación Ventricular instantánea y letal. El tratamiento de elección en el paciente estable es el bloqueo directo de la vía accesoria con Procainamida o Ibutilida. (Si está inestable, Cardioversión eléctrica al instante).",
     keyPoints: [
-      "Paciente joven con antecedente de WPW (onda delta).; ECG agudo: Taquicardia IRREGULAR, de QRS ANCHO y MUY rápida (> 200 lpm).",
+      "Paciente joven con antecedente de WPW (onda delta).",
+      "ECG agudo: Taquicardia IRREGULAR, de QRS ANCHO y MUY rápida (> 200 lpm).",
       "Fibrilación Auricular en WPW (FA Preexcitada).\nManiobra mortal: Dar bloqueadores del nodo AV (los ABCD: Adenosina, Beta-blockers, Calcium channel blockers, Digoxin, y Amiodarona). Tratamiento correcto: Procainamida IV o Cardioversión.",
-      "Urgencias Cardiovasculares / Arritmias y WPW.",
     ],
   },
   {
@@ -173,9 +173,11 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El neonato cursa con el Síndrome de DiGeorge (Síndrome de deleción 22q11.2), una anomalía genética originada por un defecto en el desarrollo de la tercera y cuarta bolsas faríngeas embrionarias. La presentación clínica es una tríada letal en la primera semana de vida si no se reconoce: 1) Hipocalcemia severa (debido a la aplasia o hipoplasia de las glándulas paratiroides); 2) Inmunodeficiencia T (debido a la ausencia de la glándula del timo, corroborada por la ausencia de la sombra tímica en la radiografía); y 3) Cardiopatías Conotruncales (Tronco Arterioso, Tetralogía de Fallot, o Arco Aórtico Interrumpido). A diferencia de otras causas de convulsiones neonatales (hipoglucemia, asfixia o meningitis), las convulsiones que aparecen súbitamente al tercer o cuarto día de vida acompañadas de tetania (espasmo carpopedal, estridor laríngeo) son el grito clínico patognomónico de la hipocalcemia severa. El diagnóstico se confirma mediante el test genético de hibridación in situ fluorescente (FISH) o microarreglos buscando la microdeleción 22q11.2.",
     keyPoints: [
-      "Neonato que convulsiona y tiene Tétanos/estridor entre el día 3 y 5 de vida.; Laboratorio: Hipocalcemia profunda (Sodio y Glucosa normales).; Radiografía: Ausencia de timo (sombra cardíaca desnuda arriba).; Malformación del corazón: Defecto conotruncal (Tronco Arterioso).",
+      "Neonato que convulsiona y tiene Tétanos/estridor entre el día 3 y 5 de vida.",
+      "Laboratorio: Hipocalcemia profunda (Sodio y Glucosa normales).",
+      "Radiografía: Ausencia de timo (sombra cardíaca desnuda arriba).",
+      "Malformación del corazón: Defecto conotruncal (Tronco Arterioso).",
       "Síndrome de DiGeorge (Microdeleción 22q11.2). Las convulsiones son el debut por la caída abrupta del calcio al perderse el soporte de calcio materno transplacentario sin tener glándulas paratiroides propias para reponerlo.",
-      "Genética / Endocrinología Neonatal.",
     ],
   },
   {
@@ -217,9 +219,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Meningitis por Cryptococcus neoformans, la neuroinfección fúngica más letal y frecuente en el VIH avanzado. Clásicamente tiene un debut \"silencioso\": poco dolor, poca fiebre, sin gran rigidez meníngea, pero sí un cuadro subagudo que nubla el cerebro. La Tinta China positiva (levaduras con cápsulas gigantes transparentes) hace el diagnóstico microscópico. Sin embargo, la causa inmediata de muerte y ceguera permanente por compresión del nervio óptico en esta infección no es el hongo per se, sino la inmensa Hipertensión Intracraneal (Presión de Apertura habitualmente > 250 mmH2O) generada por las enormes cápsulas de polisacáridos del hongo que tapan las vellosidades aracnoideas. A diferencia de las masas tumorales o bacterianas, las guías de la IDSA dictan que la hipertensión de la meningitis criptocócica exige manejo mecánico agresivo primario: se deben hacer Punciones Lumbares diarias o seriadas extrayendo de 20 a 30 mL de líquido LCR en cada sesión hasta que la presión de apertura baje a valores seguros (<200 mmH2O).",
     keyPoints: [
-      "Paciente VIH con CD4 < 100 y cefalea de varias semanas de evolución.; Punción Lumbar con Presión de Apertura Altísima (>250 mmH2O) + Tinta china positiva.; Examen neurológico con parálisis del VI par (el nervio más frágil ante el aumento de la presión en la cabeza).",
+      "Paciente VIH con CD4 < 100 y cefalea de varias semanas de evolución.",
+      "Punción Lumbar con Presión de Apertura Altísima (>250 mmH2O) + Tinta china positiva.",
+      "Examen neurológico con parálisis del VI par (el nervio más frágil ante el aumento de la presión en la cabeza).",
       "Meningitis Criptocócica. Principal causa de muerte/ceguera: La Hipertensión intracraneal. Terapia vital paralela a los antifúngicos: Punciones Lumbares Terapéuticas diarias.",
-      "Infecciones Oportunistas SNC / Meningitis Fúngica.",
     ],
   },
   {
@@ -260,9 +263,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Íleo Meconial, una obstrucción mecánica del intestino terminal (íleon) producida por un meconio patológicamente espeso, viscoso y deshidratado (\"cemento\"). Este tipo de meconio es el sello de la insuficiencia exocrina pancreática severa intrauterina, y es la primera manifestación clínica de la Fibrosis Quística (FQ) en aproximadamente el 15-20% de los recién nacidos afectados (casi el 90-100% de los niños con íleo meconial resultan tener FQ tras pruebas genéticas o de sudor). La radiografía es mágica en esta patología: al estar el meconio tan seco como pegamento, el gas ingerido por el bebé se mezcla con el moco duro y produce la imagen en \"Burbuja de Jabón o Vidrio Esmerilado\" (Signo de Neuhauser) en fosa ilíaca derecha. Para tratarlo sin bisturí, la indicación de oro en un niño estable es la realización de un Enema con Contraste Hiperosmolar hidrosoluble (Gastrografin / Diatrizoato de Meglumina) bajo fluoroscopia. Este contraste no solo dibuja el \"Microcolon\" característico por falta de uso, sino que por su alta osmolaridad arrastra litros de agua libre desde los vasos sanguíneos hacia la luz intestinal, disolviendo y \"derritiendo\" el meconio como un lavavajillas potente, desobstruyendo al bebé de manera curativa en más del 60% de los casos.",
     keyPoints: [
-      "Neonato que no bota meconio + Vómito Bilioso + Distensión abdominal.; Radiografía: Aspecto en \"burbuja de jabón\" o vidrio esmerilado en fosa ilíaca derecha.; Tacto Rectal vacío (sin expulsión explosiva, a diferencia de Hirschsprung).",
+      "Neonato que no bota meconio + Vómito Bilioso + Distensión abdominal.",
+      "Radiografía: Aspecto en \"burbuja de jabón\" o vidrio esmerilado en fosa ilíaca derecha.",
+      "Tacto Rectal vacío (sin expulsión explosiva, a diferencia de Hirschsprung).",
       "Íleo Meconial. Diagnóstico/Tratamiento 2x1: Enema con Gastrografin (fluídifica el meconio denso). Condición genética madre absoluta: Fibrosis Quística (Gen CFTR).",
-      "Cirugía Neonatal / Fibrosis Quística.",
     ],
   },
   {
@@ -303,9 +307,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente fue víctima de una de las iatrogenias más trágicas en medicina: la Mielinólisis Pontina Central (Síndrome de Desmielinización Osmótica - SDO) por corrección ultra-rápida de una hiponatremia crónica. Fisiopatológicamente, cuando el cuerpo sufre de un sodio bajo durante varios días, el cerebro expulsa osmolitos orgánicos (como taurina y glutamato) de sus células para \"deshincharse\" y sobrevivir en un mar diluido. Si el médico en urgencias administra sal muy rápido (aumentó 20 mEq en 12 horas), la sangre se vuelve extremadamente salada en comparación con el cerebro. Por simple ósmosis, la sangre \"chupa\" toda el agua de los oligodendrocitos (células productoras de mielina), deshidratándolos brutalmente y matándolos. Esta destrucción ocurre patognomónicamente en el Puente de Varolio (Protuberancia) en el tronco encefálico. A los 2 o 3 días, la paciente sufre un \"Síndrome de Cautiverio\" (Locked-in syndrome): la mente, la corteza y el pensamiento están 100% intactos y despiertos, pero todos los cables motores motores que bajan por el puente hacia el cuerpo se cortaron. La paciente es prisionera en su propio cuerpo, moviendo solo los ojos verticalmente. La regla universal innegociable es NUNCA corregir el sodio más de 8 mEq/L en 24 horas.",
     keyPoints: [
-      "Paciente con Hiponatremia profunda (<120 mEq/L), usualmente alcohólicos, desnutridos o con falla hepática.; Terapia de líquidos agresiva o infusión hipertónica (el Sodio sube más de 8-10 mEq en 24h).; A los 2-6 días: Cuadriplejia espástica, Disartria (no puede hablar) o Síndrome de Cautiverio (solo parpadea).",
+      "Paciente con Hiponatremia profunda (<120 mEq/L), usualmente alcohólicos, desnutridos o con falla hepática.",
+      "Terapia de líquidos agresiva o infusión hipertónica (el Sodio sube más de 8-10 mEq en 24h).",
+      "A los 2-6 días: Cuadriplejia espástica, Disartria (no puede hablar) o Síndrome de Cautiverio (solo parpadea).",
       "Mielinólisis Pontina Central. Causa: Corrección muy rápida del sodio crónico (el agua es arrancada de la mielina pontina, necrosándola irreversiblemente).",
-      "Medio Interno y Electrolitos / Complicaciones Iatrogénicas Neurológicas.",
     ],
   },
   {
@@ -347,9 +352,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente tiene Hemofilia A Severa y acaba de sufrir un Trauma Craneoencefálico (TCE). En el paciente hemofílico severo, el \"trauma leve\" no existe, especialmente si involucra el cráneo. La hemorragia intracraneal (HIC) es la principal causa de muerte en estos pacientes. El sangrado microscópico intracraneano puede estar ocurriendo de forma completamente silente a pesar de un examen neurológico impecable inicial y un Glasgow 15/15. La regla de oro suprema en las urgencias de la hemofilia dictamina que ante cualquier trauma de cabeza, cuello o abdomen, el tratamiento de rescate es PRIMERO ADMINISTRAR FACTOR DE COAGULACIÓN (a dosis tope, llevando el nivel de actividad plasmática al 100%), y SEGUNDO SOLICITAR LA TOMOGRAFÍA DE CRÁNEO. Nunca se debe retrasar la infusión del factor deficitario esperando a ver si \"la imagen muestra sangrado\" o si \"el niño pierde el conocimiento\", porque cuando eso ocurra el volumen de sangre intra-parenquimatoso será masivo, herniante y frecuentemente fatal.",
     keyPoints: [
-      "Paciente con Hemofilia severa (<1%).; Trauma en cabeza/SNC, incluso si luce \"inofensivo, sin síntomas, sin chichones grandes\" y Glasgow 15/15.; Decisión de orden médico urgente.",
+      "Paciente con Hemofilia severa (<1%).",
+      "Trauma en cabeza/SNC, incluso si luce \"inofensivo, sin síntomas, sin chichones grandes\" y Glasgow 15/15.",
+      "Decisión de orden médico urgente.",
       "Protocolo \"Factor Primero, Imágenes Después\". Infusión inmediata de Factor VIII (o Factor IX) a meta del 100%. Reemplazar primero frena la hemorragia silente.",
-      "Urgencias Hematológicas Pediátricas / Hemofilia.",
     ],
   },
   {
@@ -388,9 +394,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con Hipertensión Pulmonar Tromboembólica Crónica (HPTEC), conocida como la patología del Grupo 4 de las guías de Hipertensión Pulmonar (ESC/ERS). Esta enfermedad ocurre cuando un coágulo de TEP antiguo no logra disolverse por completo, transformándose en una cicatriz fibrótica que tapiza y obstruye crónicamente el lecho arterial pulmonar. El cribado de elección para descartar o confirmar esta patología (y que es OBLIGATORIO en todo paciente con hipertensión pulmonar de origen no claro) es la Gammagrafía Pulmonar de Ventilación/Perfusión (V/Q Scan). Tiene una sensibilidad cercana al 100% para detectar los defectos de perfusión segmentarios crónicos. Si la gammagrafía es normal, se excluye HPTEC. La Angio-TC de tórax, aunque es excelente para el TEP agudo, tiene menor sensibilidad para detectar las bandas fibróticas delgadas en vasos distales crónicos y puede reportarse falsamente normal en pacientes con HPTEC. Solo si el V/Q Scan resulta sugerente de HPTEC, se procede al Cateterismo Derecho y la Angiografía Invasiva (gold standard anatómico) para planear la tromboendarterectomía quirúrgica.",
     keyPoints: [
-      "Paciente con antecedente de TEP hace meses/años que desarrolla disnea o falla derecha (Cor Pulmonale).; Sospecha de Hipertensión Pulmonar Grupo 4 (HPTEC).",
+      "Paciente con antecedente de TEP hace meses/años que desarrolla disnea o falla derecha (Cor Pulmonale).",
+      "Sospecha de Hipertensión Pulmonar Grupo 4 (HPTEC).",
       "El método de CRIBADO primario es el V/Q Scan (alta sensibilidad). La Angiografía invasiva es el método CONFIRMATORIO posterior.",
-      "Neumología / Hipertensión Pulmonar Tromboembólica Crónica.",
     ],
   },
   {
@@ -429,9 +435,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con un Síndrome Hemolítico Urémico (SHU) típico, la causa más común de Falla Renal Aguda en pediatría. Se caracteriza por la tríada clásica de: 1) Anemia Hemolítica Microangiopática (con esquistocitos), 2) Trombocitopenia por consumo y 3) Falla Renal Aguda. Ocurre típicamente en niños menores de 5 años tras una infección gastrointestinal (a menudo E. coli productora de toxina Shiga - O157:H7). La fisiopatología radica en que la toxina daña el endotelio vascular del riñón y otros órganos, provocando una avalancha de microtrombos plaquetarios que destruyen los glóbulos rojos que intentan pasar y tapan los glomérulos.\nPor esta razón, la administración de ANTIBIÓTICOS está formalmente CONTRAINDICADA: si matas a la bacteria con antibióticos (especialmente bactericidas), estas lisan y liberan masivamente toda su toxina Shiga almacenada hacia el torrente sanguíneo, empeorando catastróficamente el fallo renal. Asimismo, la TRANSFUSIÓN DE PLAQUETAS está proscrita: las plaquetas transfundidas actuarán como \"leña para el fuego\", alimentando los microtrombos diseminados y empeorando la isquemia renal y cerebral. El manejo del SHU típico es puramente de soporte (líquidos, diálisis si es necesaria, transfusión de eritrocitos si hay anemia severa).",
     keyPoints: [
-      "Niño pequeño con antecedente de Diarrea con Sangre hace 1-2 semanas.; Tríada aguda: Falla Renal (Creatinina alta) + Anemia (Esquistocitos) + Trombocitopenia.",
+      "Niño pequeño con antecedente de Diarrea con Sangre hace 1-2 semanas.",
+      "Tríada aguda: Falla Renal (Creatinina alta) + Anemia (Esquistocitos) + Trombocitopenia.",
       "Síndrome Hemolítico Urémico (SHU). Contraindicaciones mortales: 1) Antibióticos (liberan más toxina), 2) Antidiarreicos (retardan la expulsión de la toxina), 3) Transfusión de plaquetas (empeoran los trombos).",
-      "Nefrología Pediátrica / Microangiopatías Trombóticas.",
     ],
   }
 ];

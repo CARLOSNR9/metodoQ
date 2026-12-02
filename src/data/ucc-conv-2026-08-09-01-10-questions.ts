@@ -42,9 +42,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con una Arteritis de Células Gigantes (ACG), la vasculitis sistémica más común en adultos mayores (> 50 años). La claudicación mandibular es el síntoma más específico, pero la manifestación más temida es la afectación de las arterias ciliares posteriores y oftálmicas, que conduce a la ceguera permanente por neuropatía óptica isquémica anterior. El episodio de amaurosis fugax (\"telón que baja\") es el grito de auxilio del nervio óptico: la ceguera total irreversible es inminente. Las guías reumatológicas mundiales establecen que, ante síntomas isquémicos visuales, la administración de Corticosteroides a dosis masivas (pulsos de Metilprednisolona IV) es OBLIGATORIA e inmediata en la misma sala de urgencias. La biopsia de la arteria temporal es el gold standard diagnóstico, pero JAMÁS debe retrasar el inicio de los esteroides. Los corticoides no alteran los hallazgos histopatológicos de la biopsia si esta se realiza en los primeros 7 a 14 días tras el inicio del tratamiento.",
     keyPoints: [
-      "Anciano (> 60 años) con cefalea nueva, claudicación mandibular y VSG/PCR muy altas.; Síntomas visuales (amaurosis fugax, visión borrosa, diplopía).",
+      "Anciano (> 60 años) con cefalea nueva, claudicación mandibular y VSG/PCR muy altas.",
+      "Síntomas visuales (amaurosis fugax, visión borrosa, diplopía).",
       "Arteritis de Células Gigantes. El tratamiento es ESTEROIDES INMEDIATOS. Si hay síntomas visuales: Metilprednisolona IV. Si no hay síntomas visuales: Prednisona oral a dosis altas. Nunca esperar la biopsia para tratar.",
-      "Vasculitis de Vasos Grandes / Urgencias Oftalmológicas.",
     ],
   },
   {
@@ -83,9 +83,10 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Síndrome Hepatorrenal (SHR) tipo 1 (o SHR-LRA), una complicación catastrófica de la cirrosis avanzada, frecuentemente precipitada por infecciones como la PBE. La fisiopatología radica en una vasodilatación esplácnica extrema (por la hipertensión portal y el óxido nítrico) que \"secuestra\" la sangre en el abdomen, causando una profunda hipoperfusión renal. El riñón, que está anatómicamente sano, reacciona con una vasoconstricción compensatoria brutal de la arteria renal, llevando a la falla renal oligúrica. El diagnóstico de exclusión requiere la falta de respuesta a la expansión de volumen con Albúmina. El tratamiento de primera línea avalado por las guías es el uso de potentes vasoconstrictores esplácnicos para \"exprimir\" la sangre del abdomen y devolverla a la circulación sistémica. La Terlipresina (un análogo de la vasopresina) MÁS Albúmina IV es el régimen más efectivo. En los países donde la Terlipresina no está disponible (como en USA), se utiliza la combinación de Octreotide y Midodrina o Noradrenalina en UCI.",
     keyPoints: [
-      "Paciente con Cirrosis + Ascitis que desarrolla Falla Renal Aguda rápida.; Ausencia de respuesta renal tras suspender diuréticos y expandir con Albúmina por 48 horas.; Riñones ecográficamente normales y sedimento sin proteinuria/hematuria.",
+      "Paciente con Cirrosis + Ascitis que desarrolla Falla Renal Aguda rápida.",
+      "Ausencia de respuesta renal tras suspender diuréticos y expandir con Albúmina por 48 horas.",
+      "Riñones ecográficamente normales y sedimento sin proteinuria/hematuria.",
       "Síndrome Hepatorrenal (SHR). Tratamiento de rescate: Terlipresina + Albúmina. (La Noradrenalina también es válida en UCI). El tratamiento curativo definitivo es el trasplante hepático.",
-      "Complicaciones de la Cirrosis / Síndrome Hepatorrenal.",
     ],
   },
   {
@@ -125,9 +126,10 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Estenosis Hipertrófica del Píloro (EHP), una patología quirúrgica clásica del lactante menor (usualmente primogénitos varones entre la 3ra y 6ta semana de vida). El síntoma patognomónico es el vómito en proyectil NO bilioso (porque la obstrucción está antes de la ampolla de Vater). Al vomitar litros de contenido gástrico, el bebé pierde ácido clorhídrico (HCl) y agua. Esto desencadena el trastorno ácido-base más característico de la pediatría quirúrgica: Alcalosis Metabólica Hipoclorémica e Hipokalémica. Aunque el tratamiento definitivo es quirúrgico (Piloromiotomía), la estenosis del píloro NO ES una emergencia quirúrgica, es una EMERGENCIA MÉDICA y de reanimación hídrica. Si se anestesia y se opera a un lactante con pH de 7.55, el centro respiratorio del bulbo raquídeo (que ya está deprimido para intentar retener CO2 y compensar la alcalosis) sufrirá una apnea posoperatoria letal tras retirar el tubo endotraqueal. El cirujano NO DEBE operar hasta que el pediatra haya hidratado al bebé con Solución Salina Normal y Cloruro de Potasio (KCl) y el pH/cloro se hayan normalizado (usualmente toma 24-48 horas).",
     keyPoints: [
-      "Lactante (3 a 6 semanas) con vómitos no biliosos en proyectil y apetito voraz.; Masa epigástrica palpable (\"oliva pilórica\").; Alteración metabólica: Alcalosis metabólica hipoclorémica e hipokalémica.",
+      "Lactante (3 a 6 semanas) con vómitos no biliosos en proyectil y apetito voraz.",
+      "Masa epigástrica palpable (\"oliva pilórica\").",
+      "Alteración metabólica: Alcalosis metabólica hipoclorémica e hipokalémica.",
       "Estenosis Hipertrófica del Píloro. Regla de oro: Reanimación médica de electrolitos y fluidos OBLIGATORIA antes del quirófano para prevenir apnea anestésica.",
-      "Cirugía Pediátrica / Medio Interno.",
     ],
   },
   {
@@ -166,9 +168,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con una Disección Aórtica Stanford Tipo A (emergencia quirúrgica absoluta). Mientras entra a quirófano, la terapia anti-impulso (control de la tensión y la fuerza contráctil del corazón) es vital. La regla de oro en el manejo de la disección aórtica es el concepto físico del \"estrés de cizallamiento\" o fuerza cortante del ventrículo izquierdo sobre la pared de la aorta (dP/dt). Se DEBE administrar OBLIGATORIAMENTE primero un Betabloqueador (Esmolol o Labetalol) para bajar la frecuencia cardíaca (meta < 60 lpm) y disminuir la fuerza bruta de contracción del ventrículo. SOLO DESPUÉS de haber bloqueado los receptores beta (frenado el corazón), se puede agregar un vasodilatador potente como el Nitroprusiato para bajar la Presión Sistólica (meta 100-120 mmHg). Si se altera este orden, el paciente morirá de un desgarro fulminante.",
     keyPoints: [
-      "Dolor torácico transfixiante/desgarrador irradiado a la espalda + Asimetría de pulsos/presión en ambos brazos.; Crisis Hipertensiva severa.",
+      "Dolor torácico transfixiante/desgarrador irradiado a la espalda + Asimetría de pulsos/presión en ambos brazos.",
+      "Crisis Hipertensiva severa.",
       "Disección Aórtica. Protocolo de manejo farmacológico estricto: SIEMPRE Betabloqueador PRIMERO, Vasodilatador SEGUNDO.",
-      "Urgencias Cardiovasculares / Disección Aórtica.",
     ],
   },
   {
@@ -207,9 +209,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con una Tormenta Tiroidea, una emergencia endocrina hipermetabólica de alta letalidad. El tratamiento farmacológico requiere un bloqueo escalonado de la tiroides y de los receptores periféricos. Además del Propranolol (frena síntomas adrenérgicos y bloquea conversión de T4 a T3 en la periferia) y los Glucocorticoides (Dexametasona/Hidrocortisona, previenen crisis adrenal y bloquean conversión T4 a T3), se debe atacar a la fábrica tiroidea. El Propiltiouracilo (PTU) bloquea la SÍNTESIS de nuevas hormonas y la conversión periférica. El Yodo inorgánico a altas dosis (Solución de Lugol) se usa para aprovechar el Efecto de Wolff-Chaikoff (el exceso súbito de yodo bloquea la LIBERACIÓN temporal de las hormonas preformadas en el coloide). Sin embargo, la regla inquebrantable de la endocrinología exige que el PTU DEBE ADMINISTRARSE SIEMPRE 1 a 2 HORAS ANTES que el Yodo. Si se administra yodo antes o simultáneamente sin que las enzimas estén bloqueadas, la tiroides hiperactiva utilizará ese yodo como \"materia prima\" masiva para fabricar aún más hormonas de forma explosiva (Fenómeno de Jod-Basedow), empeorando catastróficamente la tormenta tiroidea.",
     keyPoints: [
-      "Paciente con hipertiroidismo que sufre estrés (infección/cirugía) y debuta con: Fiebre >40°C, Taquicardia >140, agitación o psicosis.; Manejo de la Tormenta Tiroidea y orden de la receta.",
+      "Paciente con hipertiroidismo que sufre estrés (infección/cirugía) y debuta con: Fiebre >40°C, Taquicardia >140, agitación o psicosis.",
+      "Manejo de la Tormenta Tiroidea y orden de la receta.",
       "Orden estricto: 1. Beta-bloqueador (Propranolol). 2. Antitiroideo (PTU o Metimazol). 3. ESPERAR 1 HORA. 4. Yodo inorgánico (Lugol). 5. Corticosteroides.",
-      "Urgencias Endocrinológicas / Tormenta Tiroidea.",
     ],
   },
   {
@@ -249,9 +251,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una Sepsis / Meningitis Neonatal Tardía. El período neonatal (primeros 28 días de vida) es terreno de tres patógenos bacterianos principales adquiridos en el canal del parto o la comunidad: Streptococcus agalactiae (Grupo B), Escherichia coli y Listeria monocytogenes. Debido a este perfil epidemiológico particular, el régimen antibiótico empírico sagrado y universal para todo neonato febril/tóxico es la combinación de Ampicilina (para cubrir espléndidamente a S. agalactiae y Listeria) más un medicamento para Gram negativos entéricos de la madre (E. coli), el cual clásicamente es un Aminoglucósido (Gentamicina). Si hay franca meningitis purulenta confirmada en LCR, muchos centros prefieren cambiar la Gentamicina por Cefotaxima debido a su superior penetración en el LCR sin toxicidad renal. El uso de Ceftriaxona en el período neonatal está fuertemente desaconsejado.",
     keyPoints: [
-      "Neonato (< 28 días de vida) con fiebre sin foco evidente o letargia.; Necesidad de inicio empírico de antibióticos por protocolo de sepsis/meningitis neonatal.",
+      "Neonato (< 28 días de vida) con fiebre sin foco evidente o letargia.",
+      "Necesidad de inicio empírico de antibióticos por protocolo de sepsis/meningitis neonatal.",
       "Ampicilina + Gentamicina (o Cefotaxima). Siempre cubrir Estreptococo B y Listeria (con la Ampicilina). La Ceftriaxona es un error iatrogénico grave en neonatología.",
-      "Infectología Neonatal / Sepsis Temprana y Tardía.",
     ],
   },
   {
@@ -290,9 +292,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente presenta la pentalogía clínica patognomónica de la Púrpura Trombocitopénica Trombótica (PTT): Anemia hemolítica microangiopática (esquizocitos, LDH alta, haptoglobina baja, Coombs negativo), Trombocitopenia por consumo, Síntomas Neurológicos fluctuantes, Falla renal aguda (usualmente leve) y Fiebre. El mecanismo fisiopatológico es la producción de un autoanticuerpo inhibitorio contra la enzima ADAMTS13. Al fallar la enzima, los megamultímeros del Factor de von Willebrand no se pueden \"recortar\" y permanecen como redes gigantes en la sangre, atrapando millones de plaquetas y formando microtrombos diseminados en el cerebro y riñón (los glóbulos rojos chocan contra estas redes y se rompen en \"esquizocitos\"). Esta es una de las mayores urgencias en hematología médica. La terapia que cambió la mortalidad histórica (de >90% a <10%) es el Recambio Plasmático Terapéutico (Plasmaféresis) URGENTE, el cual remueve el autoanticuerpo de la sangre y, al mismo tiempo, el plasma donado repone la enzima ADAMTS13 faltante. La regla de oro restrictiva de la PTT es que NUNCA SE DEBEN TRANSFUNDIR PLAQUETAS (a menos que haya sangrado catastrófico activo intracraneal incontrolable), pues añadir nuevas plaquetas a la circulación solo alimenta la formación de nuevos trombos letales (\"echar gasolina al fuego\").",
     keyPoints: [
-      "Mujer joven adulta con síntomas NEUROLÓGICOS (fluctuantes/isquémicos) + Petequias.; Laboratorio: Plaquetas muy bajas (<20k) + Anemia con ESQUIZOCITOS (Microangiopatía trombótica).",
+      "Mujer joven adulta con síntomas NEUROLÓGICOS (fluctuantes/isquémicos) + Petequias.",
+      "Laboratorio: Plaquetas muy bajas (<20k) + Anemia con ESQUIZOCITOS (Microangiopatía trombótica).",
       "Púrpura Trombocitopénica Trombótica (PTT) por déficit de ADAMTS13. Manejo: Plasmaféresis de urgencia inmediata + Corticoides. Trampa letal a evitar: La transfusión de plaquetas empírica está proscrita porque precipita trombosis masiva.",
-      "Urgencias Hematológicas / PTT.",
     ],
   },
   {
@@ -331,9 +333,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con una Hiperkalemia Severa con inestabilidad eléctrica y toxicidad cardíaca franca. En un paciente nefrópata que consume altas cargas de potasio (jugo de naranja, frutas) y se presenta con debilidad y bradicardia, el hallazgo ECG de ondas T picudas \"en tienda de campaña\", ensanchamiento letal del QRS y desaparición de las ondas P, son las señales rojas de que el nivel de potasio sérico debe estar por encima de 7.5 - 8.0 mEq/L. Este trazado sinusoidal preludia un paro cardiorrespiratorio inminente (Fibrilación Ventricular o Asistolia). El paso primario innegociable en el algoritmo de hiperkalemia grave no es intentar \"bajar\" el potasio de inmediato, sino ESTABILIZAR EL CORAZÓN. El Calcio Intravenoso (Gluconato o Cloruro de Calcio) antagoniza el efecto tóxico del potasio en la membrana celular del corazón, restaurando el umbral eléctrico de excitabilidad miocárdica en escasos de 1 a 3 minutos, previniendo la arritmia mortal mientras hacen efecto los otros medicamentos. (Ojo: El Calcio intravenoso NO BAJA los niveles séricos de potasio en lo absoluto, solo es un \"escudo eléctrico\" transitorio).",
     keyPoints: [
-      "Paciente renal crónico con debilidad, parestesias y bradicardia.; ECG: Ondas T picudas altas, PR largo, ondas P que desaparecen, o QRS ancho sinusoidal.",
+      "Paciente renal crónico con debilidad, parestesias y bradicardia.",
+      "ECG: Ondas T picudas altas, PR largo, ondas P que desaparecen, o QRS ancho sinusoidal.",
       "Hiperkalemia tóxica letal. El paso número 1 SIEMPRE es Calcio IV (Gluconato/Cloruro) para proteger la membrana miocárdica. El paso 2 es la redistribución (Insulina+Dextrosa, Salbutamol) y el paso 3 es la eliminación (Diálisis o resinas).",
-      "Medio Interno y Electrolitos / Hiperkalemia.",
     ],
   },
   {
@@ -373,9 +375,10 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "La paciente cursa con la complicación por excelencia de la Endocarditis Infecciosa del Lado Derecho (Válvula Tricúspide). A diferencia de las endocarditis del lado izquierdo (aórtica o mitral) que lanzan los émbolos hacia la circulación sistémica causando ACVs, isquemia en las piernas o infartos esplénicos, el flujo de la válvula tricúspide y del ventrículo derecho tiene un único destino: el árbol arterial de los pulmones. Es sumamente frecuente (especialmente cuando el agente causal es el destructivo y aglutinante S. aureus) que trozos de la vegetación purulenta se desprendan (\"émbolos sépticos\") e impacten masivamente en las pequeñas ramas pulmonares. Esto genera infartos pulmonares focales y abscesos pulmonares diseminados, lo cual explica clínicamente la reaparición de la fiebre, el dolor pleurítico de instauración súbita (por el infarto periférico que irrita la pleura), y la hemoptisis focal en un paciente con endocarditis tricuspídea conocida.",
     keyPoints: [
-      "Paciente con antecedente de uso de drogas intravenosas (ADVP) o uso crónico de catéteres periféricos/centrales.; Endocarditis de Válvula Tricúspide o Pulmonar.; Complicación aguda nueva: Disnea, dolor torácico pleurítico, tos y hemoptisis.",
+      "Paciente con antecedente de uso de drogas intravenosas (ADVP) o uso crónico de catéteres periféricos/centrales.",
+      "Endocarditis de Válvula Tricúspide o Pulmonar.",
+      "Complicación aguda nueva: Disnea, dolor torácico pleurítico, tos y hemoptisis.",
       "Embolismos Sépticos Pulmonares. Todo el material infeccioso desprendido del corazón derecho se filtra y estanca obligatoriamente en la vasculatura de los pulmones, provocando infartos purulentos múltiples y cavitaciones bilaterales.",
-      "Complicaciones de Endocarditis Infecciosa / Neumología.",
     ],
   },
   {
@@ -414,9 +417,9 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con un Choque Séptico Pediátrico Descompensado (inestabilidad mental, mala perfusión periférica, hiperlactatemia clínica y caída franca de la presión arterial por debajo del percentil 5 para su edad). Las guías del Surviving Sepsis Campaign pediátrico y las directrices PALS son dictatoriales respecto a la reanimación hídrica en pediatría: en el niño chocado (hipovolémico o séptico), los líquidos y antibióticos deben iniciar en los primeros 5 a 15 minutos. Si el acceso intravenoso (IV) periférico no se logra obtener en un plazo máximo de 60 a 90 segundos (o tras un máximo de 2 a 3 intentos), el personal médico debe SALTAR AUTOMÁTICAMENTE a colocar un Acceso Intraóseo (IO). La médula ósea de la tibia anterior proximal es un lecho venoso no colapsable que fluye directamente a la circulación central y asimila líquidos y medicamentos a la misma velocidad que una vía intravenosa. Retrasar esto buscando venas periféricas colapsadas condena al niño al paro cardíaco por hipovolemia celular isquémica prolongada.",
     keyPoints: [
-      "Niño o lactante críticamente inestable (Choque franco, paro cardíaco inminente, Estatus epiléptico).; Intento de canalización venosa periférica FALLIDA tras 60 - 90 segundos.",
+      "Niño o lactante críticamente inestable (Choque franco, paro cardíaco inminente, Estatus epiléptico).",
+      "Intento de canalización venosa periférica FALLIDA tras 60 - 90 segundos.",
       "Acceso Intraóseo (IO) inmediato (típicamente en la cara plana anteromedial de la tibia proximal). Es inaceptable seguir pinchando a un niño chocado o perder tiempo vital preparando catéteres venosos centrales.",
-      "Reanimación Pediátrica (PALS) / Accesos Vasculares.",
     ],
   }
 ];

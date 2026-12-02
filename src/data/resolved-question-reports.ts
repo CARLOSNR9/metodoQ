@@ -21,10 +21,6 @@ export const RESOLVED_QUESTION_REPORTS: Record<string, ResolvedQuestionReport> =
     resolvedAt: "2026-11-28T15:00:00.000Z",
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
   },
-  "ucc-conv-2025-07-05-29": {
-    resolvedAt: "2026-11-28T15:00:00.000Z",
-    note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
-  },
   "ucc-conv-2025-07-05-54": {
     resolvedAt: "2026-11-28T15:00:00.000Z",
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
@@ -70,10 +66,6 @@ export const RESOLVED_QUESTION_REPORTS: Record<string, ResolvedQuestionReport> =
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
   },
   "ucc-conv-2025-07-05-85": {
-    resolvedAt: "2026-11-28T15:00:00.000Z",
-    note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
-  },
-  "ucc-conv-2025-07-05-83": {
     resolvedAt: "2026-11-28T15:00:00.000Z",
     note: "Verificada: explicación completa, retroalimentación por opción y guardado en Mi Estudio (píldora de teoría) corregidos en el PR #70.",
   },
@@ -522,5 +514,42 @@ export const RESOLVED_QUESTION_REPORTS: Record<string, ResolvedQuestionReport> =
   "ucc-conv-2025-07-05-55": {
     resolvedAt: "2026-11-28T22:27:35.000Z",
     note: "La opción correcta incluía amiodarona, que está contraindicada en la FA preexcitada; ahora es procainamida (o ibutilida). Explicación reescrita en formato MIR y visualización arreglada.",
+  },
+  // Lote 4 · 2 dic 2026
+  "ucc-conv-2025-07-05-91": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Corregido: la explicación decía que 1:16 frente a 1:8 eran «dos diluciones»; es una sola. La indicación es el tratamiento materno con eritromicina (inadecuado). Explicación, retroalimentación, puntos clave y teoría del profe reescritos. En el repaso de simulacros ahora se ve la explicación del profe y se puede guardar en Mi Estudio; puntos clave separados (ya no van pegados con «;»).",
+  },
+  "ucc-conv-2025-07-05-29": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Tiempos de suspensión ajustados a la Endocrine Society (diuréticos y espironolactona ≥4 semanas; ARA-II ≥2) y teoría del profe nueva. En el repaso de simulacros ahora se ve la explicación del profe y se puede guardar en Mi Estudio; puntos clave separados (ya no van pegados con «;»).",
+  },
+  "ucc-conv-2025-07-05-83": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Punto clave corregido («dosis de estrés» → pulsos de metilprednisolona IV). En el repaso de simulacros ahora se ve la explicación del profe y se puede guardar en Mi Estudio; puntos clave separados (ya no van pegados con «;»).",
+  },
+  "ucc-conv-2025-07-05-17": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Contenido verificado (clave B correcta). En el repaso de simulacros ahora se ve la explicación del profe y se puede guardar en Mi Estudio; puntos clave separados (ya no van pegados con «;»).",
+  },
+  "ucc-conv-2025-07-19-62": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "El enunciado ahora dice que el Gram no muestra gérmenes, y la explicación aclara que cristales e infección pueden coexistir (Gram y cultivo antes de infiltrar). Clave A verificada. En el repaso de simulacros ahora se ve la explicación del profe y se puede guardar en Mi Estudio; puntos clave separados (ya no van pegados con «;»).",
+  },
+  "univalle-derm-59": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Revisada: clave correcta. El resumen visible ahora incluye el tratamiento (albendazol o ivermectina).",
+  },
+  "univalle-derm-14": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Revisada: clave correcta. El resumen visible ahora dice que son premalignas (precursoras del carcinoma escamocelular).",
+  },
+  "univalle-derm-03": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Revisada sin cambios de contenido: clave correcta y explicación completa; los reportes coinciden con el arreglo de visualización del 28 nov.",
+  },
+  "univalle-diag-06": {
+    resolvedAt: "2026-12-02T04:15:00.000Z",
+    note: "Revisada: clave correcta. La conducta (hospitalizar + cristaloides IV) ahora aparece en el resumen visible y no solo dentro de la píldora.",
   },
 };

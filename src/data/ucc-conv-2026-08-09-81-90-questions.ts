@@ -45,9 +45,10 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con Hipertensión Arterial Pulmonar (HAP) asociada a Esclerosis Sistémica limitada. En la esclerodermia, hay dos formas de dañar el pulmón: 1) La variante difusa produce Fibrosis Pulmonar Intersticial (el pulmón se vuelve pequeño y rígido, CVF muy baja, crepitantes tipo velcro = HTP Grupo 3). 2) La variante limitada (CREST, con anticuerpos anti-centrómero) destruye exclusivamente la vasculatura arterial pulmonar (hiperplasia de la íntima), dejando los alvéolos intactos; por ende, la espirometría es normal (CVF 90%), no hay crépitos, pero el intercambio de gases cae al piso (DLCO 35%) porque no hay capilares funcionales. Esto clasifica como HAP Grupo 1. A diferencia de la fibrosis (que requeriría inmunosupresión), el daño vascular del Grupo 1 requiere vasodilatadores pulmonares agresivos directos (Endotelina, Óxido Nítrico, Prostaciclinas) para evitar que el ventrículo derecho colapse por Cor Pulmonale.",
     keyPoints: [
-      "Paciente con Esclerodermia Limitada (CREST) o anticuerpos anti-centrómero.; Disnea + Espirometría Normal + DLCO muy baja.; P2 fuerte y dilatación derecha en ecocardiograma.",
+      "Paciente con Esclerodermia Limitada (CREST) o anticuerpos anti-centrómero.",
+      "Disnea + Espirometría Normal + DLCO muy baja.",
+      "P2 fuerte y dilatación derecha en ecocardiograma.",
       "Hipertensión Arterial Pulmonar (Grupo 1). El endotelio pulmonar se cerró. Tratamiento: Sildenafil, Macitentan/Bosentan. Los inmunosupresores NO sirven aquí porque no hay alveolitis fibrosante.",
-      "Complicaciones de la Esclerodermia / Neumología.",
     ],
   },
   {
@@ -89,9 +90,11 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un Síndrome Inflamatorio Multisistémico Pediátrico (MIS-C / PIMS), la letal complicación post-infecciosa que surgió con el SARS-CoV-2. Clínicamente es el gran simulador: \"imita\" a la Enfermedad de Kawasaki (ojos rojos, rash, labios fisurados), pero ocurre típicamente en niños mayores/escolares (a diferencia del Kawasaki que afecta a < 5 años) y se distingue por una presentación gastrointestinal fulminante (dolor abdominal severo, vómitos, diarrea) que progresa violentamente hacia el Choque Cardiogénico y Vasopléjico (disfunción ventricular severa, FEVI en el suelo). Es una reacción hiperinflamatoria mediada por macrófagos que ocurre de 3 a 6 semanas DESPUÉS de la infección aguda por COVID-19. El tratamiento de rescate validado a nivel mundial exige apagar el sistema inmune con una terapia dual INMEDIATA: IGIV a 2 g/kg MÁS Metilprednisolona intravenosa a dosis de pulso, junto con inotrópicos (Milrinona/Epinefrina) para sostener al miocardio aturdido.",
     keyPoints: [
-      "Niño escolar (6-12 años) que se presenta como \"Kawasaki\" pero en estado de CHOQUE profundo.; Síntomas gastrointestinales muy severos que simulan apendicitis.; Disfunción del ventrículo izquierdo aguda (miocarditis fulminante).; Antecedente reciente de COVID-19.",
+      "Niño escolar (6-12 años) que se presenta como \"Kawasaki\" pero en estado de CHOQUE profundo.",
+      "Síntomas gastrointestinales muy severos que simulan apendicitis.",
+      "Disfunción del ventrículo izquierdo aguda (miocarditis fulminante).",
+      "Antecedente reciente de COVID-19.",
       "MIS-C (PIMS). Tratamiento urgente: Inmunomodulación masiva (IGIV + Esteroides) y soporte en UCIP.",
-      "Infectología Pediátrica / MIS-C.",
     ],
   },
   {
@@ -134,9 +137,10 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "La paciente cursa con una Hepatotoxicidad Aguda Severa por sobredosis de Paracetamol (Acetaminofén) de presentación TARDÍA. La regla inquebrbindable de urgencias es que el Nomograma de Rumack-Matthew, que guía el inicio de la N-Acetilcisteína (NAC) basado en los niveles de la droga en sangre, es válido ÚNICA Y EXCLUSIVAMENTE para presentaciones agudas únicas entre las 4 y las 24 horas tras la ingesta. Si el paciente consulta después de 24 horas, la droga ya ha sido metabolizada a NAPQI (el metabolito tóxico) y los niveles séricos de acetaminofén en sangre saldrán bajos o indetectables, dando una falsa sensación de seguridad. Sin embargo, el hígado ya se está necrosando (AST y ALT en miles). En estos casos de presentación tardía, el nivel de sangre no importa: si hay elevación de transaminasas, ictericia o coagulopatía, la N-Acetilcisteína (NAC) intravenosa debe iniciarse DE INMEDIATO. La NAC administrada tardíamente (incluso después de la falla hepática) ha demostrado mejorar espectacularmente el flujo sanguíneo microvascular hepático, la oxigenación y la supervivencia global (reduciendo el riesgo de muerte por falla fulminante).",
     keyPoints: [
-      "Ingesta masiva de Paracetamol hace MÁS de 24 horas o ingestas escalonadas repetitivas.; Transaminasas (AST/ALT) elevadísimas.; Duda de urgencias: ¿Aplicar o no el Normograma de Rumack-Matthew?",
+      "Ingesta masiva de Paracetamol hace MÁS de 24 horas o ingestas escalonadas repetitivas.",
+      "Transaminasas (AST/ALT) elevadísimas.",
+      "Duda de urgencias: ¿Aplicar o no el Normograma de Rumack-Matthew?",
       "El Normograma no sirve post-24 horas. Iniciar NAC empíricamente al instante. Un nivel bajo de acetaminofén en este punto no descarta la toxicidad mortal en curso.",
-      "Toxicología / Intoxicación por Paracetamol.",
     ],
   },
   {
@@ -178,9 +182,9 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "A",
     explanation: "El paciente cursa con una Trombosis de la Vena Renal, una de las complicaciones más agudas, clásicas y temidas del Síndrome Nefrótico severo. Fisiopatológicamente, la membrana basal del glomérulo nefrótico está arruinada y permite la \"fuga\" de proteínas corporales vitales hacia el inodoro. Mientras el paciente pierde albúmina (hinchándose), también pierde agresivamente Antitrombina III, Proteína C y Proteína S (los \"frenos\" naturales de la coagulación). Simultáneamente, el hígado, en su afán por compensar la pérdida de proteínas, sintetiza y libera en exceso factores procoagulantes (Fibrinógeno, Factor VIII) y lípidos. Esto crea un estado de hipercoagulabilidad extrema. Si el niño se deshidrata un poco (por fiebre o vómitos), la sangre se estanca y forma un trombo sólido en la gran vena del riñón. La triada clínica infalible de la trombosis de la vena renal es: Dolor súbito en el flanco, Hematuria macroscópica masiva (porque el riñón se ingurgita de sangre que no puede salir y estalla hacia las vías urinarias) y un riñón gigante y doloroso a la ecografía. Requiere anticoagulación inmediata plena.",
     keyPoints: [
-      "Paciente (niño o adulto) con Síndrome Nefrótico activo (Pérdida masiva de proteínas).; Aparición súbita de Dolor de Flanco + Hematuria macroscópica + Aumento de tamaño del riñón.",
+      "Paciente (niño o adulto) con Síndrome Nefrótico activo (Pérdida masiva de proteínas).",
+      "Aparición súbita de Dolor de Flanco + Hematuria macroscópica + Aumento de tamaño del riñón.",
       "Trombosis de la Vena Renal. Causa principal: El paciente \"orinó\" todos sus anticoagulantes naturales (Pérdida de Antitrombina III por la orina).",
-      "Complicaciones del Síndrome Nefrótico / Nefrología.",
     ],
   },
   {
@@ -222,9 +226,9 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con una Intoxicación Aguda y Severa por Cocaína complicada con crisis hipertensiva extrema e isquemia miocárdica. La cocaína bloquea la recaptación presináptica de catecolaminas (noradrenalina, dopamina, serotonina), inundando los receptores adrenérgicos (tanto Alfa como Beta) y desencadenando una \"tormenta simpática\". La estimulación de los receptores Alfa-1 produce una vasoconstricción periférica brutal (que dispara la presión a 240/140), y la estimulación de los receptores Beta-1 acelera el corazón (taquicardia) y los Beta-2 provocan una leve dilatación vasodilatadora de rescate en el músculo liso periférico. La REGLA DE ORO DE TOXICOLOGÍA dicta que el uso de Betabloqueadores Puros o No Selectivos (como el Propranolol o Metoprolol) está ESTRÍCTAMENTE PROHIBIDO. Si bloqueas los receptores Beta (eliminando la poca vasodilatación protectora) sin haber bloqueado antes los receptores Alfa, toda la carga de noradrenalina choca violentamente y sin oposición contra el receptor Alfa-1. Esto genera el letal \"Efecto Alfa Sin Oposición\": la presión arterial se vuelve incontrolable, cerrando por completo las arterias coronarias y causando un infarto masivo o un ACV hemorrágico fulminante en la sala de urgencias.",
     keyPoints: [
-      "Paciente con dolor torácico, crisis hipertensiva y taquicardia.; Pupilas dilatadas y antecedente o sospecha de uso de COCAÍNA o Anfetaminas.",
+      "Paciente con dolor torácico, crisis hipertensiva y taquicardia.",
+      "Pupilas dilatadas y antecedente o sospecha de uso de COCAÍNA o Anfetaminas.",
       "Peligro extremo. Contraindicación ABSOLUTA: Betabloqueadores puros (Propranolol, Metoprolol).\nTratamiento de oro: Benzodiacepinas (Diazepam/Lorazepam para apagar el cerebro), Fentolamina (bloqueador Alfa) o Nitroglicerina para vasodilatar. (El Labetalol es mixto Alfa/Beta y es aceptable o controvertido, pero el beta puro es el asesino).",
-      "Toxicología / Drogas de Abuso / Urgencias Cardiovasculares.",
     ],
   },
   {
@@ -267,9 +271,9 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El lactante cursa con una Taquicardia Supraventricular (TSV), que es la arritmia sintomática más frecuente en la pediatría (frecuencias > 220 lpm en lactantes, QRS estrecho y regular). El eje del algoritmo PALS (Soporte Vital Avanzado Pediátrico) para las arritmias rápidas exige una respuesta automática a una sola pregunta inicial: ¿El paciente está hemodinámicamente ESTABLE o INESTABLE? Este lactante presenta compromiso de conciencia (letargia), signos de mala perfusión (cenizo, llenado capilar de 5 segundos) e hipotensión franca (choque). Está profundamente INESTABLE. En cualquier paciente pediátrico (o adulto) con una taquiarritmia y signos innegables de descompensación hemodinámica, las maniobras farmacológicas (Adenosina) o físicas (vagal) están supeditadas o reemplazadas por la inmediatez de la electricidad. La conducta universal salvavidas es la Cardioversión Eléctrica Sincronizada inmediata, ya que el gasto cardíaco está a punto de colapsar a paro cardiorrespiratorio en asistolia o fibrilación ventricular.",
     keyPoints: [
-      "Lactante con FC > 220 lpm (TSV).; Signos de choque inminente: Letargia, frialdad, hipotensión.",
+      "Lactante con FC > 220 lpm (TSV).",
+      "Signos de choque inminente: Letargia, frialdad, hipotensión.",
       "El algoritmo de Inestabilidad. Si está INESTABLE, la electricidad gana a los medicamentos = Cardioversión Sincronizada (0.5 a 1 J/kg). Si estuviera rosado, sonriente y con buena presión (ESTABLE), la Adenosina sería la respuesta perfecta.",
-      "Reanimación Pediátrica (PALS) / Taquicardia Supraventricular.",
     ],
   },
   {
@@ -311,9 +315,9 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Enfermedad por Crioaglutininas (Anemia Hemolítica Autoinmune por Anticuerpos Fríos). Es un trastorno mediado casi exclusivamente por un anticuerpo gigante, la Inmunoglobulina M (IgM). Cuando la sangre del paciente pasa por las zonas frías del cuerpo (manos, nariz, orejas a <30°C), los anticuerpos IgM se pegan a los glóbulos rojos, los aglutinan violentamente (formando tapones que causan la acrocianosis dolorosa) y activan la cascada del complemento de forma brutal. Al regresar a las zonas \"calientes\" del tronco (37°C), la IgM se despega de la célula y huye, pero deja clavada en el eritrocito la \"bomba\" del complemento (la proteína C3d), la cual destruye el glóbulo en la sangre (hemólisis intravascular). Por esto, cuando el patólogo hace el Test de Coombs Directo, no encuentra anticuerpos IgG pegados, solo encuentra \"cenizas del crimen\": la proteína C3d del complemento adherida. A diferencia de la anemia hemolítica caliente (IgG), la enfermedad por crioaglutininas (IgM) NO RESPONDE a corticosteroides ni a la esplenectomía. El tratamiento curativo/supresor primario, más allá de prohibirle al paciente el contacto con el frío, es el uso de Rituximab para destruir el clon de linfocitos B que fabrica la IgM tóxica.",
     keyPoints: [
-      "Paciente mayor con anemia hemolítica e ictericia + Fenómenos de frío (dedos azules dolorosos en invierno).; Marcador Pivote: Coombs Directo POSITIVO para C3d, pero NEGATIVO para IgG.",
+      "Paciente mayor con anemia hemolítica e ictericia + Fenómenos de frío (dedos azules dolorosos en invierno).",
+      "Marcador Pivote: Coombs Directo POSITIVO para C3d, pero NEGATIVO para IgG.",
       "Enfermedad por Crioaglutininas (Anticuerpos Fríos IgM). No intentes tratar con esteroides. Evitar frío, calentar la sangre para transfusiones y dar Rituximab es el estándar de oro.",
-      "Anemias Hemolíticas Inmunitarias / Hematología.",
     ],
   },
   {
@@ -355,9 +359,10 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con Epiglotitis Aguda, la emergencia supraglótica más letal de la infancia. La triada de oro histórica en niños no vacunados (por Haemophilus influenzae tipo b) es: 1) Fiebre alta de inicio brutal, 2) Posición de trípode (el niño intenta mantener la vía abierta mecánicamente), 3) Sialorrea masiva (babeo porque le duele tanto tragar que prefiere dejar que la saliva caiga) y aspecto tóxico, con AUSENCIA de tos (lo que lo diferencia del crupe, que tiene la clásica \"tos perruna\"). El tejido de la epiglotis está rojo cereza y tan edematizado que apenas deja pasar un hilo de aire. La REGLA UNIVERSAL E INFALIBLE de la reanimación es prohibir absolutamente la manipulación física de la boca o el uso de baja lenguas en urgencias, y prohibir alterar/estresar al niño (sin vías venosas forzadas ni llanto). Si la espátula toca la epiglotis inflamada o el niño entra en pánico, los músculos de la laringe sufrirán un espasmo reflejo de rebote, cerrando herméticamente y para siempre el milímetro de vía aérea que quedaba abierto, matando al niño por asfixia antes de lograr una traqueostomía. La única acción médica aceptable es llamar al anestesiólogo y al otorrino, y llevar al niño calmadamente al quirófano para dormirlo suavemente e intubarlo en un ambiente hiper-controlado, donde un bisturí está listo para abrir el cuello (traqueostomía) si falla el tubo.",
     keyPoints: [
-      "Niño no vacunado (3 a 7 años).; Sialorrea (Babeo constante) + Ausencia de tos + Postura de trípode + Fiebre tóxica.; Dolor al tragar exquisito.",
+      "Niño no vacunado (3 a 7 años).",
+      "Sialorrea (Babeo constante) + Ausencia de tos + Postura de trípode + Fiebre tóxica.",
+      "Dolor al tragar exquisito.",
       "Epiglotitis Aguda (por H. influenzae tipo b). CONTRAINDICACIÓN DE ORO: No usar baja lenguas, no acostar al niño, no hacerlo llorar. El manejo es INTUBACIÓN directiva en quirófano.",
-      "Urgencias de Vía Aérea / Infectología Pediátrica.",
     ],
   },
   {
@@ -400,9 +405,10 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "C",
     explanation: "El paciente cursa con Diabetes Insípida (DI), la complicación reina del periodo postoperatorio de las cirugías hipofisiarias y del trauma craneoencefálico. La fisiopatología es pura: al resecar la hipófisis, el cirujano corta el tallo pituitario (infundíbulo) o destruye la neurohipófisis. Al desaparecer la \"fábrica\" o el \"almacén\" de Hormona Antidiurética (ADH/Vasopresina), las \"puertas de salida de agua\" en el riñón se quedan abiertas de par en par. El paciente orina litros y litros de agua pura (poliuria de 6L a 15L diarios con Osmolaridad Urinaria menor de 300), lo que concentra brutalmente su sangre, causándole Hipernatremia y deshidratación extrema (Sodio > 145, y sed insaciable para tratar de empatar la pérdida). El \"Test de Desmopresina\" (DDAVP) diferencia entre la DI Central y la DI Nefrogénica. Al inyectar la Desmopresina (ADH sintética de banco):\nSi el riñón responde cerrando el grifo y concentrando la orina maravillosamente a 600 mOsm/kg (como en la viñeta), significa que el riñón funciona perfecto y el problema era que el cerebro no le mandaba la hormona. Esto diagnostica la Diabetes Insípida Central.\nSi el riñón ignora a la pastilla y sigue botando agua diluida, significa que el problema está en los receptores del propio riñón (Diabetes Insípida Nefrogénica).",
     keyPoints: [
-      "Paciente post-Neurocirugía o post-TEC que orina LITROS incontrolables de agua transparente.; Laboratorios opuestos: Sangre muy concentrada (Hipernatremia > 145) + Orina muy diluida (Osmolaridad orina < 300).; Responde al Test de Desmopresina con aumento de la osmolaridad urinaria.",
+      "Paciente post-Neurocirugía o post-TEC que orina LITROS incontrolables de agua transparente.",
+      "Laboratorios opuestos: Sangre muy concentrada (Hipernatremia > 145) + Orina muy diluida (Osmolaridad orina < 300).",
+      "Responde al Test de Desmopresina con aumento de la osmolaridad urinaria.",
       "Diabetes Insípida Central. Tratamiento: Desmopresina (DDAVP) de por vida o de forma transitoria, según la evolución, y reposición de agua libre.",
-      "Trastornos del Sodio y Agua / Endocrinología y Neurocirugía.",
     ],
   },
   {
@@ -444,9 +450,10 @@ export const UCC_CONV_2026_08_09_81_90_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con Arteritis de Células Gigantes (ACG) o Arteritis de la Temporal. Es una vasculitis de grandes y medianos vasos que afecta predilectamente a adultos mayores (> 50 años). Las ramas de la carótida externa se inflaman y se ocluyen, generando el cuadro clásico: cefalea temporal, cuero cabelludo hipersensible y el síntoma de máximo riesgo isquémico: la claudicación mandibular. La inflamación severa sistémica se refleja en una VSG elevadísima (> 50 o 100 mm/h). La complicación más temida es que la inflamación se propague a la arteria oftálmica y ciliar posterior, causando una Neuropatía Óptica Isquémica Anterior (NOIA), que es el \"infarto del nervio óptico\", manifestándose como la pérdida súbita de visión (\"el telón negro\") en un ojo. Cuando un paciente con ACG pierde la visión o amenaza con hacerlo, la REGLA DE ORO es iniciar de inmediato pulsos de corticosteroides intravenosos (Metilprednisolona) o Prednisona oral a dosis altísimas, ANTES de la biopsia. Los esteroides detienen el proceso inflamatorio en horas y salvan el ojo contralateral de la misma suerte. La biopsia de la arteria temporal (el gold standard diagnóstico) puede realizarse hasta 1 o 2 semanas después de iniciados los esteroides sin que se borren los granulomas patognomónicos. Retrasar el tratamiento esperando la biopsia es negligencia médica que condenará a la paciente a la ceguera bilateral permanente.",
     keyPoints: [
-      "Paciente anciano (> 50 años) con Cefalea nueva, claudicación mandibular o dolor al peinarse.; Pérdida súbita de visión monocular (Amaurosis Fugax o permanente).; VSG > 50 mm/h.",
+      "Paciente anciano (> 50 años) con Cefalea nueva, claudicación mandibular o dolor al peinarse.",
+      "Pérdida súbita de visión monocular (Amaurosis Fugax o permanente).",
+      "VSG > 50 mm/h.",
       "Arteritis de Células Gigantes. Conducta inmediata: Esteroides a altas dosis (Metilprednisolona IV o Prednisona oral). NUNCA esperar la biopsia para iniciar tratamiento.",
-      "Vasculitis / Reumatología de Urgencias.",
     ],
   }
 ];

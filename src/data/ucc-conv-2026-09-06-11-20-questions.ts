@@ -133,10 +133,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Fascitis Necrotizante**, una infección de tejidos blandos rápidamente progresiva y potencialmente mortal que se disemina a lo largo de los planos fasciales. Las claves diagnósticas clásicas son el **dolor desproporcionado** en relación con los hallazgos cutáneos iniciales (que pueden parecer engañosamente leves al inicio), la progresión rápida, bullas hemorrágicas, crepitación (gas en tejidos por bacterias productoras de gas, frecuentemente polimicrobianas incluyendo anaerobios) y toxicidad sistémica con inestabilidad hemodinámica. Esta es una **emergencia quirúrgica absoluta**: el retraso en el desbridamiento se asocia directamente con aumento de la mortalidad, ya que ningún antibiótico puede penetrar adecuadamente el tejido necrótico y avascular. La conducta correcta es el **desbridamiento quirúrgico radical y urgente** (frecuentemente requiere múltiples reintervenciones), iniciado de forma simultánea con antibióticos de amplio espectro y reanimación hemodinámica agresiva, sin esperar estudios de imagen adicionales que solo retrasarían la cirugía.",
     keyPoints: [
-    "Dolor DESPROPORCIONADO a los hallazgos cutáneos + progresión rápida + bullas hemorrágicas + crepitación/gas en tejidos.; Toxicidad sistémica (fiebre, taquicardia, hipotensión, confusión).",
-    "Fascitis Necrotizante (emergencia quirúrgica). Manejo: Desbridamiento quirúrgico RADICAL Y URGENTE + Antibiótico de amplio espectro + Reanimación, TODO simultáneo, sin retrasos por estudios de imagen.",
-    "Infecciones Necrotizantes de Tejidos Blandos / Fascitis Necrotizante."
-],
+      "Dolor DESPROPORCIONADO a los hallazgos cutáneos + progresión rápida + bullas hemorrágicas + crepitación/gas en tejidos.",
+      "Toxicidad sistémica (fiebre, taquicardia, hipotensión, confusión).",
+      "Fascitis Necrotizante (emergencia quirúrgica). Manejo: Desbridamiento quirúrgico RADICAL Y URGENTE + Antibiótico de amplio espectro + Reanimación, TODO simultáneo, sin retrasos por estudios de imagen.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-14",
@@ -177,10 +177,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con un **Desprendimiento Prematuro de Placenta Normoinserta (Abruptio Placentae)**, una emergencia obstétrica en la que la placenta se separa de la pared uterina antes del parto, comprometiendo el intercambio de oxígeno feto-materno. Los factores de riesgo clásicos incluyen hipertensión (gestacional o crónica) y el consumo de cocaína (vasoconstrictor potente que puede desencadenar el desprendimiento súbitamente). El cuadro clínico característico es dolor abdominal intenso y CONTINUO (a diferencia del dolor intermitente del trabajo de parto normal), útero hipertónico \"leñoso\" que no se relaja, sangrado vaginal oscuro (aunque hasta un 20% puede ser un desprendimiento \"oculto\" sin sangrado externo visible), y compromiso fetal agudo evidenciado por la bradicardia sostenida. Ante el compromiso fetal documentado y la inestabilidad del cuadro, la conducta es la **cesárea de urgencia inmediata**, ya que cada minuto de retraso compromete gravemente el pronóstico fetal (y potencialmente materno, por el riesgo de coagulopatía de consumo asociada).",
     keyPoints: [
-    "Sangrado vaginal + dolor abdominal CONTINUO (no cólico) + útero hipertónico \"leñoso\" que no se relaja.; Factores de riesgo: hipertensión, trauma abdominal, consumo de cocaína.",
-    "Desprendimiento Prematuro de Placenta (Abruptio Placentae). Si hay compromiso fetal (bradicardia sostenida) o inestabilidad materna: Cesárea de urgencia INMEDIATA. Diferencia clave con Placenta Previa: el Abruptio duele mucho y de forma continua; la Previa clásicamente es sangrado INDOLORO.",
-    "Emergencias Obstétricas / Desprendimiento Prematuro de Placenta."
-],
+      "Sangrado vaginal + dolor abdominal CONTINUO (no cólico) + útero hipertónico \"leñoso\" que no se relaja.",
+      "Factores de riesgo: hipertensión, trauma abdominal, consumo de cocaína.",
+      "Desprendimiento Prematuro de Placenta (Abruptio Placentae). Si hay compromiso fetal (bradicardia sostenida) o inestabilidad materna: Cesárea de urgencia INMEDIATA. Diferencia clave con Placenta Previa: el Abruptio duele mucho y de forma continua; la Previa clásicamente es sangrado INDOLORO.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-15",
@@ -222,10 +222,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Síndrome de Guillain-Barré**, una polirradiculoneuropatía desmielinizante aguda autoinmune, frecuentemente desencadenada 1-3 semanas después de una infección gastrointestinal o respiratoria (clásicamente *Campylobacter jejuni* tras diarrea). El cuadro característico es debilidad ASCENDENTE y simétrica con **arreflexia**, sensibilidad relativamente preservada, y el riesgo más temido es la **falla respiratoria** por compromiso de los músculos respiratorios, motivo por el cual se debe monitorizar activamente la capacidad vital forzada (un valor menor a 20 mL/kg es una señal de alarma temprana de insuficiencia respiratoria inminente). El líquido cefalorraquídeo típicamente muestra **disociación albúmino-citológica** (proteínas elevadas con celularidad normal o mínimamente elevada). El tratamiento de elección es la **Inmunoglobulina Intravenosa (IGIV)** o la **plasmaféresis**, ambas con eficacia similar, iniciadas precozmente, junto con monitorización respiratoria estrecha en una unidad con capacidad de soporte ventilatorio inmediato si se requiere.",
     keyPoints: [
-    "Debilidad ASCENDENTE simétrica + ARREFLEXIA generalizada, tras infección gastrointestinal o respiratoria reciente.; Vigilar capacidad vital forzada (riesgo de falla respiratoria inminente si <20 mL/kg).",
-    "Síndrome de Guillain-Barré. LCR: disociación albúmino-citológica. Tratamiento: IGIV o Plasmaféresis (eficacia similar). Los corticoides NO son efectivos en esta entidad, a diferencia de otras neuropatías inflamatorias.",
-    "Urgencias Neurológicas / Síndrome de Guillain-Barré."
-],
+      "Debilidad ASCENDENTE simétrica + ARREFLEXIA generalizada, tras infección gastrointestinal o respiratoria reciente.",
+      "Vigilar capacidad vital forzada (riesgo de falla respiratoria inminente si <20 mL/kg).",
+      "Síndrome de Guillain-Barré. LCR: disociación albúmino-citológica. Tratamiento: IGIV o Plasmaféresis (eficacia similar). Los corticoides NO son efectivos en esta entidad, a diferencia de otras neuropatías inflamatorias.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-16",
@@ -266,10 +266,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un **Síndrome de Boerhaave**, una ruptura esofágica espontánea de espesor completo, causada por un aumento súbito y masivo de la presión intraesofágica durante el vómito forzado contra un cricofaríngeo que no se relaja adecuadamente (frecuentemente en el contexto de vómito inducido por alcohol). La tríada clásica (Tríada de Mackler) es vómito seguido de dolor torácico súbito intenso y enfisema subcutáneo. El contenido gástrico y la saliva contaminan el mediastino, generando una mediastinitis química y luego bacteriana rápidamente progresiva, con altísima mortalidad si el tratamiento se retrasa. Ante la sospecha, el estudio confirmatorio de elección es un **esofagograma con contraste hidrosoluble** (como Gastrografín, evitando el bario que es irritante si escapa al mediastino) o una TAC con contraste oral, que confirman la fuga esofágica y guían la decisión quirúrgica (reparación primaria, generalmente urgente).",
     keyPoints: [
-    "Vómito intenso/forzado seguido INMEDIATAMENTE de dolor torácico súbito intenso + enfisema subcutáneo cervical.; Neumomediastino en la radiografía de tórax.",
-    "Síndrome de Boerhaave (Tríada de Mackler: vómito + dolor torácico + enfisema subcutáneo). Estudio confirmatorio: Esofagograma con contraste HIDROSOLUBLE (nunca bario). Es una emergencia quirúrgica por altísimo riesgo de mediastinitis.",
-    "Emergencias Gastroenterológicas / Síndrome de Boerhaave."
-],
+      "Vómito intenso/forzado seguido INMEDIATAMENTE de dolor torácico súbito intenso + enfisema subcutáneo cervical.",
+      "Neumomediastino en la radiografía de tórax.",
+      "Síndrome de Boerhaave (Tríada de Mackler: vómito + dolor torácico + enfisema subcutáneo). Estudio confirmatorio: Esofagograma con contraste HIDROSOLUBLE (nunca bario). Es una emergencia quirúrgica por altísimo riesgo de mediastinitis.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-17",
@@ -399,10 +399,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Púrpura Trombocitopénica Trombótica (PTT)**, una microangiopatía trombótica caracterizada por la péntada clásica (aunque no siempre completa): anemia hemolítica microangiopática (esquistocitos, LDH elevada, bilirrubina indirecta elevada), trombocitopenia severa, alteración neurológica fluctuante, fiebre y disfunción renal. La clave diagnóstica diferencial clave frente a la CID es que en la PTT los **tiempos de coagulación (TP/TPTa) y el fibrinógeno son NORMALES**, ya que el problema no es un consumo generalizado de factores de coagulación sino una deficiencia (congénita o, más frecuentemente, autoinmune adquirida) de la enzima **ADAMTS13**, que normalmente corta los multímeros ultragrandes del Factor von Willebrand; sin ella, estos multímeros causan agregación plaquetaria espontánea y microtrombos que ocluyen la microvasculatura de múltiples órganos. El tratamiento de elección y verdaderamente salvador es la **plasmaféresis urgente** (que remueve los autoanticuerpos y los multímeros anormales, y repone ADAMTS13). Crucialmente, la **transfusión de plaquetas está CONTRAINDICADA** salvo sangrado activo potencialmente mortal, ya que puede \"alimentar\" la formación de más microtrombos y empeorar catastróficamente la isquemia de órganos, especialmente cerebral.",
     keyPoints: [
-    "Anemia hemolítica microangiopática (esquistocitos) + Trombocitopenia + Alteración neurológica + Fiebre + Falla renal.; TP/TPTa y Fibrinógeno NORMALES (esto diferencia PTT de CID).",
-    "Púrpura Trombocitopénica Trombótica (PTT). Tratamiento: Plasmaféresis URGENTE. Transfusión de plaquetas CONTRAINDICADA (salvo sangrado grave), porque puede empeorar la microtrombosis.",
-    "Microangiopatías Trombóticas / Púrpura Trombocitopénica Trombótica."
-],
+      "Anemia hemolítica microangiopática (esquistocitos) + Trombocitopenia + Alteración neurológica + Fiebre + Falla renal.",
+      "TP/TPTa y Fibrinógeno NORMALES (esto diferencia PTT de CID).",
+      "Púrpura Trombocitopénica Trombótica (PTT). Tratamiento: Plasmaféresis URGENTE. Transfusión de plaquetas CONTRAINDICADA (salvo sangrado grave), porque puede empeorar la microtrombosis.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-20",

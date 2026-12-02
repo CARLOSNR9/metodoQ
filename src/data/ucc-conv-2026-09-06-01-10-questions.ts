@@ -45,10 +45,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una **Disección Aórtica Aguda**, una emergencia cardiovascular catastrófica. La tríada clínica clásica es dolor torácico desgarrante de inicio súbito y máxima intensidad desde el comienzo (a diferencia del infarto, que suele ser progresivo), asimetría de pulsos y de presión arterial entre ambos brazos, y un nuevo soplo de insuficiencia aórtica (por disección retrógrada que compromete el anillo valvular). En un paciente hemodinámicamente estable, el estudio de elección por su rapidez, disponibilidad y excelente sensibilidad/especificidad es la **Angiotomografía de tórax**, que define el tipo de disección (Stanford A si compromete aorta ascendente, quirúrgica de urgencia; Stanford B si es solo descendente, manejo médico inicial con control estricto de presión y frecuencia cardíaca). La radiografía de tórax puede sugerir el diagnóstico (ensanchamiento mediastínico) pero jamás lo confirma ni lo descarta.",
     keyPoints: [
-    "Dolor torácico \"desgarrante\"/\"en puñalada\" de inicio súbito e irradiado a la espalda.; Asimetría de pulsos o de presión arterial entre ambos brazos + soplo diastólico nuevo.",
-    "Disección Aórtica Aguda. Estudio confirmatorio en paciente estable: AngioTAC de aorta. Si Stanford A (ascendente): cirugía de urgencia. Si Stanford B (descendente): manejo médico con betabloqueador IV primero, luego vasodilatador.",
-    "Emergencias Aórticas / Cardiología de Urgencias."
-],
+      "Dolor torácico \"desgarrante\"/\"en puñalada\" de inicio súbito e irradiado a la espalda.",
+      "Asimetría de pulsos o de presión arterial entre ambos brazos + soplo diastólico nuevo.",
+      "Disección Aórtica Aguda. Estudio confirmatorio en paciente estable: AngioTAC de aorta. Si Stanford A (ascendente): cirugía de urgencia. Si Stanford B (descendente): manejo médico con betabloqueador IV primero, luego vasodilatador.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-02",
@@ -89,10 +89,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una **Invaginación Intestinal (Intususcepción)**, la causa más frecuente de obstrucción intestinal en lactantes entre 6 y 36 meses. Ocurre cuando un segmento proximal del intestino (\"intususceptum\") se telescopa dentro del segmento distal (\"intususcipiens\"), típicamente en la región ileocecal, comprometiendo el aporte vascular. La tríada clásica es dolor cólico intermitente, masa abdominal palpable en \"salchicha\" y deposiciones en \"jalea de grosella\" (sangre mezclada con moco por congestión venosa e isquemia de la mucosa), aunque esta tríada completa solo aparece en una minoría de los casos. Ante la sospecha, y en ausencia de signos de perforación o peritonitis, el abordaje diagnóstico-terapéutico de elección es el **enema (con aire, solución salina o contraste hidrosoluble) guiado por ecografía o fluoroscopia**, que además de confirmar el diagnóstico (imagen en \"diana\" o \"resorte enrollado\") logra reducir la invaginación en más del 80-90% de los casos, evitando la cirugía.",
     keyPoints: [
-    "Lactante con dolor cólico intermitente + masa en \"salchicha\" en flanco/CSD + heces en \"jalea de grosella\".; Letargia intermitente entre las crisis de dolor (signo temprano y sutil, muchas veces subestimado).",
-    "Invaginación Intestinal. Estudio diagnóstico-terapéutico de elección: Enema (neumático o hidrostático) guiado por imagen. Cirugía reservada para perforación, peritonitis, choque o fallo de la reducción no quirúrgica.",
-    "Urgencias Quirúrgicas Pediátricas / Invaginación Intestinal."
-],
+      "Lactante con dolor cólico intermitente + masa en \"salchicha\" en flanco/CSD + heces en \"jalea de grosella\".",
+      "Letargia intermitente entre las crisis de dolor (signo temprano y sutil, muchas veces subestimado).",
+      "Invaginación Intestinal. Estudio diagnóstico-terapéutico de elección: Enema (neumático o hidrostático) guiado por imagen. Cirugía reservada para perforación, peritonitis, choque o fallo de la reducción no quirúrgica.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-03",
@@ -134,10 +134,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Rabdomiólisis** secundaria a **Síndrome de Aplastamiento (Crush Syndrome)**, por compresión muscular prolongada que causa necrosis de miocitos y liberación masiva de mioglobina, potasio, fósforo y CPK a la circulación. La clave diagnóstica es la discrepancia entre una tira reactiva urinaria positiva para \"sangre\" (la mioglobina da reacción cruzada con el reactivo de hemoglobina) pero un sedimento SIN eritrocitos visibles al microscopio; esto sella el diagnóstico de mioglobinuria y no de hematuria verdadera. La mioglobina es directamente nefrotóxica y precipita en los túbulos renales formando cilindros obstructivos, especialmente en un ambiente ácido y con hipovolemia. La piedra angular del tratamiento para prevenir la Lesión Renal Aguda es la **fluidoterapia agresiva y precoz con solución salina isotónica**, iniciada idealmente ANTES de liberar al paciente del atrapamiento, con el objetivo de mantener una diuresis alta (200-300 mL/h) que \"lave\" la mioglobina de los túbulos y prevenga su precipitación.",
     keyPoints: [
-    "Trauma por aplastamiento/compresión muscular prolongada + orina oscura \"té/cola\".; Tira reactiva positiva para sangre PERO sedimento sin eritrocitos + CPK masivamente elevada.",
-    "Rabdomiólisis / Síndrome de Aplastamiento. Tratamiento de primera línea: Fluidoterapia agresiva con Solución Salina 0.9% para mantener diuresis alta. Vigilar y corregir Hiperkalemia (riesgo vital inmediato) e Hipocalcemia.",
-    "Nefrología de Urgencias / Rabdomiólisis y Síndrome de Aplastamiento."
-],
+      "Trauma por aplastamiento/compresión muscular prolongada + orina oscura \"té/cola\".",
+      "Tira reactiva positiva para sangre PERO sedimento sin eritrocitos + CPK masivamente elevada.",
+      "Rabdomiólisis / Síndrome de Aplastamiento. Tratamiento de primera línea: Fluidoterapia agresiva con Solución Salina 0.9% para mantener diuresis alta. Vigilar y corregir Hiperkalemia (riesgo vital inmediato) e Hipocalcemia.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-04",
@@ -178,10 +178,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con un **Embarazo Ectópico Roto**, una emergencia gineco-obstétrica que amenaza la vida por hemorragia intraabdominal masiva. Los hallazgos de dolor abdominal súbito, síncope, hipotensión, taquicardia, abdomen agudo con irritación peritoneal, dolor a la movilización cervical y líquido libre abundante en la ecografía (hemoperitoneo) en una paciente con Beta-hCG positiva pero sin saco gestacional intrauterino visible, confirman la rotura tubárica con sangrado activo. Ante la **inestabilidad hemodinámica**, el manejo médico con Metotrexato o el manejo expectante quedan absolutamente descartados: la prioridad es la reanimación con líquidos IV (y hemoderivados si es necesario) de forma simultánea al traslado inmediato a quirófano para control quirúrgico del sangrado (salpingectomía o salpingostomía según el caso), sin retrasar la cirugía esperando más estudios confirmatorios.",
     keyPoints: [
-    "Mujer en edad fértil, Beta-hCG positiva, dolor abdominal agudo + síncope/hipotensión.; Ecografía: útero vacío + líquido libre abundante (hemoperitoneo) + masa anexial.",
-    "Embarazo Ectópico Roto (emergencia quirúrgica). Si hay inestabilidad hemodinámica: Reanimación + Cirugía de urgencia INMEDIATA, sin esperar estudios adicionales. El Metotrexato y el manejo expectante son SOLO para pacientes estables con ectópico no roto y criterios estrictos.",
-    "Urgencias Obstétricas / Embarazo Ectópico Roto."
-],
+      "Mujer en edad fértil, Beta-hCG positiva, dolor abdominal agudo + síncope/hipotensión.",
+      "Ecografía: útero vacío + líquido libre abundante (hemoperitoneo) + masa anexial.",
+      "Embarazo Ectópico Roto (emergencia quirúrgica). Si hay inestabilidad hemodinámica: Reanimación + Cirugía de urgencia INMEDIATA, sin esperar estudios adicionales. El Metotrexato y el manejo expectante son SOLO para pacientes estables con ectópico no roto y criterios estrictos.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-05",
@@ -222,10 +222,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un cuadro clínico clásico de **Meningitis Bacteriana Aguda** (fiebre, cefalea, rigidez de nuca, signos meníngeos positivos, alteración del sensorio). Esta es una verdadera emergencia neurológica en la que **cada hora de retraso en el inicio del antibiótico aumenta significativamente la mortalidad y las secuelas neurológicas**. La regla de oro es que el tratamiento empírico NUNCA debe esperar a la punción lumbar, a la neuroimagen ni a los resultados del cultivo: se inicia de inmediato con **Ceftriaxona (cubre Streptococcus pneumoniae y Neisseria meningitidis) más Vancomicina (cubre neumococo resistente a cefalosporinas)**, y se añade **Dexametasona IV** administrada idealmente 10-20 minutos ANTES o junto con la primera dosis de antibiótico, ya que ha demostrado reducir la mortalidad y las secuelas auditivas/neurológicas al atenuar la respuesta inflamatoria generada por la lisis bacteriana masiva.",
     keyPoints: [
-    "Fiebre + cefalea + rigidez de nuca + signos meníngeos (Kernig/Brudzinski) positivos.; Cualquier retraso potencial en la punción lumbar (por ejemplo, esperando neuroimagen).",
-    "Meningitis Bacteriana Aguda. Regla de oro: Antibiótico empírico + Dexametasona se inician DE INMEDIATO, nunca se esperan los resultados del LCR ni la neuroimagen. Secuencia ideal: Hemocultivos → Dexametasona + Antibiótico → Punción Lumbar (si no está contraindicada) o TAC previo si hay indicación.",
-    "Urgencias Neurológicas / Meningitis Bacteriana Aguda."
-],
+      "Fiebre + cefalea + rigidez de nuca + signos meníngeos (Kernig/Brudzinski) positivos.",
+      "Cualquier retraso potencial en la punción lumbar (por ejemplo, esperando neuroimagen).",
+      "Meningitis Bacteriana Aguda. Regla de oro: Antibiótico empírico + Dexametasona se inician DE INMEDIATO, nunca se esperan los resultados del LCR ni la neuroimagen. Secuencia ideal: Hemocultivos → Dexametasona + Antibiótico → Punción Lumbar (si no está contraindicada) o TAC previo si hay indicación.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-06",
@@ -311,10 +311,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Arteritis de Células Gigantes (Arteritis Temporal)**, una vasculitis de grandes vasos que afecta clásicamente a mujeres mayores de 50 años, frecuentemente asociada a Polimialgia Reumática (rigidez de cinturas escapular y pelviana). Los síntomas clave son cefalea temporal, claudicación mandibular (patognomónica), hiperestesia del cuero cabelludo, arteria temporal indurada y sin pulso, y VSG/PCR muy elevadas. La complicación más temida es la **pérdida visual súbita e irreversible** por isquemia del nervio óptico (neuropatía óptica isquémica anterior arterítica), que puede progresir a ceguera bilateral en horas si no se trata. Por esta razón, ante la sospecha clínica alta, especialmente con síntomas visuales ya presentes, el tratamiento con **glucocorticoides sistémicos en dosis altas debe iniciarse INMEDIATAMENTE**, sin esperar la biopsia de arteria temporal (que sigue siendo el estándar diagnóstico, pero puede realizarse hasta 2 semanas después del inicio del esteroide sin perder sensibilidad significativa).",
     keyPoints: [
-    "Mujer mayor de 50 años con cefalea temporal + claudicación mandibular + VSG/PCR muy elevadas.; Pérdida visual súbita indolora asociada = URGENCIA OFTALMOLÓGICA-REUMATOLÓGICA.",
-    "Arteritis de Células Gigantes. Tratamiento: Glucocorticoides sistémicos en ALTA dosis DE INMEDIATO (no esperar biopsia). La biopsia de arteria temporal se programa después, para confirmar, pero nunca retrasa el inicio del esteroide si hay riesgo visual.",
-    "Vasculitis de Grandes Vasos / Arteritis de Células Gigantes."
-],
+      "Mujer mayor de 50 años con cefalea temporal + claudicación mandibular + VSG/PCR muy elevadas.",
+      "Pérdida visual súbita indolora asociada = URGENCIA OFTALMOLÓGICA-REUMATOLÓGICA.",
+      "Arteritis de Células Gigantes. Tratamiento: Glucocorticoides sistémicos en ALTA dosis DE INMEDIATO (no esperar biopsia). La biopsia de arteria temporal se programa después, para confirmar, pero nunca retrasa el inicio del esteroide si hay riesgo visual.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-08",
@@ -355,10 +355,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con un **Absceso Parafaríngeo**, una infección profunda del cuello que se localiza en un espacio anatómico crítico porque contiene la **vaina carotídea** (arteria carótida interna, vena yugular interna y nervios craneales IX-XII). Cuando la infección invade y trombosa la pared de la vena yugular interna, se genera una **tromboflebitis séptica**, que puede fragmentarse y enviar émbolos sépticos hacia los pulmones, produciendo el clásico **Síndrome de Lemierre**: sepsis, dolor cervical, y émbolos sépticos pulmonares múltiples (frecuentemente por *Fusobacterium necrophorum*, un anaerobio de la flora orofaríngea). Este síndrome tiene una mortalidad significativa si no se reconoce y trata de forma agresiva con antibióticos de amplio espectro con cobertura anaerobia y, en muchos casos, drenaje quirúrgico del absceso.",
     keyPoints: [
-    "Niño o adulto joven con infección faríngea reciente, mal tratada o incompleta, que evoluciona a dolor cervical unilateral intenso + tortícolis + trismus.; Absceso profundo de cuello cercano a la vaina carotídea (espacio parafaríngeo/retrofaríngeo lateral).",
-    "Absceso Parafaríngeo → Riesgo de Tromboflebitis Séptica Yugular (Síndrome de Lemierre) con émbolos sépticos pulmonares. Requiere antibiótico de amplio espectro con cobertura anaerobia + evaluación quirúrgica para drenaje.",
-    "Infecciones Profundas del Cuello / Síndrome de Lemierre."
-],
+      "Niño o adulto joven con infección faríngea reciente, mal tratada o incompleta, que evoluciona a dolor cervical unilateral intenso + tortícolis + trismus.",
+      "Absceso profundo de cuello cercano a la vaina carotídea (espacio parafaríngeo/retrofaríngeo lateral).",
+      "Absceso Parafaríngeo → Riesgo de Tromboflebitis Séptica Yugular (Síndrome de Lemierre) con émbolos sépticos pulmonares. Requiere antibiótico de amplio espectro con cobertura anaerobia + evaluación quirúrgica para drenaje.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-09",
@@ -400,10 +400,10 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una **Intoxicación Aguda por Acetaminofén (Paracetamol)** con nivel sérico por encima de la línea de tratamiento del **Nomograma de Rumack-Matthew** (aplicable a ingestas agudas de tiempo conocido, medido idealmente entre las 4 y 24 horas post-ingesta). La toxicidad hepática ocurre porque, en sobredosis, la vía normal de metabolismo del acetaminofén se satura y se genera un exceso del metabolito tóxico NAPQI, que depleta las reservas de glutatión hepático y causa necrosis centrolobulillar. La clave conceptual de esta pregunta es que **las transaminasas normales en las primeras horas NO descartan toxicidad ni deben usarse como criterio para retrasar el tratamiento**: el daño hepático es un evento tardío (típicamente se eleva entre las 24 y 72 horas), mientras que el nomograma basado en el nivel sérico temprano es el que predice el riesgo real. Por lo tanto, la **N-Acetilcisteína (NAC)**, que repone el glutatión y neutraliza al NAPQI, debe iniciarse de inmediato cuando el nivel cae en zona de tratamiento, sin esperar a que aparezca daño hepático bioquímico, ya que su eficacia es máxima cuando se administra precozmente, antes de que ocurra la necrosis hepatocelular.",
     keyPoints: [
-    "Ingesta aguda de Acetaminofén con nivel sérico (a las 4-24h) por encima de la línea de tratamiento del Nomograma de Rumack-Matthew.; Transaminasas aún normales (esto NO descarta el riesgo).",
-    "Intoxicación por Acetaminofén con indicación de antídoto. Tratamiento: N-Acetilcisteína (NAC) INMEDIATA, guiada por el nomograma y no por las transaminasas, que se elevan tardíamente (24-72h después).",
-    "Toxicología de Urgencias / Intoxicación por Acetaminofén."
-],
+      "Ingesta aguda de Acetaminofén con nivel sérico (a las 4-24h) por encima de la línea de tratamiento del Nomograma de Rumack-Matthew.",
+      "Transaminasas aún normales (esto NO descarta el riesgo).",
+      "Intoxicación por Acetaminofén con indicación de antídoto. Tratamiento: N-Acetilcisteína (NAC) INMEDIATA, guiada por el nomograma y no por las transaminasas, que se elevan tardíamente (24-72h después).",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-10",
@@ -444,9 +444,9 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con una **Trombocitopenia Inducida por Heparina (HIT)**, un fenómeno inmunomediado paradójico en el que anticuerpos contra el complejo heparina-factor plaquetario 4 activan las plaquetas, generando un estado **protrombótico** a pesar de la caída en el conteo plaquetario. Típicamente ocurre entre el día 5 y 10 de exposición a la heparina, con una caída de al menos el 50% del conteo basal, y se manifiesta paradójicamente con **trombosis** (venosa o arterial) en lugar de sangrado, como se observa aquí con la TVP poplítea. La conducta más urgente e innegociable es **suspender de inmediato TODA fuente de heparina** (incluyendo heparinas de bajo peso molecular y cualquier lock de catéter con heparina) e iniciar un **anticoagulante alternativo no heparínico** (como Argatrobán, Fondaparinux o un inhibidor directo del factor Xa), ya que continuar la heparina perpetúa el estado protrombótico y puede generar trombosis catastróficas adicionales, incluyendo pérdida de extremidades.",
     keyPoints: [
-    "Caída ≥50% del conteo plaquetario entre el día 5-10 de exposición a Heparina.; Nuevo evento TROMBÓTICO (no hemorrágico) en este contexto.",
-    "Trombocitopenia Inducida por Heparina (HIT). Conducta urgente: SUSPENDER TODA heparina de inmediato + iniciar anticoagulante alternativo NO heparínico (ej. Argatrobán). NUNCA transfundir plaquetas profilácticamente (puede empeorar la trombosis) ni iniciar Warfarina sola en fase aguda (riesgo de necrosis cutánea/gangrena venosa de miembros).",
-    "Hematología de Urgencias / Trombocitopenia Inducida por Heparina."
-],
+      "Caída ≥50% del conteo plaquetario entre el día 5-10 de exposición a Heparina.",
+      "Nuevo evento TROMBÓTICO (no hemorrágico) en este contexto.",
+      "Trombocitopenia Inducida por Heparina (HIT). Conducta urgente: SUSPENDER TODA heparina de inmediato + iniciar anticoagulante alternativo NO heparínico (ej. Argatrobán). NUNCA transfundir plaquetas profilácticamente (puede empeorar la trombosis) ni iniciar Warfarina sola en fase aguda (riesgo de necrosis cutánea/gangrena venosa de miembros).",
+    ],
   }
 ];

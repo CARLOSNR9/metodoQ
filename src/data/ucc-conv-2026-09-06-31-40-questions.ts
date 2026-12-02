@@ -44,10 +44,10 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "El paciente cursa con **Erisipela**, una infección superficial de la piel que compromete la dermis superior y los linfáticos cutáneos superficiales, causada casi exclusivamente por **Streptococcus pyogenes (Estreptococo Beta-hemolítico del grupo A)**. La clave diagnóstica diferencial frente a la celulitis (que compromete tejido más profundo, incluyendo la dermis profunda y el tejido subcutáneo, y es causada más frecuentemente por Staphylococcus aureus además de Streptococcus) es la presentación característica de la erisipela: una placa **brillante, indurada, con bordes netamente demarcados y sobreelevados** respecto a la piel sana adyacente (a diferencia de la celulitis, cuyos bordes son típicamente difusos y mal definidos), acompañada de fiebre alta de inicio súbito y toxicidad sistémica marcada desde el comienzo. La micosis interdigital crónica es un factor predisponente clásico, ya que crea una puerta de entrada para el estreptococo. El tratamiento de primera línea es la **Penicilina** (o Amoxicilina en su forma oral), dado que el estreptococo del grupo A mantiene sensibilidad universal a este antibiótico.",
     keyPoints: [
-    "Placa eritematosa BRILLANTE, INDURADA, con bordes NETOS y sobreelevados, claramente demarcados de la piel sana.; Fiebre alta de inicio súbito, toxicidad sistémica marcada.",
-    "Erisipela (compromiso dérmico superficial, Streptococcus pyogenes). Diferencia clave con Celulitis: bordes NETOS/demarcados (Erisipela) vs. bordes DIFUSOS/mal definidos (Celulitis, más profunda). Tratamiento: Penicilina/Amoxicilina de primera línea.",
-    "Infecciones de Piel y Tejidos Blandos / Erisipela."
-],
+      "Placa eritematosa BRILLANTE, INDURADA, con bordes NETOS y sobreelevados, claramente demarcados de la piel sana.",
+      "Fiebre alta de inicio súbito, toxicidad sistémica marcada.",
+      "Erisipela (compromiso dérmico superficial, Streptococcus pyogenes). Diferencia clave con Celulitis: bordes NETOS/demarcados (Erisipela) vs. bordes DIFUSOS/mal definidos (Celulitis, más profunda). Tratamiento: Penicilina/Amoxicilina de primera línea.",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-32",
@@ -399,10 +399,10 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
     correctOptionId: "B",
     explanation: "La paciente cursa con **Hipertensión Intracraneal Idiopática (Pseudotumor Cerebri)**, una condición caracterizada por presión intracraneal elevada sin una causa estructural identificable (neuroimagen normal, sin lesión ocupante de espacio ni trombosis venosa) y con líquido cefalorraquídeo de composición normal salvo por la presión de apertura elevada. Afecta predominantemente a mujeres jóvenes con obesidad, y el cuadro clásico incluye cefalea que empeora en decúbito y con Valsalva, papiledema (con riesgo de pérdida visual permanente si no se trata), oscurecimientos visuales transitorios, y tinnitus pulsátil (por transmisión de la presión elevada al sistema venoso). El diagnóstico requiere haber excluido causas secundarias (mediante neuroimagen con venografía, para descartar trombosis de senos venosos, que puede simular este cuadro) y confirmar la presión de apertura elevada por punción lumbar con citoquímico normal. El tratamiento de primera línea combina **pérdida de peso** (con impacto terapéutico directo demostrado) junto con **Acetazolamida**, un inhibidor de la anhidrasa carbónica que reduce la producción de líquido cefalorraquídeo, con el objetivo primordial de preservar la función visual, ya que el papiledema no tratado puede progresar a atrofia óptica y ceguera irreversible.",
     keyPoints: [
-    "Mujer joven con obesidad + cefalea postural (peor en decúbito/Valsalva) + papiledema + tinnitus pulsátil.; Neuroimagen normal (incluyendo venografía) + Presión de apertura elevada en LCR con citoquímico normal.",
-    "Hipertensión Intracraneal Idiopática (Pseudotumor Cerebri). Tratamiento de primera línea: Acetazolamida + Pérdida de peso. Objetivo prioritario: preservar la visión (riesgo de atrofia óptica/ceguera por papiledema no controlado).",
-    "Urgencias Neuro-oftalmológicas / Hipertensión Intracraneal Idiopática."
-],
+      "Mujer joven con obesidad + cefalea postural (peor en decúbito/Valsalva) + papiledema + tinnitus pulsátil.",
+      "Neuroimagen normal (incluyendo venografía) + Presión de apertura elevada en LCR con citoquímico normal.",
+      "Hipertensión Intracraneal Idiopática (Pseudotumor Cerebri). Tratamiento de primera línea: Acetazolamida + Pérdida de peso. Objetivo prioritario: preservar la visión (riesgo de atrofia óptica/ceguera por papiledema no controlado).",
+    ],
   },
   {
     id: "ucc-conv-2026-09-06-40",
