@@ -282,7 +282,7 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
     topic: "Urología Pediátrica",
     difficulty: "hard",
     tags: ["ucc","convocatoria","2026_08_09","urolog-a-pedi-trica","urolog","a","pedi","trica"],
-    statement: "Una niña de 3 años, con antecedente de tres infecciones febriles del tracto urinario (IVU altas) confirmadas por cultivo positivo para E. coli durante su primer y segundo año de vida, es traída por sus padres para control especializado de nefrología pediátrica. Durante su última hospitalización, una Cistouretrografía Miccional Cistoscópica (CUMC o VCUG) evidenció un Reflujo Vesicoureteral (RVU) bilateral severo (Grado IV), con marcada dilatación y tortuosidad de los uréteres y cálices renales en la fase de llenado y micción. Actualmente la niña se encuentra en profilaxis antibiótica nocturna y lleva 8 meses sin presentar nuevas IVU. Sin embargo, el nefrólogo tratante necesita evaluar el daño irreversible del parénquima renal y establecer la presencia de cicatrices renales permanentes secundarias a los episodios de pielonefritis a repetición. ¿Cuál es la prueba de imagen de medicina nuclear Gold Standard (Patrón de oro) OBLIGATORIA a solicitar para detectar tejido cortical cicatrizado?",
+    statement: "Una niña de 3 años, con antecedente de tres infecciones febriles del tracto urinario (IVU altas) confirmadas por cultivo positivo para E. coli durante su primer y segundo año de vida, es traída por sus padres para control especializado de nefrología pediátrica. Durante su última hospitalización, una Cistouretrografía Miccional Seriada (CUMS o VCUG) evidenció un Reflujo Vesicoureteral (RVU) bilateral severo (Grado IV), con marcada dilatación y tortuosidad de los uréteres y cálices renales en la fase de llenado y micción. Actualmente la niña se encuentra en profilaxis antibiótica nocturna y lleva 8 meses sin presentar nuevas IVU. Sin embargo, el nefrólogo tratante necesita evaluar el daño irreversible del parénquima renal y establecer la presencia de cicatrices renales permanentes secundarias a los episodios de pielonefritis a repetición. ¿Cuál es la prueba de imagen de medicina nuclear Gold Standard (Patrón de oro) OBLIGATORIA a solicitar para detectar tejido cortical cicatrizado?",
     options: [
       {
         id: "A",
@@ -308,7 +308,7 @@ export const UCC_CONV_2026_08_09_61_70_QUESTIONS: TrainingQuestion[] = [
         label: "D",
         text: "Cistouretrografía con isótopos radiactivos (Cistogammagrafía) directa para evaluar la capacidad de vaciamiento del reflujo.",
         distractorProfile: "vcug_alternative_confusion",
-        incorrectFeedback: "La Cistogammagrafía nuclear es una excelente alternativa (menos radiante) a la CUMC clásica para ver los reflujos de líquido hacia el uréter, pero evalúa la dinámica miccional vesical, no penetra la sangre ni perfunde la corteza para encontrar cicatrices.",
+        incorrectFeedback: "La Cistogammagrafía nuclear es una excelente alternativa (menos radiante) a la CUMS clásica para ver los reflujos de líquido hacia el uréter, pero evalúa la dinámica miccional vesical, no penetra la sangre ni perfunde la corteza para encontrar cicatrices.",
       },
     ],
     correctOptionId: "A",
