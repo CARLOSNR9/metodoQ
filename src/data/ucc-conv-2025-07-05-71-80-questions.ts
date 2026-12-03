@@ -24,14 +24,14 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión de diuréticos de asa (Furosemida IV) y control agresivo de la frecuencia cardíaca con un betabloqueador (Esmolol o Propranolol IV).",
+        text: "Proceder a cardioversión eléctrica inmediata con 200 Joules, prescindiendo del uso previo de fármacos cronotrópicos.",
+        distractorProfile: "electrical_misapplication",
+        incorrectFeedback: "La cardioversión es para inestabilidad profunda; en normotensa, revertir una aurícula dilatada sin anticoagulación previa arriesga ACV.",
       },
       {
         id: "C",
         label: "C",
-        text: "Proceder a cardioversión eléctrica inmediata con 200 Joules, prescindiendo del uso previo de fármacos cronotrópicos.",
-        distractorProfile: "electrical_misapplication",
-        incorrectFeedback: "La cardioversión es para inestabilidad profunda; en normotensa, revertir una aurícula dilatada sin anticoagulación previa arriesga ACV.",
+        text: "Iniciar infusión de diuréticos de asa (Furosemida IV) y control agresivo de la frecuencia cardíaca con un betabloqueador (Esmolol o Propranolol IV).",
       },
       {
         id: "D",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El VI está sano y no sufre por postcarga; el nitroprusiato está contraindicado en embarazo por toxicidad fetal por cianuro.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "La paciente presenta un edema agudo de pulmón secundario a una estenosis mitral severa, desencadenado por la pérdida de la patada auricular y la taquicardia de una Fibrilación Auricular (FA) de novo, todo potenciado por el aumento fisiológico del gasto cardíaco y volumen plasmático del embarazo. En la estenosis mitral, el llenado ventricular es puramente dependiente del tiempo diastólico. La taquicardia acorta drásticamente la diástole, aumentando de forma masiva la presión en la aurícula izquierda y la vasculatura pulmonar. El manejo inicial mandatorio es médico: disminuir la congestión hidrostática con Furosemida y prolongar el tiempo de llenado diastólico disminuyendo la FC con beta-bloqueadores hidrofílicos seguros en el embarazo.",
     keyPoints: [
       "Paciente gestante con antecedente de fiebre reumática que debuta con edema agudo de pulmón.",
@@ -49,7 +49,7 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       "Diagnóstico establecido de Estenosis Mitral Severa.",
       "Falla cardíaca diastólica por obstrucción mecánica al flujo; el manejo de urgencia es controlar la FC (prolongar diástole) con Betabloqueadores + Furosemida.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis mitral grave + fibrilación auricular rápida + edema pulmonar = furosemida IV + control de la FC (betabloqueador IV). El enemigo es la taquicardia.\n\n### ¿Qué está ocurriendo realmente?\nEn la estenosis mitral, la sangre pasa de la aurícula al ventrículo a través de un orificio pequeño, y necesita tiempo de diástole. Cuando aparece una FA rápida se acorta la diástole y se pierde la contracción auricular: la presión en la aurícula y en el pulmón sube bruscamente y aparece edema agudo. El embarazo, que aumenta el volumen y la FC, empeora el cuadro.\n\n### ¿Por qué la opción B es la respuesta correcta?\nBajar la FC con betabloqueador IV (esmolol, metoprolol) alarga la diástole y deja vaciar la aurícula; la furosemida reduce la congestión. Se anticoagula siempre (estenosis mitral + FA = alto riesgo embólico). La valvuloplastia con balón se planea cuando la paciente esté estable, salvo que no responda al tratamiento médico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La valvuloplastia es el tratamiento definitivo si falla el manejo médico, pero no de entrada sin estabilizar la FA y el edema pulmonar.\n• Opción C: La cardioversión es para inestabilidad profunda; en normotensa, revertir una aurícula dilatada sin anticoagulación previa arriesga ACV.\n• Opción D: El VI está sano y no sufre por postcarga; el nitroprusiato está contraindicado en embarazo por toxicidad fetal por cianuro.\n\n### La trampa del examen\nUsar vasodilatadores potentes como el nitroprusiato: la obstrucción es fija y bajar la poscarga solo produce hipotensión.\n\n### Perlas de examen\n• Soplo de la estenosis mitral: chasquido de apertura + retumbo diastólico en el ápex.\n• En estenosis mitral con FA se anticoagula con warfarina (no DOAC).\n• Si la FA rápida produce inestabilidad, cardioversión eléctrica.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis mitral grave + fibrilación auricular rápida + edema pulmonar = furosemida IV + control de la FC (betabloqueador IV). El enemigo es la taquicardia.\n\n### ¿Qué está ocurriendo realmente?\nEn la estenosis mitral, la sangre pasa de la aurícula al ventrículo a través de un orificio pequeño, y necesita tiempo de diástole. Cuando aparece una FA rápida se acorta la diástole y se pierde la contracción auricular: la presión en la aurícula y en el pulmón sube bruscamente y aparece edema agudo. El embarazo, que aumenta el volumen y la FC, empeora el cuadro.\n\n### ¿Por qué la opción C es la respuesta correcta?\nBajar la FC con betabloqueador IV (esmolol, metoprolol) alarga la diástole y deja vaciar la aurícula; la furosemida reduce la congestión. Se anticoagula siempre (estenosis mitral + FA = alto riesgo embólico). La valvuloplastia con balón se planea cuando la paciente esté estable, salvo que no responda al tratamiento médico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La valvuloplastia es el tratamiento definitivo si falla el manejo médico, pero no de entrada sin estabilizar la FA y el edema pulmonar.\n• Opción B: La cardioversión es para inestabilidad profunda; en normotensa, revertir una aurícula dilatada sin anticoagulación previa arriesga ACV.\n• Opción D: El VI está sano y no sufre por postcarga; el nitroprusiato está contraindicado en embarazo por toxicidad fetal por cianuro.\n\n### La trampa del examen\nUsar vasodilatadores potentes como el nitroprusiato: la obstrucción es fija y bajar la poscarga solo produce hipotensión.\n\n### Perlas de examen\n• Soplo de la estenosis mitral: chasquido de apertura + retumbo diastólico en el ápex.\n• En estenosis mitral con FA se anticoagula con warfarina (no DOAC).\n• Si la FA rápida produce inestabilidad, cardioversión eléctrica.",
   },
   {
     id: "ucc-conv-2025-07-05-72",
@@ -70,7 +70,9 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar reanimación hídrica inmediata con un bolo de cristaloides isotónicos (Lactato de Ringer o SSN 0.9%) a razón de 20 cc/kg en 15 a 30 minutos y revaluar de inmediato.",
+        text: "Solicitar ecografía de detalle abdominal y radiografía de tórax previo al inicio de líquidos para cuantificar el tercer espacio.",
+        distractorProfile: "diagnostic_delay_in_shock",
+        incorrectFeedback: "Retrasar la reanimación de un niño en choque para tomar imágenes es negligente; la prioridad es restaurar la perfusión.",
       },
       {
         id: "C",
@@ -82,12 +84,10 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Solicitar ecografía de detalle abdominal y radiografía de tórax previo al inicio de líquidos para cuantificar el tercer espacio.",
-        distractorProfile: "diagnostic_delay_in_shock",
-        incorrectFeedback: "Retrasar la reanimación de un niño en choque para tomar imágenes es negligente; la prioridad es restaurar la perfusión.",
+        text: "Iniciar reanimación hídrica inmediata con un bolo de cristaloides isotónicos (Lactato de Ringer o SSN 0.9%) a razón de 20 cc/kg en 15 a 30 minutos y revaluar de inmediato.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta Dengue Grave con Choque por extravasación de plasma (Dengue Grupo C), evidenciado por los signos de alarma (dolor abdominal, letargia), la caída de la fiebre (fase crítica), la hipotensión con estrechamiento de la presión de pulso (≤ 20-22 mmHg es signo de choque en niños) y la hemoconcentración masiva (aumento del hematocrito >20% respecto al basal). La causa del choque es puramente hipovolémica por fuga capilar severa hacia el tercer espacio. El tratamiento de urgencia vital es la expansión rápida del volumen intravascular con cristaloides isotónicos a 20 cc/kg.",
     keyPoints: [
       "Paciente pediátrico en zona endémica que al ceder la fiebre desarrolla signos de choque (hipotensión, pulso rápido, llenado lento).",
@@ -115,14 +115,14 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Adicionar Rifaximina 550 mg vía oral (o por sonda) cada 12 horas al esquema actual de lactulosa.",
+        text: "Iniciar infusión de Flumazenil intravenoso a altas dosis de forma continua.",
+        distractorProfile: "transient_illusion_marker",
+        incorrectFeedback: "El flumazenil da mejoría transitoria de minutos y no altera la acumulación de amonio cerebral que causa el edema astrocitario.",
       },
       {
         id: "C",
         label: "C",
-        text: "Iniciar infusión de Flumazenil intravenoso a altas dosis de forma continua.",
-        distractorProfile: "transient_illusion_marker",
-        incorrectFeedback: "El flumazenil da mejoría transitoria de minutos y no altera la acumulación de amonio cerebral que causa el edema astrocitario.",
+        text: "Adicionar Rifaximina 550 mg vía oral (o por sonda) cada 12 horas al esquema actual de lactulosa.",
       },
       {
         id: "D",
@@ -132,14 +132,14 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "LOLA estimula el ciclo de la urea, pero la evidencia no permite usarla como sustituto de lactulosa + rifaximina.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente presenta una Encefalopatía Hepática (EH) Grado III-IV de la clasificación de West Haven. Al ser refractario al manejo inicial con disacáridos no absorbibles (Lactulosa), el cual busca acidificar el colon para convertir el amonio en amoníaco no absorbible, las guías de la EASL y AASLD establecen con el mayor grado de recomendación la adición de Rifaximina. La Rifaximina es un antibiótico oral de mínima absorción sistémica que elimina selectivamente las bacterias colónicas productoras de ureasa, disminuyendo la producción local de amonio. Su uso conjunto con lactulosa es el estándar de oro para el fallo terapéutico y la prevención de recurrencias.",
     keyPoints: [
       "Paciente cirrótico con encefalopatía hepática aguda moderada-severa.",
       "Respuesta insuficiente o refractariedad al uso exclusivo de Lactulosa.",
       "Asociación inmediata de Rifaximina (550 mg cada 12 horas) manteniendo la lactulosa; el manejo dual es superior a la monoterapia.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de gastroenterología porque evalúa la encefalopatía hepática refractaria.\n\nLa clave no es la neomicina.\nLa clave es:\nEncefalopatía hepática que no mejora con lactulosa = agregar rifaximina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 56 años con cirrosis Child C.\n- Desorientación y somnolencia.\n- Asterixis.\n- Estreñimiento.\n- Potasio de 3,2.\n- Sin mejoría tras 48 horas de lactulosa.\n\nEsto corresponde a:\nEncefalopatía hepática refractaria.\n\nRecordemos el manejo:\n• Buscar desencadenantes: infecciones, sangrado, estreñimiento, potasio bajo.\n• Lactulosa: primera línea.\n• Rifaximina: se agrega.\n• Neomicina: tóxica.\n• Corregir el potasio.\n\nPor lo tanto:\nSe agrega rifaximina y se corrigen los desencadenantes.\n\n¿Por qué la opción B es la respuesta correcta?\nEs la adición recomendada.\n\n¿Por qué fallan las otras opciones?\n- Opción A (neomicina): es tóxica.\n- Opción C (flumazenil): no es el tratamiento.\n- Opción D (LOLA sola): no reemplaza el manejo entérico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cambiar la lactulosa.\"\nPero el examen exige priorizar:\nLa combinación.\nEl dato decisivo es:\nSin mejoría con lactulosa.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Desencadenantes.\n2. Lactulosa.\n3. Rifaximina.\n4. Corregir potasio.\n5. Trasplante.\n\nPerlas de examen\n✅ Lactulosa + rifaximina.\n✅ Desencadenantes.\n✅ Potasio bajo.\n✅ Neomicina tóxica.\n✅ Asterixis.\n\nReferencias\n• AASLD/EASL Practice Guideline: Hepatic Encephalopathy in Chronic Liver Disease (2014).\n• Bass NM, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med (2010).\n• Sleisenger y Fordtran. Enfermedades gastrointestinales y hepáticas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de gastroenterología porque evalúa la encefalopatía hepática refractaria.\n\nLa clave no es la neomicina.\nLa clave es:\nEncefalopatía hepática que no mejora con lactulosa = agregar rifaximina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 56 años con cirrosis Child C.\n- Desorientación y somnolencia.\n- Asterixis.\n- Estreñimiento.\n- Potasio de 3,2.\n- Sin mejoría tras 48 horas de lactulosa.\n\nEsto corresponde a:\nEncefalopatía hepática refractaria.\n\nRecordemos el manejo:\n• Buscar desencadenantes: infecciones, sangrado, estreñimiento, potasio bajo.\n• Lactulosa: primera línea.\n• Rifaximina: se agrega.\n• Neomicina: tóxica.\n• Corregir el potasio.\n\nPor lo tanto:\nSe agrega rifaximina y se corrigen los desencadenantes.\n\n¿Por qué la opción C es la respuesta correcta?\nEs la adición recomendada.\n\n¿Por qué fallan las otras opciones?\n- Opción A (neomicina): es tóxica.\n- Opción B (flumazenil): no es el tratamiento.\n- Opción D (LOLA sola): no reemplaza el manejo entérico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cambiar la lactulosa.\"\nPero el examen exige priorizar:\nLa combinación.\nEl dato decisivo es:\nSin mejoría con lactulosa.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Desencadenantes.\n2. Lactulosa.\n3. Rifaximina.\n4. Corregir potasio.\n5. Trasplante.\n\nPerlas de examen\n✅ Lactulosa + rifaximina.\n✅ Desencadenantes.\n✅ Potasio bajo.\n✅ Neomicina tóxica.\n✅ Asterixis.\n\nReferencias\n• AASLD/EASL Practice Guideline: Hepatic Encephalopathy in Chronic Liver Disease (2014).\n• Bass NM, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med (2010).\n• Sleisenger y Fordtran. Enfermedades gastrointestinales y hepáticas.",
   },
   {
     id: "ucc-conv-2025-07-05-74",
@@ -160,7 +160,9 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Indicar de forma prioritaria la realización de una biopsia renal para descartar una Glomerulonefritis Membranoproliferativa o Nefropatía lúpica.",
+        text: "Solicitar un nuevo nivel de ASTO y repetir el curso de antibióticos con Penicilina benzatínica por sospecha de persistencia bacteriana.",
+        distractorProfile: "wrong_pathophysiological_target",
+        incorrectFeedback: "La glomerulonefritis es inmunológica por complejos, no infección activa; más antibiótico no altera el complemento.",
       },
       {
         id: "C",
@@ -172,12 +174,10 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Solicitar un nuevo nivel de ASTO y repetir el curso de antibióticos con Penicilina benzatínica por sospecha de persistencia bacteriana.",
-        distractorProfile: "wrong_pathophysiological_target",
-        incorrectFeedback: "La glomerulonefritis es inmunológica por complejos, no infección activa; más antibiótico no altera el complemento.",
+        text: "Indicar de forma prioritaria la realización de una biopsia renal para descartar una Glomerulonefritis Membranoproliferativa o Nefropatía lúpica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "En la Glomerulonefritis Postestreptocócica (GNPE) clásica, la hipocomplementemia por consumo de la vía alternativa (C3 bajo con C4 normal o levemente disminuido) es transitoria. El tiempo estricto exigido por las guías para la normalización del C3 sérico es de máximo 6 a 8 semanas. Si un paciente supera las 8 semanas de evolución (este niño lleva 10 semanas) con niveles persistentemente bajos de C3, el diagnóstico de GNPE debe ser fuertemente cuestionado. Se vuelve imperativo realizar una biopsia renal para descartar patologías glomerulares crónicas que debutan de forma similar pero tienen peor pronóstico, fundamentalmente la Glomerulonefritis Membranoproliferativa (GNMP) o una glomerulonefritis por depósitos de C3 (C3 glomerulopathy).",
     keyPoints: [
       "Niño con sospecha inicial de Glomerulonefritis Postinfecciosa (Postestreptocócica).",
@@ -185,7 +185,7 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       "Dudas sobre dar el alta versus invadir diagnósticamente.",
       "Indicación absoluta de Biopsia Renal por sospecha de Glomerulonefritis Membranoproliferativa crónica.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nGlomerulonefritis 'posestreptocócica' con C3 todavía bajo después de 8 semanas = no es una GNPE típica: biopsia renal (descartar glomerulopatía C3/membranoproliferativa o lupus).\n\n### ¿Qué está ocurriendo realmente?\nEn la GNPE típica los inmunocomplejos activan el complemento por la vía alterna y el C3 baja, pero se normaliza en 6-8 semanas cuando se resuelve la inflamación. Si sigue bajo, hay una activación persistente del complemento que sugiere otra enfermedad que simula una GNPE.\n\n### ¿Por qué la opción B es la respuesta correcta?\nEl C3 persistentemente bajo más allá de 8 semanas (o la proteinuria nefrótica, la lesión renal progresiva o la hipertensión persistente) es indicación de biopsia. Así se identifican la glomerulopatía C3, la glomerulonefritis membranoproliferativa o la nefritis lúpica, que tienen otro pronóstico y tratamiento.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Es falso que el C3 dure bajo un año en GNPE; ignorar la hipocomplementemia prolongada retrasa diagnósticos que progresan a ERC terminal.\n• Opción C: Nunca se inicia inmunosupresión sistémica tóxica en nefrología pediátrica sin diagnóstico histológico por biopsia.\n• Opción D: La glomerulonefritis es inmunológica por complejos, no infección activa; más antibiótico no altera el complemento.\n\n### La trampa del examen\nPensar que el C3 bajo puede durar hasta un año en la GNPE, o repetir antibióticos por 'persistencia del estreptococo'.\n\n### Perlas de examen\n• La hematuria microscópica puede durar meses tras una GNPE; el C3 no.\n• C3 y C4 bajos sugieren lupus o crioglobulinemia.\n• La GNPE se trata con soporte: restricción de sal y agua, diuréticos y antihipertensivos.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nGlomerulonefritis 'posestreptocócica' con C3 todavía bajo después de 8 semanas = no es una GNPE típica: biopsia renal (descartar glomerulopatía C3/membranoproliferativa o lupus).\n\n### ¿Qué está ocurriendo realmente?\nEn la GNPE típica los inmunocomplejos activan el complemento por la vía alterna y el C3 baja, pero se normaliza en 6-8 semanas cuando se resuelve la inflamación. Si sigue bajo, hay una activación persistente del complemento que sugiere otra enfermedad que simula una GNPE.\n\n### ¿Por qué la opción D es la respuesta correcta?\nEl C3 persistentemente bajo más allá de 8 semanas (o la proteinuria nefrótica, la lesión renal progresiva o la hipertensión persistente) es indicación de biopsia. Así se identifican la glomerulopatía C3, la glomerulonefritis membranoproliferativa o la nefritis lúpica, que tienen otro pronóstico y tratamiento.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Es falso que el C3 dure bajo un año en GNPE; ignorar la hipocomplementemia prolongada retrasa diagnósticos que progresan a ERC terminal.\n• Opción C: Nunca se inicia inmunosupresión sistémica tóxica en nefrología pediátrica sin diagnóstico histológico por biopsia.\n• Opción B: La glomerulonefritis es inmunológica por complejos, no infección activa; más antibiótico no altera el complemento.\n\n### La trampa del examen\nPensar que el C3 bajo puede durar hasta un año en la GNPE, o repetir antibióticos por 'persistencia del estreptococo'.\n\n### Perlas de examen\n• La hematuria microscópica puede durar meses tras una GNPE; el C3 no.\n• C3 y C4 bajos sugieren lupus o crioglobulinemia.\n• La GNPE se trata con soporte: restricción de sal y agua, diuréticos y antihipertensivos.",
   },
   {
     id: "ucc-conv-2025-07-05-75",
@@ -199,14 +199,14 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "El recuento de proteínas en el líquido cefalorraquídeo obtenido por punción lumbar.",
-        distractorProfile: "diagnostic_vs_prognostic_marker",
-        incorrectFeedback: "La disociación albúmino-citológica confirma el diagnóstico, pero no correlaciona con la parálisis respiratoria ni guía la vía aérea.",
+        text: "La medición seriada de la Capacidad Vital Forzada (CVF < 15-20 mL/kg) y la Presión Inspiratoria Máxima (PIM < 30 cmH2O).",
       },
       {
         id: "B",
         label: "B",
-        text: "La medición seriada de la Capacidad Vital Forzada (CVF < 15-20 mL/kg) y la Presión Inspiratoria Máxima (PIM < 30 cmH2O).",
+        text: "El recuento de proteínas en el líquido cefalorraquídeo obtenido por punción lumbar.",
+        distractorProfile: "diagnostic_vs_prognostic_marker",
+        incorrectFeedback: "La disociación albúmino-citológica confirma el diagnóstico, pero no correlaciona con la parálisis respiratoria ni guía la vía aérea.",
       },
       {
         id: "C",
@@ -223,7 +223,7 @@ export const UCC_CONV_2025_07_05_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los anti-GM1 se asocian a la variante axonal post-Campylobacter, pero no informan sobre la fatiga del diafragma en tiempo real.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El Síndrome de Guillain-Barré (polirradiculoneuropatía desmielinizante inflamatoria aguda) tiene como principal complicación mortal la falla respiratoria aguda por parálisis muscular diafragmática e intercostal (ocurre en ~25% de los pacientes). La evaluación clínica gruesa (como la frecuencia respiratoria o el uso de músculos accesorios) es un indicador tardío y peligroso en las enfermedades neuromusculares, ya que el paciente puede colapsar de forma súbita. El estándar de oro para monitorizar y predecir la falla ventilatoria inminente (Regla de los 20-30-40) es el seguimiento objetivo de la función de los músculos respiratorios mediante espirometría o manometría a la cabecera del paciente: Capacidad Vital Forzada (CVF) < 20 mL/kg o Presión Inspiratoria Máxima (PIM) peor de -30 cmH2O son indicaciones absolutas de traslado a UCI para intubación electiva segura.",
     keyPoints: [
       "Paciente con polineuropatía aguda rápidamente ascendente con arreflexia (Guillain-Barré).",

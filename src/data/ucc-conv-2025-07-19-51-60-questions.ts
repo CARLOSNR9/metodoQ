@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_19_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Crioglobulinemia Mixta Esencial; mediada por inmunocomplejos (IgM-IgG) que activan masivamente la vía clásica del complemento."
+        text: "Glomerulonefritis postinfecciosa de inicio tardío; mediada por activación de la vía de las lectinas por antígenos virales.",
+        distractorProfile: "wrong_complement_pathway",
+        incorrectFeedback: "La GN postinfecciosa consume preferentemente el C3 por activación de la vía alternativa inducida por antígenos bacterianos (estreptococo), no el C4 de manera selectiva."
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_19_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Glomerulonefritis postinfecciosa de inicio tardío; mediada por activación de la vía de las lectinas por antígenos virales.",
-        distractorProfile: "wrong_complement_pathway",
-        incorrectFeedback: "La GN postinfecciosa consume preferentemente el C3 por activación de la vía alternativa inducida por antígenos bacterianos (estreptococo), no el C4 de manera selectiva."
+        text: "Crioglobulinemia Mixta Esencial; mediada por inmunocomplejos (IgM-IgG) que activan masivamente la vía clásica del complemento."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente presenta la clásica \"Tríada de Meltzer\" (púrpura palpable, artralgias y debilidad) sumada a una glomerulonefritis membranoproliferativa, en el contexto de una infección crónica por el VHC. Este cuadro es patognomónico de la Vasculitis Crioglobulinémica (Crioglobulinemia Mixta, tipos II o III). El VHC estimula la producción de IgM monoclonal con actividad de Factor Reumatoide, la cual se une a la IgG del huésped formando inmunocomplejos masivos que precipitan con el frío (crioglobulinas). Estos inmunocomplejos se depositan en el subendotelio y activan poderosamente la **vía clásica** del complemento. El sello laboratorial absoluto de la crioglobulinemia mixta es la caída profunda, a veces indetectable, del **C4**, manteniendo el C3 relativamente normal o levemente disminuido.",
     keyPoints: [
       "Paciente con antecedente de Hepatitis C que hace Síndrome Nefrítico + Púrpura palpable + Factor Reumatoide positivo.",
@@ -64,13 +64,13 @@ Estos grandes inmunocomplejos viajan por la sangre, se depositan en el subendote
 
 El sello laboratorial absoluto de la Crioglobulinemia Mixta (Tipos II o III) es el consumo masivo y profundo del componente C4 (frecuentemente indetectable), manteniendo el C3 relativamente normal o levemente disminuido.
 
-### ¿Por qué la opción B es la respuesta correcta?
+### ¿Por qué la opción D es la respuesta correcta?
 Porque la Crioglobulinemia Mixta Esencial es impulsada por estos complejos IgM-IgG (donde la IgM tiene actividad de Factor Reumatoide) que desencadenan la vía clásica del complemento, consumiendo primariamente C4, lo cual encaja perfectamente con el cuadro y el laboratorio de la paciente.
 
 ### ¿Por qué fallan las otras opciones?
 • Opción A (Nefropatía por IgA): Es la GN más común del mundo (hematuria asintomática post-faringitis), pero NO consume el complemento sérico, y no cursa con púrpura generalizada ni factor reumatoide altísimo.
 • Opción C (Poliangeítis Microscópica - MPA): Las vasculitis ANCA (MPA, granulomatosis con poliangeítis) son "pauci-inmunes", es decir, causan daño directo sin formar grandes inmunocomplejos, por lo que el C3 y C4 son ESTRICTAMENTE NORMALES.
-• Opción D (GN postinfecciosa): Activa predominantemente la vía alternativa del complemento (y a veces la de las lectinas), consumiendo de manera característica el C3 mientras deja el C4 normal, justo al revés del caso clínico.
+• Opción B (GN postinfecciosa): Activa predominantemente la vía alternativa del complemento (y a veces la de las lectinas), consumiendo de manera característica el C3 mientras deja el C4 normal, justo al revés del caso clínico.
 
 ### La trampa del examen
 Muchos estudiantes piensan:
@@ -100,14 +100,14 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
       {
         id: "A",
         label: "A",
-        text: "Sildenafil (inhibidor de la PDE-5) y Bosentán (antagonista del receptor de endotelina) en terapia combinada inmediata.",
-        distractorProfile: "specific_therapy_override",
-        incorrectFeedback: "La terapia combinada avanzada está indicada únicamente para pacientes con test de vasorreactividad NEGATIVO o aquellos vasorreactivos que fracasan en sostener la respuesta a los calcioantagonistas al año de seguimiento."
+        text: "Calcioantagonistas a dosis altas (Amlodipino o Diltiazem) por vía oral."
       },
       {
         id: "B",
         label: "B",
-        text: "Calcioantagonistas a dosis altas (Amlodipino o Diltiazem) por vía oral."
+        text: "Sildenafil (inhibidor de la PDE-5) y Bosentán (antagonista del receptor de endotelina) en terapia combinada inmediata.",
+        distractorProfile: "specific_therapy_override",
+        incorrectFeedback: "La terapia combinada avanzada está indicada únicamente para pacientes con test de vasorreactividad NEGATIVO o aquellos vasorreactivos que fracasan en sostener la respuesta a los calcioantagonistas al año de seguimiento."
       },
       {
         id: "C",
@@ -124,7 +124,7 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
         incorrectFeedback: "El Riociguat (estimulador de la guanilato ciclasa) tiene su principal indicación avalada en la Hipertensión Pulmonar Tromboembólica Crónica (Grupo 4), no en el subgrupo hiper-reactivo del Grupo 1."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta una Hipertensión Arterial Pulmonar (HAP) Grupo 1 confirmada. El Cateterismo Derecho es el gold standard. En todos los pacientes con HAP idiopática se exige realizar una prueba de vasorreactividad pulmonar aguda (con Óxido Nítrico, Epoprostenol o Adenosina). Se considera que una prueba es **POSITIVA** si la PAPm disminuye en más de 10 mmHg y alcanza un valor absoluto < 40 mmHg, sin caída del gasto cardíaco. La paciente cumplió estrictamente estos criterios (bajó de 48 a 32 mmHg). Para la minoría de pacientes con vasorreactividad aguda positiva (~10%), el tratamiento inicial de elección no son las terapias vasodilatadoras pulmonares avanzadas, sino los bloqueadores de los canales de calcio (Calcioantagonistas) a dosis altas, los cuales mejoran dramáticamente la supervivencia en este subgrupo selecto.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Otra cascarita de subespecialidad, Colega. El médico no entrenado ve \"Hipertensión Pulmonar\" e inmediatamente quiere prescribir Sildenafil (Viagra) o Epoprostenol. Pero las guías (ESC/ERS) exigen el reto con Óxido Nítrico para separar a los pacientes. Si el pulmón de la paciente es capaz de relajar sus arterias con el gas (respondedor), significa que el problema aún es predominantemente vasospástico y no de remodelación fibrótica total. A estos afortunados, unas simples pastillas de Amlodipino a dosis altas les pueden regalar décadas de vida. Si no responde al test, ahí sí sacas la artillería pesada del Sildenafil, Macitentan o prostaciclinas.",
     keyPoints: [
       "Paciente joven con HAP Grupo 1 confirmada por cateterismo derecho.",
@@ -242,7 +242,9 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
       {
         id: "B",
         label: "B",
-        text: "Realizar una videocolonoscopia total, idealmente durante la misma hospitalización."
+        text: "Programar reemplazo valvular aórtico antes del egreso para evitar embolismos paraneoplásicos.",
+        distractorProfile: "unjustified_surgery",
+        incorrectFeedback: "Una vegetación de 12 mm en el lado izquierdo con excelente respuesta clínica a los antibióticos (afebril) y sin insuficiencia valvular severa ni abscesos, no cumple criterios absolutos de reemplazo valvular quirúrgico primario."
       },
       {
         id: "C",
@@ -254,12 +256,10 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
       {
         id: "D",
         label: "D",
-        text: "Programar reemplazo valvular aórtico antes del egreso para evitar embolismos paraneoplásicos.",
-        distractorProfile: "unjustified_surgery",
-        incorrectFeedback: "Una vegetación de 12 mm en el lado izquierdo con excelente respuesta clínica a los antibióticos (afebril) y sin insuficiencia valvular severa ni abscesos, no cumple criterios absolutos de reemplazo valvular quirúrgico primario."
+        text: "Realizar una videocolonoscopia total, idealmente durante la misma hospitalización."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La endocarditis infecciosa producida por *Streptococcus gallolyticus* (antiguo *S. bovis* biotipo I) tiene una fortísima y demostrada asociación patognomónica con la presencia de **pólipos premalignos y cáncer colorrectal**. La translocación de esta bacteria desde la luz intestinal hacia el torrente sanguíneo ocurre a través de microperforaciones o úlceras en las displasias del colon. Las guías de la AHA, ESC y sociedades de gastroenterología establecen como mandato universal que TODO paciente con bacteriemia o endocarditis por *S. gallolyticus* debe someterse a una colonoscopia total exhaustiva para buscar y extirpar pólipos o descartar neoplasia colónica, incluso si tienen antecedentes recientes de cáncer resecado (como en este caso, donde puede haber recurrencia local, un segundo primario o adenomas sincrónicos).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Esta es la clásica pregunta \"cross-specialty\". Curar la válvula cardíaca del paciente y darle el alta sin mirarle el colon es una sentencia a corto plazo, porque el cáncer de colon subyacente lo matará en un año. La asociación es tan fuerte que aislar *S. bovis* en la sangre es prácticamente un marcador tumoral bacteriano. Aunque tenga antecedente reciente de cirugía de colon, la recurrencia tumoral en la anastomosis es el caldo de cultivo perfecto para esta bacteria. Pide el endoscopio.",
     keyPoints: [
       "Paciente con Endocarditis Infecciosa y aislamiento microbiológico exclusivo de *Streptococcus gallolyticus* o *S. bovis*.",
@@ -280,14 +280,14 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
       {
         id: "A",
         label: "A",
-        text: "Instalar marcapasos transcutáneo como medida exclusiva hasta que los fármacos se metabolicen.",
-        distractorProfile: "purely_electrical_fix_ignoring_inotropism",
-        incorrectFeedback: "El marcapasos corrige la bradicardia (cronotropismo), pero la causa principal de la hipotensión mortal es la pérdida absoluta de la fuerza de contracción (inotropismo). Sin soporte metabólico y revertir la intoxicación intracelular con glucagón/insulina, el marcapasos generará actividad eléctrica sin pulso efectivo."
+        text: "Administrar bolos intravenosos de Glucagón e iniciar Terapia con Insulina de Alta Dosis y Euglucemia (HIET)."
       },
       {
         id: "B",
         label: "B",
-        text: "Administrar bolos intravenosos de Glucagón e iniciar Terapia con Insulina de Alta Dosis y Euglucemia (HIET)."
+        text: "Instalar marcapasos transcutáneo como medida exclusiva hasta que los fármacos se metabolicen.",
+        distractorProfile: "purely_electrical_fix_ignoring_inotropism",
+        incorrectFeedback: "El marcapasos corrige la bradicardia (cronotropismo), pero la causa principal de la hipotensión mortal es la pérdida absoluta de la fuerza de contracción (inotropismo). Sin soporte metabólico y revertir la intoxicación intracelular con glucagón/insulina, el marcapasos generará actividad eléctrica sin pulso efectivo."
       },
       {
         id: "C",
@@ -304,8 +304,8 @@ En el contexto de una vasculitis sistémica con hepatitis C y caída del C4, ese
         incorrectFeedback: "El flumazenil es el antídoto de las benzodiacepinas y la fisostigmina es el antídoto del síndrome anticolinérgico; ninguno tiene papel fisiológico en el bloqueo adrenérgico o cálcico de esta paciente."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente cursa con una intoxicación letal mixta por Betabloqueadores (Metoprolol) y Calcioantagonistas (Verapamilo). Estos fármacos deprimen profundamente el inotropismo y el cronotropismo cardíaco, bloqueando el metabolismo de carbohidratos en el miocardio y suprimiendo la liberación de insulina pancreática (de ahí la hipoglucemia y el choque refractario). Tras la falla predecible de la atropina y los líquidos, las guías toxicológicas dictan el uso de **Glucagón intravenoso** (que estimula la adenilato ciclasa saltándose el receptor beta-bloqueado, aumentando el AMPc intracelular y el calcio). Conjuntamente, el estándar actual de soporte hemodinámico crítico es la **Terapia con Insulina en Altas Dosis y Euglucemia (HIET)**: se infunden dosis masivas de insulina regular (hasta 1-10 UI/kg/h) junto con bolos continuos de dextrosa para evitar la hipoglucemia. La insulina en dosis altas ejerce un poderoso efecto inotrópico positivo al restaurar la asimilación de glucosa por el miocardio intoxicado y mejorar la contractilidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Si intentas tratar este choque como cualquier otro (poniendo Nora o Adrenalina), fracasarás, porque los receptores beta-1 del corazón están físicamente \"tapados\" por los fármacos ingeridos; las catecolaminas rebotarán contra la pared. El Glucagón es la ganzúa fisiológica: tiene su propio receptor en el corazón y abre las compuertas del calcio saltándose la puerta principal. La Insulina a súper-dosis alimenta a un miocardio que está literalmente muriendo de hambre metabólica inducida por el calcioantagonista. El marcapasos transcutáneo (Opción A) se usa en la vida real simultáneamente si hay bradicardia extrema, pero no corrige el fallo de contracción (inotropismo) por lo que el paciente seguirá chocado (PA 60/40) aunque le subas la frecuencia cardíaca.",
+    correctOptionId: "A",
+    explanation: "El paciente cursa con una intoxicación letal mixta por Betabloqueadores (Metoprolol) y Calcioantagonistas (Verapamilo). Estos fármacos deprimen profundamente el inotropismo y el cronotropismo cardíaco, bloqueando el metabolismo de carbohidratos en el miocardio y suprimiendo la liberación de insulina pancreática (de ahí la hipoglucemia y el choque refractario). Tras la falla predecible de la atropina y los líquidos, las guías toxicológicas dictan el uso de **Glucagón intravenoso** (que estimula la adenilato ciclasa saltándose el receptor beta-bloqueado, aumentando el AMPc intracelular y el calcio). Conjuntamente, el estándar actual de soporte hemodinámico crítico es la **Terapia con Insulina en Altas Dosis y Euglucemia (HIET)**: se infunden dosis masivas de insulina regular (hasta 1-10 UI/kg/h) junto con bolos continuos de dextrosa para evitar la hipoglucemia. La insulina en dosis altas ejerce un poderoso efecto inotrópico positivo al restaurar la asimilación de glucosa por el miocardio intoxicado y mejorar la contractilidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Si intentas tratar este choque como cualquier otro (poniendo Nora o Adrenalina), fracasarás, porque los receptores beta-1 del corazón están físicamente \"tapados\" por los fármacos ingeridos; las catecolaminas rebotarán contra la pared. El Glucagón es la ganzúa fisiológica: tiene su propio receptor en el corazón y abre las compuertas del calcio saltándose la puerta principal. La Insulina a súper-dosis alimenta a un miocardio que está literalmente muriendo de hambre metabólica inducida por el calcioantagonista. El marcapasos transcutáneo (Opción B) se usa en la vida real simultáneamente si hay bradicardia extrema, pero no corrige el fallo de contracción (inotropismo) por lo que el paciente seguirá chocado (PA 60/40) aunque le subas la frecuencia cardíaca.",
     keyPoints: [
       "Choque profundo y bradicardia severa refractaria a líquidos y atropina.",
       "Antecedente de sobredosis de Beta-bloqueadores y/o Calcioantagonistas.",

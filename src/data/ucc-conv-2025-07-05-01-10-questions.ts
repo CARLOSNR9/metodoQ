@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Remitir para implante de terapia de resincronización cardíaca (TRC).",
+        text: "Aumentar la dosis de metoprolol buscando FC menor a 60 lpm.",
+        distractorProfile: "symptomatic_fix_only",
+        incorrectFeedback: "Aumentar el betabloqueador puede empeorar los síntomas de bajo gasto y retrasa una intervención (TRC) con indicación clase I.",
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Aumentar la dosis de metoprolol buscando FC menor a 60 lpm.",
-        distractorProfile: "symptomatic_fix_only",
-        incorrectFeedback: "Aumentar el betabloqueador puede empeorar los síntomas de bajo gasto y retrasa una intervención (TRC) con indicación clase I.",
+        text: "Remitir para implante de terapia de resincronización cardíaca (TRC).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente se encuentra altamente sintomático (NYHA III) a pesar de terapia médica óptima fundacional (los 4 pilares) para HFrEF. Al presentar ritmo sinusal con un QRS > 150 ms y morfología de BRI, tiene una indicación clase I para TRC, la cual mejora supervivencia y síntomas.",
     keyPoints: [
       "Paciente con HFrEF (FEVI ≤ 35%) persistente sintomático (NYHA II-IV) pese a terapia médica óptima.",
@@ -49,7 +49,7 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       "Morfología de Bloqueo de Rama Izquierda (BRI).",
       "Indicación de Terapia de Resincronización Cardíaca (TRC).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa la terapia de resincronización.\n\nLa clave no es la ivabradina.\nLa clave es:\nFalla cardíaca con FEVI reducida sintomática pese a los 4 pilares + ritmo sinusal + QRS de 150 ms o más con bloqueo de rama izquierda = terapia de resincronización cardíaca.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años.\n- FEVI de 28 %.\n- Clase funcional III.\n- Tratamiento óptimo con los 4 pilares.\n- Frecuencia de 68.\n- QRS de 155 ms con bloqueo de rama izquierda.\n\nEsto corresponde a:\nIndicación de resincronización.\n\nRecordemos la terapia:\n• El bloqueo de rama izquierda hace que el ventrículo se contraiga desordenado.\n• El marcapasos biventricular sincroniza la contracción.\n• Mejora síntomas, hospitalizaciones y supervivencia.\n• Mayor beneficio con QRS de 150 ms o más y bloqueo de rama izquierda.\n• Con FEVI de 35 % o menos suele llevar desfibrilador.\n\nPor lo tanto:\nSe remite para resincronización con desfibrilador.\n\n¿Por qué la opción B es la respuesta correcta?\nEs la indicación clase I.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ivabradina): requiere frecuencia de 70 o más.\n- Opción C (digoxina): no mejora la supervivencia.\n- Opción D (más metoprolol): no corrige la disincronía.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que agregar otro fármaco.\"\nPero el examen exige priorizar:\nEl ECG.\nEl dato decisivo es:\nQRS de 155 ms con bloqueo de rama izquierda.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. 4 pilares.\n2. Reevaluar FEVI.\n3. ECG.\n4. Resincronización.\n5. Desfibrilador.\n\nPerlas de examen\n✅ 4 pilares.\n✅ QRS de 150 ms o más.\n✅ Bloqueo de rama izquierda.\n✅ Ivabradina: FC de 70 o más.\n✅ Desfibrilador con FEVI de 35 % o menos.\n\nReferencias\n• ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (2021).\n• AHA/ACC/HFSA Guideline for the Management of Heart Failure (2022).\n• Braunwald. Tratado de cardiología.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa la terapia de resincronización.\n\nLa clave no es la ivabradina.\nLa clave es:\nFalla cardíaca con FEVI reducida sintomática pese a los 4 pilares + ritmo sinusal + QRS de 150 ms o más con bloqueo de rama izquierda = terapia de resincronización cardíaca.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años.\n- FEVI de 28 %.\n- Clase funcional III.\n- Tratamiento óptimo con los 4 pilares.\n- Frecuencia de 68.\n- QRS de 155 ms con bloqueo de rama izquierda.\n\nEsto corresponde a:\nIndicación de resincronización.\n\nRecordemos la terapia:\n• El bloqueo de rama izquierda hace que el ventrículo se contraiga desordenado.\n• El marcapasos biventricular sincroniza la contracción.\n• Mejora síntomas, hospitalizaciones y supervivencia.\n• Mayor beneficio con QRS de 150 ms o más y bloqueo de rama izquierda.\n• Con FEVI de 35 % o menos suele llevar desfibrilador.\n\nPor lo tanto:\nSe remite para resincronización con desfibrilador.\n\n¿Por qué la opción D es la respuesta correcta?\nEs la indicación clase I.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ivabradina): requiere frecuencia de 70 o más.\n- Opción B (más metoprolol): no corrige la disincronía.\n- Opción C (digoxina): no mejora la supervivencia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que agregar otro fármaco.\"\nPero el examen exige priorizar:\nEl ECG.\nEl dato decisivo es:\nQRS de 155 ms con bloqueo de rama izquierda.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. 4 pilares.\n2. Reevaluar FEVI.\n3. ECG.\n4. Resincronización.\n5. Desfibrilador.\n\nPerlas de examen\n✅ 4 pilares.\n✅ QRS de 150 ms o más.\n✅ Bloqueo de rama izquierda.\n✅ Ivabradina: FC de 70 o más.\n✅ Desfibrilador con FEVI de 35 % o menos.\n\nReferencias\n• ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (2021).\n• AHA/ACC/HFSA Guideline for the Management of Heart Failure (2022).\n• Braunwald. Tratado de cardiología.",
   },
   {
     id: "ucc-conv-2025-07-05-02",
@@ -70,14 +70,14 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión de dextrosa al 5% en agua (DAD 5%) y administrar desmopresina (DDAVP).",
+        text: "Continuar la solución hipertónica al 3% disminuyendo la velocidad a la mitad.",
+        distractorProfile: "continuing_harm",
+        incorrectFeedback: "Si ya superó el umbral máximo de corrección, continuar aportando sodio empeora la hipertonicidad iatrogénica.",
       },
       {
         id: "C",
         label: "C",
-        text: "Continuar la solución hipertónica al 3% disminuyendo la velocidad a la mitad.",
-        distractorProfile: "continuing_harm",
-        incorrectFeedback: "Si ya superó el umbral máximo de corrección, continuar aportando sodio empeora la hipertonicidad iatrogénica.",
+        text: "Iniciar infusión de dextrosa al 5% en agua (DAD 5%) y administrar desmopresina (DDAVP).",
       },
       {
         id: "D",
@@ -87,8 +87,8 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La furosemida aumenta la pérdida de agua libre y eleva aún más el sodio sérico, lo opuesto a lo necesario.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la sobrecorrección de la hiponatremia.\n\nLa clave no es solo suspender la salina.\nLa clave es:\nSodio que sube 13 mEq/L en 12 horas con poliuria acuosa = sobrecorrección: dextrosa al 5 % y desmopresina para volver a bajar el sodio.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 72 años.\n- Hidroclorotiazida.\n- Sodio de 110.\n- Convulsión tratada con salina al 3 %.\n- Sodio de 123 a las 12 horas.\n- Diuresis de 200 mL/h.\n\nEsto corresponde a:\nSobrecorrección con riesgo de desmielinización osmótica.\n\nRecordemos el principio:\n• Límite: 8-10 mEq/L en 24 horas.\n• Alto riesgo: no más de 8.\n• Poliuria acuosa: el riñón elimina agua libre al quitar el estímulo.\n• Volver a bajar el sodio: D5W + desmopresina.\n\nPor lo tanto:\nSe dan dextrosa y desmopresina.\n\n¿Por qué la opción B es la respuesta correcta?\nRevierte la sobrecorrección.\n\n¿Por qué fallan las otras opciones?\n- Opción A: la poliuria seguirá subiendo el sodio.\n- Opción C: empeora.\n- Opción D: empeora.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ya está bien neurológicamente.\"\nPero el examen exige priorizar:\nLa velocidad.\nEl dato decisivo es:\n13 mEq/L en 12 horas.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Medir.\n2. Detectar.\n3. D5W.\n4. Desmopresina.\n5. Controles.\n\nPerlas de examen\n✅ Límite 8-10.\n✅ Poliuria acuosa.\n✅ D5W.\n✅ Desmopresina.\n✅ Mielinólisis.\n\nReferencias\n• European Clinical Practice Guideline on Hyponatraemia (2014).\n• Verbalis JG, et al. Expert Panel Recommendations on Hyponatremia. Am J Med (2013).\n• Brenner y Rector. El riñón.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la sobrecorrección de la hiponatremia.\n\nLa clave no es solo suspender la salina.\nLa clave es:\nSodio que sube 13 mEq/L en 12 horas con poliuria acuosa = sobrecorrección: dextrosa al 5 % y desmopresina para volver a bajar el sodio.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 72 años.\n- Hidroclorotiazida.\n- Sodio de 110.\n- Convulsión tratada con salina al 3 %.\n- Sodio de 123 a las 12 horas.\n- Diuresis de 200 mL/h.\n\nEsto corresponde a:\nSobrecorrección con riesgo de desmielinización osmótica.\n\nRecordemos el principio:\n• Límite: 8-10 mEq/L en 24 horas.\n• Alto riesgo: no más de 8.\n• Poliuria acuosa: el riñón elimina agua libre al quitar el estímulo.\n• Volver a bajar el sodio: D5W + desmopresina.\n\nPor lo tanto:\nSe dan dextrosa y desmopresina.\n\n¿Por qué la opción C es la respuesta correcta?\nRevierte la sobrecorrección.\n\n¿Por qué fallan las otras opciones?\n- Opción A: la poliuria seguirá subiendo el sodio.\n- Opción B: empeora.\n- Opción D: empeora.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ya está bien neurológicamente.\"\nPero el examen exige priorizar:\nLa velocidad.\nEl dato decisivo es:\n13 mEq/L en 12 horas.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Medir.\n2. Detectar.\n3. D5W.\n4. Desmopresina.\n5. Controles.\n\nPerlas de examen\n✅ Límite 8-10.\n✅ Poliuria acuosa.\n✅ D5W.\n✅ Desmopresina.\n✅ Mielinólisis.\n\nReferencias\n• European Clinical Practice Guideline on Hyponatraemia (2014).\n• Verbalis JG, et al. Expert Panel Recommendations on Hyponatremia. Am J Med (2013).\n• Brenner y Rector. El riñón.",
+    correctOptionId: "C",
     explanation: "La paciente tenía una **hiponatremia grave sintomática** (110 mEq/L con convulsiones) por tiazida, y la solución salina al 3 % fue correcta para detener las convulsiones. El problema es la **velocidad de corrección**: el sodio subió **13 mEq/L en 12 horas**.\n\nEl límite seguro es de **8–10 mEq/L en 24 horas**, y de **8** en pacientes de alto riesgo (sodio menor de 120, desnutrición, alcoholismo, hipokalemia, hepatopatía). Superarlo expone a un **síndrome de desmielinización osmótica** (mielinólisis pontina), que aparece días después: disartria, disfagia, cuadriparesia y síndrome de enclaustramiento.\n\n¿Por qué subió tanto? La **diuresis de 200 mL/h** indica una **diuresis acuosa**: al retirar el estímulo de la ADH (corregida la hipovolemia y sin tiazida), el riñón elimina mucha agua libre y el sodio sube solo.\n\nConducta (**re-descenso** del sodio):\n- **Suspender** la solución hipertónica.\n- **Desmopresina (DDAVP)** IV o subcutánea para frenar la pérdida de agua libre.\n- **Dextrosa al 5 % en agua** (unos 3 mL/kg/h) para bajar el sodio hasta quedar dentro del límite de corrección.\n- Medir el sodio cada 1–2 horas.\n\n**TRAMPA DEL EXAMEN:** Pensar que basta con suspender la solución al 3 %. Con una diuresis acuosa activa, el sodio sigue subiendo aunque ya no se aporte sodio.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en la hiponatremia crónica el peligro no es solo el sodio bajo, sino subirlo demasiado rápido. Si se pasó del límite y la paciente orina agua, frene con desmopresina y devuelva agua libre con dextrosa al 5 %.",
     keyPoints: [
       "Hiponatremia severa tratada que eleva el sodio > 8 mEq/L en las primeras 24 horas.",
@@ -116,7 +116,9 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Dexametasona intravenosa, seguida inmediatamente de Ceftriaxona + Vancomicina.",
+        text: "Dexametasona intravenosa, seguida de Ceftriaxona + Aciclovir.",
+        distractorProfile: "wrong_etiology",
+        incorrectFeedback: "El aciclovir cubre encefalitis por VHS, pero el Gram confirmó diplococos Gram positivos bacterianos.",
       },
       {
         id: "C",
@@ -128,13 +130,11 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Dexametasona intravenosa, seguida de Ceftriaxona + Aciclovir.",
-        distractorProfile: "wrong_etiology",
-        incorrectFeedback: "El aciclovir cubre encefalitis por VHS, pero el Gram confirmó diplococos Gram positivos bacterianos.",
+        text: "Dexametasona intravenosa, seguida inmediatamente de Ceftriaxona + Vancomicina.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la meningitis neumocócica.\n\nLa clave no es olvidar la dexametasona.\nLa clave es:\nMeningitis bacteriana en lactante con diplococos grampositivos (neumococo) = dexametasona antes o con la primera dosis de antibiótico + ceftriaxona + vancomicina.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 7 meses con vacunas atrasadas.\n- Fiebre, irritabilidad y vómito.\n- Fontanela abombada.\n- LCR purulento con glucosa baja.\n- Diplococos grampositivos.\n\nEsto corresponde a:\nMeningitis por neumococo.\n\nRecordemos el manejo:\n• Ceftriaxona + vancomicina por posible resistencia.\n• Dexametasona: reduce la sordera y complicaciones.\n• Se da antes o con el antibiótico.\n• Ampicilina en menores de 1-3 meses (Listeria).\n• Aciclovir si se sospecha herpes.\n\nPor lo tanto:\nSe da dexametasona y de inmediato los antibióticos.\n\n¿Por qué la opción B es la respuesta correcta?\nIncluye el corticoide en el momento correcto.\n\n¿Por qué fallan las otras opciones?\n- Opción A (sin dexametasona): pierde el beneficio.\n- Opción C (ampicilina): es para menores de 3 meses.\n- Opción D (aciclovir sin vancomicina): no cubre neumococo resistente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo antibióticos.\"\nPero el examen exige priorizar:\nEl germen.\nEl dato decisivo es:\nDiplococos grampositivos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Hemocultivos.\n2. Dexametasona.\n3. Antibióticos.\n4. Soporte.\n5. Audiometría.\n\nPerlas de examen\n✅ Dexametasona antes.\n✅ Ceftriaxona + vancomicina.\n✅ Neumococo.\n✅ Sordera.\n✅ Vacunación.\n\nReferencias\n• IDSA Practice Guidelines for the Management of Bacterial Meningitis (2004).\n• American Academy of Pediatrics: Red Book, Pneumococcal Infections.\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la meningitis neumocócica.\n\nLa clave no es olvidar la dexametasona.\nLa clave es:\nMeningitis bacteriana en lactante con diplococos grampositivos (neumococo) = dexametasona antes o con la primera dosis de antibiótico + ceftriaxona + vancomicina.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 7 meses con vacunas atrasadas.\n- Fiebre, irritabilidad y vómito.\n- Fontanela abombada.\n- LCR purulento con glucosa baja.\n- Diplococos grampositivos.\n\nEsto corresponde a:\nMeningitis por neumococo.\n\nRecordemos el manejo:\n• Ceftriaxona + vancomicina por posible resistencia.\n• Dexametasona: reduce la sordera y complicaciones.\n• Se da antes o con el antibiótico.\n• Ampicilina en menores de 1-3 meses (Listeria).\n• Aciclovir si se sospecha herpes.\n\nPor lo tanto:\nSe da dexametasona y de inmediato los antibióticos.\n\n¿Por qué la opción D es la respuesta correcta?\nIncluye el corticoide en el momento correcto.\n\n¿Por qué fallan las otras opciones?\n- Opción A (sin dexametasona): pierde el beneficio.\n- Opción B (aciclovir sin vancomicina): no cubre neumococo resistente.\n- Opción C (ampicilina): es para menores de 3 meses.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo antibióticos.\"\nPero el examen exige priorizar:\nEl germen.\nEl dato decisivo es:\nDiplococos grampositivos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Hemocultivos.\n2. Dexametasona.\n3. Antibióticos.\n4. Soporte.\n5. Audiometría.\n\nPerlas de examen\n✅ Dexametasona antes.\n✅ Ceftriaxona + vancomicina.\n✅ Neumococo.\n✅ Sordera.\n✅ Vacunación.\n\nReferencias\n• IDSA Practice Guidelines for the Management of Bacterial Meningitis (2004).\n• American Academy of Pediatrics: Red Book, Pneumococcal Infections.\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "D",
     explanation: "El paciente presenta una meningitis bacteriana clásica por Streptococcus pneumoniae (diplococos Gram positivos). En meningitis neumocócica pediátrica (fuera del periodo neonatal), el tratamiento empírico exige cobertura contra cepas resistentes con Cefalosporina de 3a generación + Vancomicina. Además, la Dexametasona está indicada para reducir secuelas auditivas y neurológicas, pero DEBE administrarse antes o concomitantemente con la primera dosis de antibiótico para bloquear la respuesta inflamatoria a la lisis bacteriana.",
     keyPoints: [
       "LCR purulento con diplococos Gram positivos en un lactante no neonato.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Observación clínica estricta en unidad de cuidado intermedio.",
-        distractorProfile: "delayed_intervention",
-        incorrectFeedback: "La observación es inadecuada con wet purpura y plaquetas de 4,000/mm³ por riesgo de sangrado del SNC.",
+        text: "Inmunoglobulina G intravenosa (IGIV) y corticosteroides sistémicos.",
       },
       {
         id: "B",
         label: "B",
-        text: "Inmunoglobulina G intravenosa (IGIV) y corticosteroides sistémicos.",
+        text: "Observación clínica estricta en unidad de cuidado intermedio.",
+        distractorProfile: "delayed_intervention",
+        incorrectFeedback: "La observación es inadecuada con wet purpura y plaquetas de 4,000/mm³ por riesgo de sangrado del SNC.",
       },
       {
         id: "C",
@@ -225,7 +225,7 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No se recomienda MO rutinaria en presentación típica de PTI pediátrica antes de IGIV o corticoides.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente tiene un diagnóstico clínico clásico de Púrpura Trombocitopénica Inmune (PTI) aguda, caracterizada por trombocitopenia aislada post-infección viral en un niño sano. Aunque muchos casos de PTI leve en pediatría se manejan con observación, este paciente presenta sangrado activo severo (epistaxis refractaria y bulas húmedas orales = altísimo riesgo de sangrado intracraneal) y plaquetas <10,000/mm³. Requiere terapia de primera línea de acción rápida combinando IGIV y corticoides para elevar el recuento rápidamente.",
     keyPoints: [
       "Trombocitopenia aislada súbita en un niño tras infección viral, sin hepatoesplenomegalia.",
@@ -233,7 +233,7 @@ export const UCC_CONV_2025_07_05_01_10_QUESTIONS: TrainingQuestion[] = [
       "Conteo plaquetario usualmente < 10,000 - 20,000/mm³.",
       "PTI con riesgo vital, que exige tratamiento activo (IGIV + Corticoides) y no solo observación.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nPTI en un niño con sangrado activo de mucosas y plaquetas < 10.000 = tratar: IGIV y/o corticoides. La transfusión de plaquetas sola no sirve.\n\n### ¿Qué está ocurriendo realmente?\nTras una infección viral se forman autoanticuerpos contra las plaquetas, que se destruyen en el bazo. El resultado es una trombocitopenia aislada (Hb y leucocitos normales, sin visceromegalias) en un niño por lo demás sano. Las bulas hemorrágicas en la boca ('púrpura húmeda') y la epistaxis persistente indican mayor riesgo de sangrado grave.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa mayoría de las PTI infantiles se resuelven solas y se observan, pero con sangrado de mucosas significativo se tratan. La IGIV satura los receptores Fc del bazo y sube las plaquetas en 24-48 horas; los corticoides reducen la producción de anticuerpos y la destrucción. Se pueden usar solos o combinados según la gravedad.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La observación es inadecuada con wet purpura y plaquetas de 4,000/mm³ por riesgo de sangrado del SNC.\n• Opción C: En PTI autoinmune las plaquetas transfundidas se destruyen casi al instante; no corrigen el recuento de forma útil.\n• Opción D: No se recomienda MO rutinaria en presentación típica de PTI pediátrica antes de IGIV o corticoides.\n\n### La trampa del examen\nTransfundir plaquetas de rutina: se destruyen rápido por los mismos anticuerpos. Se reservan para el sangrado que amenaza la vida (por ejemplo, intracraneal), junto con IGIV y corticoides.\n\n### Perlas de examen\n• El aspirado de médula se hace si hay datos atípicos: otras citopenias, visceromegalias, adenopatías, dolor óseo o mala respuesta.\n• PTI crónica en niños: > 12 meses.\n• Evitar AINE y aspirina, y deportes de contacto mientras las plaquetas estén bajas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nPTI en un niño con sangrado activo de mucosas y plaquetas < 10.000 = tratar: IGIV y/o corticoides. La transfusión de plaquetas sola no sirve.\n\n### ¿Qué está ocurriendo realmente?\nTras una infección viral se forman autoanticuerpos contra las plaquetas, que se destruyen en el bazo. El resultado es una trombocitopenia aislada (Hb y leucocitos normales, sin visceromegalias) en un niño por lo demás sano. Las bulas hemorrágicas en la boca ('púrpura húmeda') y la epistaxis persistente indican mayor riesgo de sangrado grave.\n\n### ¿Por qué la opción A es la respuesta correcta?\nLa mayoría de las PTI infantiles se resuelven solas y se observan, pero con sangrado de mucosas significativo se tratan. La IGIV satura los receptores Fc del bazo y sube las plaquetas en 24-48 horas; los corticoides reducen la producción de anticuerpos y la destrucción. Se pueden usar solos o combinados según la gravedad.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: La observación es inadecuada con wet purpura y plaquetas de 4,000/mm³ por riesgo de sangrado del SNC.\n• Opción C: En PTI autoinmune las plaquetas transfundidas se destruyen casi al instante; no corrigen el recuento de forma útil.\n• Opción D: No se recomienda MO rutinaria en presentación típica de PTI pediátrica antes de IGIV o corticoides.\n\n### La trampa del examen\nTransfundir plaquetas de rutina: se destruyen rápido por los mismos anticuerpos. Se reservan para el sangrado que amenaza la vida (por ejemplo, intracraneal), junto con IGIV y corticoides.\n\n### Perlas de examen\n• El aspirado de médula se hace si hay datos atípicos: otras citopenias, visceromegalias, adenopatías, dolor óseo o mala respuesta.\n• PTI crónica en niños: > 12 meses.\n• Evitar AINE y aspirina, y deportes de contacto mientras las plaquetas estén bajas.",
   },
   {
     id: "ucc-conv-2025-07-05-06",

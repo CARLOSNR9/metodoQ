@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Diuréticos intravenosos en altas dosis para reducir la precarga y aliviar la congestión venosa.",
-        distractorProfile: "dangerous_reduction_of_compensatory_preload",
-        incorrectFeedback: "En el taponamiento cardíaco, el paciente depende de una precarga elevada para mantener el gasto cardíaco a pesar de la compresión externa; reducir el volumen intravascular con diuréticos puede precipitar un colapso hemodinámico catastrófico en lugar de mejorar la condición.",
+        text: "Pericardiocentesis urgente (guiada por ecografía) para drenaje del derrame pericárdico.",
       },
       {
         id: "B",
         label: "B",
-        text: "Pericardiocentesis urgente (guiada por ecografía) para drenaje del derrame pericárdico.",
+        text: "Diuréticos intravenosos en altas dosis para reducir la precarga y aliviar la congestión venosa.",
+        distractorProfile: "dangerous_reduction_of_compensatory_preload",
+        incorrectFeedback: "En el taponamiento cardíaco, el paciente depende de una precarga elevada para mantener el gasto cardíaco a pesar de la compresión externa; reducir el volumen intravascular con diuréticos puede precipitar un colapso hemodinámico catastrófico en lugar de mejorar la condición.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Nitroglicerina reduce la precarga venosa mediante venodilatación, lo cual es contraproducente y peligroso en el taponamiento cardíaco, donde el paciente necesita mantener una presión de llenado elevada para compensar la compresión externa del corazón.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con un **Taponamiento Cardíaco**, una emergencia cardiovascular en la que la acumulación de líquido en el saco pericárdico (en este caso, probablemente por uremia no dializada, una causa clásica de pericarditis/derrame en pacientes renales) comprime las cavidades cardíacas, impidiendo el llenado diastólico normal y comprometiendo dramáticamente el gasto cardíaco. La **Tríada de Beck** (hipotensión, distensión venosa yugular, ruidos cardíacos apagados) junto con el **pulso paradójico** (caída exagerada de la presión sistólica durante la inspiración) y el hallazgo ecocardiográfico confirmatorio de colapso diastólico de las cavidades derechas, establecen el diagnóstico. Esta es una condición que amenaza la vida de forma inmediata, y el **único tratamiento verdaderamente efectivo** es mecánico: la **pericardiocentesis urgente** (idealmente guiada por ecografía para mayor seguridad) para drenar el líquido y aliviar la compresión cardíaca. Ningún tratamiento farmacológico (diuréticos, vasodilatadores, betabloqueadores) resuelve la compresión mecánica, y algunos pueden incluso empeorar peligrosamente la hemodinamia al reducir la precarga en un corazón que depende de una presión de llenado elevada para mantener el gasto cardíaco en este contexto.",
     keyPoints: [
     "Tríada de Beck (hipotensión + distensión yugular + ruidos cardíacos apagados) + Pulso paradójico + Derrame pericárdico con colapso diastólico en ecocardiograma.",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Enfermedad de Hirschsprung; tratamiento definitivo quirúrgico mediante resección del segmento agangliónico con descenso del intestino sano (\"pull-through\").",
+        text: "Malrotación intestinal con Vólvulo de intestino medio; tratamiento con Procedimiento de Ladd de urgencia inmediata sin biopsia previa.",
+        distractorProfile: "wrong_diagnosis_different_presentation",
+        incorrectFeedback: "El vólvulo por malrotación se presenta típicamente con vómito bilioso de inicio súbito y compromiso vascular agudo potencialmente catastrófico, no con el retraso progresivo en la eliminación de meconio y el hallazgo histológico específico de aganglionosis descritos en esta viñeta.",
       },
       {
         id: "C",
         label: "C",
-        text: "Malrotación intestinal con Vólvulo de intestino medio; tratamiento con Procedimiento de Ladd de urgencia inmediata sin biopsia previa.",
-        distractorProfile: "wrong_diagnosis_different_presentation",
-        incorrectFeedback: "El vólvulo por malrotación se presenta típicamente con vómito bilioso de inicio súbito y compromiso vascular agudo potencialmente catastrófico, no con el retraso progresivo en la eliminación de meconio y el hallazgo histológico específico de aganglionosis descritos en esta viñeta.",
+        text: "Enfermedad de Hirschsprung; tratamiento definitivo quirúrgico mediante resección del segmento agangliónico con descenso del intestino sano (\"pull-through\").",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Atresia Anal es una anomalía anatómica evidente al examen físico externo (ausencia de orificio anal visible), diagnóstico clínico inmediato al nacer, distinto de la aganglionosis funcional confirmada por biopsia en este paciente; además, incluso en atresia anal, la colostomía es solo un paso temporal, no el tratamiento definitivo único.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la enfermedad de Hirschsprung y su tratamiento definitivo.\n\nLa clave no es el manejo con enemas.\nLa clave es:\nRetraso del meconio + distensión + signo del chorro + biopsia sin células ganglionares = enfermedad de Hirschsprung: resección del segmento agangliónico con descenso del intestino sano (pull-through).\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- Recién nacido a término sin meconio en 48 horas.\n- Distensión, rechazo al alimento y vómito bilioso.\n- Salida explosiva de gas y heces tras el tacto rectal.\n- Biopsia rectal: ausencia de células ganglionares.\n\nEsto corresponde a:\nEnfermedad de Hirschsprung.\n\nRecordemos la enfermedad:\n• Falla la migración de las células nerviosas al intestino distal.\n• El segmento sin ganglios no se relaja: obstrucción funcional.\n• Empieza siempre en el recto y se extiende hacia arriba.\n• Más frecuente en varones y en síndrome de Down.\n• Complicación grave: enterocolitis.\n\nPor lo tanto:\nSe descomprime con lavados rectales, se dan antibióticos si hay enterocolitis y se hace la cirugía de descenso (Swenson, Duhamel o Soave), muchas veces en un solo tiempo. En casos graves se hace primero una colostomía.\n\n¿Por qué la opción B es la respuesta correcta?\nLa única forma de curar la enfermedad es retirar el segmento sin ganglios y bajar el intestino sano.\n\n¿Por qué fallan las otras opciones?\n- Opción A (íleo meconial): la biopsia confirmó Hirschsprung.\n- Opción C (malrotación con Ladd): el cuadro no es un vólvulo.\n- Opción D (atresia anal): se ve en el examen externo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Los lavados lo resuelven.\"\nPero el examen exige priorizar:\nEl tratamiento definitivo.\nEl dato decisivo es:\nBiopsia sin células ganglionares.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Meconio después de 48 horas: sospechar.\n2. Enema de contraste.\n3. Biopsia rectal por succión.\n4. Descompresión.\n5. Cirugía de descenso.\n\nPerlas de examen\n✅ Retraso del meconio.\n✅ Signo del chorro.\n✅ Biopsia: ausencia de células ganglionares.\n✅ Tratamiento: pull-through.\n✅ Complicación: enterocolitis.\n\nReferencias\n• American Pediatric Surgical Association: Hirschsprung disease guideline (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la enfermedad de Hirschsprung y su tratamiento definitivo.\n\nLa clave no es el manejo con enemas.\nLa clave es:\nRetraso del meconio + distensión + signo del chorro + biopsia sin células ganglionares = enfermedad de Hirschsprung: resección del segmento agangliónico con descenso del intestino sano (pull-through).\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- Recién nacido a término sin meconio en 48 horas.\n- Distensión, rechazo al alimento y vómito bilioso.\n- Salida explosiva de gas y heces tras el tacto rectal.\n- Biopsia rectal: ausencia de células ganglionares.\n\nEsto corresponde a:\nEnfermedad de Hirschsprung.\n\nRecordemos la enfermedad:\n• Falla la migración de las células nerviosas al intestino distal.\n• El segmento sin ganglios no se relaja: obstrucción funcional.\n• Empieza siempre en el recto y se extiende hacia arriba.\n• Más frecuente en varones y en síndrome de Down.\n• Complicación grave: enterocolitis.\n\nPor lo tanto:\nSe descomprime con lavados rectales, se dan antibióticos si hay enterocolitis y se hace la cirugía de descenso (Swenson, Duhamel o Soave), muchas veces en un solo tiempo. En casos graves se hace primero una colostomía.\n\n¿Por qué la opción C es la respuesta correcta?\nLa única forma de curar la enfermedad es retirar el segmento sin ganglios y bajar el intestino sano.\n\n¿Por qué fallan las otras opciones?\n- Opción A (íleo meconial): la biopsia confirmó Hirschsprung.\n- Opción B (malrotación con Ladd): el cuadro no es un vólvulo.\n- Opción D (atresia anal): se ve en el examen externo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Los lavados lo resuelven.\"\nPero el examen exige priorizar:\nEl tratamiento definitivo.\nEl dato decisivo es:\nBiopsia sin células ganglionares.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Meconio después de 48 horas: sospechar.\n2. Enema de contraste.\n3. Biopsia rectal por succión.\n4. Descompresión.\n5. Cirugía de descenso.\n\nPerlas de examen\n✅ Retraso del meconio.\n✅ Signo del chorro.\n✅ Biopsia: ausencia de células ganglionares.\n✅ Tratamiento: pull-through.\n✅ Complicación: enterocolitis.\n\nReferencias\n• American Pediatric Surgical Association: Hirschsprung disease guideline (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "C",
     explanation: "El recién nacido presenta una **Enfermedad de Hirschsprung (Megacolon Agangliónico Congénito)**, causada por la ausencia congénita de células ganglionares parasimpáticas en los plexos mientérico (Auerbach) y submucoso (Meissner) de un segmento distal del colon (más frecuentemente el rectosigmoides), resultando en la incapacidad de ese segmento para relajarse y permitir el paso normal de las heces, generando una obstrucción funcional. La clave diagnóstica clásica es el **retraso en la eliminación del meconio más allá de las primeras 48 horas de vida**, junto con el característico \"signo del disparo\" al tacto rectal (la descompresión súbita y explosiva de gas y heces retenidas tras la estimulación digital del segmento agangliónico contraído). El diagnóstico se confirma mediante **biopsia rectal por succión**, que demuestra la ausencia de células ganglionares. El tratamiento **definitivo es quirúrgico**: la resección del segmento intestinal agangliónico (que no tiene capacidad funcional normal) con el descenso (\"pull-through\") del intestino proximal sano hasta el ano, restaurando la continuidad y función intestinal normal.",
     keyPoints: [
       "RN sin eliminar meconio en las primeras 48 horas + distensión abdominal + \"signo del disparo\" al tacto rectal.",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Espondiloartritis Axial (Espondilitis Anquilosante); el dolor es de tipo INFLAMATORIO: mejora con el ejercicio y empeora con el reposo, a diferencia del dolor mecánico que empeora con la actividad y mejora con el reposo.",
+        text: "Osteoartrosis de columna lumbar; el dolor típicamente empeora progresivamente con la actividad física a lo largo del día.",
+        distractorProfile: "wrong_diagnosis_mechanical_pattern_mismatch",
+        incorrectFeedback: "La Osteoartrosis genera dolor de tipo mecánico que empeora con el uso y la actividad a lo largo del día, y mejora con el reposo, patrón opuesto al dolor inflamatorio nocturno con mejoría al ejercicio descrito en este paciente joven con hallazgos de sacroileítis.",
       },
       {
         id: "C",
@@ -125,12 +127,10 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Osteoartrosis de columna lumbar; el dolor típicamente empeora progresivamente con la actividad física a lo largo del día.",
-        distractorProfile: "wrong_diagnosis_mechanical_pattern_mismatch",
-        incorrectFeedback: "La Osteoartrosis genera dolor de tipo mecánico que empeora con el uso y la actividad a lo largo del día, y mejora con el reposo, patrón opuesto al dolor inflamatorio nocturno con mejoría al ejercicio descrito en este paciente joven con hallazgos de sacroileítis.",
+        text: "Espondiloartritis Axial (Espondilitis Anquilosante); el dolor es de tipo INFLAMATORIO: mejora con el ejercicio y empeora con el reposo, a diferencia del dolor mecánico que empeora con la actividad y mejora con el reposo.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con **Espondiloartritis Axial (Espondilitis Anquilosante)**, una enfermedad inflamatoria crónica que afecta predominantemente el esqueleto axial (columna vertebral y articulaciones sacroilíacas), fuertemente asociada al antígeno **HLA-B27**. La característica diagnóstica fundamental que distingue el dolor de esta condición del dolor lumbar mecánico común (por ejemplo, por hernia discal o sobreuso) es el **patrón de dolor inflamatorio**: empeora con el reposo prolongado (especialmente notorio como dolor que despierta al paciente en la segunda mitad de la noche) y **mejora característicamente con la actividad física y el ejercicio**, además de la rigidez matutina prolongada (típicamente mayor a 30-60 minutos). Esto contrasta directamente con el dolor **mecánico**, que típicamente **empeora con la actividad y el uso a lo largo del día, y mejora con el reposo**. La asociación con uveítis anterior recurrente es otra manifestación extraarticular clásica de las espondiloartropatías, y los hallazgos radiográficos de sacroileítis (esclerosis, pseudoensanchamiento, y en etapas avanzadas fusión completa de las articulaciones sacroilíacas) apoyan fuertemente el diagnóstico.",
     keyPoints: [
     "Adulto joven con dolor lumbar crónico que MEJORA con el ejercicio y EMPEORA con el reposo, rigidez matutina prolongada (>30-60 min), +/- uveítis anterior recurrente.",
@@ -150,14 +150,14 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Púrpura de Henoch-Schönlein con compromiso renal; manejo con corticoides orales ambulatorios sin necesidad de hospitalización urgente.",
-        distractorProfile: "severe_underdiagnosis_of_septic_emergency",
-        incorrectFeedback: "La Púrpura de Henoch-Schönlein es una vasculitis de curso más indolente sin el choque séptico fulminante ni la progresión en horas descritos en esta viñeta; el manejo ambulatorio en un niño con hipotensión franca y letargia progresiva sería catastróficamente inadecuado.",
+        text: "Síndrome de Waterhouse-Friderichsen (Meningococcemia fulminante con hemorragia suprarrenal bilateral); antibioticoterapia empírica INMEDIATA + reanimación agresiva + Hidrocortisona a dosis de estrés.",
       },
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Waterhouse-Friderichsen (Meningococcemia fulminante con hemorragia suprarrenal bilateral); antibioticoterapia empírica INMEDIATA + reanimación agresiva + Hidrocortisona a dosis de estrés.",
+        text: "Púrpura de Henoch-Schönlein con compromiso renal; manejo con corticoides orales ambulatorios sin necesidad de hospitalización urgente.",
+        distractorProfile: "severe_underdiagnosis_of_septic_emergency",
+        incorrectFeedback: "La Púrpura de Henoch-Schönlein es una vasculitis de curso más indolente sin el choque séptico fulminante ni la progresión en horas descritos en esta viñeta; el manejo ambulatorio en un niño con hipotensión franca y letargia progresiva sería catastróficamente inadecuado.",
       },
       {
         id: "C",
@@ -174,7 +174,7 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay antecedente de exposición farmacológica reciente descrito, y la combinación de fiebre alta, púrpura de rápida progresión y choque séptico es una emergencia infecciosa que no debe manejarse con observación pasiva, dado el riesgo de muerte en pocas horas sin tratamiento antibiótico inmediato.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con **Meningococcemia Fulminante** complicada con **Síndrome de Waterhouse-Friderichsen**, una de las presentaciones más devastadoras y rápidamente mortales en pediatría, causada por *Neisseria meningitidis*. La bacteriemia masiva genera una respuesta inflamatoria sistémica catastrófica con Coagulación Intravascular Diseminada, causando el **púrpura fulminante** característico (lesiones purpúricas de rápida progresión que no blanquean a la vitropresión, reflejando hemorragia dérmica verdadera por trombosis de la microvasculatura cutánea) y, crucialmente, **hemorragia bilateral de las glándulas suprarrenales**, precipitando una insuficiencia suprarrenal aguda que agrava dramáticamente el choque séptico ya establecido. Dado el curso fulminante de esta condición (puede progresar de fiebre a la muerte en pocas horas), la conducta es absolutamente inmediata: **antibioticoterapia empírica de amplio espectro sin retraso alguno** (idealmente tras hemocultivos, pero sin esperarlos si esto implica demora), **reanimación hemodinámica agresiva**, y **Hidrocortisona a dosis de estrés** para tratar la insuficiencia suprarrenal aguda concomitante, que de no corregirse perpetúa el choque refractario a líquidos y vasopresores.",
     keyPoints: [
     "Niño con fiebre súbita + púrpura de rápida progresión que NO blanquea a la vitropresión + choque séptico rápidamente progresivo.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Trastorno ácido-base MIXTO: Alcalosis respiratoria primaria (por estimulación directa del centro respiratorio) + Acidosis metabólica primaria concomitante; tratamiento con Bicarbonato de sodio IV para alcalinizar la orina y \"atrapar\" el salicilato ionizado, aumentando su excreción renal.",
+        text: "Alcalosis metabólica pura compensada; manejo exclusivamente con hidratación oral y observación domiciliaria.",
+        distractorProfile: "misinterpretation_and_dangerous_undertreatment",
+        incorrectFeedback: "El bicarbonato está BAJO (14 mEq/L), no elevado, lo que es incompatible con una alcalosis metabólica; el patrón real es mixto (alcalosis respiratoria + acidosis metabólica), y el manejo domiciliario es peligrosamente inadecuado para una intoxicación salicílica con nivel tóxico confirmado.",
       },
       {
         id: "C",
         label: "C",
-        text: "Alcalosis metabólica pura compensada; manejo exclusivamente con hidratación oral y observación domiciliaria.",
-        distractorProfile: "misinterpretation_and_dangerous_undertreatment",
-        incorrectFeedback: "El bicarbonato está BAJO (14 mEq/L), no elevado, lo que es incompatible con una alcalosis metabólica; el patrón real es mixto (alcalosis respiratoria + acidosis metabólica), y el manejo domiciliario es peligrosamente inadecuado para una intoxicación salicílica con nivel tóxico confirmado.",
+        text: "Trastorno ácido-base MIXTO: Alcalosis respiratoria primaria (por estimulación directa del centro respiratorio) + Acidosis metabólica primaria concomitante; tratamiento con Bicarbonato de sodio IV para alcalinizar la orina y \"atrapar\" el salicilato ionizado, aumentando su excreción renal.",
       },
       {
         id: "D",
@@ -218,8 +218,8 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Aunque el pH parece casi normal, esto es engañoso porque enmascara dos trastornos primarios opuestos y significativos (alcalosis respiratoria y acidosis metabólica) ocurriendo simultáneamente; el nivel de salicilato claramente tóxico exige tratamiento activo con alcalinización urinaria, no solo observación.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de toxicología porque evalúa el trastorno ácido-base de la intoxicación por salicilatos.\n\nLa clave no es pensar que los gases son normales.\nLa clave es:\nIntoxicación por aspirina = trastorno mixto (alcalosis respiratoria + acidosis metabólica con brecha aniónica alta); el tratamiento clave es el bicarbonato IV para alcalinizar la orina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 16 años con ingestión de aspirina hace 4 horas.\n- Taquipnea profunda, tinitus, náuseas, vómito y sudoración.\n- pH 7,42, PaCO2 22 y bicarbonato 14.\n- Salicilato de 65 mg/dL.\n\nEsto corresponde a:\nIntoxicación grave por salicilatos con trastorno ácido-base mixto.\n\nRecordemos la fisiopatología:\n• El salicilato estimula el centro respiratorio: alcalosis respiratoria.\n• Altera las mitocondrias: acidosis metabólica.\n• Un pH normal puede esconder dos trastornos opuestos.\n• Alcalinizar la orina \"atrapa\" el salicilato ionizado y aumenta su eliminación.\n• Alcalinizar la sangre reduce su paso al cerebro.\n\nPor lo tanto:\nSe da carbón activado, bicarbonato IV (meta de pH urinario de 7,5-8), potasio y glucosa. Con nivel mayor de 100 mg/dL (o menor con síntomas graves o falla renal) se hace hemodiálisis.\n\n¿Por qué la opción B es la respuesta correcta?\nInterpreta bien el trastorno mixto y señala el bicarbonato como la medida que aumenta la eliminación.\n\n¿Por qué fallan las otras opciones?\n- Opción A (acidosis respiratoria): el CO2 está bajo.\n- Opción C (alcalosis metabólica): el bicarbonato está bajo.\n- Opción D (gases normales): el pH normal esconde dos trastornos.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"pH normal = sin trastorno.\"\nPero el examen exige priorizar:\nEl CO2 y el bicarbonato.\nEl dato decisivo es:\nCO2 de 22 y bicarbonato de 14 con pH normal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Gases y nivel de salicilato.\n2. Carbón activado.\n3. Bicarbonato IV y potasio.\n4. Glucosa.\n5. Hemodiálisis si está indicada.\n\nPerlas de examen\n✅ Trastorno mixto típico del adulto.\n✅ Tinitus.\n✅ Bicarbonato para alcalinizar.\n✅ Reponer potasio.\n✅ Hemodiálisis en casos graves.\n\nReferencias\n• EXTRIP Workgroup: Extracorporeal treatment for salicylate poisoning (2015).\n• Goldfrank's Toxicologic Emergencies.\n• Tintinalli. Medicina de urgencias.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de toxicología porque evalúa el trastorno ácido-base de la intoxicación por salicilatos.\n\nLa clave no es pensar que los gases son normales.\nLa clave es:\nIntoxicación por aspirina = trastorno mixto (alcalosis respiratoria + acidosis metabólica con brecha aniónica alta); el tratamiento clave es el bicarbonato IV para alcalinizar la orina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 16 años con ingestión de aspirina hace 4 horas.\n- Taquipnea profunda, tinitus, náuseas, vómito y sudoración.\n- pH 7,42, PaCO2 22 y bicarbonato 14.\n- Salicilato de 65 mg/dL.\n\nEsto corresponde a:\nIntoxicación grave por salicilatos con trastorno ácido-base mixto.\n\nRecordemos la fisiopatología:\n• El salicilato estimula el centro respiratorio: alcalosis respiratoria.\n• Altera las mitocondrias: acidosis metabólica.\n• Un pH normal puede esconder dos trastornos opuestos.\n• Alcalinizar la orina \"atrapa\" el salicilato ionizado y aumenta su eliminación.\n• Alcalinizar la sangre reduce su paso al cerebro.\n\nPor lo tanto:\nSe da carbón activado, bicarbonato IV (meta de pH urinario de 7,5-8), potasio y glucosa. Con nivel mayor de 100 mg/dL (o menor con síntomas graves o falla renal) se hace hemodiálisis.\n\n¿Por qué la opción C es la respuesta correcta?\nInterpreta bien el trastorno mixto y señala el bicarbonato como la medida que aumenta la eliminación.\n\n¿Por qué fallan las otras opciones?\n- Opción A (acidosis respiratoria): el CO2 está bajo.\n- Opción B (alcalosis metabólica): el bicarbonato está bajo.\n- Opción D (gases normales): el pH normal esconde dos trastornos.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"pH normal = sin trastorno.\"\nPero el examen exige priorizar:\nEl CO2 y el bicarbonato.\nEl dato decisivo es:\nCO2 de 22 y bicarbonato de 14 con pH normal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Gases y nivel de salicilato.\n2. Carbón activado.\n3. Bicarbonato IV y potasio.\n4. Glucosa.\n5. Hemodiálisis si está indicada.\n\nPerlas de examen\n✅ Trastorno mixto típico del adulto.\n✅ Tinitus.\n✅ Bicarbonato para alcalinizar.\n✅ Reponer potasio.\n✅ Hemodiálisis en casos graves.\n\nReferencias\n• EXTRIP Workgroup: Extracorporeal treatment for salicylate poisoning (2015).\n• Goldfrank's Toxicologic Emergencies.\n• Tintinalli. Medicina de urgencias.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con una **Intoxicación por Salicilatos (Aspirina)**, que produce un patrón ácido-base **mixto y característico**: el salicilato estimula directamente el centro respiratorio bulbar, generando hiperventilación y una **alcalosis respiratoria primaria** (explicando la PaCO2 baja); simultáneamente, el salicilato interfiere con el metabolismo celular (desacopla la fosforilación oxidativa) generando acumulación de ácido láctico y otros ácidos orgánicos, causando una **acidosis metabólica primaria con anion gap elevado** (explicando el bicarbonato bajo). El pH final puede aparecer engañosamente \"casi normal\" (como en este caso, 7.42) porque ambos trastornos, al ser de dirección opuesta, se contrarrestan parcialmente, pero esto NO significa que el paciente esté bien; es fundamental reconocer el patrón mixto subyacente. El tratamiento clave para aumentar la eliminación renal del salicilato es la **alcalinización urinaria con Bicarbonato de sodio intravenoso**: al elevar el pH urinario, el salicilato (un ácido débil) se mantiene en su forma ionizada dentro del túbulo renal, quedando \"atrapado\" (no puede reabsorberse de vuelta a la circulación) y siendo excretado eficazmente por la orina.",
     keyPoints: [
     "Intoxicación por Salicilatos: Taquipnea + Tinnitus + Gases arteriales con Alcalosis Respiratoria Y Acidosis Metabólica simultáneas (trastorno MIXTO).",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Hiperestimulación Ovárica; el mecanismo central es el aumento masivo de la permeabilidad capilar (mediado por VEGF) que causa fuga de líquido intravascular hacia el tercer espacio (ascitis, derrame pleural), generando hemoconcentración e hipercoagulabilidad relativa.",
+        text: "Peritonitis bacteriana secundaria a la punción folicular; el mecanismo central es la respuesta inflamatoria sistémica a la infección intraabdominal.",
+        distractorProfile: "wrong_diagnosis_missing_infectious_signs",
+        incorrectFeedback: "No hay fiebre, leucocitosis marcada ni signos de irritación peritoneal descritos en esta viñeta; el cuadro de ascitis con ovarios masivamente aumentados tras estimulación con hCG es característico del Síndrome de Hiperestimulación Ovárica, un proceso no infeccioso mediado por permeabilidad capilar aumentada.",
       },
       {
         id: "C",
@@ -258,12 +260,10 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Peritonitis bacteriana secundaria a la punción folicular; el mecanismo central es la respuesta inflamatoria sistémica a la infección intraabdominal.",
-        distractorProfile: "wrong_diagnosis_missing_infectious_signs",
-        incorrectFeedback: "No hay fiebre, leucocitosis marcada ni signos de irritación peritoneal descritos en esta viñeta; el cuadro de ascitis con ovarios masivamente aumentados tras estimulación con hCG es característico del Síndrome de Hiperestimulación Ovárica, un proceso no infeccioso mediado por permeabilidad capilar aumentada.",
+        text: "Síndrome de Hiperestimulación Ovárica; el mecanismo central es el aumento masivo de la permeabilidad capilar (mediado por VEGF) que causa fuga de líquido intravascular hacia el tercer espacio (ascitis, derrame pleural), generando hemoconcentración e hipercoagulabilidad relativa.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con un **Síndrome de Hiperestimulación Ovárica (SHO)**, una complicación yatrogénica de los protocolos de estimulación ovárica controlada utilizados en reproducción asistida, típicamente desencadenada o exacerbada por la administración de **hCG** (usada para inducir la maduración ovocitaria final), que ocurre en el contexto de una respuesta ovárica excesiva con múltiples folículos. El mecanismo fisiopatológico central es la liberación masiva de **Factor de Crecimiento Endotelial Vascular (VEGF)** y otros mediadores vasoactivos por los ovarios hiperestimulados, que provocan un **aumento generalizado y marcado de la permeabilidad capilar**. Esto causa una fuga masiva de líquido rico en proteínas desde el espacio intravascular hacia cavidades corporales (ascitis, derrame pleural/pericárdico) y el espacio extravascular, generando paradójicamente **hemoconcentración** (a pesar de la sobrecarga de volumen corporal total) y un estado de **hipercoagulabilidad relativa** que incrementa significativamente el riesgo de eventos **tromboembólicos** (venosos y arteriales), una de las complicaciones más temidas y potencialmente mortales de este síndrome.",
     keyPoints: [
     "Mujer en tratamiento de fertilidad, tras administración de hCG, con distensión abdominal + ascitis + ovarios masivamente aumentados + hemoconcentración.",
@@ -283,14 +283,14 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Parálisis Cerebral Espástica; la maniobra descrita se denomina \"Signo de Babinski\" y confirma compromiso de primera motoneurona.",
-        distractorProfile: "wrong_diagnosis_wrong_sign_name",
-        incorrectFeedback: "La Parálisis Cerebral es un trastorno del neurodesarrollo no progresivo con espasticidad de primera motoneurona, no debilidad progresiva con CPK elevada; el Signo de Babinski es un reflejo plantar patológico, completamente distinto a la maniobra de incorporación descrita en esta viñeta (Signo de Gowers).",
+        text: "Distrofia Muscular de Duchenne; la maniobra descrita se denomina \"Signo de Gowers\", y refleja debilidad severa de la musculatura proximal de cinturas.",
       },
       {
         id: "B",
         label: "B",
-        text: "Distrofia Muscular de Duchenne; la maniobra descrita se denomina \"Signo de Gowers\", y refleja debilidad severa de la musculatura proximal de cinturas.",
+        text: "Parálisis Cerebral Espástica; la maniobra descrita se denomina \"Signo de Babinski\" y confirma compromiso de primera motoneurona.",
+        distractorProfile: "wrong_diagnosis_wrong_sign_name",
+        incorrectFeedback: "La Parálisis Cerebral es un trastorno del neurodesarrollo no progresivo con espasticidad de primera motoneurona, no debilidad progresiva con CPK elevada; el Signo de Babinski es un reflejo plantar patológico, completamente distinto a la maniobra de incorporación descrita en esta viñeta (Signo de Gowers).",
       },
       {
         id: "C",
@@ -307,7 +307,7 @@ export const UCC_CONV_2026_09_06_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Ataxia de Friedreich se presenta con ataxia de la marcha y compromiso propioceptivo/cerebeloso, no con el patrón de debilidad muscular proximal progresiva con pseudohipertrofia de pantorrillas y CPK marcadamente elevada; el Signo de Romberg evalúa el equilibrio con ojos cerrados, un hallazgo distinto al descrito.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta **Distrofia Muscular de Duchenne**, una enfermedad genética ligada al cromosoma X (por lo que afecta predominantemente a varones), causada por mutaciones en el gen de la **distrofina**, una proteína estructural esencial para la integridad de la membrana de la fibra muscular. Sin distrofina funcional, las fibras musculares se degeneran progresivamente y son reemplazadas por tejido fibroadiposo, generando la característica **pseudohipertrofia de pantorrillas** (que se sienten firmes al tacto, pero corresponden a tejido graso/fibroso infiltrando el músculo dañado, no a músculo funcional verdadero) y debilidad muscular **proximal simétrica progresiva**, típicamente evidente entre los 2 y 5 años de edad. La maniobra clínica clásica y patognomónica es el **Signo de Gowers**: al intentar levantarse del suelo, el niño, incapaz de usar directamente la musculatura débil de sus muslos y caderas, utiliza sus manos para \"trepar\" progresivamente por sus propias piernas (apoyándose primero en las rodillas, luego en los muslos) hasta lograr la posición erguida, compensando la debilidad de la musculatura de cinturas pélvica y del tronco.",
     keyPoints: [
       "Niño varón de 2-5 años con debilidad muscular proximal progresiva + pseudohipertrofia de pantorrillas + CPK marcadamente elevada.",

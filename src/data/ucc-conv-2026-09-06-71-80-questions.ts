@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Eclampsia; el manejo prioritario es Sulfato de Magnesio intravenoso como tratamiento único inicial.",
-        distractorProfile: "wrong_diagnosis_missing_coagulopathy",
-        incorrectFeedback: "Aunque la Eclampsia también causa convulsiones, no explica el colapso cardiorrespiratorio súbito inmediatamente tras la ruptura de membranas ni la coagulopatía masiva de instalación rápida; este patrón combinado es característico de la Embolia de Líquido Amniótico, que requiere soporte multisistémico agresivo, no solo Sulfato de Magnesio.",
+        text: "Embolia de Líquido Amniótico; manejo con reanimación cardiopulmonar agresiva multidisciplinaria, soporte hemodinámico/respiratorio inmediato, y corrección agresiva de la Coagulación Intravascular Diseminada asociada.",
       },
       {
         id: "B",
         label: "B",
-        text: "Embolia de Líquido Amniótico; manejo con reanimación cardiopulmonar agresiva multidisciplinaria, soporte hemodinámico/respiratorio inmediato, y corrección agresiva de la Coagulación Intravascular Diseminada asociada.",
+        text: "Eclampsia; el manejo prioritario es Sulfato de Magnesio intravenoso como tratamiento único inicial.",
+        distractorProfile: "wrong_diagnosis_missing_coagulopathy",
+        incorrectFeedback: "Aunque la Eclampsia también causa convulsiones, no explica el colapso cardiorrespiratorio súbito inmediatamente tras la ruptura de membranas ni la coagulopatía masiva de instalación rápida; este patrón combinado es característico de la Embolia de Líquido Amniótico, que requiere soporte multisistémico agresivo, no solo Sulfato de Magnesio.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Ruptura Uterina no explica típicamente el colapso respiratorio súbito ni la secuencia de convulsiones seguida de coagulopatía masiva difusa; independientemente del diagnóstico exacto, ir directo a cirugía sin estabilización respiratoria y hemodinámica previa en una paciente en colapso multisistémico sería inadecuado.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta una **Embolia de Líquido Amniquíotico**, una de las complicaciones obstétricas más catastróficas y de instalación más súbita, en la que líquido amniótico (con células fetales y material trofoblástico) entra a la circulación materna, típicamente durante el trabajo de parto activo o inmediatamente posparto, desencadenando una reacción anafilactoide/inflamatoria sistémica devastadora. El cuadro clásico progresa en fases: **colapso cardiorrespiratorio súbito** (disnea, cianosis, hipotensión, a veces paro cardíaco), seguido de **alteración neurológica** (agitación, convulsiones, coma), y posteriormente una **Coagulación Intravascular Diseminada (CID)** severa con hemorragia masiva difusa e incoercible. No existe un tratamiento específico que revierta el proceso causal; el manejo es fundamentalmente de **soporte agresivo multidisciplinario**: reanimación cardiopulmonar según sea necesario, soporte respiratorio (oxigenación/ventilación), soporte hemodinámico (líquidos, vasopresores), y **corrección agresiva de la coagulopatía** con hemoderivados (plasma fresco congelado, crioprecipitado, plaquetas) guiada por el cuadro clínico y de laboratorio, mientras se procede a la finalización urgente del parto si el feto aún no ha nacido.",
     keyPoints: [
     "Colapso cardiorrespiratorio SÚBITO durante el trabajo de parto (frecuentemente tras ruptura de membranas) + Alteración neurológica + Coagulopatía masiva de instalación rápida.",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Coagulación Intravascular Diseminada (CID); mecanismo: activación descontrolada y simultánea de la coagulación y la fibrinólisis, consumiendo factores y plaquetas; el pilar fundamental del tratamiento es TRATAR LA CAUSA SUBYACENTE (en este caso, controlar la sepsis), además de reponer hemoderivados según sangrado activo.",
+        text: "Hemofilia adquirida; tratamiento con Factor VIII recombinante en dosis altas como pilar fundamental exclusivo.",
+        distractorProfile: "wrong_diagnosis_narrow_factor_deficiency",
+        incorrectFeedback: "La Hemofilia adquirida es un déficit aislado de un solo factor (típicamente el VIII) por autoanticuerpos, sin trombocitopenia ni consumo generalizado de fibrinógeno; el patrón multifactorial descrito (plaquetas bajas + TP/TPTa alterados + fibrinógeno bajo + Dímero-D elevado) en un paciente séptico crítico es característico de CID, no de un déficit factorial aislado.",
       },
       {
         id: "C",
         label: "C",
-        text: "Hemofilia adquirida; tratamiento con Factor VIII recombinante en dosis altas como pilar fundamental exclusivo.",
-        distractorProfile: "wrong_diagnosis_narrow_factor_deficiency",
-        incorrectFeedback: "La Hemofilia adquirida es un déficit aislado de un solo factor (típicamente el VIII) por autoanticuerpos, sin trombocitopenia ni consumo generalizado de fibrinógeno; el patrón multifactorial descrito (plaquetas bajas + TP/TPTa alterados + fibrinógeno bajo + Dímero-D elevado) en un paciente séptico crítico es característico de CID, no de un déficit factorial aislado.",
+        text: "Coagulación Intravascular Diseminada (CID); mecanismo: activación descontrolada y simultánea de la coagulación y la fibrinólisis, consumiendo factores y plaquetas; el pilar fundamental del tratamiento es TRATAR LA CAUSA SUBYACENTE (en este caso, controlar la sepsis), además de reponer hemoderivados según sangrado activo.",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El HIT típicamente cursa con trombosis (no sangrado predominante) y sin alteración significativa del TP/TPTa/fibrinógeno; el cuadro clínico de sangrado activo generalizado con consumo global de la coagulación en un paciente séptico es característico de CID.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de hematología porque evalúa la coagulación intravascular diseminada.\n\nLa clave no es pensar en PTT.\nLa clave es:\nSepsis con sangrado + plaquetas bajas + TP y TPTa prolongados + fibrinógeno bajo + dímero D muy alto + esquistocitos = CID: tratar la causa (sepsis) y reponer hemoderivados según el sangrado.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años en UCI por choque séptico abdominal.\n- Al tercer día: sangrado en los sitios de punción, petequias y sangrado digestivo.\n- Plaquetas de 42.000 en descenso.\n- TP y TPTa prolongados.\n- Fibrinógeno de 85.\n- Dímero D muy alto.\n- Esquistocitos.\n\nEsto corresponde a:\nCoagulación intravascular diseminada.\n\nRecordemos la fisiopatología:\n• Una enfermedad grave (sepsis, trauma, cáncer, complicaciones obstétricas) activa la coagulación en todo el cuerpo.\n• Se forman microtrombos y se consumen las plaquetas y los factores.\n• Se activa la fibrinólisis: sube el dímero D.\n• El resultado es trombosis y sangrado al mismo tiempo.\n• PTT: coagulación normal; CID: coagulación alterada.\n\nPor lo tanto:\nSe trata la causa (antibióticos, control del foco). Se transfunden plaquetas, plasma y crioprecipitado si hay sangrado activo o procedimientos (fibrinógeno menor de 150, plaquetas menores de 50.000 con sangrado).\n\n¿Por qué la opción B es la respuesta correcta?\nDescribe bien el mecanismo y que el pilar del tratamiento es controlar la causa.\n\n¿Por qué fallan las otras opciones?\n- Opción A (PTT): la coagulación sería normal.\n- Opción C (hemofilia adquirida): afecta solo un factor.\n- Opción D (trombocitopenia por heparina): produce trombosis más que sangrado, con coagulación normal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Esquistocitos = PTT.\"\nPero el examen exige priorizar:\nLos tiempos de coagulación y el fibrinógeno.\nEl dato decisivo es:\nTP y TPTa prolongados con fibrinógeno bajo en un séptico.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar en enfermedades graves con sangrado.\n2. Plaquetas, TP, TPTa, fibrinógeno y dímero D.\n3. Puntaje ISTH.\n4. Tratar la causa.\n5. Hemoderivados según el sangrado.\n\nPerlas de examen\n✅ Trombosis y sangrado al mismo tiempo.\n✅ Fibrinógeno bajo y dímero D alto.\n✅ TP y TPTa prolongados.\n✅ Tratamiento: la causa.\n✅ PTT: coagulación normal.\n\nReferencias\n• ISTH Guidance: Diagnosis and management of disseminated intravascular coagulation (2013, actualización 2020).\n• Levi M, Scully M. How I treat disseminated intravascular coagulation. Blood (2018).\n• Williams. Hematología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de hematología porque evalúa la coagulación intravascular diseminada.\n\nLa clave no es pensar en PTT.\nLa clave es:\nSepsis con sangrado + plaquetas bajas + TP y TPTa prolongados + fibrinógeno bajo + dímero D muy alto + esquistocitos = CID: tratar la causa (sepsis) y reponer hemoderivados según el sangrado.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años en UCI por choque séptico abdominal.\n- Al tercer día: sangrado en los sitios de punción, petequias y sangrado digestivo.\n- Plaquetas de 42.000 en descenso.\n- TP y TPTa prolongados.\n- Fibrinógeno de 85.\n- Dímero D muy alto.\n- Esquistocitos.\n\nEsto corresponde a:\nCoagulación intravascular diseminada.\n\nRecordemos la fisiopatología:\n• Una enfermedad grave (sepsis, trauma, cáncer, complicaciones obstétricas) activa la coagulación en todo el cuerpo.\n• Se forman microtrombos y se consumen las plaquetas y los factores.\n• Se activa la fibrinólisis: sube el dímero D.\n• El resultado es trombosis y sangrado al mismo tiempo.\n• PTT: coagulación normal; CID: coagulación alterada.\n\nPor lo tanto:\nSe trata la causa (antibióticos, control del foco). Se transfunden plaquetas, plasma y crioprecipitado si hay sangrado activo o procedimientos (fibrinógeno menor de 150, plaquetas menores de 50.000 con sangrado).\n\n¿Por qué la opción C es la respuesta correcta?\nDescribe bien el mecanismo y que el pilar del tratamiento es controlar la causa.\n\n¿Por qué fallan las otras opciones?\n- Opción A (PTT): la coagulación sería normal.\n- Opción B (hemofilia adquirida): afecta solo un factor.\n- Opción D (trombocitopenia por heparina): produce trombosis más que sangrado, con coagulación normal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Esquistocitos = PTT.\"\nPero el examen exige priorizar:\nLos tiempos de coagulación y el fibrinógeno.\nEl dato decisivo es:\nTP y TPTa prolongados con fibrinógeno bajo en un séptico.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar en enfermedades graves con sangrado.\n2. Plaquetas, TP, TPTa, fibrinógeno y dímero D.\n3. Puntaje ISTH.\n4. Tratar la causa.\n5. Hemoderivados según el sangrado.\n\nPerlas de examen\n✅ Trombosis y sangrado al mismo tiempo.\n✅ Fibrinógeno bajo y dímero D alto.\n✅ TP y TPTa prolongados.\n✅ Tratamiento: la causa.\n✅ PTT: coagulación normal.\n\nReferencias\n• ISTH Guidance: Diagnosis and management of disseminated intravascular coagulation (2013, actualización 2020).\n• Levi M, Scully M. How I treat disseminated intravascular coagulation. Blood (2018).\n• Williams. Hematología.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con **Coagulación Intravascular Diseminada (CID)**, un síndrome adquirido en el que un proceso subyacente grave (más frecuentemente sepsis, pero también trauma masivo, complicaciones obstétricas o neoplasias) desencadena una **activación sistémica y descontrolada de la cascada de coagulación**, generando microtrombosis difusa en la microvasculatura que **consume masivamente** plaquetas y factores de coagulación (incluyendo fibrinógeno), mientras simultáneamente se activa un proceso de **fibrinólisis secundaria** para intentar disolver esos microtrombos, generando productos de degradación de fibrina (reflejados en el Dímero-D masivamente elevado). El resultado paradójico es que el paciente tiene **microtrombosis Y sangrado simultáneamente**: los esquistocitos reflejan el daño mecánico de los glóbulos rojos al pasar por la microvasculatura llena de fibrina, mientras el consumo de plaquetas y factores (TP/TPTa prolongados, fibrinógeno bajo) explica el sangrado clínico evidente. El pilar terapéutico **más importante y verdaderamente causal** es **identificar y tratar agresivamente la condición subyacente que desencadenó la CID** (en este caso, controlar la fuente séptica); sin resolver la causa de fondo, cualquier reposición de hemoderivados será solo transitoriamente efectiva, ya que el proceso de consumo continuará mientras persista el desencadenante.",
     keyPoints: [
     "Paciente crítico (sepsis, trauma, complicación obstétrica) con Sangrado difuso + Plaquetas bajas + TP/TPTa PROLONGADOS + Fibrinógeno BAJO + Dímero-D MUY elevado + Esquistocitos.",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Dificultad Respiratoria Aguda (SDRA); la estrategia ventilatoria que reduce la mortalidad es la ventilación con BAJOS volúmenes corrientes (protección pulmonar), aceptando cierta hipercapnia permisiva.",
+        text: "Tromboembolismo Pulmonar bilateral masivo; la estrategia prioritaria es trombólisis sistémica inmediata sin necesidad de ajustes en la ventilación mecánica.",
+        distractorProfile: "wrong_diagnosis_wrong_imaging_pattern",
+        incorrectFeedback: "El TEP bilateral masivo típicamente no genera infiltrados alveolares bilaterales difusos en la radiografía de tórax como los descritos, que son característicos de un proceso inflamatorio parenquimatoso difuso como el SDRA secundario a pancreatitis severa.",
       },
       {
         id: "C",
@@ -125,12 +127,10 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Tromboembolismo Pulmonar bilateral masivo; la estrategia prioritaria es trombólisis sistémica inmediata sin necesidad de ajustes en la ventilación mecánica.",
-        distractorProfile: "wrong_diagnosis_wrong_imaging_pattern",
-        incorrectFeedback: "El TEP bilateral masivo típicamente no genera infiltrados alveolares bilaterales difusos en la radiografía de tórax como los descritos, que son característicos de un proceso inflamatorio parenquimatoso difuso como el SDRA secundario a pancreatitis severa.",
+        text: "Síndrome de Dificultad Respiratoria Aguda (SDRA); la estrategia ventilatoria que reduce la mortalidad es la ventilación con BAJOS volúmenes corrientes (protección pulmonar), aceptando cierta hipercapnia permisiva.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un **Síndrome de Dificultad Respiratoria Aguda (SDRA)**, definido por la combinación de: inicio agudo (dentro de una semana de un desencadenante clínico conocido, en este caso la pancreatitis severa, una causa extrapulmonar clásica), infiltrados bilaterales en la imagen de tórax no explicados completamente por sobrecarga de volumen o insuficiencia cardíaca, e hipoxemia severa (relación PaO2/FiO2 reducida, que clasifica la severidad del SDRA). El mecanismo fisiopatológico central es una lesión difusa de la membrana alveolo-capilar (por la respuesta inflamatoria sistémica del proceso subyacente), generando edema pulmonar de permeabilidad no cardiogénico. La intervención terapéutica con la **evidencia más sólida para reducir la mortalidad** en el SDRA es la **estrategia de ventilación mecánica protectora con BAJOS volúmenes corrientes** (típicamente 4-6 mL/kg de peso corporal predicho, en contraste con los volúmenes más altos usados tradicionalmente), que reduce el barotrauma/volutrauma sobre un pulmón ya lesionado y frágil, aceptando como consecuencia cierto grado de **hipercapnia permisiva** (elevación tolerada del CO2) como compromiso razonable para proteger el parénquima pulmonar de mayor daño.",
     keyPoints: [
     "Desencadenante agudo (sepsis, pancreatitis, trauma, aspiración) + Infiltrados bilaterales NO cardiogénicos + Hipoxemia severa (PaO2/FiO2 reducida).",
@@ -150,14 +150,14 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Tomografía computarizada abdominal contrastada urgente para confirmar el diagnóstico antes de cualquier decisión quirúrgica.",
-        distractorProfile: "dangerous_delay_in_unstable_patient",
-        incorrectFeedback: "En un paciente hemodinámicamente inestable con la tríada clásica de ruptura de AAA, solicitar una tomografía antes de la cirugía retrasa peligrosamente el control del sangrado activo; la TAC solo debe considerarse en el paciente estable para planificar el abordaje quirúrgico específico.",
+        text: "Traslado INMEDIATO a quirófano para reparación quirúrgica de emergencia (abierta o endovascular según disponibilidad), sin retrasar el procedimiento por estudios de imagen adicionales dado el compromiso hemodinámico.",
       },
       {
         id: "B",
         label: "B",
-        text: "Traslado INMEDIATO a quirófano para reparación quirúrgica de emergencia (abierta o endovascular según disponibilidad), sin retrasar el procedimiento por estudios de imagen adicionales dado el compromiso hemodinámico.",
+        text: "Tomografía computarizada abdominal contrastada urgente para confirmar el diagnóstico antes de cualquier decisión quirúrgica.",
+        distractorProfile: "dangerous_delay_in_unstable_patient",
+        incorrectFeedback: "En un paciente hemodinámicamente inestable con la tríada clásica de ruptura de AAA, solicitar una tomografía antes de la cirugía retrasa peligrosamente el control del sangrado activo; la TAC solo debe considerarse en el paciente estable para planificar el abordaje quirúrgico específico.",
       },
       {
         id: "C",
@@ -174,7 +174,7 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Un manejo ambulatorio programado en días es completamente incompatible con la gravedad de una ruptura aórtica activa con inestabilidad hemodinámica; el paciente requiere intervención quirúrgica de emergencia en cuestión de minutos, no un estudio ambulatorio diferido.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta una **Ruptura de Aneurisma de Aorta Abdominal (AAA)**, una emergencia vascular catastrófica con mortalidad extremadamente alta si no se interviene de inmediato. La **tríada clásica** de dolor abdominal/lumbar súbito e intenso, **masa abdominal pulsátil**, e **hipotensión/choque**, en un paciente con factores de riesgo conocidos (edad avanzada, tabaquismo, hipertensión, y en este caso, el antecedente confirmado de un aneurisma ya conocido sin seguimiento), es prácticamente diagnóstica por sí sola. En un paciente **hemodinámicamente inestable** con esta presentación clásica, la conducta correcta es el **traslado inmediato a quirófano**, sin retrasar la intervención con estudios de imagen adicionales (como una TAC), ya que cada minuto de retraso en un paciente que se está desangrando activamente hacia el retroperitoneo (o la cavidad peritoneal) reduce dramáticamente sus probabilidades de supervivencia. La reparación puede ser abierta (clampeo aórtico y reemplazo con injerto) o endovascular (EVAR) según la disponibilidad institucional y la anatomía del paciente, pero el principio fundamental es no demorar el control quirúrgico del sangrado.",
     keyPoints: [
     "Paciente mayor con factores de riesgo vascular + Dolor abdominal/lumbar súbito intenso + Masa abdominal PULSÁTIL + Hipotensión/Choque.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Atresia de Vías Biliares; requiere confirmación urgente (colangiografía intraoperatoria) y realización de Portoenterostomía de Kasai IDEALMENTE antes de las 8 semanas de vida, ya que el pronóstico se deteriora significativamente después de este punto.",
+        text: "Hepatitis Neonatal Idiopática; manejo exclusivamente de soporte, sin necesidad de intervención quirúrgica en ningún caso.",
+        distractorProfile: "wrong_diagnosis_and_dangerous_assumption",
+        incorrectFeedback: "Aunque la Hepatitis Neonatal Idiopática es un diagnóstico diferencial real de colestasis neonatal, no puede asumirse sin descartar activa y urgentemente la Atresia Biliar mediante los estudios apropiados, ya que confundir ambas condiciones y retrasar la cirugía de Kasai en un caso real de atresia tiene consecuencias devastadoras e irreversibles.",
       },
       {
         id: "C",
         label: "C",
-        text: "Hepatitis Neonatal Idiopática; manejo exclusivamente de soporte, sin necesidad de intervención quirúrgica en ningún caso.",
-        distractorProfile: "wrong_diagnosis_and_dangerous_assumption",
-        incorrectFeedback: "Aunque la Hepatitis Neonatal Idiopática es un diagnóstico diferencial real de colestasis neonatal, no puede asumirse sin descartar activa y urgentemente la Atresia Biliar mediante los estudios apropiados, ya que confundir ambas condiciones y retrasar la cirugía de Kasai en un caso real de atresia tiene consecuencias devastadoras e irreversibles.",
+        text: "Atresia de Vías Biliares; requiere confirmación urgente (colangiografía intraoperatoria) y realización de Portoenterostomía de Kasai IDEALMENTE antes de las 8 semanas de vida, ya que el pronóstico se deteriora significativamente después de este punto.",
       },
       {
         id: "D",
@@ -218,8 +218,8 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El hallazgo ecográfico descrito de ausencia o hipoplasia de la vesícula biliar es más característico de Atresia de Vías Biliares que de un Quiste de Colédoco (que típicamente se visualiza como una dilatación quística focal de la vía biliar); además, el manejo expectante sin urgencia sería peligroso si el diagnóstico real es Atresia Biliar.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la atresia de vías biliares.\n\nLa clave no es esperar.\nLa clave es:\nLactante con ictericia persistente + heces blancas + orina oscura + bilirrubina directa alta + vesícula pequeña o ausente = atresia de vías biliares: confirmar de urgencia y hacer Kasai antes de las 8 semanas.\n\n¿Qué está ocurriendo realmente?\nLa lactante presenta:\n- 6 semanas con ictericia desde las 2 semanas.\n- Heces blancas y orina oscura.\n- Hepatomegalia firme.\n- Bilirrubina directa elevada.\n- Ecografía con vesícula ausente o hipoplásica.\n\nEsto corresponde a:\nAtresia de vías biliares.\n\nRecordemos la enfermedad:\n• Destrucción de los conductos biliares fuera del hígado.\n• Lleva a cirrosis biliar en los primeros años.\n• Ecografía: vesícula pequeña o ausente y signo del cordón triangular.\n• El éxito del Kasai baja mucho después de los 60 días.\n• Causa más frecuente de trasplante hepático en niños.\n\nPor lo tanto:\nSe confirma con colangiografía intraoperatoria y se hace la portoenterostomía de Kasai lo antes posible. Si falla, trasplante hepático.\n\n¿Por qué la opción B es la respuesta correcta?\nEl Kasai temprano mejora la supervivencia con el hígado propio.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ictericia por leche materna): es indirecta.\n- Opción C (hepatitis neonatal): primero se debe descartar la atresia.\n- Opción D (quiste del colédoco): se ve como dilatación.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ictericia prolongada = fisiológica.\"\nPero el examen exige priorizar:\nLas heces blancas y la bilirrubina directa.\nEl dato decisivo es:\nHeces acólicas con vesícula ausente.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Ictericia de más de 2 semanas: bilirrubina directa.\n2. Directa alta: colestasis.\n3. Ecografía.\n4. Colangiografía.\n5. Kasai antes de las 8 semanas.\n\nPerlas de examen\n✅ Heces blancas.\n✅ Bilirrubina directa alta.\n✅ Kasai temprano.\n✅ Signo del cordón triangular.\n✅ Trasplante si falla.\n\nReferencias\n• NASPGHAN/ESPGHAN: Guideline for the Evaluation of Cholestatic Jaundice in Infants (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la atresia de vías biliares.\n\nLa clave no es esperar.\nLa clave es:\nLactante con ictericia persistente + heces blancas + orina oscura + bilirrubina directa alta + vesícula pequeña o ausente = atresia de vías biliares: confirmar de urgencia y hacer Kasai antes de las 8 semanas.\n\n¿Qué está ocurriendo realmente?\nLa lactante presenta:\n- 6 semanas con ictericia desde las 2 semanas.\n- Heces blancas y orina oscura.\n- Hepatomegalia firme.\n- Bilirrubina directa elevada.\n- Ecografía con vesícula ausente o hipoplásica.\n\nEsto corresponde a:\nAtresia de vías biliares.\n\nRecordemos la enfermedad:\n• Destrucción de los conductos biliares fuera del hígado.\n• Lleva a cirrosis biliar en los primeros años.\n• Ecografía: vesícula pequeña o ausente y signo del cordón triangular.\n• El éxito del Kasai baja mucho después de los 60 días.\n• Causa más frecuente de trasplante hepático en niños.\n\nPor lo tanto:\nSe confirma con colangiografía intraoperatoria y se hace la portoenterostomía de Kasai lo antes posible. Si falla, trasplante hepático.\n\n¿Por qué la opción C es la respuesta correcta?\nEl Kasai temprano mejora la supervivencia con el hígado propio.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ictericia por leche materna): es indirecta.\n- Opción B (hepatitis neonatal): primero se debe descartar la atresia.\n- Opción D (quiste del colédoco): se ve como dilatación.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ictericia prolongada = fisiológica.\"\nPero el examen exige priorizar:\nLas heces blancas y la bilirrubina directa.\nEl dato decisivo es:\nHeces acólicas con vesícula ausente.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Ictericia de más de 2 semanas: bilirrubina directa.\n2. Directa alta: colestasis.\n3. Ecografía.\n4. Colangiografía.\n5. Kasai antes de las 8 semanas.\n\nPerlas de examen\n✅ Heces blancas.\n✅ Bilirrubina directa alta.\n✅ Kasai temprano.\n✅ Signo del cordón triangular.\n✅ Trasplante si falla.\n\nReferencias\n• NASPGHAN/ESPGHAN: Guideline for the Evaluation of Cholestatic Jaundice in Infants (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "C",
     explanation: "La lactante presenta un cuadro altamente sugestivo de **Atresia de Vías Biliares**, una condición progresiva en la que existe obliteración fibrótica de los conductos biliares extrahepáticos, impidiendo el flujo normal de bilis desde el hígado hacia el intestino. La clave diagnóstica fundamental, que todo médico debe reconocer con urgencia, es la **ictericia de predominio DIRECTO (conjugado)** que persiste más allá de las 2 semanas de vida —a diferencia de la ictericia fisiológica o por lactancia materna, que es de predominio indirecto y se resuelve espontáneamente—, acompañada de **heces acólicas** (por ausencia de bilis llegando al intestino) y **orina oscura** (por excreción renal de la bilirrubina conjugada que no puede eliminarse por la vía biliar obstruida). Esta es una **verdadera emergencia diagnóstica y terapéutica pediátrica** porque el pronóstico de la cirugía correctiva (**Portoenterostomía de Kasai**, que conecta quirúrgicamente el hígado directamente al intestino, evitando la vía biliar obliterada) depende **críticamente de la edad del paciente al momento de la intervención**: los mejores resultados se obtienen cuando la cirugía se realiza **antes de las 8 semanas de vida**, con un deterioro progresivo y significativo del pronóstico (mayor daño hepático irreversible, mayor probabilidad de requerir trasplante hepático eventual) cuanto más se retrasa el diagnóstico y tratamiento.",
     keyPoints: [
     "Lactante con ictericia persistente >2 semanas + Bilirrubina de predominio DIRECTO + Heces ACÓLICAS + Orina oscura.",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Anticuerpos Antifosfolípidos; manejo a largo plazo con anticoagulación INDEFINIDA (típicamente con Warfarina, no anticoagulantes orales directos), dado el alto riesgo de recurrencia trombótica.",
+        text: "Deficiencia de Antitrombina III; manejo exclusivamente con concentrado de Antitrombina durante los episodios agudos, sin necesidad de profilaxis prolongada.",
+        distractorProfile: "wrong_diagnosis_and_incomplete_longterm_management",
+        incorrectFeedback: "El perfil serológico específico de anticuerpos antifosfolípidos positivos confirma el diagnóstico de SAF, no una deficiencia congénita de Antitrombina III; independientemente de la trombofilia específica, un paciente con trombosis recurrente y trombofilia confirmada requiere anticoagulación a largo plazo, no solo manejo del episodio agudo.",
       },
       {
         id: "C",
@@ -258,12 +260,10 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Deficiencia de Antitrombina III; manejo exclusivamente con concentrado de Antitrombina durante los episodios agudos, sin necesidad de profilaxis prolongada.",
-        distractorProfile: "wrong_diagnosis_and_incomplete_longterm_management",
-        incorrectFeedback: "El perfil serológico específico de anticuerpos antifosfolípidos positivos confirma el diagnóstico de SAF, no una deficiencia congénita de Antitrombina III; independientemente de la trombofilia específica, un paciente con trombosis recurrente y trombofilia confirmada requiere anticoagulación a largo plazo, no solo manejo del episodio agudo.",
+        text: "Síndrome de Anticuerpos Antifosfolípidos; manejo a largo plazo con anticoagulación INDEFINIDA (típicamente con Warfarina, no anticoagulantes orales directos), dado el alto riesgo de recurrencia trombótica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con **Síndrome de Anticuerpos Antifosfolípidos (SAF)**, una trombofilia autoinmune adquirida caracterizada por la presencia persistente (confirmada en dos determinaciones separadas por al menos 12 semanas) de autoanticuerpos (Anticoagulante Lúpico, Anticuerpos Anticardiolipina, y/o Anti-Beta2-Glicoproteína I) asociados clínicamente a **eventos trombóticos** (venosos o arteriales, en cualquier sitio) y/o **morbilidad obstétrica** característica (pérdidas gestacionales recurrentes, especialmente en el segundo/tercer trimestre, preeclampsia severa temprana, o insuficiencia placentaria). El mecanismo trombogénico involucra la interacción de estos anticuerpos con proteínas de la membrana celular (particularmente unidas a fosfolípidos), activando plaquetas y el endotelio hacia un estado protrombótico. Tras un evento trombótico confirmado en el contexto de SAF, el manejo estándar a largo plazo es la **anticoagulación indefinida**, típicamente con **Warfarina** (los anticoagulantes orales directos han mostrado en estudios específicos menor eficacia y mayor riesgo de recurrencia trombótica en esta población particular, especialmente en pacientes con perfil de anticuerpos triple positivo o con eventos arteriales previos), dado el riesgo sustancialmente elevado de recurrencia si se suspende el tratamiento.",
     keyPoints: [
     "Mujer con Pérdidas gestacionales recurrentes (especialmente 2do/3er trimestre) + Trombosis venosa o arterial + Anticuerpos Antifosfolípidos positivos (persistentes en 2 determinaciones separadas por 12 semanas).",
@@ -283,14 +283,14 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Fractura de cadera obstétrica; radiografía simple de cadera como estudio de elección a cualquier edad.",
-        distractorProfile: "wrong_diagnosis_and_wrong_universal_imaging_rule",
-        incorrectFeedback: "No hay antecedente de trauma obstétrico significativo ni hallazgos compatibles con fractura aguda; los hallazgos de maniobras de Barlow/Ortolani positivas con factores de riesgo clásicos (presentación podálica) son específicos de Displasia del Desarrollo de la Cadera, y la radiografía simple tiene limitaciones significativas antes de los 6 meses por la falta de osificación del núcleo femoral.",
+        text: "Displasia del Desarrollo de la Cadera; Ecografía de cadera como estudio de elección en menores de 6 meses (antes de la osificación del núcleo epifisario femoral, que limita la utilidad de la radiografía).",
       },
       {
         id: "B",
         label: "B",
-        text: "Displasia del Desarrollo de la Cadera; Ecografía de cadera como estudio de elección en menores de 6 meses (antes de la osificación del núcleo epifisario femoral, que limita la utilidad de la radiografía).",
+        text: "Fractura de cadera obstétrica; radiografía simple de cadera como estudio de elección a cualquier edad.",
+        distractorProfile: "wrong_diagnosis_and_wrong_universal_imaging_rule",
+        incorrectFeedback: "No hay antecedente de trauma obstétrico significativo ni hallazgos compatibles con fractura aguda; los hallazgos de maniobras de Barlow/Ortolani positivas con factores de riesgo clásicos (presentación podálica) son específicos de Displasia del Desarrollo de la Cadera, y la radiografía simple tiene limitaciones significativas antes de los 6 meses por la falta de osificación del núcleo femoral.",
       },
       {
         id: "C",
@@ -307,7 +307,7 @@ export const UCC_CONV_2026_09_06_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Enfermedad de Legg-Calvé-Perthes ocurre típicamente en niños de 4-8 años, no en lactantes de 3 meses; el cuadro clínico descrito con maniobras específicas de inestabilidad de cadera al nacer corresponde a Displasia del Desarrollo de la Cadera, evaluada con ecografía en este grupo etario.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La lactante presenta **Displasia del Desarrollo de la Cadera (DDC)**, un espectro de anomalías en el desarrollo de la articulación coxofemoral que va desde la inestabilidad leve hasta la luxación franca, con factores de riesgo clásicos que incluyen la **presentación podálica** (como en este caso), el sexo femenino, y el antecedente familiar. Las maniobras de **Barlow** (que busca provocar la luxación de una cadera inestable) y **Ortolani** (que busca reducir una cadera ya luxada) son las pruebas clínicas clásicas de tamizaje en los primeros meses de vida, apoyadas por hallazgos como la asimetría de pliegues cutáneos y la limitación de la abducción. El estudio de imagen de elección para la evaluación inicial en lactantes **menores de 6 meses** es la **Ecografía de cadera**, ya que a esta edad el núcleo de osificación de la cabeza femoral aún no se ha desarrollado completamente (aparece típicamente entre los 4-6 meses), lo que limita significativamente la capacidad de la radiografía simple para evaluar adecuadamente la relación anatómica entre la cabeza femoral (aún predominantemente cartilaginosa) y el acetábulo. Después de los 6 meses de edad, una vez que el núcleo de osificación es visible, la **radiografía simple de cadera** se convierte en el estudio de elección.",
     keyPoints: [
     "Lactante (especialmente presentación podálica, sexo femenino) con maniobras de Barlow/Ortolani positivas + asimetría de pliegues + limitación de abducción.",

@@ -23,7 +23,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Confirmar la ausencia absoluta de cualquier infección bacteriana activa mediante pan-cultivos y paracentesis diagnóstica.",
+        text: "Administrar Pentoxifilina intravenosa de forma simultánea a los corticoides para un efecto sinérgico anti-TNF.",
+        distractorProfile: "outdated_combination_therapy",
+        incorrectFeedback: "El ensayo clínico más grande sobre hepatitis alcohólica (STOPAH) demostró que la adición de Pentoxifilina a la Prednisolona no mejora la supervivencia a 28 ni a 90 días, y su uso rutinario ha sido abandonado en las directrices recientes.",
       },
       {
         id: "C",
@@ -35,12 +37,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Administrar Pentoxifilina intravenosa de forma simultánea a los corticoides para un efecto sinérgico anti-TNF.",
-        distractorProfile: "outdated_combination_therapy",
-        incorrectFeedback: "El ensayo clínico más grande sobre hepatitis alcohólica (STOPAH) demostró que la adición de Pentoxifilina a la Prednisolona no mejora la supervivencia a 28 ni a 90 días, y su uso rutinario ha sido abandonado en las directrices recientes.",
+        text: "Confirmar la ausencia absoluta de cualquier infección bacteriana activa mediante pan-cultivos y paracentesis diagnóstica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una Hepatitis Alcohólica Aguda Severa, una entidad inflamatoria letal que ocurre tras episodios de ingesta masiva (binge drinking) crónica. El diagnóstico clínico-bioquímico es típico: AST > ALT (ratio > 2, pero raramente mayores a 500 U/L, a diferencia de las hepatitis virales), ictericia profunda y coagulopatía. Cuando el Índice de Maddrey es ≥ 32 (o el MELD > 20), la mortalidad a un mes supera el 30-50%, y está formalmente indicado el inicio de Prednisolona a dosis altas (40 mg/día por 28 días) para bloquear la tormenta de citoquinas hepáticas. SIN EMBARGO, el paciente alcohólico es severamente inmunosuprimido, y la causa número uno de mortalidad en la Hepatitis Alcohólica es la Infección / Sepsis. Las guías de la AASLD y EASL dictaminan que los esteroides están ESTRICTAMENTE CONTRAINDICADOS si el paciente cursa con sepsis, hemorragia gastrointestinal activa o falla renal. Antes de dar la pastilla de Prednisolona, es obligatorio hacer una \"búsqueda implacable\" de infecciones: hemocultivos, urocultivo, Rx de tórax y una Paracentesis diagnóstica para descartar Peritonitis Bacteriana Espontánea (PBE).",
     keyPoints: [
       "Alcohólico crónico que debuta con Ictericia franca + Fiebre + Relación AST/ALT > 2.",
@@ -110,7 +110,9 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Amiodarona, Betabloqueadores (Metoprolol), Calcioantagonistas (Verapamilo) o Adenosina.",
+        text: "Cardioversión eléctrica sincronizada (si hubiese deterioro hemodinámico inminente).",
+        distractorProfile: "absolute_rescue_intervention",
+        incorrectFeedback: "La cardioversión sincronizada no está contraindicada: es el tratamiento de elección si el paciente con fibrilación auricular preexcitada se inestabiliza. Por eso no es la respuesta.",
       },
       {
         id: "C",
@@ -122,12 +124,10 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Cardioversión eléctrica sincronizada (si hubiese deterioro hemodinámico inminente).",
-        distractorProfile: "absolute_rescue_intervention",
-        incorrectFeedback: "La cardioversión sincronizada no está contraindicada: es el tratamiento de elección si el paciente con fibrilación auricular preexcitada se inestabiliza. Por eso no es la respuesta.",
+        text: "Amiodarona, Betabloqueadores (Metoprolol), Calcioantagonistas (Verapamilo) o Adenosina.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una de las emergencias arrítmicas más traicioneras de la cardiología: una Fibrilación Auricular Preexcitada (Fibrilación Auricular en un paciente con Síndrome de Wolff-Parkinson-White - WPW). La clínica de \"Taquicardia ancha, irregular y EXTREMADAMENTE rápida (>200-250 lpm)\" es el grito de esta patología. Fisiológicamente, la aurícula está fibrilando (disparando a 400 lpm). En una persona normal, el Nodo AV actúa como \"portero\", dejando pasar solo unos 120-150 latidos. Pero este joven tiene una Vía Accesoria (Haz de Kent) anómala. La vía accesoria no tiene portero ni \"freno de velocidad\". Por lo tanto, los impulsos caóticos de la aurícula bajan por la vía accesoria directamente al ventrículo a velocidades de hasta 300 lpm. La REGLA DE ORO PROHIBITIVA (AHA/ACC): Cualquier medicamento que frene o bloquee el Nodo AV (Adenosina, Betabloqueadores, Verapamilo, Digoxina y hoy en día también la Amiodarona) está PROSCRITO. Si tú cierras la \"puerta normal\" (el nodo AV), el 100% de la energía eléctrica pasará obligatoriamente por la Vía Accesoria a velocidad de rayo, transformando el ritmo en una Fibrilación Ventricular instantánea y letal. El tratamiento de elección en el paciente estable es el bloqueo directo de la vía accesoria con Procainamida o Ibutilida. (Si está inestable, Cardioversión eléctrica al instante).",
     keyPoints: [
       "Paciente joven con antecedente de WPW (onda delta).",
@@ -147,13 +147,13 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Síndrome de Down (Trisomía 21); convulsiones debidas a encefalopatía hipóxica por defecto del canal auriculoventricular completo.",
-        incorrectFeedback: "La hipocalcemia profunda con ausencia de sombra tímica no se explica por el síndrome de Down ni por hipoxia: corresponde a aplasia paratiroidea y tímica del síndrome de DiGeorge (deleción 22q11.2). Las convulsiones se deben a la hipocalcemia.",
+        text: "Agenesia paratiroidea y tímica debida a una microdeleción del brazo largo del cromosoma 22 (22q11.2) - Síndrome de DiGeorge.",
       },
       {
         id: "B",
         label: "B",
-        text: "Agenesia paratiroidea y tímica debida a una microdeleción del brazo largo del cromosoma 22 (22q11.2) - Síndrome de DiGeorge.",
+        text: "Síndrome de Down (Trisomía 21); convulsiones debidas a encefalopatía hipóxica por defecto del canal auriculoventricular completo.",
+        incorrectFeedback: "La hipocalcemia profunda con ausencia de sombra tímica no se explica por el síndrome de Down ni por hipoxia: corresponde a aplasia paratiroidea y tímica del síndrome de DiGeorge (deleción 22q11.2). Las convulsiones se deben a la hipocalcemia.",
       },
       {
         id: "C",
@@ -170,7 +170,7 @@ export const UCC_CONV_2026_08_09_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El síndrome HDR (Hipoparatiroidismo, Sordera, Anomalía Renal) por mutación de GATA3 cursa con hipocalcemia, pero NO explica la ausencia del timo inmunológico ni la grave cardiopatía de línea media (Tronco Arterioso), que son dependientes del desarrollo de las bolsas faríngeas en 22q11.2.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El neonato cursa con el Síndrome de DiGeorge (Síndrome de deleción 22q11.2), una anomalía genética originada por un defecto en el desarrollo de la tercera y cuarta bolsas faríngeas embrionarias. La presentación clínica es una tríada letal en la primera semana de vida si no se reconoce: 1) Hipocalcemia severa (debido a la aplasia o hipoplasia de las glándulas paratiroides); 2) Inmunodeficiencia T (debido a la ausencia de la glándula del timo, corroborada por la ausencia de la sombra tímica en la radiografía); y 3) Cardiopatías Conotruncales (Tronco Arterioso, Tetralogía de Fallot, o Arco Aórtico Interrumpido). A diferencia de otras causas de convulsiones neonatales (hipoglucemia, asfixia o meningitis), las convulsiones que aparecen súbitamente al tercer o cuarto día de vida acompañadas de tetania (espasmo carpopedal, estridor laríngeo) son el grito clínico patognomónico de la hipocalcemia severa. El diagnóstico se confirma mediante el test genético de hibridación in situ fluorescente (FISH) o microarreglos buscando la microdeleción 22q11.2.",
     keyPoints: [
       "Neonato que convulsiona y tiene Tétanos/estridor entre el día 3 y 5 de vida.",

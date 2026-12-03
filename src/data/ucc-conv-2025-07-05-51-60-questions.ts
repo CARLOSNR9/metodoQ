@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Insertar de forma inmediata un tubo de tórax (toracostomía cerrada) asociado al inicio de antibioticoterapia dirigida.",
+        text: "Realizar una tomografía computarizada (TC) de tórax contrastada previa al inicio de cualquier intervención para evaluar loculaciones.",
+        distractorProfile: "diagnostic_delay_in_emergency",
+        incorrectFeedback: "Retrasar el drenaje de líquido ácido y con Gram positivo para tomar imágenes aumenta la morbilidad y la sepsis local.",
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Realizar una tomografía computarizada (TC) de tórax contrastada previa al inicio de cualquier intervención para evaluar loculaciones.",
-        distractorProfile: "diagnostic_delay_in_emergency",
-        incorrectFeedback: "Retrasar el drenaje de líquido ácido y con Gram positivo para tomar imágenes aumenta la morbilidad y la sepsis local.",
+        text: "Insertar de forma inmediata un tubo de tórax (toracostomía cerrada) asociado al inicio de antibioticoterapia dirigida.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta un derrame pleural paraneumónico complejo/complicado, definido bioquímicamente por un pH < 7.2, glucosa < 40 mg/dL, LDH > 1,000 U/L o la presencia directa de bacterias en el Gram/cultivo (o pus franco, que configuraría un empiema). A diferencia de los derrames paraneumónicos simples, los complicados no resuelven únicamente con antibióticos sistémicos debido al secuestro del líquido y el riesgo inminente de organización fibrosa. Las guías de la BTS (British Thoracic Society) y la ATS establecen que la indicación inmediata es el drenaje percutáneo mediante tubo de tórax para evitar la paquipleurititis y el atrapamiento pulmonar irreversible.",
     keyPoints: [
       "Paciente con neumonía aguda que desarrolla derrame pleural significativo.",
@@ -158,14 +158,14 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Anticuerpos antitransglutaminasa tisular IgA (anti-tTG IgA) asociados a la medición de los niveles séricos de IgA total.",
+        text: "Biopsia duodenal directa por endoscopia digestiva alta sin realizar pruebas serológicas previas.",
+        distractorProfile: "premature_invasive_testing",
+        incorrectFeedback: "Endoscopia con anestesia sin serología previa viola los algoritmos escalonados coste-efectivos y de seguridad.",
       },
       {
         id: "C",
         label: "C",
-        text: "Biopsia duodenal directa por endoscopia digestiva alta sin realizar pruebas serológicas previas.",
-        distractorProfile: "premature_invasive_testing",
-        incorrectFeedback: "Endoscopia con anestesia sin serología previa viola los algoritmos escalonados coste-efectivos y de seguridad.",
+        text: "Anticuerpos antitransglutaminasa tisular IgA (anti-tTG IgA) asociados a la medición de los niveles séricos de IgA total.",
       },
       {
         id: "D",
@@ -175,7 +175,7 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El Van de Kamer confirma esteatorrea pero no la etiología, y los IgM no tienen rol validado en enteropatía por gluten.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "Según las directrices unificadas de ESPGHAN y NASPGHAN, el abordaje diagnóstico inicial de la enfermedad celíaca en pediatría debe realizarse mediante la determinación de anticuerpos anti-tTG de isotipo IgA, debido a su altísima sensibilidad y especificidad (>95-98%). Sin embargo, es OBLIGATORIO medir concomitantemente los niveles de IgA total sérica. Esto se debe a que los pacientes con enfermedad celíaca tienen una prevalencia de deficiencia selectiva de IgA 10 a 15 veces mayor que la población general; si un niño tiene deficiencia de IgA, la prueba anti-tTG IgA saldrá falsamente negativa (falso negativo), obligando en ese caso específico a realizar el tamizaje con anticuerpos de isotipo IgG (anti-DGP IgG o anti-tTG IgG).",
     keyPoints: [
       "Niño pequeño con síndrome de malabsorción crónica (esteatorrea, desnutrición, glúteos planos).",
@@ -202,7 +202,9 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión endovenosa de Procainamida (o Ibutilida como alternativa), con monitoreo continuo.",
+        text: "Realizar cardioversión eléctrica sincronizada inmediata con 200 Joules bajo sedación por inestabilidad.",
+        distractorProfile: "premature_electricity",
+        incorrectFeedback: "La cardioversión eléctrica es de elección solo si hay inestabilidad hemodinámica, ausente en esta paciente estable.",
       },
       {
         id: "C",
@@ -214,12 +216,10 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Realizar cardioversión eléctrica sincronizada inmediata con 200 Joules bajo sedación por inestabilidad.",
-        distractorProfile: "premature_electricity",
-        incorrectFeedback: "La cardioversión eléctrica es de elección solo si hay inestabilidad hemodinámica, ausente en esta paciente estable.",
+        text: "Iniciar infusión endovenosa de Procainamida (o Ibutilida como alternativa), con monitoreo continuo.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El electrocardiograma muestra una **taquicardia de QRS ancho, irregular, muy rápida (hasta 230 lpm) y con morfología del QRS que cambia latido a latido**: es una **fibrilación auricular preexcitada**, es decir, fibrilación auricular en un paciente con **Wolff-Parkinson-White**. Los impulsos de la aurícula bajan por la **vía accesoria**, que no tiene el \"freno\" del nodo AV, y pueden degenerar en fibrilación ventricular.\n\nLa paciente está **estable** (presión normal, sin alteración neurológica ni congestión), así que el manejo es farmacológico:\n- **Procainamida IV**: fármaco de elección, porque enlentece la conducción por la vía accesoria.\n- **Ibutilida IV**: alternativa aceptada.\n- **Cardioversión eléctrica sincronizada** si se inestabiliza o si los fármacos fallan.\n\n**Contraindicados**: todos los que bloquean el **nodo AV**, porque desvían toda la conducción hacia la vía accesoria: **adenosina, betabloqueadores, verapamilo o diltiazem, digoxina** y también la **amiodarona IV** (las guías la desaconsejan en la FA preexcitada).\n\nEl tratamiento definitivo es la **ablación de la vía accesoria** con catéter.\n\n**TRAMPA DEL EXAMEN:** Tratarla como una fibrilación auricular común con betabloqueador o calcioantagonista. En la FA preexcitada, frenar el nodo AV puede causar fibrilación ventricular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., QRS ancho, irregular y muy rápido en un joven es WPW con fibrilación auricular. Si está estable, procainamida; si está inestable, electricidad. Nunca bloquee el nodo AV.",
     keyPoints: [
       "Taquicardia de QRS ancho marcadamente IRREGULAR con FC muy elevada (>200 lpm por zonas).",
@@ -227,7 +227,7 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       "Criterios de estabilidad hemodinámica conservados.",
       "Fibrilación Auricular Preexcitada (WPW + FA). El tratamiento es Procainamida IV. Los bloqueadores del nodo AV están absolutamente contraindicados.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nTaquicardia irregular de QRS ancho y cambiante, muy rápida = fibrilación auricular preexcitada (WPW). NUNCA bloquear el nodo AV; usar procainamida (o ibutilida) o cardioversión si se inestabiliza.\n\n### ¿Qué está ocurriendo realmente?\nEn el WPW existe una vía accesoria que conecta aurículas y ventrículos sin pasar por el nodo AV. Si aparece una fibrilación auricular, el nodo AV ya no protege a los ventrículos: los impulsos pasan por la vía accesoria a frecuencias de 250-300 lpm y pueden degenerar en fibrilación ventricular.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa procainamida (o la ibutilida) enlentece la conducción por la vía accesoria y puede revertir la FA, por eso es de elección en el paciente estable. La amiodarona se mencionaba como alternativa, pero las guías actuales la desaconsejan porque también bloquea el nodo AV. Si hay inestabilidad, cardioversión eléctrica sincronizada inmediata.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La adenosina bloquea el nodo AV forzando conducción exclusiva por la vía accesoria; induce fibrilación ventricular y muerte súbita.\n• Opción C: Calcioantagonistas y betabloqueadores aumentan la conducción por la vía accesoria; precipitan choque y ritmos letales.\n• Opción D: La cardioversión eléctrica es de elección solo si hay inestabilidad hemodinámica, ausente en esta paciente estable.\n\n### La trampa del examen\nDar adenosina, betabloqueadores, calcioantagonistas o digoxina: al bloquear el nodo AV, todos los impulsos se van por la vía accesoria y puede desencadenarse una fibrilación ventricular.\n\n### Perlas de examen\n• ECG del WPW en ritmo sinusal: PR corto + onda delta + QRS ancho.\n• Tratamiento definitivo: ablación de la vía accesoria.\n• La 'A-B-C-D' que no se da en la FA preexcitada: adenosina, betabloqueadores, calcioantagonistas y digoxina.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nTaquicardia irregular de QRS ancho y cambiante, muy rápida = fibrilación auricular preexcitada (WPW). NUNCA bloquear el nodo AV; usar procainamida (o ibutilida) o cardioversión si se inestabiliza.\n\n### ¿Qué está ocurriendo realmente?\nEn el WPW existe una vía accesoria que conecta aurículas y ventrículos sin pasar por el nodo AV. Si aparece una fibrilación auricular, el nodo AV ya no protege a los ventrículos: los impulsos pasan por la vía accesoria a frecuencias de 250-300 lpm y pueden degenerar en fibrilación ventricular.\n\n### ¿Por qué la opción D es la respuesta correcta?\nLa procainamida (o la ibutilida) enlentece la conducción por la vía accesoria y puede revertir la FA, por eso es de elección en el paciente estable. La amiodarona se mencionaba como alternativa, pero las guías actuales la desaconsejan porque también bloquea el nodo AV. Si hay inestabilidad, cardioversión eléctrica sincronizada inmediata.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La adenosina bloquea el nodo AV forzando conducción exclusiva por la vía accesoria; induce fibrilación ventricular y muerte súbita.\n• Opción C: Calcioantagonistas y betabloqueadores aumentan la conducción por la vía accesoria; precipitan choque y ritmos letales.\n• Opción B: La cardioversión eléctrica es de elección solo si hay inestabilidad hemodinámica, ausente en esta paciente estable.\n\n### La trampa del examen\nDar adenosina, betabloqueadores, calcioantagonistas o digoxina: al bloquear el nodo AV, todos los impulsos se van por la vía accesoria y puede desencadenarse una fibrilación ventricular.\n\n### Perlas de examen\n• ECG del WPW en ritmo sinusal: PR corto + onda delta + QRS ancho.\n• Tratamiento definitivo: ablación de la vía accesoria.\n• La 'A-B-C-D' que no se da en la FA preexcitada: adenosina, betabloqueadores, calcioantagonistas y digoxina.",
   },
   {
     id: "ucc-conv-2025-07-05-56",
@@ -241,14 +241,14 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar pulsos de Metilprednisolona intravenosa de forma inmediata para prevenir la insuficiencia renal crónica a largo plazo.",
-        distractorProfile: "overreliance_on_unproven_efficacy",
-        incorrectFeedback: "Los corticosteroides no tienen eficacia demostrada para prevenir el daño renal en presentaciones leves de vasculitis por IgA.",
+        text: "Brindar manejo sintomático ambulatorio con analgésicos (Acetaminofén), reposo, y realizar un seguimiento estricto semanal de la presión arterial y el parcial de orina.",
       },
       {
         id: "B",
         label: "B",
-        text: "Brindar manejo sintomático ambulatorio con analgésicos (Acetaminofén), reposo, y realizar un seguimiento estricto semanal de la presión arterial y el parcial de orina.",
+        text: "Iniciar pulsos de Metilprednisolona intravenosa de forma inmediata para prevenir la insuficiencia renal crónica a largo plazo.",
+        distractorProfile: "overreliance_on_unproven_efficacy",
+        incorrectFeedback: "Los corticosteroides no tienen eficacia demostrada para prevenir el daño renal en presentaciones leves de vasculitis por IgA.",
       },
       {
         id: "C",
@@ -265,14 +265,14 @@ export const UCC_CONV_2025_07_05_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La aspirina aumenta el riesgo de sangrado en un intestino ya inflamado y suspender la vía oral sin abdomen agudo desnutre al niño.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta una Vasculitis por IgA (antiguamente Púrpura de Henoch-Schönlein), caracterizada por la tétrada clásica: púrpura palpable no trombocitopénica (plaquetas normales), artralgias, dolor abdominal y afección renal (nefritis por IgA). En la inmensa mayoría de los niños, la enfermedad es benigna y autolimitada. El compromiso renal inicial leve (hematuria microscópica y proteinuria no nefrótica, sin hipertensión ni elevación de creatinina) NO justifica el uso de corticoterapia sistémica ni inmunosupresores mayores de entrada. El estándar de manejo dicta soporte sintomático y monitorización estrecha ambulatoria del sedimento urinario y la presión arterial por al menos 6 meses, ya que el daño renal puede aparecer o progresar tardíamente.",
     keyPoints: [
       "Niño con púrpura palpable simétrica en piernas + plaquetas normales + dolor abdominal.",
       "Parcial de orina con hematuria microscópica aislada o proteinuria leve estable.",
       "Vasculitis por IgA (Henoch-Schönlein); el manejo es puramente sintomático y de observación estrecha. Los esteroides no previenen la nefritis y solo se usan si hay dolor abdominal severo o nefritis proliferativa demostrada.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nVasculitis por IgA (Henoch-Schönlein) con hematuria y proteinuria leve, PA y función renal normales = manejo sintomático y vigilancia de la PA y la orina.\n\n### ¿Qué está ocurriendo realmente?\nTras una infección respiratoria se depositan inmunocomplejos de IgA en los pequeños vasos de la piel, el intestino, las articulaciones y el riñón. Las plaquetas y la coagulación son normales: la púrpura se debe a la vasculitis, no a un trastorno de la coagulación. La mayoría de los niños se recupera sola en 4-6 semanas.\n\n### ¿Por qué la opción B es la respuesta correcta?\nEl tratamiento es de soporte: analgesia (acetaminofén o AINE si la función renal es normal), reposo e hidratación. Lo importante es vigilar la PA y el parcial de orina durante 6-12 meses, porque la nefritis puede aparecer o empeorar más tarde. Si hay síndrome nefrótico, lesión renal, hipertensión o proteinuria persistente, se biopsia y se trata con inmunosupresión.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Los corticosteroides no tienen eficacia demostrada para prevenir el daño renal en presentaciones leves de vasculitis por IgA.\n• Opción C: La ciclofosfamida tiene alta toxicidad gonadal y medular; se reserva para GN lúpica o vasculitis ANCA severas, no nefritis IgA leve.\n• Opción D: La aspirina aumenta el riesgo de sangrado en un intestino ya inflamado y suspender la vía oral sin abdomen agudo desnutre al niño.\n\n### La trampa del examen\nIndicar esteroides o ciclofosfamida para una hematuria leve. Los corticoides no previenen la nefritis.\n\n### Perlas de examen\n• Tétrada: púrpura palpable en glúteos y piernas, artralgias o artritis, dolor abdominal y nefritis.\n• La complicación abdominal más temida es la invaginación (íleo-ileal).\n• Los corticoides alivian el dolor abdominal y la artritis graves.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nVasculitis por IgA (Henoch-Schönlein) con hematuria y proteinuria leve, PA y función renal normales = manejo sintomático y vigilancia de la PA y la orina.\n\n### ¿Qué está ocurriendo realmente?\nTras una infección respiratoria se depositan inmunocomplejos de IgA en los pequeños vasos de la piel, el intestino, las articulaciones y el riñón. Las plaquetas y la coagulación son normales: la púrpura se debe a la vasculitis, no a un trastorno de la coagulación. La mayoría de los niños se recupera sola en 4-6 semanas.\n\n### ¿Por qué la opción A es la respuesta correcta?\nEl tratamiento es de soporte: analgesia (acetaminofén o AINE si la función renal es normal), reposo e hidratación. Lo importante es vigilar la PA y el parcial de orina durante 6-12 meses, porque la nefritis puede aparecer o empeorar más tarde. Si hay síndrome nefrótico, lesión renal, hipertensión o proteinuria persistente, se biopsia y se trata con inmunosupresión.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: Los corticosteroides no tienen eficacia demostrada para prevenir el daño renal en presentaciones leves de vasculitis por IgA.\n• Opción C: La ciclofosfamida tiene alta toxicidad gonadal y medular; se reserva para GN lúpica o vasculitis ANCA severas, no nefritis IgA leve.\n• Opción D: La aspirina aumenta el riesgo de sangrado en un intestino ya inflamado y suspender la vía oral sin abdomen agudo desnutre al niño.\n\n### La trampa del examen\nIndicar esteroides o ciclofosfamida para una hematuria leve. Los corticoides no previenen la nefritis.\n\n### Perlas de examen\n• Tétrada: púrpura palpable en glúteos y piernas, artralgias o artritis, dolor abdominal y nefritis.\n• La complicación abdominal más temida es la invaginación (íleo-ileal).\n• Los corticoides alivian el dolor abdominal y la artritis graves.",
   },
   {
     id: "ucc-conv-2025-07-05-57",

@@ -17,8 +17,7 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administración de Cristaloides isotónicos (Lactato de Ringer) para expansión de volumen.",
-        incorrectFeedback: "Esta medida NO está contraindicada: la expansión de volumen con cristaloides isotónicos en la fase temprana del SUH típico protege al riñón y disminuye la necesidad de diálisis. Lo contraindicado son los antibióticos y las plaquetas.",
+        text: "Inicio de terapia antibiótica bactericida (ej. Cefalosporinas o Fluoroquinolonas) y transfusión de plaquetas.",
       },
       {
         id: "B",
@@ -29,7 +28,8 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Inicio de terapia antibiótica bactericida (ej. Cefalosporinas o Fluoroquinolonas) y transfusión de plaquetas.",
+        text: "Administración de Cristaloides isotónicos (Lactato de Ringer) para expansión de volumen.",
+        incorrectFeedback: "Esta medida NO está contraindicada: la expansión de volumen con cristaloides isotónicos en la fase temprana del SUH típico protege al riñón y disminuye la necesidad de diálisis. Lo contraindicado son los antibióticos y las plaquetas.",
       },
       {
         id: "D",
@@ -38,7 +38,7 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La diálisis está indicada en el SUH con anuria, sobrecarga hídrica o alteraciones metabólicas graves. Es un soporte correcto, no una contraindicación.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "A",
     explanation: "El paciente cursa con un Síndrome Urémico Hemolítico Típico (SUH positivo para Toxina Shiga), generalmente desencadenado por la infección intestinal por Escherichia coli enterohemorrágica (O157:H7). A diferencia del SUH atípico (que requiere anticuerpos monoclonales como Eculizumab), el SUH típico se maneja puramente con soporte estricto (líquidos, control de presión arterial, diálisis si es necesaria y transfusión de glóbulos rojos si la anemia es severa). La regla mundial y de oro en esta patología es la PROHIBICIÓN ABSOLUTA DE ANTIBIÓTICOS BACTERICIDAS Y ANTIMOTILIDAD. Si se administran antibióticos, estos destruyen la pared celular de la bacteria (E. coli) en el intestino, provocando una liberación masiva, explosiva y de golpe de toda la Toxina Shiga preformada hacia la sangre. Esta toxina aniquila el endotelio del riñón y el cerebro, empeorando la microangiopatía trombótica y disparando la mortalidad. De igual manera, transfundir plaquetas está contraindicado porque \"alimenta\" la formación de los microtrombos renales.",
     keyPoints: [
       "Niño preescolar con Diarrea Sanguinolenta previa.",
@@ -70,16 +70,16 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Representa el Síndrome de Wellens; el paciente presenta una estenosis crítica inminente de la Arteria Descendente Anterior Izquierda (DAI) y requiere cateterismo cardíaco urgente.",
+        text: "Se trata de un patrón de repolarización precoz benigno típico de adultos jóvenes; el paciente no requiere intervenciones adicionales.",
+        incorrectFeedback: "La repolarización precoz produce elevación del ST con muesca en el punto J, no ondas T invertidas profundas. Ignorar el patrón de Wellens expone al paciente a un infarto anterior masivo.",
       },
       {
         id: "D",
         label: "D",
-        text: "Se trata de un patrón de repolarización precoz benigno típico de adultos jóvenes; el paciente no requiere intervenciones adicionales.",
-        incorrectFeedback: "La repolarización precoz produce elevación del ST con muesca en el punto J, no ondas T invertidas profundas. Ignorar el patrón de Wellens expone al paciente a un infarto anterior masivo.",
+        text: "Representa el Síndrome de Wellens; el paciente presenta una estenosis crítica inminente de la Arteria Descendente Anterior Izquierda (DAI) y requiere cateterismo cardíaco urgente.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "El paciente presenta el inconfundible Síndrome de Wellens, un \"aviso de bomba\" electrocardiográfico. Este síndrome se caracteriza clínica y eléctricamente por un paciente que tuvo dolor isquémico agudo, pero que en el momento de tomar el ECG se encuentra SIN DOLOR (asintomático). Justo en ese momento de \"alivio\", el ECG revela ondas T profunda y simétricamente invertidas en V2 y V3 (Tipo B, el 75% de los casos) o unas ondas T bifásicas (Tipo A) en las mismas derivaciones. Las troponinas suelen ser normales o mínimamente elevadas. ¡Este patrón NO ES BENIGNO! Significa que el paciente tiene una estenosis crítica, hiperaguda y severa de la Arteria Descendente Anterior (DAI), que se recanalizó de manera espontánea hace unos minutos, pero que se volverá a ocluir al 100% en las próximas horas o días, causando un infarto anterior masivo (IAMCEST anterior). La regla de oro es: Todo paciente con Síndrome de Wellens debe ser hospitalizado inmediatamente, tratado con antiisquémicos y llevado a Cateterismo Cardíaco Urgente.",
     keyPoints: [
       "Paciente que tuvo dolor de pecho, pero AHORA ESTÁ SIN DOLOR.",
@@ -100,13 +100,13 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Mutación en el gen NF1 o NF2 (Neurofibromina); se asocia a feocromocitomas y neurofibromas plexiformes espinales.",
-        incorrectFeedback: "La neurofibromatosis tipo 1 se presenta con manchas café con leche, neurofibromas y nódulos de Lisch, no con rabdomioma cardíaco ni máculas hipopigmentadas. El rabdomioma que involuciona es típico de la esclerosis tuberosa.",
+        text: "Mutación en el gen TSC1 o TSC2 (Hamartina/Tuberina); requiere vigilancia por desarrollo de angiomiolipomas renales bilaterales masivos.",
       },
       {
         id: "B",
         label: "B",
-        text: "Mutación en el gen TSC1 o TSC2 (Hamartina/Tuberina); requiere vigilancia por desarrollo de angiomiolipomas renales bilaterales masivos.",
+        text: "Mutación en el gen NF1 o NF2 (Neurofibromina); se asocia a feocromocitomas y neurofibromas plexiformes espinales.",
+        incorrectFeedback: "La neurofibromatosis tipo 1 se presenta con manchas café con leche, neurofibromas y nódulos de Lisch, no con rabdomioma cardíaco ni máculas hipopigmentadas. El rabdomioma que involuciona es típico de la esclerosis tuberosa.",
       },
       {
         id: "C",
@@ -121,8 +121,8 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La ataxia-telangiectasia (defecto en la reparación del ADN, gen ATM) cursa con ataxia, telangiectasias e inmunodeficiencia, no con rabdomioma cardíaco ni lesiones hipopigmentadas. El diagnóstico es esclerosis tuberosa.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de genética y neurología porque evalúa la esclerosis tuberosa.\n\nLa clave no es pensar en la neurofibromatosis.\nLa clave es:\nEspasmos infantiles + máculas hipopigmentadas en hoja de fresno + rabdomioma cardíaco = esclerosis tuberosa (genes TSC1/TSC2): vigilar los angiomiolipomas renales.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 6 meses con retraso del desarrollo.\n- Espasmos infantiles en racimos.\n- Máculas hipopigmentadas en hoja de fresno con lámpara de Wood.\n- Rabdomioma cardíaco neonatal que ha disminuido.\n\nEsto corresponde a:\nComplejo esclerosis tuberosa.\n\nRecordemos la enfermedad:\n• Herencia autosómica dominante (genes TSC1, hamartina, y TSC2, tuberina).\n• Las proteínas frenan la vía mTOR; sin ellas crecen hamartomas.\n• Piel: máculas en hoja de fresno, angiofibromas faciales, placa de chagrín y fibromas ungueales.\n• Cerebro: túberes corticales, nódulos subependimarios, astrocitoma de células gigantes, epilepsia y autismo.\n• Corazón: rabdomiomas (suelen involucionar).\n• Riñón: angiomiolipomas (pueden sangrar).\n• Pulmón: linfangioleiomiomatosis en mujeres.\n\nPor lo tanto:\nSe trata la epilepsia (vigabatrina es de elección para los espasmos en la esclerosis tuberosa), se hace resonancia cerebral, ecocardiograma y seguimiento renal con imagen periódica. Los inhibidores de mTOR (everolimus) se usan para los tumores.\n\n¿Por qué la opción B es la respuesta correcta?\nLos hallazgos son característicos de la esclerosis tuberosa, y los angiomiolipomas renales son su complicación renal principal.\n\n¿Por qué fallan las otras opciones?\n- Opción A (neurofibromatosis): produce manchas café con leche y neurofibromas.\n- Opción C (von Hippel-Lindau): produce hemangioblastomas y carcinoma renal de células claras.\n- Opción D (ataxia-telangiectasia): produce ataxia, telangiectasias e inmunodeficiencia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lesiones en la piel y tumores = neurofibromatosis.\"\nPero el examen exige priorizar:\nEl tipo de mancha y el rabdomioma.\nEl dato decisivo es:\nMáculas en hoja de fresno con rabdomioma cardíaco.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Examinar la piel con lámpara de Wood.\n2. Resonancia cerebral.\n3. Ecocardiograma.\n4. Imagen renal periódica.\n5. Vigabatrina para los espasmos.\n\nPerlas de examen\n✅ Máculas en hoja de fresno.\n✅ Rabdomioma cardíaco.\n✅ Angiomiolipomas renales.\n✅ Vigabatrina para los espasmos.\n✅ Everolimus para los tumores.\n\nReferencias\n• International Tuberous Sclerosis Complex Consensus Conference: Diagnostic criteria and surveillance (2021).\n• Nelson. Tratado de pediatría.\n• Adams y Victor. Principios de neurología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de genética y neurología porque evalúa la esclerosis tuberosa.\n\nLa clave no es pensar en la neurofibromatosis.\nLa clave es:\nEspasmos infantiles + máculas hipopigmentadas en hoja de fresno + rabdomioma cardíaco = esclerosis tuberosa (genes TSC1/TSC2): vigilar los angiomiolipomas renales.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 6 meses con retraso del desarrollo.\n- Espasmos infantiles en racimos.\n- Máculas hipopigmentadas en hoja de fresno con lámpara de Wood.\n- Rabdomioma cardíaco neonatal que ha disminuido.\n\nEsto corresponde a:\nComplejo esclerosis tuberosa.\n\nRecordemos la enfermedad:\n• Herencia autosómica dominante (genes TSC1, hamartina, y TSC2, tuberina).\n• Las proteínas frenan la vía mTOR; sin ellas crecen hamartomas.\n• Piel: máculas en hoja de fresno, angiofibromas faciales, placa de chagrín y fibromas ungueales.\n• Cerebro: túberes corticales, nódulos subependimarios, astrocitoma de células gigantes, epilepsia y autismo.\n• Corazón: rabdomiomas (suelen involucionar).\n• Riñón: angiomiolipomas (pueden sangrar).\n• Pulmón: linfangioleiomiomatosis en mujeres.\n\nPor lo tanto:\nSe trata la epilepsia (vigabatrina es de elección para los espasmos en la esclerosis tuberosa), se hace resonancia cerebral, ecocardiograma y seguimiento renal con imagen periódica. Los inhibidores de mTOR (everolimus) se usan para los tumores.\n\n¿Por qué la opción A es la respuesta correcta?\nLos hallazgos son característicos de la esclerosis tuberosa, y los angiomiolipomas renales son su complicación renal principal.\n\n¿Por qué fallan las otras opciones?\n- Opción B (neurofibromatosis): produce manchas café con leche y neurofibromas.\n- Opción C (von Hippel-Lindau): produce hemangioblastomas y carcinoma renal de células claras.\n- Opción D (ataxia-telangiectasia): produce ataxia, telangiectasias e inmunodeficiencia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lesiones en la piel y tumores = neurofibromatosis.\"\nPero el examen exige priorizar:\nEl tipo de mancha y el rabdomioma.\nEl dato decisivo es:\nMáculas en hoja de fresno con rabdomioma cardíaco.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Examinar la piel con lámpara de Wood.\n2. Resonancia cerebral.\n3. Ecocardiograma.\n4. Imagen renal periódica.\n5. Vigabatrina para los espasmos.\n\nPerlas de examen\n✅ Máculas en hoja de fresno.\n✅ Rabdomioma cardíaco.\n✅ Angiomiolipomas renales.\n✅ Vigabatrina para los espasmos.\n✅ Everolimus para los tumores.\n\nReferencias\n• International Tuberous Sclerosis Complex Consensus Conference: Diagnostic criteria and surveillance (2021).\n• Nelson. Tratado de pediatría.\n• Adams y Victor. Principios de neurología.",
+    correctOptionId: "A",
     explanation: "El paciente cursa con el Complejo de Esclerosis Tuberosa (CET). Esta es una enfermedad genética neurocutánea multisistémica (facomatosis) producida por mutaciones inactivantes en los genes supresores de tumores TSC1 (hamartina) o TSC2 (tuberina), lo que hiperactiva la vía mTOR y causa crecimiento descontrolado de tumores benignos (hamartomas) en múltiples órganos. El paciente presenta la clínica más clásica, temprana y letal: los Espasmos Infantiles (Síndrome de West), que a menudo son la primera causa de consulta en lactantes. La exploración de la piel con luz ultravioleta revela las máculas hipopigmentadas (en hoja de fresno) que son el sello cutáneo precoz, y el antecedente del rabdomioma cardíaco (el tumor cardíaco pediátrico más frecuente, que crece en el feto y a menudo se encoge solo al nacer) es un criterio mayor diagnóstico. A futuro, este niño tiene un altísimo riesgo de desarrollar convulsiones refractarias por tuberosidades corticales en el cerebro y Angiomiolipomas renales, los cuales pueden crecer de forma masiva, causar hemorragias retroperitoneales fulminantes y requerir embolización o tratamiento con inhibidores de mTOR (Everolimus).",
     keyPoints: [
       "Lactante con Convulsiones (Espasmos infantiles/West).",
@@ -155,16 +155,16 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Vancomicina a dosis altas administrada simultáneamente por Vía ORAL (y/o enemas rectales) MÁS Metronidazol por Vía INTRAVENOSA.",
+        text: "Colectomía subtotal inmediata sin intento de terapia médica dado el calibre crítico del colon transverso.",
+        incorrectFeedback: "La colectomía se considera si hay perforación, peritonitis o deterioro a pesar del tratamiento médico máximo. Antes debe iniciarse el tratamiento médico combinado de inmediato, valorando la cirugía de forma temprana.",
       },
       {
         id: "D",
         label: "D",
-        text: "Colectomía subtotal inmediata sin intento de terapia médica dado el calibre crítico del colon transverso.",
-        incorrectFeedback: "La colectomía se considera si hay perforación, peritonitis o deterioro a pesar del tratamiento médico máximo. Antes debe iniciarse el tratamiento médico combinado de inmediato, valorando la cirugía de forma temprana.",
+        text: "Vancomicina a dosis altas administrada simultáneamente por Vía ORAL (y/o enemas rectales) MÁS Metronidazol por Vía INTRAVENOSA.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una Infección por Clostridioides difficile (ICD) FULMINANTE. La ICD se clasifica en tres niveles: Leve/Moderada, Severa (Leucocitos > 15,000 o Creatinina > 1.5 mg/dL) y Fulminante (Severa + choque, íleo, o megacolon tóxico). Para las infecciones leves, moderadas o severas simples, el tratamiento de elección es la monoterapia con Vancomicina Oral o Fidaxomicina Oral. SIN EMBARGO, este paciente tiene megacolon tóxico y un íleo paralítico inminente. El intestino inflamado y paralizado no permite que la vancomicina tragada por vía oral avance por el tracto digestivo y llegue al colon inflamado. Por esta razón, las guías internacionales dictaminan que en la Infección Fulminante, se debe utilizar la terapia dual combinada y de máxima agresividad: Vancomicina Oral a altas dosis (500 mg c/6h) o por enemas rectales, ACOMPAÑADA OBLIGATORIAMENTE de Metronidazol INTRAVENOSO. El metronidazol por la vena asegura que el fármaco llegue a las capas profundas de la pared del colon a través de la circulación sistémica sanguínea, atacando la bacteria mientras la vancomicina intenta llegar por la luz luminal.",
     keyPoints: [
       "Paciente con antecedente de antibióticos recientes + Diarrea severa.",
@@ -226,13 +226,13 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Escherichia coli y enterobacterias por translocación intestinal.",
-        incorrectFeedback: "E. coli es el agente más frecuente de la PBE del cirrótico (translocación intestinal), pero en el niño con síndrome nefrótico predomina el neumococo, por la pérdida urinaria de IgG y del factor B del complemento.",
+        text: "Streptococcus pneumoniae (Neumococo).",
       },
       {
         id: "B",
         label: "B",
-        text: "Streptococcus pneumoniae (Neumococo).",
+        text: "Escherichia coli y enterobacterias por translocación intestinal.",
+        incorrectFeedback: "E. coli es el agente más frecuente de la PBE del cirrótico (translocación intestinal), pero en el niño con síndrome nefrótico predomina el neumococo, por la pérdida urinaria de IgG y del factor B del complemento.",
       },
       {
         id: "C",
@@ -247,8 +247,8 @@ export const UCC_CONV_2026_08_23_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Pseudomonas es más propia de infecciones nosocomiales o de pacientes con diálisis peritoneal. En el síndrome nefrótico infantil la peritonitis primaria es principalmente neumocócica.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología pediátrica porque evalúa la peritonitis en el síndrome nefrótico.\n\nLa clave no es pensar en E. coli como en el cirrótico.\nLa clave es:\nNiño con síndrome nefrótico en recaída + ascitis + fiebre y peritonitis con líquido de neutrófilos = peritonitis primaria por Streptococcus pneumoniae.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 4 años con síndrome nefrótico en segunda recaída.\n- Anasarca y proteinuria masiva.\n- Fiebre de 39,2 °C, escalofríos y dolor abdominal intenso.\n- Abdomen con rebote y defensa.\n- Líquido ascítico turbio con 1.500 leucocitos y 85 % de neutrófilos.\n\nEsto corresponde a:\nPeritonitis bacteriana primaria en el síndrome nefrótico.\n\nRecordemos la fisiopatología:\n• En el síndrome nefrótico se pierden por la orina inmunoglobulinas y factores del complemento.\n• Disminuye la defensa contra las bacterias encapsuladas.\n• El germen más frecuente es el neumococo.\n• Otros: E. coli y otros gramnegativos.\n• Los corticoides aumentan el riesgo de infección.\n\nPor lo tanto:\nSe inicia ceftriaxona o cefotaxima IV, se cultiva el líquido ascítico y la sangre, y se da soporte. Se debe vacunar contra el neumococo a los niños con síndrome nefrótico.\n\n¿Por qué la opción B es la respuesta correcta?\nEl neumococo es el germen más frecuente de la peritonitis primaria en el niño con síndrome nefrótico.\n\n¿Por qué fallan las otras opciones?\n- Opción A (E. coli): es el más frecuente en el cirrótico.\n- Opción C (S. aureus): produce sobre todo celulitis.\n- Opción D (Pseudomonas): es más propia de infecciones nosocomiales o de diálisis peritoneal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Peritonitis primaria = E. coli.\"\nPero el examen exige priorizar:\nLa enfermedad de base.\nEl dato decisivo es:\nNiño con síndrome nefrótico en recaída.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante fiebre y dolor abdominal en el niño nefrótico.\n2. Paracentesis y cultivos.\n3. Ceftriaxona o cefotaxima.\n4. Soporte.\n5. Vacunación contra neumococo.\n\nPerlas de examen\n✅ Nefrótico: neumococo.\n✅ Cirrótico: E. coli.\n✅ Pérdida urinaria de inmunoglobulinas.\n✅ Más de 250 neutrófilos en el líquido.\n✅ Vacunar contra neumococo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• IPNA Clinical Practice Recommendations for Steroid-Sensitive Nephrotic Syndrome (2022).\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología pediátrica porque evalúa la peritonitis en el síndrome nefrótico.\n\nLa clave no es pensar en E. coli como en el cirrótico.\nLa clave es:\nNiño con síndrome nefrótico en recaída + ascitis + fiebre y peritonitis con líquido de neutrófilos = peritonitis primaria por Streptococcus pneumoniae.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 4 años con síndrome nefrótico en segunda recaída.\n- Anasarca y proteinuria masiva.\n- Fiebre de 39,2 °C, escalofríos y dolor abdominal intenso.\n- Abdomen con rebote y defensa.\n- Líquido ascítico turbio con 1.500 leucocitos y 85 % de neutrófilos.\n\nEsto corresponde a:\nPeritonitis bacteriana primaria en el síndrome nefrótico.\n\nRecordemos la fisiopatología:\n• En el síndrome nefrótico se pierden por la orina inmunoglobulinas y factores del complemento.\n• Disminuye la defensa contra las bacterias encapsuladas.\n• El germen más frecuente es el neumococo.\n• Otros: E. coli y otros gramnegativos.\n• Los corticoides aumentan el riesgo de infección.\n\nPor lo tanto:\nSe inicia ceftriaxona o cefotaxima IV, se cultiva el líquido ascítico y la sangre, y se da soporte. Se debe vacunar contra el neumococo a los niños con síndrome nefrótico.\n\n¿Por qué la opción A es la respuesta correcta?\nEl neumococo es el germen más frecuente de la peritonitis primaria en el niño con síndrome nefrótico.\n\n¿Por qué fallan las otras opciones?\n- Opción B (E. coli): es el más frecuente en el cirrótico.\n- Opción C (S. aureus): produce sobre todo celulitis.\n- Opción D (Pseudomonas): es más propia de infecciones nosocomiales o de diálisis peritoneal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Peritonitis primaria = E. coli.\"\nPero el examen exige priorizar:\nLa enfermedad de base.\nEl dato decisivo es:\nNiño con síndrome nefrótico en recaída.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante fiebre y dolor abdominal en el niño nefrótico.\n2. Paracentesis y cultivos.\n3. Ceftriaxona o cefotaxima.\n4. Soporte.\n5. Vacunación contra neumococo.\n\nPerlas de examen\n✅ Nefrótico: neumococo.\n✅ Cirrótico: E. coli.\n✅ Pérdida urinaria de inmunoglobulinas.\n✅ Más de 250 neutrófilos en el líquido.\n✅ Vacunar contra neumococo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• IPNA Clinical Practice Recommendations for Steroid-Sensitive Nephrotic Syndrome (2022).\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "A",
     explanation: "El paciente cursa con una Peritonitis Bacteriana Primaria (PBP), la complicación infecciosa intraabdominal más grave y típica del Síndrome Nefrótico en pediatría. Fisiopatológicamente, los niños con síndrome nefrótico activo \"orinan\" (pierden por la vía renal) no solo albúmina, sino también proteínas de vital importancia inmunológica, específicamente la Inmunoglobulina G (IgG) y el Factor B de la vía alterna del complemento. Sin el Factor B, el sistema inmunológico es incapaz de opsonizar y destruir a las bacterias encapsuladas. Por lo tanto, el patógeno rey indiscutible que invade el líquido ascítico de los niños nefróticos es el Streptococcus pneumoniae, seguido por Haemophilus influenzae. (A diferencia del adulto con cirrosis hepática, donde el patógeno de la PBE es casi siempre E. coli por translocación). El manejo exige iniciar de inmediato Cefotaxima o Ceftriaxona.",
     keyPoints: [
       "Niño con Síndrome Nefrótico activo (anasarca, ascitis).",

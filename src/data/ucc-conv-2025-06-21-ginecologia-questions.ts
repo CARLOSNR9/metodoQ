@@ -76,7 +76,10 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar sulfato de magnesio intravenoso, antihipertensivo de acción rápida (labetalol o hidralazina) y planear interrupción del embarazo según edad gestacional y condiciones maternas-fetales.",
+        text: "Iniciar heparina de bajo peso molecular profiláctica y diferir antihipertensivos hasta confirmar proteinuria en muestra única.",
+        distractorProfile: "heparina_preeclampsia_severa",
+        incorrectFeedback:
+          "La heparina no es tratamiento de preeclampsia severa; la proteinuria ya está documentada y hay criterios de gravedad que exigen magnesio y antihipertensivos.",
       },
       {
         id: "C",
@@ -89,14 +92,11 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar heparina de bajo peso molecular profiláctica y diferir antihipertensivos hasta confirmar proteinuria en muestra única.",
-        distractorProfile: "heparina_preeclampsia_severa",
-        incorrectFeedback:
-          "La heparina no es tratamiento de preeclampsia severa; la proteinuria ya está documentada y hay criterios de gravedad que exigen magnesio y antihipertensivos.",
+        text: "Iniciar sulfato de magnesio intravenoso, antihipertensivo de acción rápida (labetalol o hidralazina) y planear interrupción del embarazo según edad gestacional y condiciones maternas-fetales.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la preeclampsia grave.\n\nLa clave no es el nifedipino sublingual.\nLa clave es:\nPreeclampsia con signos de gravedad = sulfato de magnesio, antihipertensivo rápido (labetalol o hidralazina) y terminar el embarazo tras estabilizar.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 34 semanas.\n- Cefalea y visión borrosa.\n- Epigastralgia.\n- Presión de 172/112.\n- Clonus.\n- Proteinuria.\n- Plaquetas de 98.000.\n- AST alta.\n\nEsto corresponde a:\nPreeclampsia con criterios de gravedad.\n\nRecordemos el manejo:\n• Magnesio: prevenir eclampsia.\n• Presión de 160/110 o más: tratar en 30-60 minutos.\n• Labetalol, hidralazina o nifedipino oral.\n• 34 semanas o más con gravedad: terminar.\n• Nifedipino sublingual: no.\n\nPor lo tanto:\nSe estabiliza y se termina.\n\n¿Por qué la opción B es la respuesta correcta?\nIncluye todas las medidas.\n\n¿Por qué fallan las otras opciones?\n- Opción A (alta): peligroso.\n- Opción C (sin magnesio): riesgo de eclampsia.\n- Opción D (heparina): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo bajar la presión.\"\nPero el examen exige priorizar:\nEl magnesio.\nEl dato decisivo es:\nClonus.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Magnesio.\n2. Antihipertensivo.\n3. Laboratorios.\n4. Estabilizar.\n5. Terminar.\n\nPerlas de examen\n✅ Magnesio.\n✅ 160/110.\n✅ Labetalol.\n✅ 34 semanas.\n✅ Sin sublingual.\n\nReferencias\n• ACOG Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia (2020).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de complicaciones hipertensivas del embarazo.\n• Williams. Obstetricia.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la preeclampsia grave.\n\nLa clave no es el nifedipino sublingual.\nLa clave es:\nPreeclampsia con signos de gravedad = sulfato de magnesio, antihipertensivo rápido (labetalol o hidralazina) y terminar el embarazo tras estabilizar.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 34 semanas.\n- Cefalea y visión borrosa.\n- Epigastralgia.\n- Presión de 172/112.\n- Clonus.\n- Proteinuria.\n- Plaquetas de 98.000.\n- AST alta.\n\nEsto corresponde a:\nPreeclampsia con criterios de gravedad.\n\nRecordemos el manejo:\n• Magnesio: prevenir eclampsia.\n• Presión de 160/110 o más: tratar en 30-60 minutos.\n• Labetalol, hidralazina o nifedipino oral.\n• 34 semanas o más con gravedad: terminar.\n• Nifedipino sublingual: no.\n\nPor lo tanto:\nSe estabiliza y se termina.\n\n¿Por qué la opción D es la respuesta correcta?\nIncluye todas las medidas.\n\n¿Por qué fallan las otras opciones?\n- Opción A (alta): peligroso.\n- Opción B (heparina): no corresponde.\n- Opción C (sin magnesio): riesgo de eclampsia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo bajar la presión.\"\nPero el examen exige priorizar:\nEl magnesio.\nEl dato decisivo es:\nClonus.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Magnesio.\n2. Antihipertensivo.\n3. Laboratorios.\n4. Estabilizar.\n5. Terminar.\n\nPerlas de examen\n✅ Magnesio.\n✅ 160/110.\n✅ Labetalol.\n✅ 34 semanas.\n✅ Sin sublingual.\n\nReferencias\n• ACOG Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia (2020).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de complicaciones hipertensivas del embarazo.\n• Williams. Obstetricia.",
+    correctOptionId: "D",
     explanation:
       "La paciente tiene **preeclampsia con criterios de gravedad**:\n- Presión arterial de **160/110 mmHg o más** (aquí 172/112).\n- **Síntomas neurológicos** (cefalea, visión borrosa) y **epigastralgia**.\n- **Trombocitopenia** (menos de 100.000), **transaminasas** elevadas y **creatinina** alta.\n- **Hiperreflexia con clonus**: alto riesgo de eclampsia.\n\nManejo:\n1. **Sulfato de magnesio**: carga de 4–6 g IV y mantenimiento de 1–2 g/h, para **prevenir la eclampsia**. Se vigilan los reflejos, la respiración y la diuresis.\n2. **Antihipertensivo de acción rápida** si la presión es de 160/110 o más: **labetalol IV, hidralazina IV o nifedipino oral** de liberación inmediata. La meta es bajarla a 140–150/90–100, sin bajarla de golpe.\n3. **Terminar el embarazo** una vez estabilizada la madre. A las 34 semanas con criterios de gravedad no se prolonga la gestación.\n\n**TRAMPA DEL EXAMEN:** Pensar que, como la proteinuria es solo de 420 mg, la preeclampsia es leve. La gravedad la dan la presión, los síntomas y los laboratorios, no la cantidad de proteína.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., preeclampsia con criterios de gravedad son tres cosas: magnesio para el cerebro, antihipertensivo para la presión y plan para sacar al bebé. Lo que cura la preeclampsia es el parto.",
     keyPoints: [
@@ -126,15 +126,15 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Hospitalizar, administrar ciclo único de corticoide antenatal (betametasona), iniciar profilaxis antibiótica según protocolo (ej. ampicilina + azitromicina) y vigilancia materno-fetal.",
-      },
-      {
-        id: "C",
-        label: "C",
         text: "Dar de alta con reposo absoluto en casa y control ambulatorio semanal sin antibióticos ni corticoides.",
         distractorProfile: "alta_rpm_pretérmino",
         incorrectFeedback:
           "La RPM pretérmina requiere hospitalización inicial, maduración pulmonar fetal con corticoides y profilaxis/ tratamiento antibiótico según edad gestacional y riesgo infeccioso.",
+      },
+      {
+        id: "C",
+        label: "C",
+        text: "Hospitalizar, administrar ciclo único de corticoide antenatal (betametasona), iniciar profilaxis antibiótica según protocolo (ej. ampicilina + azitromicina) y vigilancia materno-fetal.",
       },
       {
         id: "D",
@@ -145,7 +145,7 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
           "El cerclaje está indicado en incompetencia cervical, no en ruptura prematura de membranas; aumentaría riesgo infeccioso.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation:
       "Es una **ruptura prematura de membranas pretérmino** (31 semanas), sin infección ni compromiso fetal. Entre las 24 y las 34 semanas se hace **manejo expectante hospitalizado**, porque cada semana ganada reduce las complicaciones de la prematuridad:\n- **Corticoide antenatal**: betametasona 12 mg IM cada 24 horas, 2 dosis. Reduce la enfermedad de membrana hialina, la hemorragia intraventricular y la mortalidad neonatal.\n- **Antibiótico profiláctico** por 7 días (por ejemplo, ampicilina más azitromicina): prolonga la latencia hasta el parto y reduce la corioamnionitis.\n- **Sulfato de magnesio** para neuroprotección fetal si el parto se vuelve inminente antes de las 32 semanas.\n- **Vigilancia** de signos de infección (fiebre, taquicardia materna o fetal, útero doloroso, líquido fétido) y de bienestar fetal.\n\nEl embarazo se termina a las 34 semanas, o antes si aparece corioamnionitis, desprendimiento de placenta o compromiso fetal.\n\n**TRAMPA DEL EXAMEN:** Inducir el parto por miedo a la infección. Sin corioamnionitis, a las 31 semanas los riesgos de la prematuridad superan los de esperar con antibiótico y vigilancia.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., bolsa rota antes de las 34 semanas sin infección: hospitalice, ponga corticoide y antibiótico, y vigile. Si aparece fiebre o el bebé se compromete, ahí sí se saca.",
     keyPoints: [
@@ -153,7 +153,7 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       "Betametasona antenatal mejora outcomes pulmonares neonatales.",
       "Profilaxis ATB según protocolo; no cerclaje en RPM.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la ruptura prematura de membranas pretérmino.\n\nLa clave no es inducir de inmediato.\nLa clave es:\nRPM a las 31 semanas sin infección = hospitalizar, betametasona, antibiótico de latencia (ampicilina + azitromicina) y vigilancia; magnesio si el parto es inminente antes de 32 semanas.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 31 semanas.\n- Salida de líquido confirmada.\n- Sin fiebre.\n- Feto bien.\n- Sin corioamnionitis.\n\nEsto corresponde a:\nRPM pretérmino.\n\nRecordemos el manejo:\n• Menos de 34 semanas: manejo expectante.\n• Corticoides.\n• Antibiótico de latencia.\n• Magnesio para neuroprotección si es menor de 32 semanas y el parto es inminente.\n• Terminar si infección o a las 34 semanas.\n\nPor lo tanto:\nSe hospitaliza con corticoide y antibiótico.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo expectante correcto.\n\n¿Por qué fallan las otras opciones?\n- Opción A (inducir): prematurez.\n- Opción C (casa sin tratamiento): peligroso.\n- Opción D (cerclaje): contraindicado.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ruptura = parto ya.\"\nPero el examen exige priorizar:\nLa edad gestacional.\nEl dato decisivo es:\n31 semanas sin infección.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Hospitalizar.\n3. Corticoide.\n4. Antibiótico.\n5. Vigilar infección.\n\nPerlas de examen\n✅ Expectante.\n✅ Betametasona.\n✅ Ampicilina + azitromicina.\n✅ 34 semanas.\n✅ Sin cerclaje.\n\nReferencias\n• ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes (2020).\n• Mercer BM, et al. Antibiotic therapy for PPROM. JAMA (1997).\n• Williams. Obstetricia.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la ruptura prematura de membranas pretérmino.\n\nLa clave no es inducir de inmediato.\nLa clave es:\nRPM a las 31 semanas sin infección = hospitalizar, betametasona, antibiótico de latencia (ampicilina + azitromicina) y vigilancia; magnesio si el parto es inminente antes de 32 semanas.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 31 semanas.\n- Salida de líquido confirmada.\n- Sin fiebre.\n- Feto bien.\n- Sin corioamnionitis.\n\nEsto corresponde a:\nRPM pretérmino.\n\nRecordemos el manejo:\n• Menos de 34 semanas: manejo expectante.\n• Corticoides.\n• Antibiótico de latencia.\n• Magnesio para neuroprotección si es menor de 32 semanas y el parto es inminente.\n• Terminar si infección o a las 34 semanas.\n\nPor lo tanto:\nSe hospitaliza con corticoide y antibiótico.\n\n¿Por qué la opción C es la respuesta correcta?\nEs el manejo expectante correcto.\n\n¿Por qué fallan las otras opciones?\n- Opción A (inducir): prematurez.\n- Opción B (casa sin tratamiento): peligroso.\n- Opción D (cerclaje): contraindicado.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ruptura = parto ya.\"\nPero el examen exige priorizar:\nLa edad gestacional.\nEl dato decisivo es:\n31 semanas sin infección.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Hospitalizar.\n3. Corticoide.\n4. Antibiótico.\n5. Vigilar infección.\n\nPerlas de examen\n✅ Expectante.\n✅ Betametasona.\n✅ Ampicilina + azitromicina.\n✅ 34 semanas.\n✅ Sin cerclaje.\n\nReferencias\n• ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes (2020).\n• Mercer BM, et al. Antibiotic therapy for PPROM. JAMA (1997).\n• Williams. Obstetricia.",
   },
   {
     id: "ucc-conv-2025-06-21-26",
@@ -276,7 +276,10 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Hemograma, glicemia, tipificación sanguínea y anticuerpos irregulares, tamizaje de VIH, sífilis (VDRL/RPR), hepatitis B (HBsAg) y urocultivo.",
+        text: "Prueba de tolerancia oral a la glucosa de 75 g en ayunas para descartar diabetes gestacional.",
+        distractorProfile: "ttog_primer_trimestre_rutina",
+        incorrectFeedback:
+          "El tamizaje universal de diabetes gestacional con TTOG se realiza entre 24–28 semanas (o antes si factores de riesgo), no rutinariamente a las 11 semanas.",
       },
       {
         id: "C",
@@ -289,13 +292,10 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Prueba de tolerancia oral a la glucosa de 75 g en ayunas para descartar diabetes gestacional.",
-        distractorProfile: "ttog_primer_trimestre_rutina",
-        incorrectFeedback:
-          "El tamizaje universal de diabetes gestacional con TTOG se realiza entre 24–28 semanas (o antes si factores de riesgo), no rutinariamente a las 11 semanas.",
+        text: "Hemograma, glicemia, tipificación sanguínea y anticuerpos irregulares, tamizaje de VIH, sífilis (VDRL/RPR), hepatitis B (HBsAg) y urocultivo.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Primera consulta prenatal (primer trimestre): hemograma, tipificación sanguínea y anticuerpos irregulares, glicemia, tamizaje obligatorio de VIH, sífilis, hepatitis B, urocultivo y evaluación según riesgo (rubéola, toxoplasma según contexto). TTOG para diabetes gestacional entre 24–28 semanas.\n\nSegún las guías del Ministerio de Salud de Colombia se solicitan hemograma, hemoclasificación con Rh y anticuerpos irregulares (Coombs indirecto), glicemia, VIH, prueba treponémica rápida o VDRL, HBsAg, urocultivo (bacteriuria asintomática), y según el caso rubéola, toxoplasma y citología.",
     keyPoints: [
@@ -303,7 +303,7 @@ export const UCC_CONV_2025_06_21_GYN_QUESTIONS: TrainingQuestion[] = [
       "TTOG diabetes gestacional: 24–28 sem (no a las 11 sem rutinario).",
       "Tamizajes infecciosos no se difieren al tercer trimestre.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa el control prenatal.\n\nLa clave no es diferir los tamizajes.\nLa clave es:\nPrimera consulta prenatal = hemograma, glucemia, hemoclasificación y anticuerpos irregulares, VIH, sífilis, hepatitis B y urocultivo.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 22 años.\n- 11 semanas.\n- Primera consulta.\n- Sin riesgos.\n\nEsto corresponde a:\nTamizaje del primer control prenatal.\n\nRecordemos el control:\n• Infecciosos desde el inicio.\n• Urocultivo: bacteriuria asintomática.\n• Glucemia en ayunas inicial.\n• Curva de glucosa a las 24-28 semanas.\n• Toxoplasma y rubéola según norma.\n• Ecografía 11-14 semanas.\n\nPor lo tanto:\nSe piden todos los tamizajes.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el paquete completo.\n\n¿Por qué fallan las otras opciones?\n- Opción A (diferir): tarde.\n- Opción C (mamografía): no corresponde.\n- Opción D (curva ahora): es a las 24-28 semanas.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Sin riesgo = pocos exámenes.\"\nPero el examen exige priorizar:\nEl tamizaje universal.\nEl dato decisivo es:\nPrimera consulta.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Historia.\n2. Laboratorios.\n3. Ecografía.\n4. Educación.\n5. Seguimiento.\n\nPerlas de examen\n✅ VIH.\n✅ Sífilis.\n✅ Hepatitis B.\n✅ Urocultivo.\n✅ Curva a las 24-28.\n\nReferencias\n• Ministerio de Salud de Colombia: Resolución 3280 de 2018.\n• OMS: Recomendaciones sobre atención prenatal para una experiencia positiva del embarazo (2016).\n• Williams. Obstetricia.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa el control prenatal.\n\nLa clave no es diferir los tamizajes.\nLa clave es:\nPrimera consulta prenatal = hemograma, glucemia, hemoclasificación y anticuerpos irregulares, VIH, sífilis, hepatitis B y urocultivo.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 22 años.\n- 11 semanas.\n- Primera consulta.\n- Sin riesgos.\n\nEsto corresponde a:\nTamizaje del primer control prenatal.\n\nRecordemos el control:\n• Infecciosos desde el inicio.\n• Urocultivo: bacteriuria asintomática.\n• Glucemia en ayunas inicial.\n• Curva de glucosa a las 24-28 semanas.\n• Toxoplasma y rubéola según norma.\n• Ecografía 11-14 semanas.\n\nPor lo tanto:\nSe piden todos los tamizajes.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el paquete completo.\n\n¿Por qué fallan las otras opciones?\n- Opción A (diferir): tarde.\n- Opción B (curva ahora): es a las 24-28 semanas.\n- Opción C (mamografía): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Sin riesgo = pocos exámenes.\"\nPero el examen exige priorizar:\nEl tamizaje universal.\nEl dato decisivo es:\nPrimera consulta.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Historia.\n2. Laboratorios.\n3. Ecografía.\n4. Educación.\n5. Seguimiento.\n\nPerlas de examen\n✅ VIH.\n✅ Sífilis.\n✅ Hepatitis B.\n✅ Urocultivo.\n✅ Curva a las 24-28.\n\nReferencias\n• Ministerio de Salud de Colombia: Resolución 3280 de 2018.\n• OMS: Recomendaciones sobre atención prenatal para una experiencia positiva del embarazo (2016).\n• Williams. Obstetricia.",
   },
   {
     id: "ucc-conv-2025-06-21-29",

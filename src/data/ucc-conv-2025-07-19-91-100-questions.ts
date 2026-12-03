@@ -24,14 +24,14 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar Corticosteroides sistémicos (Prednisona oral a dosis medias-altas) y mantener control de frecuencia con beta-bloqueadores."
+        text: "Realizar terapia ablativa con Iodo-131 de forma urgente debido a la severidad del hipertiroidismo.",
+        distractorProfile: "mechanistic_error_in_destructive_thyroiditis",
+        incorrectFeedback: "El Iodo radiactivo está contraindicado y es inútil en la TIA (de cualquier tipo) debido a que la glándula ya está masivamente saturada del yodo de la amiodarona y no captará el isótopo terapéutico (captación < 1%)."
       },
       {
         id: "C",
         label: "C",
-        text: "Realizar terapia ablativa con Iodo-131 de forma urgente debido a la severidad del hipertiroidismo.",
-        distractorProfile: "mechanistic_error_in_destructive_thyroiditis",
-        incorrectFeedback: "El Iodo radiactivo está contraindicado y es inútil en la TIA (de cualquier tipo) debido a que la glándula ya está masivamente saturada del yodo de la amiodarona y no captará el isótopo terapéutico (captación < 1%)."
+        text: "Iniciar Corticosteroides sistémicos (Prednisona oral a dosis medias-altas) y mantener control de frecuencia con beta-bloqueadores."
       },
       {
         id: "D",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El PTU y la colestiramina se reservan para crisis de hipertiroidismo primario severo o TIA Tipo 1 refractaria; en la tiroiditis destructiva no atacan la inflamación citotóxica que está lizando el folículo."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente cursa con una Tirotoxicosis Inducida por Amiodarona (TIA) Tipo 2. La amiodarona (que contiene un 37% de yodo en su peso) puede causar dos tipos de tirotoxicosis. El Tipo 1 ocurre en pacientes con patología tiroidea latente (Graves o bocio multinodular) y se caracteriza por exceso de síntesis (Doppler con flujo vascular aumentado o \"infierno tiroideo\"). El Tipo 2, presente en este paciente, es una **tiroiditis destructiva** donde la droga rompe los folículos y libera hormona preformada a la sangre; el Doppler muestra un flujo vascular nulo o muy bajo, y la captación de yodo es mínima. Como no hay \"síntesis\" nueva, los antitiroideos (Metimazol/PTU) no sirven. El tratamiento de oro y curativo para apagar la inflamación destructiva del Tipo 2 son los glucocorticoides (Prednisona).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un escenario de endocrinología fina, Colega. La Amiodarona es el fármaco más \"tóxico\" para la tiroides. Tienes que diferenciar entre el Tipo 1 y el Tipo 2 porque el tratamiento es opuesto. El Tipo 1 es una fábrica sobre-estimulada por el yodo de la pastilla; ahí usas Metimazol para apagar las máquinas. El Tipo 2 es una explosión de los folículos por toxicidad directa; no hay máquinas que apagar, todo el material ya está en la sangre. Darle Metimazol (Opción A) a un TIA Tipo 2 no le hace ni cosquillas a la enfermedad. Los esteroides desinflaman la glándula y frenan la ruptura folicular en cuestión de semanas. Y recuerda: la Amiodarona se acumula en la grasa por meses, suspenderla hoy no te curará mañana.",
     keyPoints: [
       "Paciente tomando Amiodarona que desarrolla hipertiroidismo franco (TSH baja, T4 alta).",
@@ -62,7 +62,9 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar bolo intravenoso de Bicarbonato de Sodio (1 a 2 mEq/kg) hasta estrechar el QRS."
+        text: "Administrar Flumazenil intravenoso inmediato debido a la alteración del sensorio profunda y el coma.",
+        distractorProfile: "contraindicated_in_seizures",
+        incorrectFeedback: "El Flumazenil es un antagonista de benzodiacepinas. Usarlo en un paciente que ya está convulsionando (y más si ingirió proconvulsivantes como los tricíclicos) desencadenaría un estatus epiléptico refractario."
       },
       {
         id: "B",
@@ -81,12 +83,10 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Administrar Flumazenil intravenoso inmediato debido a la alteración del sensorio profunda y el coma.",
-        distractorProfile: "contraindicated_in_seizures",
-        incorrectFeedback: "El Flumazenil es un antagonista de benzodiacepinas. Usarlo en un paciente que ya está convulsionando (y más si ingirió proconvulsivantes como los tricíclicos) desencadenaría un estatus epiléptico refractario."
+        text: "Administrar bolo intravenoso de Bicarbonato de Sodio (1 a 2 mEq/kg) hasta estrechar el QRS."
       }
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation: "La paciente cursa con una intoxicación grave por Antidepresivos Tricíclicos (ATC). Estos fármacos producen una mezcla tóxica letal: bloqueo alfa (hipotensión), bloqueo muscarínico (midriasis, mucosas secas, taquicardia) y, su efecto más mortal, el **bloqueo de los canales rápidos de sodio miocárdicos**. Este bloqueo del sodio prolonga drásticamente el complejo QRS (> 100 ms es riesgo de convulsión, > 160 ms es altísimo riesgo de arritmias ventriculares como la TV o FV) y produce el signo patognomónico de la onda R positiva en aVR. El antídoto específico y vital para superar este bloqueo es el **Bicarbonato de Sodio hiperosmolar en bolos intravenosos**. El bicarbonato actúa mediante dos mecanismos: proporciona una carga masiva de iones de sodio que desplazan competitivamente al fármaco del canal, y alcaliniza la sangre (pH > 7.45) lo que disminuye la fracción libre y activa del tricíclico.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** En la toxicología de los antidepresivos tricíclicos, el electrocardiograma es tu semáforo de la muerte. Si el QRS se abre por encima de 100 milisegundos, el paciente va a convulsionar. Si pasa de 160, el ventrículo va a fibrilar. La Fisostigmina (Opción B) es una trampa muy seductora porque el paciente \"luce\" anticolinérgico (pupilas grandes, boca seca), PERO está absolutamente contraindicada en la intoxicación por ATC; administrar fisostigmina a un corazón con el QRS ancho provoca asistolia intratable instantánea. Tu bala de plata es el Bicarbonato de Sodio: se pasa en bolos hasta que veas en el monitor que el QRS se encoge y vuelve a la normalidad.",
     keyPoints: [
       "Niño o adulto con alteración del sensorio, convulsiones e hipotensión + Anticolinérgico.",
@@ -206,14 +206,14 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Inducción de Hipertensión Arterial dirigida (con vasopresores como Noradrenalina) garantizando euvolemia estricta, y mantenimiento continuo de Nimodipino oral."
+        text: "Administración inmediata de Alteplase (rt-PA) intravenoso en ventana de reperfusión por sospecha de tromboembolismo carotídeo.",
+        distractorProfile: "hemorrhagic_contraindication_override",
+        incorrectFeedback: "La paciente tiene una cirugía de cráneo abierto de hace apenas 6 días por una hemorragia mayor; los fibrinolíticos sistémicos están estrictamente contraindicados por el riesgo absoluto de sangrado intracraneano post-quirúrgico."
       },
       {
         id: "C",
         label: "C",
-        text: "Administración inmediata de Alteplase (rt-PA) intravenoso en ventana de reperfusión por sospecha de tromboembolismo carotídeo.",
-        distractorProfile: "hemorrhagic_contraindication_override",
-        incorrectFeedback: "La paciente tiene una cirugía de cráneo abierto de hace apenas 6 días por una hemorragia mayor; los fibrinolíticos sistémicos están estrictamente contraindicados por el riesgo absoluto de sangrado intracraneano post-quirúrgico."
+        text: "Inducción de Hipertensión Arterial dirigida (con vasopresores como Noradrenalina) garantizando euvolemia estricta, y mantenimiento continuo de Nimodipino oral."
       },
       {
         id: "D",
@@ -223,7 +223,7 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La hipervolemia y hemodilución profusa fueron abandonadas por la alta tasa de complicaciones médicas letales (Edema Agudo de Pulmón y síndrome de fuga capilar) sin demostrar beneficio adicional sobre la Hipertensión inducida y la euvolemia."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "La paciente cursa con la complicación más temida de la Hemorragia Subaracnoidea (HSA) en la fase subaguda: el **Vasoespasmo Cerebral Severo** con Isquemia Cerebral Retardada (DCI). Ocurre clásicamente entre los días 4 y 14 posteriores al sangrado inicial. La sangre en el espacio subaracnoideo se degrada, liberando sustancias inflamatorias y espasmogénicas que estrechan las arterias del polígono de Willis de forma crítica (documentado por el Doppler con velocidades altísimas >120-150 cm/s). El tratamiento médico de rescate neurocrítico exige aumentar radicalmente la presión de perfusión cerebral para vencer la resistencia del vaso cerrado. Históricamente se usaba la \"Terapia Triple H\" (Opción D), pero las guías de la AHA/ASA y la Neurocritical Care Society la han abolido por su altísima tasa de edema pulmonar y complicaciones. El estándar moderno y obligatorio es la **Hipertensión Inducida y la Euvolemia estricta**: se eleva la presión arterial sistólica con vasopresores a rangos supranormales (por ejemplo, 160-200 mmHg, escalando hasta que mejore el déficit) para empujar sangre a la zona isquémica, asegurando que el paciente esté bien hidratado pero no encharcado. El calcioantagonista de elección y probado para mejorar el desenlace neurológico, Nimodipino, debe mantenerse por 21 días de forma inquebrantable.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, la neurocrítica del vasoespasmo es contraintuitiva. Cuando alguien sufre un ACV o un aneurisma, el reflejo es \"bajarle la presión para que no sangre más\" (Opción A). Pero el aneurisma de esta paciente ya está \"clipado\" (asegurado quirúrgicamente). Ahora el problema no es que sangre, es que las arterias vecinas se paralizaron por el espasmo y el cerebro se está quedando seco. Si le bajas la presión o le das Labetalol, le cortas el único empuje que tiene la sangre para cruzar esa tubería estrecha, y la paciente infartará un hemisferio entero. Aquí usamos la Noradrenalina a propósito para hipertensar a la paciente hasta que la fuerza del chorro le devuelva la movilidad al hemicuerpo izquierdo.",
     keyPoints: [
       "Paciente entre el día 4 y 14 de una Hemorragia Subaracnoidea (HSA).",
@@ -232,7 +232,7 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       "Vasoespasmo Cerebral. Tratamiento salvavidas: Inducción de Hipertensión Arterial (euvolemia) + Nimodipino.",
       "Tema: Urgencias Neurológicas / Vasoespasmo Post-HSA."
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nVasoespasmo tras hemorragia subaracnoidea con isquemia tardía = hipertensión inducida (noradrenalina) con euvolemia + nimodipino. La 'triple H' ya no se usa.\n\n### ¿Qué está ocurriendo realmente?\nEntre los días 4 y 14 tras la hemorragia subaracnoidea, la sangre en el espacio subaracnoideo provoca espasmo de las arterias cerebrales. El Doppler transcraneal lo confirma (velocidad en la cerebral media > 120-200 cm/s con índice de Lindegaard > 3-6). Si el flujo cae, aparece un déficit neurológico nuevo y puede producirse un infarto.\n\n### ¿Por qué la opción B es la respuesta correcta?\nSi el aneurisma ya está asegurado, se eleva la PA con vasopresores (noradrenalina) para aumentar la perfusión a través de los vasos estrechos, manteniendo euvolemia. El nimodipino oral (60 mg cada 4 horas por 21 días) se mantiene, porque mejora el pronóstico. Si no responde, se hace angioplastia o vasodilatador intraarterial.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Bajar la presión arterial en medio de un vasoespasmo cerebral grave colapsa inmediatamente la presión de perfusión hacia el territorio en penumbra, consolidando de forma masiva e irreversible el infarto cerebral isquémico retardado.\n• Opción C: La paciente tiene una cirugía de cráneo abierto de hace apenas 6 días por una hemorragia mayor; los fibrinolíticos sistémicos están estrictamente contraindicados por el riesgo absoluto de sangrado intracraneano post-quirúrgico.\n• Opción D: La hipervolemia y hemodilución profusa fueron abandonadas por la alta tasa de complicaciones médicas letales (Edema Agudo de Pulmón y síndrome de fuga capilar) sin demostrar beneficio adicional sobre la Hipertensión inducida y la euvolemia.\n\n### La trampa del examen\nUsar la 'triple H' clásica: la hipervolemia y la hemodilución no mejoran el pronóstico y aumentan el edema pulmonar y otras complicaciones.\n\n### Perlas de examen\n• Índice de Lindegaard = velocidad en la cerebral media / velocidad en la carótida interna; > 3 indica vasoespasmo.\n• Nunca hipotensión en el vasoespasmo.\n• El nimodipino no revierte el espasmo angiográfico, pero reduce el infarto y mejora el pronóstico.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nVasoespasmo tras hemorragia subaracnoidea con isquemia tardía = hipertensión inducida (noradrenalina) con euvolemia + nimodipino. La 'triple H' ya no se usa.\n\n### ¿Qué está ocurriendo realmente?\nEntre los días 4 y 14 tras la hemorragia subaracnoidea, la sangre en el espacio subaracnoideo provoca espasmo de las arterias cerebrales. El Doppler transcraneal lo confirma (velocidad en la cerebral media > 120-200 cm/s con índice de Lindegaard > 3-6). Si el flujo cae, aparece un déficit neurológico nuevo y puede producirse un infarto.\n\n### ¿Por qué la opción C es la respuesta correcta?\nSi el aneurisma ya está asegurado, se eleva la PA con vasopresores (noradrenalina) para aumentar la perfusión a través de los vasos estrechos, manteniendo euvolemia. El nimodipino oral (60 mg cada 4 horas por 21 días) se mantiene, porque mejora el pronóstico. Si no responde, se hace angioplastia o vasodilatador intraarterial.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Bajar la presión arterial en medio de un vasoespasmo cerebral grave colapsa inmediatamente la presión de perfusión hacia el territorio en penumbra, consolidando de forma masiva e irreversible el infarto cerebral isquémico retardado.\n• Opción B: La paciente tiene una cirugía de cráneo abierto de hace apenas 6 días por una hemorragia mayor; los fibrinolíticos sistémicos están estrictamente contraindicados por el riesgo absoluto de sangrado intracraneano post-quirúrgico.\n• Opción D: La hipervolemia y hemodilución profusa fueron abandonadas por la alta tasa de complicaciones médicas letales (Edema Agudo de Pulmón y síndrome de fuga capilar) sin demostrar beneficio adicional sobre la Hipertensión inducida y la euvolemia.\n\n### La trampa del examen\nUsar la 'triple H' clásica: la hipervolemia y la hemodilución no mejoran el pronóstico y aumentan el edema pulmonar y otras complicaciones.\n\n### Perlas de examen\n• Índice de Lindegaard = velocidad en la cerebral media / velocidad en la carótida interna; > 3 indica vasoespasmo.\n• Nunca hipotensión en el vasoespasmo.\n• El nimodipino no revierte el espasmo angiográfico, pero reduce el infarto y mejora el pronóstico.",
   },
   {
     id: "ucc-conv-2025-07-19-96",
@@ -253,7 +253,9 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Trombocitopenia Aloinmune Neonatal (NAIT); transfundir plaquetas maternas lavadas e irradiadas (o plaquetas de banco compatibles con antígeno negativo) asociado a Inmunoglobulina IV al neonato."
+        text: "Púrpura Trombocitopénica Trombótica del recién nacido; iniciar exanguinotransfusión urgente para reponer la enzima ADAMTS-13.",
+        distractorProfile: "adult_disease_extrapolated_to_neonate",
+        incorrectFeedback: "La PTT congénita (Síndrome de Upshaw-Schülman) es rarísima y se manifestaría con microangiopatía trombótica fulminante (esquizocitos, anemia hemolítica e ictericia severa precoz), no como un defecto puramente plaquetario aislado."
       },
       {
         id: "C",
@@ -265,12 +267,10 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Púrpura Trombocitopénica Trombótica del recién nacido; iniciar exanguinotransfusión urgente para reponer la enzima ADAMTS-13.",
-        distractorProfile: "adult_disease_extrapolated_to_neonate",
-        incorrectFeedback: "La PTT congénita (Síndrome de Upshaw-Schülman) es rarísima y se manifestaría con microangiopatía trombótica fulminante (esquizocitos, anemia hemolítica e ictericia severa precoz), no como un defecto puramente plaquetario aislado."
+        text: "Trombocitopenia Aloinmune Neonatal (NAIT); transfundir plaquetas maternas lavadas e irradiadas (o plaquetas de banco compatibles con antígeno negativo) asociado a Inmunoglobulina IV al neonato."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El neonato presenta una Trombocitopenia Aloinmune Neonatal (NAIT, por sus siglas en inglés). Esta patología es la contraparte plaquetaria de la incompatibilidad Rh (Enfermedad Hemolítica del Recién Nacido). Ocurre cuando el feto hereda un antígeno plaquetario humano del padre (usualmente el HPA-1a) que la madre no posee. La madre, expuesta a este antígeno fetal durante el embarazo, crea anticuerpos IgG que cruzan la placenta y destruyen exclusiva y masivamente las plaquetas del feto. A diferencia de la PTI, en la NAIT **la madre tiene plaquetas estrictamente normales**, pero el bebé nace con trombocitopenias de peligro vital (<20,000) y tiene un altísimo riesgo de Hemorragia Intracraneal en el útero o periparto. El tratamiento de rescate exige la transfusión de plaquetas que NO tengan el antígeno atacado. La fuente más rápida y perfecta para esto es **la propia madre**: se extraen sus plaquetas, se lavan (para quitarles el plasma que contiene los anticuerpos asesinos), se irradian y se transfunden al bebé. A la par, se usa IGIV en el neonato para saturar los receptores de los macrófagos y frenar la destrucción.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un diagnóstico finísimo que debes llevar impreso en la mente, Colega. Si la mamá tuviera PTI (Lupus o autoinmunidad), sus propias plaquetas estarían por el piso porque sus anticuerpos atacan *sus* plaquetas y también atacan las del bebé. Pero si la mamá tiene 280,000 plaquetas y el bebé tiene 8,000, es una guerra de incompatibilidad aloinmune. Transfundir plaquetas \"normales de banco\" (Opción A) es casi inútil en un sangrado agudo de NAIT, porque la mayoría de la población general ES portadora del antígeno HPA-1a; el anticuerpo de la mamá las destrozará en un minuto. Las plaquetas de la mamá son la salvación porque genéticamente carecen del antígeno diana y son \"invisibles\" al anticuerpo destructivo, siempre y cuando las laves para no pasarle el veneno plasmático en la bolsa.",
     keyPoints: [
       "Recién nacido vigoroso pero sangrando/punteado con plaquetas muy bajas (<20,000).",
@@ -291,14 +291,14 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Análisis de la mutación del gen ATP7B (mutación de la proteína transportadora de cobre).",
-        distractorProfile: "wrong_metal_storage_disease",
-        incorrectFeedback: "El gen ATP7B codifica la ATPasa transportadora de cobre, cuya mutación produce la Enfermedad de Wilson. Esta cursa con síntomas neuropsiquiátricos y hepatopatía en pacientes jóvenes (2da década), pero no con hiperpigmentación cutánea bronceada, diabetes severa de novo, ni sobrecarga de hierro o ferritina masiva."
+        text: "Test genético para las mutaciones C282Y y H63D del gen HFE."
       },
       {
         id: "B",
         label: "B",
-        text: "Test genético para las mutaciones C282Y y H63D del gen HFE."
+        text: "Análisis de la mutación del gen ATP7B (mutación de la proteína transportadora de cobre).",
+        distractorProfile: "wrong_metal_storage_disease",
+        incorrectFeedback: "El gen ATP7B codifica la ATPasa transportadora de cobre, cuya mutación produce la Enfermedad de Wilson. Esta cursa con síntomas neuropsiquiátricos y hepatopatía en pacientes jóvenes (2da década), pero no con hiperpigmentación cutánea bronceada, diabetes severa de novo, ni sobrecarga de hierro o ferritina masiva."
       },
       {
         id: "C",
@@ -315,8 +315,8 @@ export const UCC_CONV_2025_07_19_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El déficit de Alfa-1-Antitripsina causa cirrosis hepática y enfisema panacinar pulmonar precoz, no la patognomónica diabetes bronceada y no se asocia a elevaciones extremas de la saturación de transferrina en pacientes de 50 años de vida."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente presenta el cuadro florido y patognomónico de la Hemocromatosis Hereditaria: la clásica tríada tardía de **Cirrosis / Hepatomegalia + Diabetes Mellitus + Hiperpigmentación cutánea (\"Diabetes Bronceada\")**, sumada a la artropatía típica de las articulaciones metacarpofalángicas (donde se ven condrocalcinosis o formaciones en gancho en la Rx). El marcador de cribado de primera línea que hace saltar la alarma es la Saturación de Transferrina elevada (>45-50% en ayunas), seguida de una ferritina masivamente aumentada. En la medicina moderna, el diagnóstico de la hemocromatosis ya no requiere de forma mandatoria una biopsia hepática para medir el hierro intrahepático en la fase inicial. El paso confirmatorio no invasivo de elección, una vez detectada la saturación de transferrina alta, es la prueba genética para detectar la mutación homocigota **C282Y** (o heterocigota compuesta C282Y/H63D) en el gen HFE.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Para el examen, no te confundas con las enfermedades de depósito del hígado. Si el paciente es *joven* (15 a 30 años), se vuelve loco (síntomas psiquiátricos/neurológicos) y tiene el hígado fallando con temblor, eso es Cobre y Enfermedad de Wilson (Mutación ATP7B, Ceruloplasmina baja, Anillo de Kayser-Fleischer; Opciones A y C). Pero si el paciente es un *hombre mayor de 50 años*, tiene el hígado fallando, debuta con diabetes repentina, el azúcar se le sale de control y la piel se le vuelve de color bronce, eso es Hierro oxidándose en sus órganos: Hemocromatosis, el gen HFE. Las sangrías (sacarle un litro de sangre cada semana) salvarán su páncreas y su corazón.",
+    correctOptionId: "A",
+    explanation: "El paciente presenta el cuadro florido y patognomónico de la Hemocromatosis Hereditaria: la clásica tríada tardía de **Cirrosis / Hepatomegalia + Diabetes Mellitus + Hiperpigmentación cutánea (\"Diabetes Bronceada\")**, sumada a la artropatía típica de las articulaciones metacarpofalángicas (donde se ven condrocalcinosis o formaciones en gancho en la Rx). El marcador de cribado de primera línea que hace saltar la alarma es la Saturación de Transferrina elevada (>45-50% en ayunas), seguida de una ferritina masivamente aumentada. En la medicina moderna, el diagnóstico de la hemocromatosis ya no requiere de forma mandatoria una biopsia hepática para medir el hierro intrahepático en la fase inicial. El paso confirmatorio no invasivo de elección, una vez detectada la saturación de transferrina alta, es la prueba genética para detectar la mutación homocigota **C282Y** (o heterocigota compuesta C282Y/H63D) en el gen HFE.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Para el examen, no te confundas con las enfermedades de depósito del hígado. Si el paciente es *joven* (15 a 30 años), se vuelve loco (síntomas psiquiátricos/neurológicos) y tiene el hígado fallando con temblor, eso es Cobre y Enfermedad de Wilson (Mutación ATP7B, Ceruloplasmina baja, Anillo de Kayser-Fleischer; Opciones B y C). Pero si el paciente es un *hombre mayor de 50 años*, tiene el hígado fallando, debuta con diabetes repentina, el azúcar se le sale de control y la piel se le vuelve de color bronce, eso es Hierro oxidándose en sus órganos: Hemocromatosis, el gen HFE. Las sangrías (sacarle un litro de sangre cada semana) salvarán su páncreas y su corazón.",
     keyPoints: [
       "Hombre de mediana edad con debut de diabetes + Hepatopatía + Piel oscura (Diabetes Bronceada).",
       "Artralgias en el 2do y 3er nudillo de la mano.",

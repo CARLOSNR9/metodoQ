@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Angiografía coronaria urgente para descartar infarto agudo de miocardio antes de continuar el estudio.",
-        distractorProfile: "wrong_diagnostic_priority_mimicking_acs",
-        incorrectFeedback: "Cateterizar a un paciente con disección aórtica no diagnosticada es peligroso: el catéter puede entrar al falso lumen y expandir la disección, y la anticoagulación periprocedimiento empeora el sangrado de la pared aórtica. Los signos de asimetría de pulsos y soplo diastólico nuevo deben hacer sospechar disección ANTES de asumir un síndrome coronario primario.",
+        text: "Angiotomografía (AngioTAC) de tórax con contraste, de aorta torácica completa.",
       },
       {
         id: "B",
         label: "B",
-        text: "Angiotomografía (AngioTAC) de tórax con contraste, de aorta torácica completa.",
+        text: "Angiografía coronaria urgente para descartar infarto agudo de miocardio antes de continuar el estudio.",
+        distractorProfile: "wrong_diagnostic_priority_mimicking_acs",
+        incorrectFeedback: "Cateterizar a un paciente con disección aórtica no diagnosticada es peligroso: el catéter puede entrar al falso lumen y expandir la disección, y la anticoagulación periprocedimiento empeora el sangrado de la pared aórtica. Los signos de asimetría de pulsos y soplo diastólico nuevo deben hacer sospechar disección ANTES de asumir un síndrome coronario primario.",
       },
       {
         id: "C",
@@ -41,8 +41,8 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El ensanchamiento mediastínico en la radiografía es sugestivo pero está ausente hasta en el 40% de las disecciones confirmadas; nunca es diagnóstico por sí solo y jamás debe usarse para excluir la enfermedad.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa el diagnóstico de la disección aórtica.\n\nLa clave no es el cateterismo.\nLa clave es:\nDolor torácico desgarrador irradiado a la espalda + diferencia de presión entre los brazos + soplo de insuficiencia aórtica nuevo = disección aórtica: angio-TC de la aorta en el paciente estable.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, hipertenso mal controlado.\n- Dolor torácico desgarrador de inicio súbito irradiado a la espalda.\n- Presión de 190/100 en el brazo derecho y 140/85 en el izquierdo.\n- Soplo diastólico aórtico nuevo.\n- Pulso femoral izquierdo disminuido.\n- ECG sin isquemia.\n\nEsto corresponde a:\nDisección aórtica aguda (probablemente tipo A).\n\nRecordemos la enfermedad:\n• La sangre entra por un desgarro de la íntima y separa las capas de la aorta.\n• Factores: hipertensión, Marfan, válvula bicúspide, cocaína y embarazo.\n• Tipo A (aorta ascendente): cirugía urgente.\n• Tipo B (solo descendente): tratamiento médico salvo complicaciones.\n• Complicaciones: insuficiencia aórtica, taponamiento, infarto, ACV e isquemia de órganos.\n• La radiografía puede ser normal.\n\nPor lo tanto:\nSe controla el dolor y la presión (betabloqueador IV, meta de sistólica de 100-120 y frecuencia menor de 60), se hace angio-TC de toda la aorta y, si es tipo A, cirugía urgente. En el paciente inestable se usa ecocardiograma transesofágico.\n\n¿Por qué la opción B es la respuesta correcta?\nLa angio-TC es rápida, disponible y muestra toda la aorta y sus ramas en el paciente estable.\n\n¿Por qué fallan las otras opciones?\n- Opción A (coronariografía): es peligrosa en la disección y retrasa el diagnóstico.\n- Opción C (ecocardiograma transtorácico): no ve bien toda la aorta.\n- Opción D (solo radiografía): puede ser normal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Dolor torácico = descartar infarto con cateterismo.\"\nPero el examen exige priorizar:\nLos signos de disección.\nEl dato decisivo es:\nDiferencia de presión entre los brazos con soplo aórtico nuevo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante dolor desgarrador.\n2. Presión en ambos brazos.\n3. Betabloqueador IV.\n4. Angio-TC (estable) o ecocardiograma transesofágico (inestable).\n5. Tipo A: cirugía.\n\nPerlas de examen\n✅ Dolor desgarrador irradiado a la espalda.\n✅ Diferencia de presión entre los brazos.\n✅ Estudio en estable: angio-TC.\n✅ Inestable: ecocardiograma transesofágico.\n✅ Tipo A: cirugía.\n\nReferencias\n• ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease (2022).\n• ESC Guidelines on the diagnosis and treatment of aortic diseases (2024).\n• Braunwald. Tratado de cardiología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa el diagnóstico de la disección aórtica.\n\nLa clave no es el cateterismo.\nLa clave es:\nDolor torácico desgarrador irradiado a la espalda + diferencia de presión entre los brazos + soplo de insuficiencia aórtica nuevo = disección aórtica: angio-TC de la aorta en el paciente estable.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, hipertenso mal controlado.\n- Dolor torácico desgarrador de inicio súbito irradiado a la espalda.\n- Presión de 190/100 en el brazo derecho y 140/85 en el izquierdo.\n- Soplo diastólico aórtico nuevo.\n- Pulso femoral izquierdo disminuido.\n- ECG sin isquemia.\n\nEsto corresponde a:\nDisección aórtica aguda (probablemente tipo A).\n\nRecordemos la enfermedad:\n• La sangre entra por un desgarro de la íntima y separa las capas de la aorta.\n• Factores: hipertensión, Marfan, válvula bicúspide, cocaína y embarazo.\n• Tipo A (aorta ascendente): cirugía urgente.\n• Tipo B (solo descendente): tratamiento médico salvo complicaciones.\n• Complicaciones: insuficiencia aórtica, taponamiento, infarto, ACV e isquemia de órganos.\n• La radiografía puede ser normal.\n\nPor lo tanto:\nSe controla el dolor y la presión (betabloqueador IV, meta de sistólica de 100-120 y frecuencia menor de 60), se hace angio-TC de toda la aorta y, si es tipo A, cirugía urgente. En el paciente inestable se usa ecocardiograma transesofágico.\n\n¿Por qué la opción A es la respuesta correcta?\nLa angio-TC es rápida, disponible y muestra toda la aorta y sus ramas en el paciente estable.\n\n¿Por qué fallan las otras opciones?\n- Opción B (coronariografía): es peligrosa en la disección y retrasa el diagnóstico.\n- Opción C (ecocardiograma transtorácico): no ve bien toda la aorta.\n- Opción D (solo radiografía): puede ser normal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Dolor torácico = descartar infarto con cateterismo.\"\nPero el examen exige priorizar:\nLos signos de disección.\nEl dato decisivo es:\nDiferencia de presión entre los brazos con soplo aórtico nuevo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante dolor desgarrador.\n2. Presión en ambos brazos.\n3. Betabloqueador IV.\n4. Angio-TC (estable) o ecocardiograma transesofágico (inestable).\n5. Tipo A: cirugía.\n\nPerlas de examen\n✅ Dolor desgarrador irradiado a la espalda.\n✅ Diferencia de presión entre los brazos.\n✅ Estudio en estable: angio-TC.\n✅ Inestable: ecocardiograma transesofágico.\n✅ Tipo A: cirugía.\n\nReferencias\n• ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease (2022).\n• ESC Guidelines on the diagnosis and treatment of aortic diseases (2024).\n• Braunwald. Tratado de cardiología.",
+    correctOptionId: "A",
     explanation: "El paciente cursa con una **Disección Aórtica Aguda**, una emergencia cardiovascular catastrófica. La tríada clínica clásica es dolor torácico desgarrante de inicio súbito y máxima intensidad desde el comienzo (a diferencia del infarto, que suele ser progresivo), asimetría de pulsos y de presión arterial entre ambos brazos, y un nuevo soplo de insuficiencia aórtica (por disección retrógrada que compromete el anillo valvular). En un paciente hemodinámicamente estable, el estudio de elección por su rapidez, disponibilidad y excelente sensibilidad/especificidad es la **Angiotomografía de tórax**, que define el tipo de disección (Stanford A si compromete aorta ascendente, quirúrgica de urgencia; Stanford B si es solo descendente, manejo médico inicial con control estricto de presión y frecuencia cardíaca). La radiografía de tórax puede sugerir el diagnóstico (ensanchamiento mediastínico) pero jamás lo confirma ni lo descarta.",
     keyPoints: [
       "Dolor torácico \"desgarrante\"/\"en puñalada\" de inicio súbito e irradiado a la espalda.",
@@ -69,14 +69,14 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Enema con contraste (aire o solución salina) guiado por ecografía o fluoroscopia, con intento de reducción hidrostática/neumática.",
+        text: "Laparotomía exploratoria inmediata sin estudios de imagen previos, dado el riesgo vital del cuadro.",
+        distractorProfile: "unnecessary_surgical_overtreatment",
+        incorrectFeedback: "En un paciente sin peritonitis, choque ni neumoperitoneo, ir directo a cirugía expone al niño a los riesgos de una laparotomía innecesaria cuando el enema terapéutico resuelve la mayoría de los casos de forma no invasiva.",
       },
       {
         id: "C",
         label: "C",
-        text: "Laparotomía exploratoria inmediata sin estudios de imagen previos, dado el riesgo vital del cuadro.",
-        distractorProfile: "unnecessary_surgical_overtreatment",
-        incorrectFeedback: "En un paciente sin peritonitis, choque ni neumoperitoneo, ir directo a cirugía expone al niño a los riesgos de una laparotomía innecesaria cuando el enema terapéutico resuelve la mayoría de los casos de forma no invasiva.",
+        text: "Enema con contraste (aire o solución salina) guiado por ecografía o fluoroscopia, con intento de reducción hidrostática/neumática.",
       },
       {
         id: "D",
@@ -86,7 +86,7 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La ecografía abdominal (no la TAC) es el estudio de imagen inicial de elección por su altísima sensibilidad, ausencia de radiación y disponibilidad a la cama del paciente; la TAC añade radiación innecesaria y retrasa el tratamiento en un cuadro tiempo-dependiente.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente cursa con una **Invaginación Intestinal (Intususcepción)**, la causa más frecuente de obstrucción intestinal en lactantes entre 6 y 36 meses. Ocurre cuando un segmento proximal del intestino (\"intususceptum\") se telescopa dentro del segmento distal (\"intususcipiens\"), típicamente en la región ileocecal, comprometiendo el aporte vascular. La tríada clásica es dolor cólico intermitente, masa abdominal palpable en \"salchicha\" y deposiciones en \"jalea de grosella\" (sangre mezclada con moco por congestión venosa e isquemia de la mucosa), aunque esta tríada completa solo aparece en una minoría de los casos. Ante la sospecha, y en ausencia de signos de perforación o peritonitis, el abordaje diagnóstico-terapéutico de elección es el **enema (con aire, solución salina o contraste hidrosoluble) guiado por ecografía o fluoroscopia**, que además de confirmar el diagnóstico (imagen en \"diana\" o \"resorte enrollado\") logra reducir la invaginación en más del 80-90% de los casos, evitando la cirugía.",
     keyPoints: [
       "Lactante con dolor cólico intermitente + masa en \"salchicha\" en flanco/CSD + heces en \"jalea de grosella\".",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Fluidoterapia agresiva con solución salina isotónica IV para lograr una diuresis alta y mantenida.",
+        text: "Hemodiálisis urgente profiláctica antes de que aparezcan más alteraciones electrolíticas.",
+        distractorProfile: "premature_invasive_intervention",
+        incorrectFeedback: "La hemodiálisis se reserva para hiperkalemia refractaria al tratamiento médico, sobrecarga de volumen o falla renal ya establecida que no responde a hidratación; no es la primera línea profiláctica cuando el paciente aún puede responder a fluidoterapia agresiva oportuna.",
       },
       {
         id: "C",
@@ -125,13 +127,11 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Hemodiálisis urgente profiláctica antes de que aparezcan más alteraciones electrolíticas.",
-        distractorProfile: "premature_invasive_intervention",
-        incorrectFeedback: "La hemodiálisis se reserva para hiperkalemia refractaria al tratamiento médico, sobrecarga de volumen o falla renal ya establecida que no responde a hidratación; no es la primera línea profiláctica cuando el paciente aún puede responder a fluidoterapia agresiva oportuna.",
+        text: "Fluidoterapia agresiva con solución salina isotónica IV para lograr una diuresis alta y mantenida.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa la rabdomiólisis por aplastamiento.\n\nLa clave no es restringir líquidos.\nLa clave es:\nAplastamiento prolongado + orina oscura con tira positiva para sangre sin glóbulos rojos + CPK muy alta = rabdomiólisis: líquidos IV abundantes con solución salina para mantener una diuresis alta.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 45 años atrapado 10 horas con las piernas aplastadas.\n- Piernas tensas, dolorosas y con parestesias.\n- Orina color té.\n- Tira positiva para sangre sin eritrocitos.\n- Creatinina de 3,8 en ascenso, potasio de 6,8 y calcio bajo.\n- CPK de 95.000.\n- T picudas en el ECG.\n\nEsto corresponde a:\nSíndrome de aplastamiento con rabdomiólisis y lesión renal aguda.\n\nRecordemos la fisiopatología:\n• El músculo destruido libera mioglobina, potasio, fósforo y ácido úrico.\n• La mioglobina tapa los túbulos y daña el riñón.\n• El potasio alto puede causar arritmias.\n• El calcio baja porque se deposita en el músculo dañado.\n• Puede haber síndrome compartimental.\n\nPor lo tanto:\nSe dan líquidos IV abundantes (solución salina) para lograr una diuresis de 200-300 mL/hora, se trata la hiperpotasemia (calcio, insulina con dextrosa), se vigila el síndrome compartimental y se hace diálisis si hay hiperpotasemia refractaria, sobrecarga o acidosis grave. El bicarbonato es complementario.\n\n¿Por qué la opción B es la respuesta correcta?\nLos líquidos abundantes diluyen y arrastran la mioglobina y previenen la falla renal.\n\n¿Por qué fallan las otras opciones?\n- Opción A (restricción y furosemida): empeora la precipitación de mioglobina.\n- Opción C (solo bicarbonato): es complementario.\n- Opción D (diálisis profiláctica): se reserva para indicaciones específicas.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Falla renal = restringir líquidos.\"\nPero el examen exige priorizar:\nLa causa de la falla renal.\nEl dato decisivo es:\nOrina oscura sin glóbulos rojos con CPK de 95.000.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Iniciar líquidos antes de liberar la extremidad si es posible.\n2. Tratar la hiperpotasemia.\n3. Líquidos abundantes con meta de diuresis alta.\n4. Vigilar el síndrome compartimental.\n5. Diálisis si está indicada.\n\nPerlas de examen\n✅ Tira positiva para sangre sin glóbulos rojos.\n✅ CPK muy alta.\n✅ Líquidos IV abundantes.\n✅ Riesgo: hiperpotasemia.\n✅ Vigilar el síndrome compartimental.\n\nReferencias\n• Bosch X, et al. Rhabdomyolysis and acute kidney injury. N Engl J Med (2009).\n• ATLS: Advanced Trauma Life Support, 10.ª edición.\n• Brenner y Rector. El riñón.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa la rabdomiólisis por aplastamiento.\n\nLa clave no es restringir líquidos.\nLa clave es:\nAplastamiento prolongado + orina oscura con tira positiva para sangre sin glóbulos rojos + CPK muy alta = rabdomiólisis: líquidos IV abundantes con solución salina para mantener una diuresis alta.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 45 años atrapado 10 horas con las piernas aplastadas.\n- Piernas tensas, dolorosas y con parestesias.\n- Orina color té.\n- Tira positiva para sangre sin eritrocitos.\n- Creatinina de 3,8 en ascenso, potasio de 6,8 y calcio bajo.\n- CPK de 95.000.\n- T picudas en el ECG.\n\nEsto corresponde a:\nSíndrome de aplastamiento con rabdomiólisis y lesión renal aguda.\n\nRecordemos la fisiopatología:\n• El músculo destruido libera mioglobina, potasio, fósforo y ácido úrico.\n• La mioglobina tapa los túbulos y daña el riñón.\n• El potasio alto puede causar arritmias.\n• El calcio baja porque se deposita en el músculo dañado.\n• Puede haber síndrome compartimental.\n\nPor lo tanto:\nSe dan líquidos IV abundantes (solución salina) para lograr una diuresis de 200-300 mL/hora, se trata la hiperpotasemia (calcio, insulina con dextrosa), se vigila el síndrome compartimental y se hace diálisis si hay hiperpotasemia refractaria, sobrecarga o acidosis grave. El bicarbonato es complementario.\n\n¿Por qué la opción D es la respuesta correcta?\nLos líquidos abundantes diluyen y arrastran la mioglobina y previenen la falla renal.\n\n¿Por qué fallan las otras opciones?\n- Opción A (restricción y furosemida): empeora la precipitación de mioglobina.\n- Opción B (diálisis profiláctica): se reserva para indicaciones específicas.\n- Opción C (solo bicarbonato): es complementario.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Falla renal = restringir líquidos.\"\nPero el examen exige priorizar:\nLa causa de la falla renal.\nEl dato decisivo es:\nOrina oscura sin glóbulos rojos con CPK de 95.000.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Iniciar líquidos antes de liberar la extremidad si es posible.\n2. Tratar la hiperpotasemia.\n3. Líquidos abundantes con meta de diuresis alta.\n4. Vigilar el síndrome compartimental.\n5. Diálisis si está indicada.\n\nPerlas de examen\n✅ Tira positiva para sangre sin glóbulos rojos.\n✅ CPK muy alta.\n✅ Líquidos IV abundantes.\n✅ Riesgo: hiperpotasemia.\n✅ Vigilar el síndrome compartimental.\n\nReferencias\n• Bosch X, et al. Rhabdomyolysis and acute kidney injury. N Engl J Med (2009).\n• ATLS: Advanced Trauma Life Support, 10.ª edición.\n• Brenner y Rector. El riñón.",
+    correctOptionId: "D",
     explanation: "El paciente cursa con **Rabdomiólisis** secundaria a **Síndrome de Aplastamiento (Crush Syndrome)**, por compresión muscular prolongada que causa necrosis de miocitos y liberación masiva de mioglobina, potasio, fósforo y CPK a la circulación. La clave diagnóstica es la discrepancia entre una tira reactiva urinaria positiva para \"sangre\" (la mioglobina da reacción cruzada con el reactivo de hemoglobina) pero un sedimento SIN eritrocitos visibles al microscopio; esto sella el diagnóstico de mioglobinuria y no de hematuria verdadera. La mioglobina es directamente nefrotóxica y precipita en los túbulos renales formando cilindros obstructivos, especialmente en un ambiente ácido y con hipovolemia. La piedra angular del tratamiento para prevenir la Lesión Renal Aguda es la **fluidoterapia agresiva y precoz con solución salina isotónica**, iniciada idealmente ANTES de liberar al paciente del atrapamiento, con el objetivo de mantener una diuresis alta (200-300 mL/h) que \"lave\" la mioglobina de los túbulos y prevenga su precipitación.",
     keyPoints: [
       "Trauma por aplastamiento/compresión muscular prolongada + orina oscura \"té/cola\".",
@@ -151,14 +151,14 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar Metotrexato intramuscular urgente como tratamiento médico de primera línea del embarazo ectópico.",
-        distractorProfile: "medical_therapy_in_unstable_patient",
-        incorrectFeedback: "El Metotrexato solo está indicado en pacientes hemodinámicamente ESTABLES con ectópico no roto, sin dolor severo, sin actividad cardiaca embrionaria y con Beta-hCG por debajo de umbrales específicos; administrarlo en una paciente en choque hipovolémico por rotura activa retrasa fatalmente el control quirúrgico del sangrado.",
+        text: "Reanimación hídrica agresiva con cristaloides y traslado INMEDIATO a laparotomía o laparoscopia de urgencia.",
       },
       {
         id: "B",
         label: "B",
-        text: "Reanimación hídrica agresiva con cristaloides y traslado INMEDIATO a laparotomía o laparoscopia de urgencia.",
+        text: "Iniciar Metotrexato intramuscular urgente como tratamiento médico de primera línea del embarazo ectópico.",
+        distractorProfile: "medical_therapy_in_unstable_patient",
+        incorrectFeedback: "El Metotrexato solo está indicado en pacientes hemodinámicamente ESTABLES con ectópico no roto, sin dolor severo, sin actividad cardiaca embrionaria y con Beta-hCG por debajo de umbrales específicos; administrarlo en una paciente en choque hipovolémico por rotura activa retrasa fatalmente el control quirúrgico del sangrado.",
       },
       {
         id: "C",
@@ -175,7 +175,7 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Que la paciente esté consciente no descarta inestabilidad hemodinámica temprana; sus signos vitales (hipotensión, taquicardia) y el hallazgo ecográfico de hemoperitoneo abundante confirman una hemorragia activa que requiere manejo hospitalario quirúrgico inmediato, no ambulatorio.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente cursa con un **Embarazo Ectópico Roto**, una emergencia gineco-obstétrica que amenaza la vida por hemorragia intraabdominal masiva. Los hallazgos de dolor abdominal súbito, síncope, hipotensión, taquicardia, abdomen agudo con irritación peritoneal, dolor a la movilización cervical y líquido libre abundante en la ecografía (hemoperitoneo) en una paciente con Beta-hCG positiva pero sin saco gestacional intrauterino visible, confirman la rotura tubárica con sangrado activo. Ante la **inestabilidad hemodinámica**, el manejo médico con Metotrexato o el manejo expectante quedan absolutamente descartados: la prioridad es la reanimación con líquidos IV (y hemoderivados si es necesario) de forma simultánea al traslado inmediato a quirófano para control quirúrgico del sangrado (salpingectomía o salpingostomía según el caso), sin retrasar la cirugía esperando más estudios confirmatorios.",
     keyPoints: [
       "Mujer en edad fértil, Beta-hCG positiva, dolor abdominal agudo + síncope/hipotensión.",
@@ -202,14 +202,14 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Antibioticoterapia empírica de amplio espectro (Ceftriaxona + Vancomicina) más Dexametasona IV, iniciadas de inmediato.",
+        text: "Esperar el resultado del Gram y cultivo del LCR antes de iniciar cualquier antibiótico, para dirigir la terapia correctamente.",
+        distractorProfile: "dangerous_delay_seeking_precision",
+        incorrectFeedback: "Esperar cultivos (que tardan 24-48 horas) para iniciar tratamiento en sospecha de meningitis bacteriana aumenta dramáticamente la mortalidad; el tratamiento empírico se ajusta posteriormente según los resultados, pero nunca se retrasa su inicio.",
       },
       {
         id: "C",
         label: "C",
-        text: "Esperar el resultado del Gram y cultivo del LCR antes de iniciar cualquier antibiótico, para dirigir la terapia correctamente.",
-        distractorProfile: "dangerous_delay_seeking_precision",
-        incorrectFeedback: "Esperar cultivos (que tardan 24-48 horas) para iniciar tratamiento en sospecha de meningitis bacteriana aumenta dramáticamente la mortalidad; el tratamiento empírico se ajusta posteriormente según los resultados, pero nunca se retrasa su inicio.",
+        text: "Antibioticoterapia empírica de amplio espectro (Ceftriaxona + Vancomicina) más Dexametasona IV, iniciadas de inmediato.",
       },
       {
         id: "D",
@@ -219,7 +219,7 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay evidencia en este paciente de hipertensión endocraneana franca (no hay papiledema ni focalización); administrar Manitol sin indicación clara retrasa el tratamiento causal (antibiótico) y no sustituye el manejo de la infección misma.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente cursa con un cuadro clínico clásico de **Meningitis Bacteriana Aguda** (fiebre, cefalea, rigidez de nuca, signos meníngeos positivos, alteración del sensorio). Esta es una verdadera emergencia neurológica en la que **cada hora de retraso en el inicio del antibiótico aumenta significativamente la mortalidad y las secuelas neurológicas**. La regla de oro es que el tratamiento empírico NUNCA debe esperar a la punción lumbar, a la neuroimagen ni a los resultados del cultivo: se inicia de inmediato con **Ceftriaxona (cubre Streptococcus pneumoniae y Neisseria meningitidis) más Vancomicina (cubre neumococo resistente a cefalosporinas)**, y se añade **Dexametasona IV** administrada idealmente 10-20 minutos ANTES o junto con la primera dosis de antibiótico, ya que ha demostrado reducir la mortalidad y las secuelas auditivas/neurológicas al atenuar la respuesta inflamatoria generada por la lisis bacteriana masiva.",
     keyPoints: [
       "Fiebre + cefalea + rigidez de nuca + signos meníngeos (Kernig/Brudzinski) positivos.",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Reanimación hídrica, antibioticoterapia de amplio espectro inmediata, y drenaje biliar urgente (CPRE o drenaje percutáneo) en las primeras 24 horas.",
+        text: "Colangiorresonancia magnética (CPRM) para caracterizar mejor la anatomía biliar antes de decidir cualquier intervención.",
+        distractorProfile: "unnecessary_delay_with_low_yield_imaging",
+        incorrectFeedback: "La ecografía ya confirmó la dilatación biliar y el cálculo coledociano; solicitar una CPRM adicional en un paciente séptico e inestable solo retrasa el drenaje urgente que necesita, sin aportar información que cambie la conducta inmediata.",
       },
       {
         id: "C",
@@ -258,13 +260,11 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Colangiorresonancia magnética (CPRM) para caracterizar mejor la anatomía biliar antes de decidir cualquier intervención.",
-        distractorProfile: "unnecessary_delay_with_low_yield_imaging",
-        incorrectFeedback: "La ecografía ya confirmó la dilatación biliar y el cálculo coledociano; solicitar una CPRM adicional en un paciente séptico e inestable solo retrasa el drenaje urgente que necesita, sin aportar información que cambie la conducta inmediata.",
+        text: "Reanimación hídrica, antibioticoterapia de amplio espectro inmediata, y drenaje biliar urgente (CPRE o drenaje percutáneo) en las primeras 24 horas.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía porque evalúa la colangitis aguda grave.\n\nLa clave no es la colecistectomía.\nLa clave es:\nFiebre + ictericia + dolor (Charcot) + confusión + hipotensión (Reynolds) con cálculo en el colédoco = colangitis grave: reanimación, antibióticos y drenaje biliar urgente (CPRE o drenaje percutáneo).\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con cálculos en la vesícula.\n- Dolor en el hipocondrio derecho, fiebre de 39,2 °C e ictericia.\n- Confusión leve.\n- Presión de 90/60 y frecuencia de 122.\n- Bilirrubina directa alta y leucocitos de 22.000.\n- Vía biliar dilatada con cálculo en el colédoco.\n\nEsto corresponde a:\nColangitis aguda grave (péntada de Reynolds).\n\nRecordemos la enfermedad:\n• Obstrucción del colédoco con infección de la bilis.\n• Tríada de Charcot: fiebre, ictericia y dolor.\n• Péntada de Reynolds: más confusión e hipotensión.\n• Criterios de Tokio para la gravedad.\n• Sin drenaje, la mortalidad es muy alta.\n\nPor lo tanto:\nSe reanima, se inician antibióticos de amplio espectro y se hace drenaje biliar urgente (CPRE con extracción del cálculo o stent; drenaje percutáneo si falla). La colecistectomía se hace después.\n\n¿Por qué la opción B es la respuesta correcta?\nEl drenaje biliar controla la fuente de la sepsis.\n\n¿Por qué fallan las otras opciones?\n- Opción A (colecistectomía de urgencia): no trata la obstrucción del colédoco.\n- Opción C (solo antibióticos): no basta en la colangitis grave.\n- Opción D (colangiorresonancia antes): retrasa el drenaje.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que caracterizar la anatomía antes de intervenir.\"\nPero el examen exige priorizar:\nLa sepsis biliar.\nEl dato decisivo es:\nPéntada de Reynolds con cálculo en el colédoco.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reconocer la colangitis.\n2. Reanimación y antibióticos.\n3. Drenaje biliar urgente.\n4. CPRE o drenaje percutáneo.\n5. Colecistectomía después.\n\nPerlas de examen\n✅ Charcot: fiebre, ictericia y dolor.\n✅ Reynolds: más confusión e hipotensión.\n✅ Drenaje urgente.\n✅ CPRE de elección.\n✅ Criterios de Tokio.\n\nReferencias\n• Tokyo Guidelines 2018: Management of acute cholangitis.\n• ASGE Guideline on the management of cholangitis (2021).\n• Sabiston. Tratado de cirugía.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía porque evalúa la colangitis aguda grave.\n\nLa clave no es la colecistectomía.\nLa clave es:\nFiebre + ictericia + dolor (Charcot) + confusión + hipotensión (Reynolds) con cálculo en el colédoco = colangitis grave: reanimación, antibióticos y drenaje biliar urgente (CPRE o drenaje percutáneo).\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con cálculos en la vesícula.\n- Dolor en el hipocondrio derecho, fiebre de 39,2 °C e ictericia.\n- Confusión leve.\n- Presión de 90/60 y frecuencia de 122.\n- Bilirrubina directa alta y leucocitos de 22.000.\n- Vía biliar dilatada con cálculo en el colédoco.\n\nEsto corresponde a:\nColangitis aguda grave (péntada de Reynolds).\n\nRecordemos la enfermedad:\n• Obstrucción del colédoco con infección de la bilis.\n• Tríada de Charcot: fiebre, ictericia y dolor.\n• Péntada de Reynolds: más confusión e hipotensión.\n• Criterios de Tokio para la gravedad.\n• Sin drenaje, la mortalidad es muy alta.\n\nPor lo tanto:\nSe reanima, se inician antibióticos de amplio espectro y se hace drenaje biliar urgente (CPRE con extracción del cálculo o stent; drenaje percutáneo si falla). La colecistectomía se hace después.\n\n¿Por qué la opción D es la respuesta correcta?\nEl drenaje biliar controla la fuente de la sepsis.\n\n¿Por qué fallan las otras opciones?\n- Opción A (colecistectomía de urgencia): no trata la obstrucción del colédoco.\n- Opción B (colangiorresonancia antes): retrasa el drenaje.\n- Opción C (solo antibióticos): no basta en la colangitis grave.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que caracterizar la anatomía antes de intervenir.\"\nPero el examen exige priorizar:\nLa sepsis biliar.\nEl dato decisivo es:\nPéntada de Reynolds con cálculo en el colédoco.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reconocer la colangitis.\n2. Reanimación y antibióticos.\n3. Drenaje biliar urgente.\n4. CPRE o drenaje percutáneo.\n5. Colecistectomía después.\n\nPerlas de examen\n✅ Charcot: fiebre, ictericia y dolor.\n✅ Reynolds: más confusión e hipotensión.\n✅ Drenaje urgente.\n✅ CPRE de elección.\n✅ Criterios de Tokio.\n\nReferencias\n• Tokyo Guidelines 2018: Management of acute cholangitis.\n• ASGE Guideline on the management of cholangitis (2021).\n• Sabiston. Tratado de cirugía.",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una **Colangitis Aguda Supurativa**, expresada por la **Péntada de Reynolds**: dolor en hipocondrio derecho, fiebre con escalofríos, ictericia (que conforman la Tríada de Charcot), MÁS hipotensión y alteración del estado mental, indicando ya un shock séptico de origen biliar. La colangitis aguda severa es una emergencia médico-quirúrgica: la obstrucción del colédoco genera un sistema biliar cerrado, a presión, lleno de bacterias, que se traduce directamente al torrente sanguíneo (bacteriemia/sepsis). El tratamiento inicial es la **reanimación hemodinámica y antibioticoterapia de amplio espectro inmediatas**, pero esto por sí solo NO resuelve la obstrucción: se requiere **descompresión biliar urgente** (idealmente CPRE con esfinterotomía y extracción del cálculo, o drenaje percutáneo transhepático si la CPRE no está disponible) dentro de las primeras 24-48 horas, ya que sin drenar el sistema biliar obstruido y purulento, la sepsis no se controla con antibióticos solos.",
     keyPoints: [
     "Tríada de Charcot (dolor + fiebre + ictericia) que progresa a Péntada de Reynolds (+ hipotensión + confusión).",
@@ -284,14 +284,14 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Aspirina en dosis antiagregante únicamente, reservando los esteroides hasta confirmar el diagnóstico con biopsia de arteria temporal.",
-        distractorProfile: "adjunct_therapy_without_primary_treatment",
-        incorrectFeedback: "La aspirina puede usarse como adyuvante, pero sin glucocorticoides sistémicos no se controla la inflamación vascular activa; retrasar el esteroide hasta la biopsia expone al paciente a perder la visión del ojo contralateral.",
+        text: "Glucocorticoides sistémicos en dosis altas (Prednisona oral o Metilprednisolona IV) de inmediato, y programar biopsia de arteria temporal sin retrasar el inicio del tratamiento.",
       },
       {
         id: "B",
         label: "B",
-        text: "Glucocorticoides sistémicos en dosis altas (Prednisona oral o Metilprednisolona IV) de inmediato, y programar biopsia de arteria temporal sin retrasar el inicio del tratamiento.",
+        text: "Aspirina en dosis antiagregante únicamente, reservando los esteroides hasta confirmar el diagnóstico con biopsia de arteria temporal.",
+        distractorProfile: "adjunct_therapy_without_primary_treatment",
+        incorrectFeedback: "La aspirina puede usarse como adyuvante, pero sin glucocorticoides sistémicos no se controla la inflamación vascular activa; retrasar el esteroide hasta la biopsia expone al paciente a perder la visión del ojo contralateral.",
       },
       {
         id: "C",
@@ -308,7 +308,7 @@ export const UCC_CONV_2026_09_06_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La pérdida visual aquí es de origen inflamatorio-isquémico por vasculitis, no por un émbolo; anticoagular no trata la inflamación de la pared arterial y retrasa el único tratamiento que realmente protege el ojo sano restante.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente cursa con **Arteritis de Células Gigantes (Arteritis Temporal)**, una vasculitis de grandes vasos que afecta clásicamente a mujeres mayores de 50 años, frecuentemente asociada a Polimialgia Reumática (rigidez de cinturas escapular y pelviana). Los síntomas clave son cefalea temporal, claudicación mandibular (patognomónica), hiperestesia del cuero cabelludo, arteria temporal indurada y sin pulso, y VSG/PCR muy elevadas. La complicación más temida es la **pérdida visual súbita e irreversible** por isquemia del nervio óptico (neuropatía óptica isquémica anterior arterítica), que puede progresir a ceguera bilateral en horas si no se trata. Por esta razón, ante la sospecha clínica alta, especialmente con síntomas visuales ya presentes, el tratamiento con **glucocorticoides sistémicos en dosis altas debe iniciarse INMEDIATAMENTE**, sin esperar la biopsia de arteria temporal (que sigue siendo el estándar diagnóstico, pero puede realizarse hasta 2 semanas después del inicio del esteroide sin perder sensibilidad significativa).",
     keyPoints: [
       "Mujer mayor de 50 años con cefalea temporal + claudicación mandibular + VSG/PCR muy elevadas.",

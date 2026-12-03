@@ -76,7 +76,10 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar antibioticoterapia intravenosa, analgesia y colecistectomía laparoscópica temprana (dentro de las 72 horas).",
+        text: "Solicitar colangiopancreatografía retrógrada endoscópica (CPRE) y luego colecistectomía.",
+        distractorProfile: "cpre_rutinaria",
+        incorrectFeedback:
+          "La CPRE está indicada con coledocolitiasis o colangitis; aquí no hay dilatación de vía biliar ni hiperbilirrubinemia.",
       },
       {
         id: "C",
@@ -89,13 +92,10 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Solicitar colangiopancreatografía retrógrada endoscópica (CPRE) y luego colecistectomía.",
-        distractorProfile: "cpre_rutinaria",
-        incorrectFeedback:
-          "La CPRE está indicada con coledocolitiasis o colangitis; aquí no hay dilatación de vía biliar ni hiperbilirrubinemia.",
+        text: "Iniciar antibioticoterapia intravenosa, analgesia y colecistectomía laparoscópica temprana (dentro de las 72 horas).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Colecistitis aguda (Murphy positivo, fiebre, leucocitosis, pared vesicular engrosada, líquido perivesicular): ATB IV, analgesia, ayuno y colecistectomía laparoscópica temprana dentro de las primeras 72 horas.\n\nLas Guías de Tokio y varios ensayos clínicos muestran que la colecistectomía temprana (idealmente en las primeras 72 horas, aceptable hasta 7 días) tiene menos complicaciones totales, menos días de hospitalización y evita reingresos por nuevos episodios, frente a esperar 6-8 semanas.",
     keyPoints: [
@@ -103,7 +103,7 @@ export const UCC_CONV_2025_06_21_SURGERY_QUESTIONS: TrainingQuestion[] = [
       "ATB IV + colecistectomía temprana (<72 h).",
       "CPRE solo si coledocolitiasis o colangitis.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía porque evalúa la colecistitis aguda.\n\nLa clave no es esperar 6-8 semanas.\nLa clave es:\nColecistitis aguda = antibiótico, analgesia y colecistectomía laparoscópica temprana (en las primeras 72 horas, hasta 7 días).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 52 años con litiasis.\n- Dolor en hipocondrio derecho de 48 horas.\n- Fiebre.\n- Murphy positivo.\n- Leucocitosis.\n- Pared engrosada y líquido perivesicular.\n- Vía biliar normal.\n\nEsto corresponde a:\nColecistitis aguda litiásica.\n\nRecordemos el manejo:\n• Tokio: diagnóstico y gravedad.\n• Cirugía temprana: menos estancia y complicaciones.\n• CPRE: solo si hay coledocolitiasis o colangitis.\n• Colecistostomía: pacientes muy graves.\n\nPor lo tanto:\nSe opera temprano.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo recomendado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (diferida): más recurrencias.\n- Opción C (sin antibióticos y alta): incorrecto.\n- Opción D (CPRE): sin indicación.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que enfriar la vesícula.\"\nPero el examen exige priorizar:\nLa cirugía temprana.\nEl dato decisivo es:\n48 horas de evolución.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Ecografía.\n2. Antibiótico.\n3. Analgesia.\n4. Colecistectomía temprana.\n5. Alta.\n\nPerlas de examen\n✅ Murphy.\n✅ Pared de más de 4 mm.\n✅ 72 horas.\n✅ Laparoscopia.\n✅ Tokio.\n\nReferencias\n• Tokyo Guidelines 2018: management of acute cholecystitis.\n• WSES Guidelines on acute calculous cholecystitis (2020).\n• Sabiston. Tratado de cirugía.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía porque evalúa la colecistitis aguda.\n\nLa clave no es esperar 6-8 semanas.\nLa clave es:\nColecistitis aguda = antibiótico, analgesia y colecistectomía laparoscópica temprana (en las primeras 72 horas, hasta 7 días).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 52 años con litiasis.\n- Dolor en hipocondrio derecho de 48 horas.\n- Fiebre.\n- Murphy positivo.\n- Leucocitosis.\n- Pared engrosada y líquido perivesicular.\n- Vía biliar normal.\n\nEsto corresponde a:\nColecistitis aguda litiásica.\n\nRecordemos el manejo:\n• Tokio: diagnóstico y gravedad.\n• Cirugía temprana: menos estancia y complicaciones.\n• CPRE: solo si hay coledocolitiasis o colangitis.\n• Colecistostomía: pacientes muy graves.\n\nPor lo tanto:\nSe opera temprano.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo recomendado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (diferida): más recurrencias.\n- Opción B (CPRE): sin indicación.\n- Opción C (sin antibióticos y alta): incorrecto.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que enfriar la vesícula.\"\nPero el examen exige priorizar:\nLa cirugía temprana.\nEl dato decisivo es:\n48 horas de evolución.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Ecografía.\n2. Antibiótico.\n3. Analgesia.\n4. Colecistectomía temprana.\n5. Alta.\n\nPerlas de examen\n✅ Murphy.\n✅ Pared de más de 4 mm.\n✅ 72 horas.\n✅ Laparoscopia.\n✅ Tokio.\n\nReferencias\n• Tokyo Guidelines 2018: management of acute cholecystitis.\n• WSES Guidelines on acute calculous cholecystitis (2020).\n• Sabiston. Tratado de cirugía.",
   },
   {
     id: "ucc-conv-2025-06-21-33",

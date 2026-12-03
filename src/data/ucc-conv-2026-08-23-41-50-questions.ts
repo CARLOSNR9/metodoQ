@@ -65,7 +65,8 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Doxiciclina por vía intravenosa u oral de forma inmediata, siendo la única indicación salvavidas que supera la contraindicación por edad.",
+        text: "Cloranfenicol intravenoso para cubrir el espectro intracelular preservando el cartílago de crecimiento infantil.",
+        incorrectFeedback: "El cloranfenicol es menos eficaz que la doxiciclina en la fiebre maculosa (mayor mortalidad) y tiene toxicidad medular (anemia aplásica, síndrome del niño gris). La primera línea a cualquier edad es la doxiciclina.",
       },
       {
         id: "C",
@@ -76,11 +77,10 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Cloranfenicol intravenoso para cubrir el espectro intracelular preservando el cartílago de crecimiento infantil.",
-        incorrectFeedback: "El cloranfenicol es menos eficaz que la doxiciclina en la fiebre maculosa (mayor mortalidad) y tiene toxicidad medular (anemia aplásica, síndrome del niño gris). La primera línea a cualquier edad es la doxiciclina.",
+        text: "Doxiciclina por vía intravenosa u oral de forma inmediata, siendo la única indicación salvavidas que supera la contraindicación por edad.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con Fiebre Maculosa de las Montañas Rocosas (FMMR), causada por la bacteria intracelular obligada Rickettsia rickettsii, transmitida por la picadura de garrapatas. La clínica es un clásico de los boards: fiebre súbita y un rash que, de manera muy inusual, empieza en palmas, plantas, muñecas y tobillos, y luego avanza hacia el centro del cuerpo (centrípeto), volviéndose petequial. Esta enfermedad tiene una mortalidad altísima por vasculitis difusa y choque si no se trata a tiempo. El \"truco\" de esta pregunta es puramente farmacológico y legal: La regla general en pediatría dice que la Doxiciclina (una tetraciclina) está CONTRAINDICADA en niños menores de 8 años porque se une al calcio y tiñe los dientes de amarillo/marrón de forma permanente e inhibe el crecimiento óseo. ¡SIN EMBARGO!, las guías de los CDC, la AAP y la OMS establecen una EXCEPCIÓN ABSOLUTA a esta regla: Para cualquier sospecha de FMMR (o infecciones graves por Rickettsias), la Doxiciclina es el fármaco de primera línea innegociable SIN IMPORTAR LA EDAD DEL NIÑO. Es el único antibiótico que penetra eficazmente y evita la muerte. El beneficio de salvar la vida supera inmensamente el riesgo cosmético dental (que de hecho, en cursos cortos de 7 días, se ha demostrado que rara vez mancha los dientes).",
     keyPoints: [
       "Niño con antecedente de acampar o jugar en bosques (garrapatas).",
@@ -100,13 +100,13 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Vasculitis por depósito de IgA en los pequeños vasos de la piel y el mesangio renal, desencadenada por el virus.",
-        incorrectFeedback: "La vasculitis por IgA (Henoch-Schönlein) tiene complemento normal y factor reumatoide negativo. El C4 muy bajo con factor reumatoide positivo en un paciente con VHC indica crioglobulinemia mixta.",
+        text: "Producción de Inmunoglobulina M (IgM) con actividad de Factor Reumatoide que se une a la IgG, precipitando con el frío y formando complejos inmunes mixtos en el endotelio.",
       },
       {
         id: "B",
         label: "B",
-        text: "Producción de Inmunoglobulina M (IgM) con actividad de Factor Reumatoide que se une a la IgG, precipitando con el frío y formando complejos inmunes mixtos en el endotelio.",
+        text: "Vasculitis por depósito de IgA en los pequeños vasos de la piel y el mesangio renal, desencadenada por el virus.",
+        incorrectFeedback: "La vasculitis por IgA (Henoch-Schönlein) tiene complemento normal y factor reumatoide negativo. El C4 muy bajo con factor reumatoide positivo en un paciente con VHC indica crioglobulinemia mixta.",
       },
       {
         id: "C",
@@ -121,8 +121,8 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La activación de la vía alterna consume C3, no C4. El C4 muy bajo con C3 normal refleja activación de la vía clásica por complejos inmunes, típica de la crioglobulinemia.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la crioglobulinemia mixta asociada a la hepatitis C.\n\nLa clave no es pensar en la vasculitis por IgA.\nLa clave es:\nHepatitis C + púrpura palpable + artralgias + neuropatía + glomerulonefritis + C4 muy bajo con factor reumatoide positivo = crioglobulinemia mixta: IgM con actividad de factor reumatoide que se une a IgG y forma complejos inmunes.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con hepatitis C crónica sin tratamiento.\n- Fatiga y artralgias simétricas en las manos.\n- Púrpura palpable en las piernas.\n- Neuropatía sensitiva en los pies.\n- Creatinina de 2,2, hematuria y proteinuria.\n- C4 indetectable, C3 normal y factor reumatoide positivo.\n\nEsto corresponde a:\nVasculitis crioglobulinémica (crioglobulinemia mixta tipo II) por hepatitis C.\n\nRecordemos la fisiopatología:\n• El virus estimula de forma crónica los linfocitos B.\n• Se produce una IgM monoclonal con actividad de factor reumatoide (se une a la IgG).\n• Los complejos IgM-IgG precipitan con el frío (crioglobulinas).\n• Se depositan en los vasos pequeños de la piel, los nervios y el riñón.\n• Activan la vía clásica del complemento: el C4 baja mucho.\n• Riñón: glomerulonefritis membranoproliferativa.\n\nPor lo tanto:\nSe trata la hepatitis C con antivirales de acción directa. En la vasculitis grave (falla renal, neuropatía grave) se añade rituximab y, en casos muy graves, plasmaféresis. Se evita el frío.\n\n¿Por qué la opción B es la respuesta correcta?\nLos complejos de IgM con factor reumatoide e IgG explican el C4 bajo y el daño de la piel, los nervios y el riñón.\n\n¿Por qué fallan las otras opciones?\n- Opción A (vasculitis por IgA): tiene complemento normal y factor reumatoide negativo.\n- Opción C (anticuerpos antimembrana basal): no se asocian a la hepatitis C.\n- Opción D (vía alterna): consumiría C3, no C4.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Púrpura palpable = Henoch-Schönlein.\"\nPero el examen exige priorizar:\nLa hepatitis C y el patrón del complemento.\nEl dato decisivo es:\nC4 indetectable con factor reumatoide positivo en un paciente con hepatitis C.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante púrpura con hepatitis C.\n2. Medir crioglobulinas, C4 y factor reumatoide.\n3. Tratar la hepatitis C.\n4. Vasculitis grave: rituximab.\n5. Plasmaféresis en casos muy graves.\n\nPerlas de examen\n✅ Hepatitis C: causa principal de crioglobulinemia mixta.\n✅ C4 muy bajo con C3 normal o algo bajo.\n✅ Factor reumatoide positivo.\n✅ Tríada: púrpura, artralgias y debilidad.\n✅ Riñón: glomerulonefritis membranoproliferativa.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Cacoub P, et al. Cryoglobulinemia vasculitis. Am J Med (2015).\n• Kelley y Firestein. Tratado de reumatología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la crioglobulinemia mixta asociada a la hepatitis C.\n\nLa clave no es pensar en la vasculitis por IgA.\nLa clave es:\nHepatitis C + púrpura palpable + artralgias + neuropatía + glomerulonefritis + C4 muy bajo con factor reumatoide positivo = crioglobulinemia mixta: IgM con actividad de factor reumatoide que se une a IgG y forma complejos inmunes.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con hepatitis C crónica sin tratamiento.\n- Fatiga y artralgias simétricas en las manos.\n- Púrpura palpable en las piernas.\n- Neuropatía sensitiva en los pies.\n- Creatinina de 2,2, hematuria y proteinuria.\n- C4 indetectable, C3 normal y factor reumatoide positivo.\n\nEsto corresponde a:\nVasculitis crioglobulinémica (crioglobulinemia mixta tipo II) por hepatitis C.\n\nRecordemos la fisiopatología:\n• El virus estimula de forma crónica los linfocitos B.\n• Se produce una IgM monoclonal con actividad de factor reumatoide (se une a la IgG).\n• Los complejos IgM-IgG precipitan con el frío (crioglobulinas).\n• Se depositan en los vasos pequeños de la piel, los nervios y el riñón.\n• Activan la vía clásica del complemento: el C4 baja mucho.\n• Riñón: glomerulonefritis membranoproliferativa.\n\nPor lo tanto:\nSe trata la hepatitis C con antivirales de acción directa. En la vasculitis grave (falla renal, neuropatía grave) se añade rituximab y, en casos muy graves, plasmaféresis. Se evita el frío.\n\n¿Por qué la opción A es la respuesta correcta?\nLos complejos de IgM con factor reumatoide e IgG explican el C4 bajo y el daño de la piel, los nervios y el riñón.\n\n¿Por qué fallan las otras opciones?\n- Opción B (vasculitis por IgA): tiene complemento normal y factor reumatoide negativo.\n- Opción C (anticuerpos antimembrana basal): no se asocian a la hepatitis C.\n- Opción D (vía alterna): consumiría C3, no C4.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Púrpura palpable = Henoch-Schönlein.\"\nPero el examen exige priorizar:\nLa hepatitis C y el patrón del complemento.\nEl dato decisivo es:\nC4 indetectable con factor reumatoide positivo en un paciente con hepatitis C.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante púrpura con hepatitis C.\n2. Medir crioglobulinas, C4 y factor reumatoide.\n3. Tratar la hepatitis C.\n4. Vasculitis grave: rituximab.\n5. Plasmaféresis en casos muy graves.\n\nPerlas de examen\n✅ Hepatitis C: causa principal de crioglobulinemia mixta.\n✅ C4 muy bajo con C3 normal o algo bajo.\n✅ Factor reumatoide positivo.\n✅ Tríada: púrpura, artralgias y debilidad.\n✅ Riñón: glomerulonefritis membranoproliferativa.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Cacoub P, et al. Cryoglobulinemia vasculitis. Am J Med (2015).\n• Kelley y Firestein. Tratado de reumatología.",
+    correctOptionId: "A",
     explanation: "El paciente cursa con Crioglobulinemia Mixta (Tipo II o III), una vasculitis de vasos pequeños impulsada abrumadoramente (hasta en un 80-90% de los casos) por la infección crónica del Virus de la Hepatitis C (VHC). La fisiopatología es una elegante cadena de desastres inmunológicos: la infección crónica vuelve locos a los linfocitos B, los cuales producen anticuerpos IgM. Estos anticuerpos IgM tienen actividad de Factor Reumatoide (FR), lo que significa que atacan a la propia IgG del paciente. Estos complejos inmunes (IgM-IgG) tienen la extraña propiedad de precipitar (coagularse) cuando la temperatura de la sangre baja (por eso se llaman Crio-globulinas) y se disuelven al calentarse. Al precipitar en la piel fría de las piernas, causan la púrpura palpable; al atascarse en los glomérulos renales, causan la falla renal (glomerulonefritis membranoproliferativa). El sello bioquímico irrefutable de la crioglobulinemia mixta en los exámenes es el consumo masivo del complemento por la vía clásica, lo que destruye el C4, dejando típicamente el C4 MUY BAJO o en cero, con un C3 normal, acompañado de un Factor Reumatoide altísimo en un paciente que no tiene artritis reumatoide.",
     keyPoints: [
       "Paciente con antecedente de Hepatitis C crónica.",
@@ -155,16 +155,16 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Administrar bolos repetidos de Bicarbonato de Sodio intravenoso hasta lograr el estrechamiento del complejo QRS.",
+        text: "Administrar Fisostigmina en infusión continua para revertir el toxíndrome anticolinérgico profundo a nivel cerebral y periférico.",
+        incorrectFeedback: "La fisostigmina está contraindicada en la intoxicación por tricíclicos con trastornos de conducción: puede causar bradicardia, asistolia y convulsiones. El tratamiento es el bicarbonato de sodio.",
       },
       {
         id: "D",
         label: "D",
-        text: "Administrar Fisostigmina en infusión continua para revertir el toxíndrome anticolinérgico profundo a nivel cerebral y periférico.",
-        incorrectFeedback: "La fisostigmina está contraindicada en la intoxicación por tricíclicos con trastornos de conducción: puede causar bradicardia, asistolia y convulsiones. El tratamiento es el bicarbonato de sodio.",
+        text: "Administrar bolos repetidos de Bicarbonato de Sodio intravenoso hasta lograr el estrechamiento del complejo QRS.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "La paciente cursa con una severa Intoxicación por Antidepresivos Tricíclicos (ATC, como la Amitriptilina). Esta sobredosis se caracteriza por tres graves frentes de ataque: 1) Efecto anticolinérgico central y periférico (piel seca, roja, pupila dilatada, coma, retención urinaria). 2) Convulsiones (por bloqueo GABA y receptores de histamina). 3) Toxicidad cardiovascular letal: los ATC son potentes bloqueadores de los canales rápidos de Sodio en el corazón (actúan como un antiarrítmico de clase Ia tóxico). Esto enlentece la conducción ventricular, manifestándose en el ECG como un QRS muy ancho (> 100 ms) y una onda R terminal grande en aVR. Un QRS > 100 ms predice convulsiones, y un QRS > 160 ms predice arritmias ventriculares inminentes (Taquicardia Ventricular / Paro). La regla absolutista en toxicología dicta que la terapia salvavidas inmediata es la infusión de Bicarbonato de Sodio IV en bolos. El Bicarbonato actúa por dos vías simultáneas: aporta una carga brutal de Sodio que compite y \"empuja\" al veneno fuera de los canales bloqueados, y alcaliniza la sangre (pH meta de 7.45 - 7.55) lo que disminuye la fracción activa y tóxica del antidepresivo.",
     keyPoints: [
       "Sobredosis de fármacos psiquiátricos en joven (Amitriptilina, Imipramina).",
@@ -185,13 +185,13 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "La nitroglicerina indujo un espasmo coronario paradójico severo, precipitando un infarto transmural y disfunción contráctil irreversible.",
-        incorrectFeedback: "La nitroglicerina es un vasodilatador coronario y no causa espasmo. El colapso inmediato se explica por la caída brusca de la precarga en un ventrículo que depende de ella en la estenosis aórtica grave.",
+        text: "La nitroglicerina produjo una venodilatación masiva, disminuyendo drásticamente la precarga en un ventrículo que dependía de altas presiones de llenado para empujar la sangre a través de una válvula aórtica críticamente estrecha.",
       },
       {
         id: "B",
         label: "B",
-        text: "La nitroglicerina produjo una venodilatación masiva, disminuyendo drásticamente la precarga en un ventrículo que dependía de altas presiones de llenado para empujar la sangre a través de una válvula aórtica críticamente estrecha.",
+        text: "La nitroglicerina indujo un espasmo coronario paradójico severo, precipitando un infarto transmural y disfunción contráctil irreversible.",
+        incorrectFeedback: "La nitroglicerina es un vasodilatador coronario y no causa espasmo. El colapso inmediato se explica por la caída brusca de la precarga en un ventrículo que depende de ella en la estenosis aórtica grave.",
       },
       {
         id: "C",
@@ -206,7 +206,7 @@ export const UCC_CONV_2026_08_23_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No existe un robo de la barrera hematoencefálica. El síncope y el choque se deben a la caída del gasto cardíaco: la estenosis aórtica impide compensar la caída de la precarga causada por la nitroglicerina.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con Estenosis Aórtica Severa. La clásica tríada clínica de síntomas de mal pronóstico es: Angina, Síncope (ambos desencadenados por el esfuerzo) y Falla Cardíaca (Disnea). El examen físico describe impecablemente el soplo sistólico que irradia al cuello y el pulso carotídeo débil y tardío (parvus et tardus), que indica que la sangre apenas logra salir por un orificio valvular casi calcificado por completo. Fisiopatológicamente, en la estenosis aórtica severa, el ventrículo izquierdo se vuelve hipertrófico y extremadamente rígido. Para lograr empujar la sangre contra una válvula estrecha como el agujero de una aguja, el ventrículo depende absolutamente de una PRECARGA altísima (necesita estar repleto de volumen de sangre venosa para generar la presión suficiente para abrir la válvula a la fuerza). Los nitratos (Nitroglicerina) son venodilatadores potentes: relajan las venas y estancan la sangre en las piernas. Al administrar la pastilla, el retorno venoso al corazón (precarga) cae drásticamente. El ventrículo rígido se quedó \"vacío\" de repente y no logró generar la fuerza para empujar sangre a través de la estenosis aórtica. El Gasto Cardíaco cayó a cero instantáneamente, causando el colapso y el choque profundo yatrogénico (Tratamiento de rescate: levantar las piernas y pasar bolos de líquido intravenoso rápido).",
     keyPoints: [
       "Anciano con Síncope de esfuerzo + Angina.",

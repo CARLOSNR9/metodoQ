@@ -76,7 +76,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Oxígeno suplementario, diurético de asa intravenoso y vasodilatador intravenoso (nitroglicerina) con monitorización hemodinámica según respuesta.",
+        text: "Expansión con solución salina al 0.9% 500 mL para mejorar el gasto cardíaco por el efecto Frank-Starling.",
+        distractorProfile: "volumen_ic_congestiva",
+        incorrectFeedback:
+          "En edema pulmonar cardiogénico la sobrecarga de volumen agrava la congestión alveolar.",
       },
       {
         id: "C",
@@ -89,13 +92,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Expansión con solución salina al 0.9% 500 mL para mejorar el gasto cardíaco por el efecto Frank-Starling.",
-        distractorProfile: "volumen_ic_congestiva",
-        incorrectFeedback:
-          "En edema pulmonar cardiogénico la sobrecarga de volumen agrava la congestión alveolar.",
+        text: "Oxígeno suplementario, diurético de asa intravenoso y vasodilatador intravenoso (nitroglicerina) con monitorización hemodinámica según respuesta.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "IC aguda descompensada hipertensiva con edema pulmonar: manejo inicial con oxígeno, furosemida IV y nitroglicerina IV (si PA lo permite) para descongestión rápida. Betabloqueadores se reinician cuando esté euvolémica y estable.\n\nEl oxígeno corrige la hipoxemia (puede añadirse ventilación no invasiva si hay trabajo respiratorio), la furosemida IV elimina volumen y tiene un efecto venodilatador temprano, y la nitroglicerina IV baja precarga y poscarga, lo que alivia el edema en minutos cuando la PA sistólica es mayor de 110 mmHg. Se monitoriza diuresis, PA y función renal.",
     keyPoints: [
@@ -103,7 +103,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       "Betabloqueador contraindicado al inicio de la descompensación aguda.",
       "Intubación solo si falla la terapia médica o agotamiento ventilatorio.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa el edema pulmonar con presión alta.\n\nLa clave no es el betabloqueador.\nLa clave es:\nFalla cardíaca aguda con congestión y presión alta = oxígeno, furosemida IV y nitroglicerina IV.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- FEVI de 30 %.\n- Ortopnea y disnea nocturna.\n- Esputo rosado.\n- Presión de 168/95.\n- Crépitos hasta ápices.\n- Ingurgitación y edema.\n\nEsto corresponde a:\nFalla cardíaca aguda \"caliente y húmeda\" con presión alta.\n\nRecordemos el manejo:\n• Oxígeno o ventilación no invasiva.\n• Diurético IV.\n• Vasodilatador si PAS mayor de 110.\n• No iniciar betabloqueador en la descompensación aguda.\n• Intubar si fracasa.\n\nPor lo tanto:\nSe dan diurético y nitroglicerina.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo inicial.\n\n¿Por qué fallan las otras opciones?\n- Opción A (betabloqueador en dosis plenas): empeora.\n- Opción C (intubar sin intentar): no es la primera.\n- Opción D (líquidos): empeoran.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Taquicardia = betabloqueador.\"\nPero el examen exige priorizar:\nLa congestión.\nEl dato decisivo es:\nPresión alta con edema.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sentar.\n2. Oxígeno.\n3. Furosemida.\n4. Nitroglicerina.\n5. Vigilar.\n\nPerlas de examen\n✅ Caliente y húmeda.\n✅ Nitroglicerina.\n✅ Furosemida.\n✅ Sin betabloqueador agudo.\n✅ CPAP.\n\nReferencias\n• ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (2021).\n• AHA/ACC/HFSA Guideline for the Management of Heart Failure (2022).\n• Braunwald. Tratado de cardiología.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología porque evalúa el edema pulmonar con presión alta.\n\nLa clave no es el betabloqueador.\nLa clave es:\nFalla cardíaca aguda con congestión y presión alta = oxígeno, furosemida IV y nitroglicerina IV.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- FEVI de 30 %.\n- Ortopnea y disnea nocturna.\n- Esputo rosado.\n- Presión de 168/95.\n- Crépitos hasta ápices.\n- Ingurgitación y edema.\n\nEsto corresponde a:\nFalla cardíaca aguda \"caliente y húmeda\" con presión alta.\n\nRecordemos el manejo:\n• Oxígeno o ventilación no invasiva.\n• Diurético IV.\n• Vasodilatador si PAS mayor de 110.\n• No iniciar betabloqueador en la descompensación aguda.\n• Intubar si fracasa.\n\nPor lo tanto:\nSe dan diurético y nitroglicerina.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo inicial.\n\n¿Por qué fallan las otras opciones?\n- Opción A (betabloqueador en dosis plenas): empeora.\n- Opción B (líquidos): empeoran.\n- Opción C (intubar sin intentar): no es la primera.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Taquicardia = betabloqueador.\"\nPero el examen exige priorizar:\nLa congestión.\nEl dato decisivo es:\nPresión alta con edema.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sentar.\n2. Oxígeno.\n3. Furosemida.\n4. Nitroglicerina.\n5. Vigilar.\n\nPerlas de examen\n✅ Caliente y húmeda.\n✅ Nitroglicerina.\n✅ Furosemida.\n✅ Sin betabloqueador agudo.\n✅ CPAP.\n\nReferencias\n• ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (2021).\n• AHA/ACC/HFSA Guideline for the Management of Heart Failure (2022).\n• Braunwald. Tratado de cardiología.",
   },
   {
     id: "ucc-conv-2025-06-21-03",
@@ -176,7 +176,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Ventilación no invasiva con presión positiva (BiPAP), broncodilatadores nebulizados y corticoide sistémico, ajustando FiO2 para SpO2 objetivo 88–92%.",
+        text: "Antibiótico empírico de amplio espectro como única medida terapéutica y reevaluación en 24 horas.",
+        distractorProfile: "atb_sin_soporte_ventilatorio",
+        incorrectFeedback:
+          "Hay acidosis respiratoria aguda con signos de insuficiencia ventilatoria; requiere soporte ventilatorio no invasivo además de broncodilatadores y esteroides.",
       },
       {
         id: "C",
@@ -189,13 +192,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Antibiótico empírico de amplio espectro como única medida terapéutica y reevaluación en 24 horas.",
-        distractorProfile: "atb_sin_soporte_ventilatorio",
-        incorrectFeedback:
-          "Hay acidosis respiratoria aguda con signos de insuficiencia ventilatoria; requiere soporte ventilatorio no invasivo además de broncodilatadores y esteroides.",
+        text: "Ventilación no invasiva con presión positiva (BiPAP), broncodilatadores nebulizados y corticoide sistémico, ajustando FiO2 para SpO2 objetivo 88–92%.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Exacerbación aguda de EPOC con acidosis respiratoria (pH 7.28, PaCO2 68) sin contraindicación: VNI (BiPAP) es tratamiento de primera línea junto con broncodilatadores, corticoides y oxígeno titulado (SpO2 88–92%).\n\nLa VNI con BiPAP reduce el trabajo respiratorio, lava el CO2 y disminuye la mortalidad y la necesidad de intubación en las exacerbaciones con pH entre 7.25 y 7.35. Se acompaña de broncodilatadores de acción corta, corticoide sistémico por 5 días, antibiótico si el esputo es purulento y oxígeno titulado.",
     keyPoints: [
@@ -203,7 +203,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       "Oxígeno titulado; evitar hiperoxigenación en retenedores.",
       "Intubación si falla VNI o deterioro clínico.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neumología porque evalúa la exacerbación de EPOC con acidosis respiratoria.\n\nLa clave no es subir el oxígeno.\nLa clave es:\nExacerbación de EPOC con pH menor de 7,35 y PaCO2 alta = ventilación no invasiva, broncodilatadores y corticoide, con meta de saturación 88-92 %.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- EPOC grave con oxígeno en casa.\n- Más disnea y esputo.\n- Somnolencia.\n- Flapping.\n- pH de 7,28.\n- PaCO2 de 68.\n\nEsto corresponde a:\nExacerbación con acidosis respiratoria.\n\nRecordemos el manejo:\n• Broncodilatadores.\n• Corticoide 5 días.\n• Antibiótico si esputo purulento.\n• VNI: pH 7,25-7,35.\n• Intubar si fracasa o hay contraindicación.\n• Oxígeno controlado.\n\nPor lo tanto:\nSe inicia BiPAP.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (más oxígeno): más hipercapnia.\n- Opción C (intubar sin VNI): no es la primera.\n- Opción D (solo antibiótico): insuficiente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hipoxemia = más oxígeno.\"\nPero el examen exige priorizar:\nLa hipercapnia.\nEl dato decisivo es:\npH de 7,28.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Gases.\n2. Broncodilatadores.\n3. Corticoide.\n4. VNI.\n5. Reevaluar en 1-2 horas.\n\nPerlas de examen\n✅ VNI.\n✅ 88-92 %.\n✅ pH menor de 7,35.\n✅ Corticoide.\n✅ Flapping.\n\nReferencias\n• GOLD Report (2024).\n• ERS/ATS Guidelines: Noninvasive ventilation for acute respiratory failure (2017).\n• Murray y Nadel. Tratado de medicina respiratoria.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neumología porque evalúa la exacerbación de EPOC con acidosis respiratoria.\n\nLa clave no es subir el oxígeno.\nLa clave es:\nExacerbación de EPOC con pH menor de 7,35 y PaCO2 alta = ventilación no invasiva, broncodilatadores y corticoide, con meta de saturación 88-92 %.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- EPOC grave con oxígeno en casa.\n- Más disnea y esputo.\n- Somnolencia.\n- Flapping.\n- pH de 7,28.\n- PaCO2 de 68.\n\nEsto corresponde a:\nExacerbación con acidosis respiratoria.\n\nRecordemos el manejo:\n• Broncodilatadores.\n• Corticoide 5 días.\n• Antibiótico si esputo purulento.\n• VNI: pH 7,25-7,35.\n• Intubar si fracasa o hay contraindicación.\n• Oxígeno controlado.\n\nPor lo tanto:\nSe inicia BiPAP.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (más oxígeno): más hipercapnia.\n- Opción B (solo antibiótico): insuficiente.\n- Opción C (intubar sin VNI): no es la primera.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hipoxemia = más oxígeno.\"\nPero el examen exige priorizar:\nLa hipercapnia.\nEl dato decisivo es:\npH de 7,28.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Gases.\n2. Broncodilatadores.\n3. Corticoide.\n4. VNI.\n5. Reevaluar en 1-2 horas.\n\nPerlas de examen\n✅ VNI.\n✅ 88-92 %.\n✅ pH menor de 7,35.\n✅ Corticoide.\n✅ Flapping.\n\nReferencias\n• GOLD Report (2024).\n• ERS/ATS Guidelines: Noninvasive ventilation for acute respiratory failure (2017).\n• Murray y Nadel. Tratado de medicina respiratoria.",
   },
   {
     id: "ucc-conv-2025-06-21-05",
@@ -218,15 +218,15 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Manejo ambulatorio con amoxicilina-ácido clavulánico oral y control en 72 horas dado que es joven y sin comorbilidades graves.",
-        distractorProfile: "ambulatorio_nac_grave",
-        incorrectFeedback:
-          "CURB-65 de 4 puntos, hipotensión, lactato elevado y alteración del sensorio indican neumonía grave que requiere hospitalización y manejo en UCI.",
+        text: "Reanimación con cristaloides, oxígeno suplementario, hemocultivos, antibiótico empírico intravenoso de amplio espectro y valoración de cuidado crítico.",
       },
       {
         id: "B",
         label: "B",
-        text: "Reanimación con cristaloides, oxígeno suplementario, hemocultivos, antibiótico empírico intravenoso de amplio espectro y valoración de cuidado crítico.",
+        text: "Manejo ambulatorio con amoxicilina-ácido clavulánico oral y control en 72 horas dado que es joven y sin comorbilidades graves.",
+        distractorProfile: "ambulatorio_nac_grave",
+        incorrectFeedback:
+          "CURB-65 de 4 puntos, hipotensión, lactato elevado y alteración del sensorio indican neumonía grave que requiere hospitalización y manejo en UCI.",
       },
       {
         id: "C",
@@ -245,7 +245,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
           "En sepsis por neumonía no se debe retrasar antibióticos para estudios de imagen; la Rx ya confirma consolidación lobar.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation:
       "Neumonía adquirida en comunidad grave con criterios de sepsis: reanimación con fluidos, oxígeno, cultivos previos y antibiótico IV empírico inmediato (ej. ceftriaxona + azitromicina o monoterapia con respiratoria fluoroquinolona según contexto local) e ingreso a UCI.\n\nEl manejo sigue el paquete de la primera hora de la Surviving Sepsis Campaign: cristaloides (30 mL/kg si hay hipotensión o lactato ≥ 4), oxígeno, hemocultivos antes del antibiótico (sin retrasarlo) y betalactámico IV (ceftriaxona o ampicilina-sulbactam) más macrólido, o quinolona respiratoria. El CURB-65 ≥ 3 y la sepsis orientan a cuidado crítico.",
     keyPoints: [
@@ -253,7 +253,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       "Antibiótico IV en la primera hora; no retrasar por cultivos/imagen.",
       "Reanimación séptica con cristaloides y evaluación de UCI.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neumología porque evalúa la neumonía con sepsis.\n\nLa clave no es el manejo ambulatorio.\nLa clave es:\nNeumonía con hipotensión, confusión, lactato alto y falla renal = sepsis grave: reanimación, hemocultivos, antibiótico IV y UCI.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, diabético.\n- Fiebre y tos purulenta.\n- Hipotensión.\n- Confusión.\n- Frecuencia respiratoria de 30.\n- Lactato de 3,8.\n- Creatinina de 2,1.\n- Consolidación lobar.\n\nEsto corresponde a:\nNeumonía grave con sepsis.\n\nRecordemos la gravedad:\n• CURB-65: confusión, urea, FR de 30 o más, presión baja, 65 años o más.\n• 3 o más: UCI o manejo grave.\n• Antibiótico en la primera hora.\n• Betalactámico + macrólido.\n\nPor lo tanto:\nSe reanima y se dan antibióticos IV.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo de la sepsis.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ambulatorio): peligroso.\n- Opción C (azitromicina oral): insuficiente.\n- Opción D (TAC antes): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar.\"\nPero el examen exige priorizar:\nLa sepsis.\nEl dato decisivo es:\nHipotensión con confusión.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Cultivos.\n2. Antibiótico.\n3. Líquidos.\n4. Oxígeno.\n5. UCI.\n\nPerlas de examen\n✅ CURB-65.\n✅ Primera hora.\n✅ Betalactámico + macrólido.\n✅ Lactato.\n✅ UCI.\n\nReferencias\n• ATS/IDSA Guideline: Diagnosis and Treatment of Adults with Community-acquired Pneumonia (2019).\n• Surviving Sepsis Campaign Guidelines (2021).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neumología porque evalúa la neumonía con sepsis.\n\nLa clave no es el manejo ambulatorio.\nLa clave es:\nNeumonía con hipotensión, confusión, lactato alto y falla renal = sepsis grave: reanimación, hemocultivos, antibiótico IV y UCI.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, diabético.\n- Fiebre y tos purulenta.\n- Hipotensión.\n- Confusión.\n- Frecuencia respiratoria de 30.\n- Lactato de 3,8.\n- Creatinina de 2,1.\n- Consolidación lobar.\n\nEsto corresponde a:\nNeumonía grave con sepsis.\n\nRecordemos la gravedad:\n• CURB-65: confusión, urea, FR de 30 o más, presión baja, 65 años o más.\n• 3 o más: UCI o manejo grave.\n• Antibiótico en la primera hora.\n• Betalactámico + macrólido.\n\nPor lo tanto:\nSe reanima y se dan antibióticos IV.\n\n¿Por qué la opción A es la respuesta correcta?\nEs el manejo de la sepsis.\n\n¿Por qué fallan las otras opciones?\n- Opción B (ambulatorio): peligroso.\n- Opción C (azitromicina oral): insuficiente.\n- Opción D (TAC antes): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar.\"\nPero el examen exige priorizar:\nLa sepsis.\nEl dato decisivo es:\nHipotensión con confusión.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Cultivos.\n2. Antibiótico.\n3. Líquidos.\n4. Oxígeno.\n5. UCI.\n\nPerlas de examen\n✅ CURB-65.\n✅ Primera hora.\n✅ Betalactámico + macrólido.\n✅ Lactato.\n✅ UCI.\n\nReferencias\n• ATS/IDSA Guideline: Diagnosis and Treatment of Adults with Community-acquired Pneumonia (2019).\n• Surviving Sepsis Campaign Guidelines (2021).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
   },
   {
     id: "ucc-conv-2025-06-21-06",
@@ -276,7 +276,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Administrar antibiótico de amplio espectro, tomar hemocultivos, iniciar cristaloides 30 mL/kg en las primeras 3 horas y valorar vasopresores si persiste hipotensión.",
+        text: "Observación con analgesia y antieméticos, diferir antibióticos hasta resultado de laboratorio de orina y hemocultivo en 24 horas.",
+        distractorProfile: "diferir_atb_sepsis",
+        incorrectFeedback:
+          "En sepsis con hipotensión y lactato elevado, el antibiótico empírico debe administrarse en la primera hora; diferir aumenta mortalidad.",
       },
       {
         id: "C",
@@ -289,13 +292,10 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Observación con analgesia y antieméticos, diferir antibióticos hasta resultado de laboratorio de orina y hemocultivo en 24 horas.",
-        distractorProfile: "diferir_atb_sepsis",
-        incorrectFeedback:
-          "En sepsis con hipotensión y lactato elevado, el antibiótico empírico debe administrarse en la primera hora; diferir aumenta mortalidad.",
+        text: "Administrar antibiótico de amplio espectro, tomar hemocultivos, iniciar cristaloides 30 mL/kg en las primeras 3 horas y valorar vasopresores si persiste hipotensión.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "La paciente tiene una **sepsis de origen abdominal con choque**: foco probable en fosa ilíaca derecha (apendicitis complicada), hipotensión (88/52), taquicardia, taquipnea y **lactato de 4,2 mmol/L**. Un lactato de 4 o más ya define hipoperfusión grave.\n\nEl **paquete de la primera hora** (Surviving Sepsis Campaign) incluye, todo en paralelo:\n1. Medir **lactato** (y repetirlo si está elevado).\n2. Tomar **hemocultivos** antes del antibiótico, sin retrasarlo.\n3. Iniciar **antibiótico de amplio espectro** en la primera hora: cada hora de retraso en el choque séptico aumenta la mortalidad.\n4. Administrar **30 mL/kg de cristaloide** si hay hipotensión o lactato ≥ 4.\n5. Iniciar **vasopresor (noradrenalina)** si la presión arterial media sigue por debajo de 65 mmHg pese a los líquidos.\n\nDespués de estabilizar se hace el **control del foco**: tomografía si hace falta y cirugía de la apendicitis complicada.\n\n**TRAMPA DEL EXAMEN:** Pedir primero la tomografía para \"confirmar\" el foco. En el choque séptico, la reanimación y el antibiótico van antes que la imagen.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en el choque séptico el reloj manda: cultivos, antibiótico, líquidos y, si no sube la presión, noradrenalina, todo en la primera hora. La tomografía y el cirujano vienen después, cuando la paciente esté estable.",
     keyPoints: [
@@ -303,7 +303,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       "Cristaloides 30 mL/kg antes de escalar vasopresores.",
       "No retrasar manejo por estudios de imagen en shock.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa el paquete de la primera hora en sepsis.\n\nLa clave no es la tomografía primero.\nLa clave es:\nSepsis abdominal con hipotensión = hemocultivos, antibiótico de amplio espectro, 30 mL/kg de cristaloides y vasopresor si persiste la hipotensión; luego control del foco.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 47 años.\n- Fiebre y dolor en fosa ilíaca derecha.\n- Hipotensión.\n- Blumberg positivo.\n- Lactato de 4,2.\n\nEsto corresponde a:\nSepsis de origen abdominal con hipoperfusión.\n\nRecordemos el paquete de 1 hora:\n• Lactato.\n• Hemocultivos.\n• Antibiótico.\n• 30 mL/kg si hipotensión o lactato de 4 o más.\n• Vasopresor si PAM menor de 65.\n\nPor lo tanto:\nSe aplica el paquete.\n\n¿Por qué la opción B es la respuesta correcta?\nIncluye todos los elementos.\n\n¿Por qué fallan las otras opciones?\n- Opción A (tomografía primero): retrasa.\n- Opción C (vasopresor sin volumen): no es lo primero.\n- Opción D (observar): mortal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar la apendicitis.\"\nPero el examen exige priorizar:\nLa sepsis.\nEl dato decisivo es:\nLactato de 4,2.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Lactato.\n2. Cultivos.\n3. Antibiótico.\n4. Líquidos.\n5. Foco.\n\nPerlas de examen\n✅ Paquete de 1 hora.\n✅ 30 mL/kg.\n✅ PAM 65.\n✅ Lactato.\n✅ Control del foco.\n\nReferencias\n• Surviving Sepsis Campaign: Hour-1 Bundle (2018).\n• Surviving Sepsis Campaign Guidelines (2021).\n• Tintinalli. Medicina de urgencias.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa el paquete de la primera hora en sepsis.\n\nLa clave no es la tomografía primero.\nLa clave es:\nSepsis abdominal con hipotensión = hemocultivos, antibiótico de amplio espectro, 30 mL/kg de cristaloides y vasopresor si persiste la hipotensión; luego control del foco.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 47 años.\n- Fiebre y dolor en fosa ilíaca derecha.\n- Hipotensión.\n- Blumberg positivo.\n- Lactato de 4,2.\n\nEsto corresponde a:\nSepsis de origen abdominal con hipoperfusión.\n\nRecordemos el paquete de 1 hora:\n• Lactato.\n• Hemocultivos.\n• Antibiótico.\n• 30 mL/kg si hipotensión o lactato de 4 o más.\n• Vasopresor si PAM menor de 65.\n\nPor lo tanto:\nSe aplica el paquete.\n\n¿Por qué la opción D es la respuesta correcta?\nIncluye todos los elementos.\n\n¿Por qué fallan las otras opciones?\n- Opción A (tomografía primero): retrasa.\n- Opción B (observar): mortal.\n- Opción C (vasopresor sin volumen): no es lo primero.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar la apendicitis.\"\nPero el examen exige priorizar:\nLa sepsis.\nEl dato decisivo es:\nLactato de 4,2.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Lactato.\n2. Cultivos.\n3. Antibiótico.\n4. Líquidos.\n5. Foco.\n\nPerlas de examen\n✅ Paquete de 1 hora.\n✅ 30 mL/kg.\n✅ PAM 65.\n✅ Lactato.\n✅ Control del foco.\n\nReferencias\n• Surviving Sepsis Campaign: Hour-1 Bundle (2018).\n• Surviving Sepsis Campaign Guidelines (2021).\n• Tintinalli. Medicina de urgencias.",
   },
   {
     id: "ucc-conv-2025-06-21-07",
@@ -368,15 +368,15 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Restricción hídrica estricta como única medida y reevaluación en 48 horas.",
-        distractorProfile: "restriccion_hiponatremia_severa_sintomatica",
-        incorrectFeedback:
-          "En hiponatremia severa sintomática (convulsión) la restricción hídrica sola es insuficiente y lenta; requiere corrección activa con solución hipertónica.",
+        text: "Infusión de solución salina al 3% intravenosa en bolos guiados por síntomas, con meta de corrección limitada (≤6 mEq/L en las primeras 24 horas).",
       },
       {
         id: "B",
         label: "B",
-        text: "Infusión de solución salina al 3% intravenosa en bolos guiados por síntomas, con meta de corrección limitada (≤6 mEq/L en las primeras 24 horas).",
+        text: "Restricción hídrica estricta como única medida y reevaluación en 48 horas.",
+        distractorProfile: "restriccion_hiponatremia_severa_sintomatica",
+        incorrectFeedback:
+          "En hiponatremia severa sintomática (convulsión) la restricción hídrica sola es insuficiente y lenta; requiere corrección activa con solución hipertónica.",
       },
       {
         id: "C",
@@ -395,7 +395,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
           "Los antagonistas de la vasopresina (vaptanes) no son primera línea en hiponatremia aguda sintomática; se usa solución hipertónica 3% en convulsión.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation:
       "Hiponatremia severa sintomática (Na 118, convulsión), probable SIADH por cáncer pulmonar: bolos de solución salina al 3% para aliviar síntomas neurológicos, limitando corrección a ≤6 mEq/L en 24 h para evitar mielinolisis.\n\nLas guías europeas y americanas recomiendan bolos de 100-150 mL de salina al 3% en 10-20 minutos (hasta 2-3 veces) ante síntomas graves. Subir el sodio 4-6 mEq/L basta para revertir el edema cerebral. Después se limita la corrección (6 a 8 mEq/L en 24 horas en pacientes de alto riesgo) para evitar la desmielinización osmótica.",
     keyPoints: [
@@ -403,7 +403,7 @@ export const UCC_CONV_2025_06_21_MI_QUESTIONS: TrainingQuestion[] = [
       "Limitar corrección: ≤6 mEq/L en 24 h (crónica).",
       "Restricción hídrica insuficiente en emergencia sintomática.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la hiponatremia sintomática grave.\n\nLa clave no es solo restringir agua.\nLa clave es:\nHiponatremia con convulsión = solución salina al 3 % en bolos, con meta de corrección de no más de 8-10 mEq/L en 24 horas (idealmente 6).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- Carcinoma de pulmón de células pequeñas.\n- Convulsión.\n- Sodio de 118.\n- Osmolalidad baja.\n- Orina concentrada con sodio alto.\n\nEsto corresponde a:\nSIADH con hiponatremia grave sintomática.\n\nRecordemos el manejo:\n• Síntomas graves: salina al 3 %, 100-150 mL en bolos.\n• Subir 4-6 mEq/L alivia los síntomas.\n• Corregir rápido: mielinólisis.\n• Luego: restricción hídrica.\n\nPor lo tanto:\nSe da salina hipertónica con límite.\n\n¿Por qué la opción B es la respuesta correcta?\nTrata y limita la corrección.\n\n¿Por qué fallan las otras opciones?\n- Opción A (solo restricción): lenta.\n- Opción C (salina 0,9 % sin límite): empeora el SIADH y corrección excesiva.\n- Opción D (tolvaptán primero): no en urgencias.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que normalizar el sodio.\"\nPero el examen exige priorizar:\nEl límite de corrección.\nEl dato decisivo es:\nConvulsión.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Salina al 3 %.\n2. Sodio cada 2 horas.\n3. Límite.\n4. Restricción.\n5. Causa.\n\nPerlas de examen\n✅ Salina al 3 %.\n✅ Límite de corrección.\n✅ Mielinólisis.\n✅ SIADH.\n✅ Células pequeñas.\n\nReferencias\n• European Clinical Practice Guideline on Hyponatraemia (2014).\n• Verbalis JG, et al. Expert Panel Recommendations on Hyponatremia. Am J Med (2013).\n• Brenner y Rector. El riñón.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la hiponatremia sintomática grave.\n\nLa clave no es solo restringir agua.\nLa clave es:\nHiponatremia con convulsión = solución salina al 3 % en bolos, con meta de corrección de no más de 8-10 mEq/L en 24 horas (idealmente 6).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- Carcinoma de pulmón de células pequeñas.\n- Convulsión.\n- Sodio de 118.\n- Osmolalidad baja.\n- Orina concentrada con sodio alto.\n\nEsto corresponde a:\nSIADH con hiponatremia grave sintomática.\n\nRecordemos el manejo:\n• Síntomas graves: salina al 3 %, 100-150 mL en bolos.\n• Subir 4-6 mEq/L alivia los síntomas.\n• Corregir rápido: mielinólisis.\n• Luego: restricción hídrica.\n\nPor lo tanto:\nSe da salina hipertónica con límite.\n\n¿Por qué la opción A es la respuesta correcta?\nTrata y limita la corrección.\n\n¿Por qué fallan las otras opciones?\n- Opción B (solo restricción): lenta.\n- Opción C (salina 0,9 % sin límite): empeora el SIADH y corrección excesiva.\n- Opción D (tolvaptán primero): no en urgencias.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que normalizar el sodio.\"\nPero el examen exige priorizar:\nEl límite de corrección.\nEl dato decisivo es:\nConvulsión.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Salina al 3 %.\n2. Sodio cada 2 horas.\n3. Límite.\n4. Restricción.\n5. Causa.\n\nPerlas de examen\n✅ Salina al 3 %.\n✅ Límite de corrección.\n✅ Mielinólisis.\n✅ SIADH.\n✅ Células pequeñas.\n\nReferencias\n• European Clinical Practice Guideline on Hyponatraemia (2014).\n• Verbalis JG, et al. Expert Panel Recommendations on Hyponatremia. Am J Med (2013).\n• Brenner y Rector. El riñón.",
   },
   {
     id: "ucc-conv-2025-06-21-09",

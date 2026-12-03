@@ -27,7 +27,10 @@ export const UCC_PASTO_DIAGNOSTIC_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Sangre oculta en materia fecal por inmunoquímica (SOMF); si es positiva, ordenar colonoscopia confirmatoria sin derivación previa a gastroenterología.",
+        text: "Antígeno carcinoembrionario (ACE) sérico como prueba de primera línea.",
+        distractorProfile: "ace_tamizaje_poblacional",
+        incorrectFeedback:
+          "El ACE no tiene sensibilidad ni especificidad para tamizaje; se usa en seguimiento de cáncer ya diagnosticado.",
       },
       {
         id: "C",
@@ -40,13 +43,10 @@ export const UCC_PASTO_DIAGNOSTIC_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Antígeno carcinoembrionario (ACE) sérico como prueba de primera línea.",
-        distractorProfile: "ace_tamizaje_poblacional",
-        incorrectFeedback:
-          "El ACE no tiene sensibilidad ni especificidad para tamizaje; se usa en seguimiento de cáncer ya diagnosticado.",
+        text: "Sangre oculta en materia fecal por inmunoquímica (SOMF); si es positiva, ordenar colonoscopia confirmatoria sin derivación previa a gastroenterología.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Res. 3280: tamizaje de cáncer colorrectal universal en hombres y mujeres de 50 a 75 años con SOMF bienal; colonoscopia confirmatoria si positivo, ordenable por médico general.",
     keyPoints: [
@@ -68,15 +68,15 @@ export const UCC_PASTO_DIAGNOSTIC_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Acidosis láctica por hipoperfusión; bolo de bicarbonato intravenoso.",
-        distractorProfile: "bicarbonato_cad_precoce",
-        incorrectFeedback:
-          "El primum movens en CAD es la cetogénesis; el bicarbonato está reservado para pH <6.9 con inestabilidad.",
+        text: "Lipólisis por déficit de insulina con cuerpos cetónicos; expansión rápida con cristaloides isotónicos.",
       },
       {
         id: "B",
         label: "B",
-        text: "Lipólisis por déficit de insulina con cuerpos cetónicos; expansión rápida con cristaloides isotónicos.",
+        text: "Acidosis láctica por hipoperfusión; bolo de bicarbonato intravenoso.",
+        distractorProfile: "bicarbonato_cad_precoce",
+        incorrectFeedback:
+          "El primum movens en CAD es la cetogénesis; el bicarbonato está reservado para pH <6.9 con inestabilidad.",
       },
       {
         id: "C",
@@ -95,7 +95,7 @@ export const UCC_PASTO_DIAGNOSTIC_QUESTIONS: TrainingQuestion[] = [
           "En CAD severa con hipoperfusión la absorción subcutánea es errática; se requiere insulina IV tras volumen.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation:
       "CAD: déficit de insulina → beta-oxidación → cetonas → acidosis con brecha aniónica. Paso 1: cristaloides; insulina IV después de volumen y K+ seguro.",
     keyPoints: [
@@ -133,18 +133,18 @@ export const UCC_PASTO_DIAGNOSTIC_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Casos y controles; Odds Ratio (OR).",
-      },
-      {
-        id: "D",
-        label: "D",
         text: "Ensayo clínico cuasi-experimental; Reducción del Riesgo Absoluto (RRA).",
         distractorProfile: "intervencion_vs_observacional",
         incorrectFeedback:
           "No hay asignación de exposición; es observacional analítico retrospectivo.",
       },
+      {
+        id: "D",
+        label: "D",
+        text: "Casos y controles; Odds Ratio (OR).",
+      },
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation:
       "Se selecciona por desenlace (casos vs controles) e indaga exposición en el pasado. Sin incidencia no hay RR; la medida válida es el OR.",
     keyPoints: [

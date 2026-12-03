@@ -24,7 +24,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Insertar un Balón de Contrapulsación Intraaórtico (BCIA) asociado a infusión de Nitroprusiato de Sodio y Dobutamina.",
+        text: "Realizar pericardiocentesis de urgencia ante la inminencia de ruptura de pared libre con taponamiento.",
+        distractorProfile: "wrong_mechanical_complication_mimic",
+        incorrectFeedback: "La ruptura de pared libre da taponamiento y disociación electromecánica, pero los pulmones estarían SECOS y los ruidos cardíacos velados, sin generar un soplo mitral irradiado a la axila ni prolapso valvular en el POCUS.",
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Realizar pericardiocentesis de urgencia ante la inminencia de ruptura de pared libre con taponamiento.",
-        distractorProfile: "wrong_mechanical_complication_mimic",
-        incorrectFeedback: "La ruptura de pared libre da taponamiento y disociación electromecánica, pero los pulmones estarían SECOS y los ruidos cardíacos velados, sin generar un soplo mitral irradiado a la axila ni prolapso valvular en el POCUS.",
+        text: "Insertar un Balón de Contrapulsación Intraaórtico (BCIA) asociado a infusión de Nitroprusiato de Sodio y Dobutamina.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una complicación mecánica letal post-infarto (típica entre el día 3 y 7): la Ruptura del Músculo Papilar, que genera una Insuficiencia Mitral Aguda Severa. A diferencia de la insuficiencia mitral crónica (donde la aurícula está dilatada y acomoda el volumen), aquí la aurícula izquierda es de tamaño normal y no puede soportar el chorro de sangre a alta presión, lo que la transmite inmediatamente a las venas pulmonares causando un edema pulmonar asfixiante y choque cardiogénico. La cirugía de reemplazo valvular es la única cura. El puente de rescate farmacológico/mecánico busca \"facilitar la salida de sangre hacia la aorta\" (disminuir postcarga) para que la sangre no regrese a la aurícula. Esto se logra con Vasodilatadores (Nitroprusiato), Inotrópicos (Dobutamina) y, de manera estelar, el Balón de Contrapulsación Intraaórtico (BCIA), el cual se infla en diástole (mejorando el flujo coronario) y se desinfla bruscamente en sístole, creando un \"vacío\" que succiona la sangre hacia la aorta, aliviando la regurgitación mitral.",
     keyPoints: [
       "Paciente entre el día 3 y 7 post-IAM (usualmente de cara inferior).",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Penicilina G Acuosa (Cristalina) intravenosa por 10 a 14 días.",
+        text: "Penicilina G Benzatínica intramuscular en dosis única.",
+        distractorProfile: "adult_regimen_misapplied_to_congenital",
+        incorrectFeedback: "La penicilina de depósito genera niveles sub-terapéuticos en el LCR. Su uso como dosis única en un niño con sífilis congénita clínica manifiesta es una mala praxis que condena al bebé a neurosífilis y secuelas irreversibles.",
       },
       {
         id: "C",
         label: "C",
-        text: "Penicilina G Benzatínica intramuscular en dosis única.",
-        distractorProfile: "adult_regimen_misapplied_to_congenital",
-        incorrectFeedback: "La penicilina de depósito genera niveles sub-terapéuticos en el LCR. Su uso como dosis única en un niño con sífilis congénita clínica manifiesta es una mala praxis que condena al bebé a neurosífilis y secuelas irreversibles.",
+        text: "Penicilina G Acuosa (Cristalina) intravenosa por 10 a 14 días.",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los macrólidos no penetran adecuadamente los santuarios fetales ni el LCR, y la tasa de resistencia del Treponema pallidum a estos fármacos va en aumento vertiginoso. No se consideran terapias curativas fiables.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neonatología porque evalúa la sífilis congénita y su tratamiento.\n\nLa clave no es la penicilina benzatínica.\nLa clave es:\nNeonato con rinitis serosanguinolenta + hepatoesplenomegalia + exantema en palmas y plantas + seudoparálisis de Parrot + lesiones óseas = sífilis congénita: penicilina G cristalina IV por 10 días.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- 21 días de vida.\n- Madre sin control prenatal.\n- Fiebre e irritabilidad.\n- Secreción nasal serosanguinolenta.\n- Hepatoesplenomegalia.\n- Exantema descamativo en palmas y plantas.\n- No mueve el brazo por dolor (seudoparálisis de Parrot).\n- Periostitis y osteocondritis.\n\nEsto corresponde a:\nSífilis congénita temprana.\n\nRecordemos la enfermedad:\n• Treponema pallidum pasa de la madre al feto por la placenta.\n• Sífilis congénita temprana (menos de 2 años): rinitis, exantema en palmas y plantas, hepatoesplenomegalia, lesiones óseas.\n• Sífilis congénita tardía: dientes de Hutchinson, nariz en silla de montar, tibias en sable, sordera y queratitis.\n• Se previene con tamizaje y tratamiento de la gestante.\n\nPor lo tanto:\nSe administra penicilina G cristalina IV 50.000 U/kg cada 12 horas en la primera semana de vida y cada 8 horas después, por 10 días. Se hace punción lumbar, hemograma, radiografías y evaluación de ojos y audición. Se trata a la madre y a su pareja y se notifica el caso.\n\n¿Por qué la opción B es la respuesta correcta?\nLa penicilina cristalina IV trata la infección en todos los tejidos, incluido el sistema nervioso.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ceftriaxona): no es el estándar y se evita en neonatos.\n- Opción C (penicilina benzatínica): no alcanza niveles suficientes en el LCR.\n- Opción D (macrólidos): no son eficaces.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Sífilis = penicilina benzatínica.\"\nPero el examen exige priorizar:\nLa enfermedad congénita sintomática.\nEl dato decisivo es:\nNeonato con rinitis, exantema en palmas y plantas y seudoparálisis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Tamizar a toda gestante.\n2. Evaluar al neonato de madre positiva.\n3. Enfermedad sintomática: penicilina cristalina IV por 10 días.\n4. Punción lumbar y estudios complementarios.\n5. Tratar a la madre y su pareja y notificar.\n\nPerlas de examen\n✅ Rinitis serosanguinolenta.\n✅ Exantema en palmas y plantas.\n✅ Seudoparálisis de Parrot.\n✅ Tratamiento: penicilina cristalina IV por 10 días.\n✅ Notificación obligatoria.\n\nReferencias\n• CDC: Sexually Transmitted Infections Treatment Guidelines, Congenital Syphilis (2021).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de sífilis gestacional y congénita.\n• OPS: Eliminación de la transmisión materno-infantil de la sífilis (iniciativa ETMI Plus).",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neonatología porque evalúa la sífilis congénita y su tratamiento.\n\nLa clave no es la penicilina benzatínica.\nLa clave es:\nNeonato con rinitis serosanguinolenta + hepatoesplenomegalia + exantema en palmas y plantas + seudoparálisis de Parrot + lesiones óseas = sífilis congénita: penicilina G cristalina IV por 10 días.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- 21 días de vida.\n- Madre sin control prenatal.\n- Fiebre e irritabilidad.\n- Secreción nasal serosanguinolenta.\n- Hepatoesplenomegalia.\n- Exantema descamativo en palmas y plantas.\n- No mueve el brazo por dolor (seudoparálisis de Parrot).\n- Periostitis y osteocondritis.\n\nEsto corresponde a:\nSífilis congénita temprana.\n\nRecordemos la enfermedad:\n• Treponema pallidum pasa de la madre al feto por la placenta.\n• Sífilis congénita temprana (menos de 2 años): rinitis, exantema en palmas y plantas, hepatoesplenomegalia, lesiones óseas.\n• Sífilis congénita tardía: dientes de Hutchinson, nariz en silla de montar, tibias en sable, sordera y queratitis.\n• Se previene con tamizaje y tratamiento de la gestante.\n\nPor lo tanto:\nSe administra penicilina G cristalina IV 50.000 U/kg cada 12 horas en la primera semana de vida y cada 8 horas después, por 10 días. Se hace punción lumbar, hemograma, radiografías y evaluación de ojos y audición. Se trata a la madre y a su pareja y se notifica el caso.\n\n¿Por qué la opción C es la respuesta correcta?\nLa penicilina cristalina IV trata la infección en todos los tejidos, incluido el sistema nervioso.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ceftriaxona): no es el estándar y se evita en neonatos.\n- Opción B (penicilina benzatínica): no alcanza niveles suficientes en el LCR.\n- Opción D (macrólidos): no son eficaces.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Sífilis = penicilina benzatínica.\"\nPero el examen exige priorizar:\nLa enfermedad congénita sintomática.\nEl dato decisivo es:\nNeonato con rinitis, exantema en palmas y plantas y seudoparálisis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Tamizar a toda gestante.\n2. Evaluar al neonato de madre positiva.\n3. Enfermedad sintomática: penicilina cristalina IV por 10 días.\n4. Punción lumbar y estudios complementarios.\n5. Tratar a la madre y su pareja y notificar.\n\nPerlas de examen\n✅ Rinitis serosanguinolenta.\n✅ Exantema en palmas y plantas.\n✅ Seudoparálisis de Parrot.\n✅ Tratamiento: penicilina cristalina IV por 10 días.\n✅ Notificación obligatoria.\n\nReferencias\n• CDC: Sexually Transmitted Infections Treatment Guidelines, Congenital Syphilis (2021).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de sífilis gestacional y congénita.\n• OPS: Eliminación de la transmisión materno-infantil de la sífilis (iniciativa ETMI Plus).",
+    correctOptionId: "C",
     explanation: "El neonato cursa con un cuadro clásico, severo y florido de Síndrome de Sífilis Congénita Temprana. Las claves diagnósticas patognomónicas incluyen la coriza serosanguinolenta, el exantema palmo-plantar (un hallazgo muy específico en neonatos), la hepatoesplenomegalia y el dolor óseo profundo por inflamación del periostio (osteocondritis), lo que causa que el bebé se niegue a mover la extremidad (Pseudoparálisis de Parrot). Ante un neonato con sífilis congénita probada sintomática (o asintomático pero con madre no tratada o mal tratada), el estándar de cuidado de los CDC y la OMS es estricto: el tratamiento curativo exige garantizar niveles treponemicidas altos en sangre y líquido cefalorraquídeo. Esto solo se logra con Penicilina G Acuosa (Cristalina) intravenosa durante 10 a 14 días continuos. La penicilina es el único fármaco que previene la progresión a la temida neurosífilis congénita y la sífilis tardía (dientes de Hutchinson, queratitis intersticial, sordera).",
     keyPoints: [
       "Neonato de madre sin control prenatal.",
@@ -114,7 +114,9 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome Antifosfolípido (SAF); el tratamiento exige Heparina de Bajo Peso Molecular (HBPM) a dosis terapéuticas asociada a Aspirina a bajas dosis.",
+        text: "Coagulación Intravascular Diseminada (CID) subaguda por aborto retenido; el manejo es evacuación uterina urgente y plasma fresco.",
+        distractorProfile: "ob_emergency_mismatch",
+        incorrectFeedback: "La CID cursa con tiempos prolongados (TP y TPT) pero se asocia a trombocitopenia severa, sangrado activo, y fibrinógeno muy bajo, y el estudio de mezcla sí corregiría parcialmente la falta de factores por consumo, lo que contrasta con el cuadro de la paciente.",
       },
       {
         id: "C",
@@ -126,12 +128,10 @@ export const UCC_CONV_2026_08_09_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Coagulación Intravascular Diseminada (CID) subaguda por aborto retenido; el manejo es evacuación uterina urgente y plasma fresco.",
-        distractorProfile: "ob_emergency_mismatch",
-        incorrectFeedback: "La CID cursa con tiempos prolongados (TP y TPT) pero se asocia a trombocitopenia severa, sangrado activo, y fibrinógeno muy bajo, y el estudio de mezcla sí corregiría parcialmente la falta de factores por consumo, lo que contrasta con el cuadro de la paciente.",
+        text: "Síndrome Antifosfolípido (SAF); el tratamiento exige Heparina de Bajo Peso Molecular (HBPM) a dosis terapéuticas asociada a Aspirina a bajas dosis.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con un Síndrome Antifosfolípido (SAF), el desorden trombofílico adquirido más importante. El SAF se diagnostica clínica y laboratorialmente. Clínicamente: Trombosis (venosa o arterial) y/o Morbilidad en el Embarazo (muerte fetal > 10 semanas, o nacimientos prematuros por eclampsia). Bioquímicamente, los autoanticuerpos (Anticoagulante Lúpico, Anticardiolipinas, Anti-beta-2-glicoproteína 1) causan un estado hipercoagulable en el cuerpo, pero paradójicamente prolongan el TPTa en el tubo de ensayo del laboratorio (porque los anticuerpos se pegan a los fosfolípidos de la prueba de coagulación impidiendo que funcione). Al ser un anticuerpo inhibidor, la prueba de mezcla NO corrige. Además, el reactivo del VDRL contiene cardiolipina, por lo que los anticuerpos anticardiolipina del SAF reaccionan cruzado dando un \"VDRL falsamente positivo\". En pacientes con SAF que cursan un embarazo y tienen antecedente de trombosis (como ella con su TVP), la anticoagulación plena es innegociable. La Warfarina es altamente teratogénica y está prohibida; la droga de elección es la Heparina de Bajo Peso Molecular (HBPM) combinada con Aspirina a bajas dosis.",
     keyPoints: [
       "Mujer joven con abortos de repetición o muerte fetal tardía + Trombosis (DVT, TEP, ACV).",

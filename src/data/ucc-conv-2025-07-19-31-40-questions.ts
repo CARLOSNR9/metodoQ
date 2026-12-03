@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_19_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar terapia inmunomoduladora intensiva con pulsos de Metilprednisolona intravenosa e Inmunoglobulina G (IGIV) o Plasmaféresis."
+        text: "Iniciar terapia antiepiléptica con Ácido Valproico y derivar a un pabellón de salud mental para manejo de esquizofrenia refractaria.",
+        distractorProfile: "catastrophic_misdiagnosis",
+        incorrectFeedback: "Tratar el cuadro como un trastorno psiquiátrico primario en presencia de fiebre, convulsiones, disautonomía y pleocitosis en el LCR constituye un error fatal y un pase directo a la mortalidad en urgencias."
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_19_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar terapia antiepiléptica con Ácido Valproico y derivar a un pabellón de salud mental para manejo de esquizofrenia refractaria.",
-        distractorProfile: "catastrophic_misdiagnosis",
-        incorrectFeedback: "Tratar el cuadro como un trastorno psiquiátrico primario en presencia de fiebre, convulsiones, disautonomía y pleocitosis en el LCR constituye un error fatal y un pase directo a la mortalidad en urgencias."
+        text: "Iniciar terapia inmunomoduladora intensiva con pulsos de Metilprednisolona intravenosa e Inmunoglobulina G (IGIV) o Plasmaféresis."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con una Encefalitis Autoinmune por anticuerpos contra el receptor NMDA (Anti-NMDAR), el prototipo de encefalitis paraneoplásica en mujeres jóvenes, clásicamente asociada a teratomas ováricos. Su presentación es escalonada: fase prodrómica, fase psiquiátrica (frecuentemente diagnosticada erróneamente como esquizofrenia aguda), seguida de complicaciones neurológicas severas (convulsiones, disquinesias orofaciales continuas) y disautonomía que pone en riesgo la vida (arritmias, hipoventilación, fluctuación tensional). El tratamiento salvavidas exige una terapia dual urgente: resección quirúrgica del tumor (teratoma) y barrido de anticuerpos del sistema con inmunosupresión de primera línea (Corticosteroides a altas dosis + IGIV o Plasmaféresis).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, esta patología es la gran simuladora psiquiátrica del siglo XXI. Muchas de estas pacientes terminan amarradas en un hospital mental bajo el diagnóstico de \"psicosis aguda\" hasta que hacen el paro cardíaco por disautonomía. La presencia de las disquinesias orofaciales tras recibir haloperidol no es un efecto extrapiramidal común, es la manifestación clásica del anticuerpo bloqueando el receptor NMDA en los ganglios basales. Si el virus del herpes sale negativo en el LCR, no te aferres al Aciclovir; tu cerebro debe saltar de la infectología a la inmunología al instante.",
     keyPoints: [
       "Mujer joven con debut psiquiátrico agudo que evoluciona a convulsiones y disquinesias orofaciales (\"muecas\" o masticación continua).",

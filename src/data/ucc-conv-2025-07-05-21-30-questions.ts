@@ -17,14 +17,14 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar Alopurinol 300 mg vía oral cada 8 horas y alcalinizar la orina con bicarbonato de sodio.",
-        distractorProfile: "outdated_and_dangerous_practice",
-        incorrectFeedback: "El alopurinol no reduce el ácido úrico ya formado y la alcalinización promueve precipitación de fosfato de calcio con hiperfosfatemia.",
+        text: "Iniciar infusión agresiva de cristaloides isotónicos y administrar Rasburicasa intravenosa de forma inmediata.",
       },
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión agresiva de cristaloides isotónicos y administrar Rasburicasa intravenosa de forma inmediata.",
+        text: "Administrar Alopurinol 300 mg vía oral cada 8 horas y alcalinizar la orina con bicarbonato de sodio.",
+        distractorProfile: "outdated_and_dangerous_practice",
+        incorrectFeedback: "El alopurinol no reduce el ácido úrico ya formado y la alcalinización promueve precipitación de fosfato de calcio con hiperfosfatemia.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los diuréticos solo si hay sobrecarga u oliguria post-expansión; usarlos a ciegas deshidrata el túbulo y acelera precipitación de cristales.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente ya cumple con los criterios laboratoriales y clínicos de Síndrome de Lisis Tumoral (SLT) establecido (hiperuricemia, hiperkalemia, hiperfosfatemia e hipocalcemia secundaria, asociado a lesión renal aguda). El Alopurinol solo previene la formación de nuevo ácido úrico pero no degrada el ya existente, por lo que es ineficaz en el SLT instaurado. La Rasburicasa (uricasa recombinante) cataliza la conversión del ácido úrico en alantoína, un metabolito 10 veces más soluble, actuando de forma inmediata. Esto, junto con la optimización de la volemia con cristaloides para mejorar el flujo tubular renal, es el pilar para evitar el depósito intramedular de cristales de fosfato de calcio y urato.",
     keyPoints: [
       "Paciente con neoplasia hematológica de alta replicación (Burkitt, LLA) con LRA y alteraciones metabólicas de lisis.",
@@ -69,7 +69,9 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar la infusión de una dosis de carga de Levetiracetam (60 mg/kg IV) o Fenitoína (20 mg/kg IV).",
+        text: "Administrar Fenobarbital IV a dosis de 20 mg/kg como fármaco de elección en la segunda línea del estado epiléptico.",
+        distractorProfile: "misplacement_of_anticonvulsant",
+        incorrectFeedback: "El fenobarbital es estándar en estado epiléptico neonatal; en niños >1 mes se desplaza a tercera línea por sedación y depresión respiratoria.",
       },
       {
         id: "C",
@@ -81,12 +83,10 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Administrar Fenobarbital IV a dosis de 20 mg/kg como fármaco de elección en la segunda línea del estado epiléptico.",
-        distractorProfile: "misplacement_of_anticonvulsant",
-        incorrectFeedback: "El fenobarbital es estándar en estado epiléptico neonatal; en niños >1 mes se desplaza a tercera línea por sedación y depresión respiratoria.",
+        text: "Iniciar la infusión de una dosis de carga de Levetiracetam (60 mg/kg IV) o Fenitoína (20 mg/kg IV).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un Estado Epiléptico Convulsivo Establecido (fase de estado epiléptico precoz/establecido al superar los 5-10 minutos de crisis continua). Habiendo fallado la primera línea de manejo (benzodiacepinas adecuadamente administradas), es imperativo iniciar de inmediato un anticonvulsivo de segunda línea por vía intravenosa. Los estudios de gran escala (como el ensayo CONVIRT o ESETT) han demostrado que el Levetiracetam, la Fenitoína y el Valproato de Sodio tienen una eficacia similar (~50-60%) para yugular la crisis en esta fase, prefiriéndose el Levetiracetam por su excelente perfil de seguridad cardiovascular en comparación con la Fenitoína.",
     keyPoints: [
       "Niño en estatus convulsivo que no cede tras 2 dosis de benzodiacepinas.",
@@ -107,14 +107,14 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Nefropatía por contraste radiológico debido a toxicidad tubular directa.",
-        distractorProfile: "timing_and_clinical_mismatch",
-        incorrectFeedback: "El daño por contraste pica a los 3-5 días y carece de manifestaciones embólicas cutáneas o eosinofilia.",
+        text: "Enfermedad ateroembólica renal (embolia de cristales de colesterol).",
       },
       {
         id: "B",
         label: "B",
-        text: "Enfermedad ateroembólica renal (embolia de cristales de colesterol).",
+        text: "Nefropatía por contraste radiológico debido a toxicidad tubular directa.",
+        distractorProfile: "timing_and_clinical_mismatch",
+        incorrectFeedback: "El daño por contraste pica a los 3-5 días y carece de manifestaciones embólicas cutáneas o eosinofilia.",
       },
       {
         id: "C",
@@ -131,8 +131,8 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay antecedente infeccioso compatible y el sedimento típico sería nefrítico con hematuria dismórfica y cilindros hemáticos.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la enfermedad ateroembólica.\n\nLa clave no es el contraste.\nLa clave es:\nCateterismo hace semanas + livedo + dedo azul con pulsos + eosinofilia, complemento bajo y falla renal = enfermedad ateroembólica.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 68 años con aterosclerosis.\n- Cateterismo hace 3 semanas.\n- Livedo reticularis.\n- Dedos morados con pulsos presentes.\n- Creatinina de 3,4.\n- Eosinofilia, eosinofiluria y complemento bajo.\n\nEsto corresponde a:\nEnfermedad ateroembólica renal.\n\nRecordemos la diferencia:\n• Contraste: 24-72 horas, sin piel.\n• Ateroembolia: días a semanas, piel, eosinofilia, complemento bajo.\n• Nefritis intersticial: fiebre y exantema.\n• Tratamiento: soporte y estatinas.\n\nPor lo tanto:\nSe da soporte y estatinas.\n\n¿Por qué la opción B es la respuesta correcta?\nExplica todos los hallazgos.\n\n¿Por qué fallan las otras opciones?\n- Opción A (contraste): es más temprano.\n- Opción C (nefritis intersticial): no explica el dedo azul.\n- Opción D (postinfecciosa): no hay infección.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cateterismo = contraste.\"\nPero el examen exige priorizar:\nEl tiempo y la piel.\nEl dato decisivo es:\nDedo azul con pulsos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar.\n2. Buscar piel y eosinofilia.\n3. Biopsia si es necesario.\n4. Soporte.\n5. Estatinas.\n\nPerlas de examen\n✅ Dedo azul con pulsos.\n✅ Livedo.\n✅ Eosinofilia.\n✅ Complemento bajo.\n✅ Semanas tras el cateterismo.\n\nReferencias\n• Scolari F, Ravani P. Atheroembolic renal disease. Lancet (2010).\n• Brenner y Rector. El riñón.\n• Harrison. Principios de medicina interna.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la enfermedad ateroembólica.\n\nLa clave no es el contraste.\nLa clave es:\nCateterismo hace semanas + livedo + dedo azul con pulsos + eosinofilia, complemento bajo y falla renal = enfermedad ateroembólica.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 68 años con aterosclerosis.\n- Cateterismo hace 3 semanas.\n- Livedo reticularis.\n- Dedos morados con pulsos presentes.\n- Creatinina de 3,4.\n- Eosinofilia, eosinofiluria y complemento bajo.\n\nEsto corresponde a:\nEnfermedad ateroembólica renal.\n\nRecordemos la diferencia:\n• Contraste: 24-72 horas, sin piel.\n• Ateroembolia: días a semanas, piel, eosinofilia, complemento bajo.\n• Nefritis intersticial: fiebre y exantema.\n• Tratamiento: soporte y estatinas.\n\nPor lo tanto:\nSe da soporte y estatinas.\n\n¿Por qué la opción A es la respuesta correcta?\nExplica todos los hallazgos.\n\n¿Por qué fallan las otras opciones?\n- Opción B (contraste): es más temprano.\n- Opción C (nefritis intersticial): no explica el dedo azul.\n- Opción D (postinfecciosa): no hay infección.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cateterismo = contraste.\"\nPero el examen exige priorizar:\nEl tiempo y la piel.\nEl dato decisivo es:\nDedo azul con pulsos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar.\n2. Buscar piel y eosinofilia.\n3. Biopsia si es necesario.\n4. Soporte.\n5. Estatinas.\n\nPerlas de examen\n✅ Dedo azul con pulsos.\n✅ Livedo.\n✅ Eosinofilia.\n✅ Complemento bajo.\n✅ Semanas tras el cateterismo.\n\nReferencias\n• Scolari F, Ravani P. Atheroembolic renal disease. Lancet (2010).\n• Brenner y Rector. El riñón.\n• Harrison. Principios de medicina interna.",
+    correctOptionId: "A",
     explanation: "La enfermedad ateroembólica renal ocurre por la ruptura de placas de ateroma durante procedimientos endovasculares (como un cateterismo), lo que libera microcristales de colesterol que ocluyen las arteriolas aferentes y glomerulares. A diferencia de la nefropatía por contraste (que eleva la creatinina a las 24-48 horas y resuelve en una semana), la enfermedad ateroembólica tiene un inicio subagudo (semanas después) y se caracteriza por manifestaciones sistémicas extra-renales por microémbolos: livedo reticularis, \"síndrome del dedo azul\" con pulsos distales conservados, eosinofilia, eosinofiluria e hipocomplementemia por activación de la vía alternativa.",
     keyPoints: [
       "Paciente anciano post-cateterismo o cirugía aórtica hace 2 a 6 semanas con LRA progresiva.",
@@ -160,7 +160,9 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar reanimación hídrica intravenosa con Dextrosa al 5% en solución salina al 0.9% más Cloruro de Potasio (KCl) para corregir el estado ácido-base antes de cualquier intervención quirúrgica.",
+        text: "Colocar sonda nasogástrica a drenaje e iniciar una infusión de Bicarbonato de Sodio IV para estabilizar el pH sanguíneo.",
+        distractorProfile: "catastrophic_biochemical_error",
+        incorrectFeedback: "El paciente ya está en alcalosis severa (pH 7.54); administrar bicarbonato agrava críticamente el trastorno.",
       },
       {
         id: "C",
@@ -172,12 +174,10 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Colocar sonda nasogástrica a drenaje e iniciar una infusión de Bicarbonato de Sodio IV para estabilizar el pH sanguíneo.",
-        distractorProfile: "catastrophic_biochemical_error",
-        incorrectFeedback: "El paciente ya está en alcalosis severa (pH 7.54); administrar bicarbonato agrava críticamente el trastorno.",
+        text: "Iniciar reanimación hídrica intravenosa con Dextrosa al 5% en solución salina al 0.9% más Cloruro de Potasio (KCl) para corregir el estado ácido-base antes de cualquier intervención quirúrgica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta una Estenosis Hipertrófica del Píloro (EHP) clásica, evidenciada por la edad, el vómito proyectivo no bilioso, la avidez por comer y la palpación de la \"oliva pilórica\". Los vómitos repetidos de contenido gástrico causan pérdida masiva de agua, hidrogeniones y cloro, lo que genera el trastorno hidroelectrolítico y ácido-base patognomónico: Alcalosis metabólica hipoclorémica e hipokalémica. La EHP no es una emergencia quirúrgica de minutos, sino una emergencia médica. Operar a un niño con alcalosis severa deshidratado dispara el riesgo de apnea perioperatoria por depresión del centro respiratorio central y arritmias. El paso prioritario es la corrección metabólica y la reposición de volumen con soluciones con suficiente cloro y potasio.",
     keyPoints: [
       "Neonato/lactante menor con vómitos postprandiales proyectivos no biliosos + oliva pilórica palpable.",
@@ -185,7 +185,7 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       "Decisión de manejo inicial versus programación de cirugía.",
       "Estabilización hídrica y metabólica obligatoria ANTES de pasar a quirófano (Piloromiotomía).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis hipertrófica del píloro = emergencia MÉDICA antes que quirúrgica: corregir la deshidratación, la alcalosis hipoclorémica y la hipokalemia, y después operar.\n\n### ¿Qué está ocurriendo realmente?\nEl píloro hipertrofiado obstruye la salida del estómago; el lactante vomita en proyectil (no bilioso) y queda con hambre. Al perder jugo gástrico pierde ácido clorhídrico y agua: alcalosis metabólica hipoclorémica. El riñón, para ahorrar volumen, retiene sodio a cambio de potasio e hidrogeniones (aciduria paradójica), lo que empeora la hipokalemia.\n\n### ¿Por qué la opción B es la respuesta correcta?\nSe repone con solución salina 0.9% (aporta el cloro que falta) con dextrosa, y se agrega KCl cuando el niño orina. La cirugía (piloromiotomía de Ramstedt) se programa cuando el bicarbonato y el cloro se normalizan, porque operar con alcalosis aumenta el riesgo de apnea posanestésica.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Cirugía inmediata sin corrección metabólica está contraindicada por riesgo de apnea postoperatoria y arritmias letales.\n• Opción C: La APLV no causa vómitos proyectivos masivos con alcalosis metabólica ni masa pilórica palpable.\n• Opción D: El paciente ya está en alcalosis severa (pH 7.54); administrar bicarbonato agrava críticamente el trastorno.\n\n### La trampa del examen\nDar bicarbonato a un paciente que ya tiene alcalosis, o llevarlo de inmediato a cirugía sin corregir.\n\n### Perlas de examen\n• Edad típica: 2-8 semanas, más en varones primogénitos.\n• Ecografía: grosor del músculo ≥ 3-4 mm y longitud ≥ 15-17 mm.\n• Asociación con eritromicina o azitromicina en las primeras semanas de vida.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis hipertrófica del píloro = emergencia MÉDICA antes que quirúrgica: corregir la deshidratación, la alcalosis hipoclorémica y la hipokalemia, y después operar.\n\n### ¿Qué está ocurriendo realmente?\nEl píloro hipertrofiado obstruye la salida del estómago; el lactante vomita en proyectil (no bilioso) y queda con hambre. Al perder jugo gástrico pierde ácido clorhídrico y agua: alcalosis metabólica hipoclorémica. El riñón, para ahorrar volumen, retiene sodio a cambio de potasio e hidrogeniones (aciduria paradójica), lo que empeora la hipokalemia.\n\n### ¿Por qué la opción D es la respuesta correcta?\nSe repone con solución salina 0.9% (aporta el cloro que falta) con dextrosa, y se agrega KCl cuando el niño orina. La cirugía (piloromiotomía de Ramstedt) se programa cuando el bicarbonato y el cloro se normalizan, porque operar con alcalosis aumenta el riesgo de apnea posanestésica.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Cirugía inmediata sin corrección metabólica está contraindicada por riesgo de apnea postoperatoria y arritmias letales.\n• Opción C: La APLV no causa vómitos proyectivos masivos con alcalosis metabólica ni masa pilórica palpable.\n• Opción B: El paciente ya está en alcalosis severa (pH 7.54); administrar bicarbonato agrava críticamente el trastorno.\n\n### La trampa del examen\nDar bicarbonato a un paciente que ya tiene alcalosis, o llevarlo de inmediato a cirugía sin corregir.\n\n### Perlas de examen\n• Edad típica: 2-8 semanas, más en varones primogénitos.\n• Ecografía: grosor del músculo ≥ 3-4 mm y longitud ≥ 15-17 mm.\n• Asociación con eritromicina o azitromicina en las primeras semanas de vida.",
   },
   {
     id: "ucc-conv-2025-07-05-25",
@@ -199,14 +199,14 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar pulsos de Metilprednisolona 1 g IV al día por 3 días de forma empírica y suspender la hidroxicloroquina.",
-        distractorProfile: "empirical_overuse",
-        incorrectFeedback: "Los pulsos pueden ser necesarios, pero la biopsia va primero y la hidroxicloroquina nunca se suspende en brote lúpico.",
+        text: "Realizar de forma prioritaria una biopsia renal para estadificar histológicamente la nefritis lúpica.",
       },
       {
         id: "B",
         label: "B",
-        text: "Realizar de forma prioritaria una biopsia renal para estadificar histológicamente la nefritis lúpica.",
+        text: "Iniciar pulsos de Metilprednisolona 1 g IV al día por 3 días de forma empírica y suspender la hidroxicloroquina.",
+        distractorProfile: "empirical_overuse",
+        incorrectFeedback: "Los pulsos pueden ser necesarios, pero la biopsia va primero y la hidroxicloroquina nunca se suspende en brote lúpico.",
       },
       {
         id: "C",
@@ -223,8 +223,8 @@ export const UCC_CONV_2025_07_05_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Proteinuria masiva con sedimento activo y LRA ya es indicación absoluta de biopsia; esperar orina 24 h retrasa un procedimiento urgente.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la nefritis lúpica.\n\nLa clave no es tratar a ciegas.\nLa clave es:\nLupus con proteinuria, hematuria con cilindros, creatinina en ascenso y complemento bajo = nefritis lúpica: biopsia renal para clasificar y guiar el tratamiento.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 24 años con lupus.\n- Edema e hipertensión.\n- Creatinina de 1,8.\n- Albúmina de 2,4.\n- Proteinuria y hematuria con cilindros.\n- C3 y C4 bajos y anti-DNA alto.\n\nEsto corresponde a:\nNefritis lúpica activa.\n\nRecordemos la clasificación:\n• Clases I-VI.\n• III y IV: proliferativas, requieren inmunosupresión intensa.\n• V: membranosa.\n• La biopsia define el tratamiento.\n• Tratamiento: corticoides con micofenolato o ciclofosfamida.\n\nPor lo tanto:\nSe hace biopsia renal.\n\n¿Por qué la opción B es la respuesta correcta?\nDefine el tratamiento.\n\n¿Por qué fallan las otras opciones?\n- Opción A (pulsos sin biopsia): pierde información.\n- Opción C (cambio sin biopsia): pierde información.\n- Opción D (solo orina de 24 horas): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lupus activo = pulsos ya.\"\nPero el examen exige priorizar:\nLa clasificación.\nEl dato decisivo es:\nCompromiso renal activo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Uroanálisis.\n2. Biopsia.\n3. Clasificar.\n4. Tratar.\n5. Seguimiento.\n\nPerlas de examen\n✅ Biopsia.\n✅ Clases III y IV.\n✅ Micofenolato.\n✅ Hidroxicloroquina siempre.\n✅ Complemento bajo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Lupus Nephritis (2024).\n• EULAR/ERA-EDTA Recommendations for the management of lupus nephritis (2019).\n• Kelley y Firestein. Tratado de reumatología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la nefritis lúpica.\n\nLa clave no es tratar a ciegas.\nLa clave es:\nLupus con proteinuria, hematuria con cilindros, creatinina en ascenso y complemento bajo = nefritis lúpica: biopsia renal para clasificar y guiar el tratamiento.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 24 años con lupus.\n- Edema e hipertensión.\n- Creatinina de 1,8.\n- Albúmina de 2,4.\n- Proteinuria y hematuria con cilindros.\n- C3 y C4 bajos y anti-DNA alto.\n\nEsto corresponde a:\nNefritis lúpica activa.\n\nRecordemos la clasificación:\n• Clases I-VI.\n• III y IV: proliferativas, requieren inmunosupresión intensa.\n• V: membranosa.\n• La biopsia define el tratamiento.\n• Tratamiento: corticoides con micofenolato o ciclofosfamida.\n\nPor lo tanto:\nSe hace biopsia renal.\n\n¿Por qué la opción A es la respuesta correcta?\nDefine el tratamiento.\n\n¿Por qué fallan las otras opciones?\n- Opción B (pulsos sin biopsia): pierde información.\n- Opción C (cambio sin biopsia): pierde información.\n- Opción D (solo orina de 24 horas): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lupus activo = pulsos ya.\"\nPero el examen exige priorizar:\nLa clasificación.\nEl dato decisivo es:\nCompromiso renal activo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Uroanálisis.\n2. Biopsia.\n3. Clasificar.\n4. Tratar.\n5. Seguimiento.\n\nPerlas de examen\n✅ Biopsia.\n✅ Clases III y IV.\n✅ Micofenolato.\n✅ Hidroxicloroquina siempre.\n✅ Complemento bajo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Lupus Nephritis (2024).\n• EULAR/ERA-EDTA Recommendations for the management of lupus nephritis (2019).\n• Kelley y Firestein. Tratado de reumatología.",
+    correctOptionId: "A",
     explanation: "La paciente presenta un cuadro clínico altamente sugestivo de un brote severo de Nefritis Lúpica (NL), manifestado por un síndrome nefrítico-nefrótico mixto (LRA, hipertensión, proteinuria masiva y sedimento activo con hematuria glomerular y cilindros). En LES, el tratamiento inmunosupresor específico de la afectación renal (Inducción con Ciclofosfamida o Micofenolato) depende estrictamente de la clasificación histopatológica de la ISN/RPS (ej. Clase III o IV proliferativa versus Clase V membranosa). Las guías ACR y EULAR establecen que ante toda sospecha de NL activa con proteinuria significativa o deterioro de la función renal, la biopsia renal es obligatoria e insustituible para guiar la terapia y evaluar pronóstico de cronicidad.",
     keyPoints: [
       "Paciente lúpica con aparición de proteinuria, hematuria glomerular o elevación súbita de creatinina.",

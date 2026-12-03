@@ -17,7 +17,9 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar un bolo de solución salina isotónica al 0.9% seguido de hidrocortisona intravenosa a dosis de estrés.",
+        text: "Instaurar un protocolo de restricción hídrica estricta ante la sospecha de Síndrome de Secreción Inadecuada de ADH (SIADH).",
+        distractorProfile: "pathophysiological_misunderstanding",
+        incorrectFeedback: "El SIADH cursa con normovolemia o hipervolemia y normokalemia; aquí hay deshidratación severa e hiperkalemia por hipoaldosteronismo.",
       },
       {
         id: "B",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Instaurar un protocolo de restricción hídrica estricta ante la sospecha de Síndrome de Secreción Inadecuada de ADH (SIADH).",
-        distractorProfile: "pathophysiological_misunderstanding",
-        incorrectFeedback: "El SIADH cursa con normovolemia o hipervolemia y normokalemia; aquí hay deshidratación severa e hiperkalemia por hipoaldosteronismo.",
+        text: "Administrar un bolo de solución salina isotónica al 0.9% seguido de hidrocortisona intravenosa a dosis de estrés.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una crisis de pérdida de sal por Hiperplasia Suprarrenal Congénita (HSC) clásica por deficiencia de 21-hidroxilasa. En los recién nacidos con genotipo 46,XX, la virilización orienta al diagnóstico, pero en pacientes 46,XY (varones genéticos), los genitales externos son normales y debutan a la segunda semana de vida con deshidratación profunda, choque, hiponatremia, hiperkalemia y acidosis metabólica. El manejo crítico requiere reanimación con cristaloides isotónicos para expandir el volumen intravascular y el inicio inmediato de hidrocortisona endovenosa, la cual posee el efecto glucocorticoide y mineralocorticoide necesario para estabilizar al paciente.",
     keyPoints: [
       "Neonato de 1-2 semanas de vida con deshidratación grave y choque sin causa infecciosa obvia.",
@@ -49,7 +49,7 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       "Hiperpigmentación genital o genitales ambiguos (o aspecto masculino con testículos no descendidos).",
       "Crisis de pérdida de sal por Hiperplasia Suprarrenal Congénita (deficiencia de 21-hidroxilasa); el manejo urgente es SSN 0.9% + Hidrocortisona.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNeonato varón de 1-3 semanas con choque, hiponatremia, hiperkalemia, acidosis y escroto hiperpigmentado = crisis de pérdida de sal por hiperplasia suprarrenal congénita: salina 0.9% + hidrocortisona IV.\n\n### ¿Qué está ocurriendo realmente?\nEl déficit de 21-hidroxilasa impide producir cortisol y aldosterona. Sin aldosterona, el riñón pierde sodio y retiene potasio; sin cortisol, no hay respuesta al estrés. El exceso de ACTH estimula los andrógenos (virilización en niñas) y la pigmentación de la piel. En los varones los genitales son normales, por eso el diagnóstico se retrasa hasta la crisis, hacia la segunda semana de vida.\n\n### ¿Por qué la opción A es la respuesta correcta?\nLa prioridad es el choque: bolos de 20 mL/kg de salina 0.9% y glucosa si hay hipoglucemia. La hidrocortisona IV en dosis de estrés (50-100 mg/m²) reemplaza el cortisol y, en dosis altas, tiene efecto mineralocorticoide. Luego se añade fludrocortisona y sal oral.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: El cariotipo y la 17-hidroxiprogesterona confirman el diagnóstico, pero retrasar reanimación hídrica y esteroidea en un paciente chocado es letal.\n• Opción C: La galactosemia causa disfunción hepática e ictericia, pero no explica la triada de crisis pierda-sal con hiperpigmentación escrotal.\n• Opción D: El SIADH cursa con normovolemia o hipervolemia y normokalemia; aquí hay deshidratación severa e hiperkalemia por hipoaldosteronismo.\n\n### La trampa del examen\nPensar en SIADH por la hiponatremia: el SIADH no produce hiperkalemia, acidosis ni choque. Tampoco es galactosemia, que da ictericia, falla hepática y cataratas.\n\n### Perlas de examen\n• El tamizaje neonatal mide la 17-hidroxiprogesterona (elevada en el déficit de 21-hidroxilasa).\n• Tomar 17-OH progesterona, cortisol, ACTH y renina antes de la hidrocortisona, sin retrasarla.\n• La hiperkalemia suele mejorar con salina e hidrocortisona; tratar con las medidas habituales si hay cambios en el ECG.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNeonato varón de 1-3 semanas con choque, hiponatremia, hiperkalemia, acidosis y escroto hiperpigmentado = crisis de pérdida de sal por hiperplasia suprarrenal congénita: salina 0.9% + hidrocortisona IV.\n\n### ¿Qué está ocurriendo realmente?\nEl déficit de 21-hidroxilasa impide producir cortisol y aldosterona. Sin aldosterona, el riñón pierde sodio y retiene potasio; sin cortisol, no hay respuesta al estrés. El exceso de ACTH estimula los andrógenos (virilización en niñas) y la pigmentación de la piel. En los varones los genitales son normales, por eso el diagnóstico se retrasa hasta la crisis, hacia la segunda semana de vida.\n\n### ¿Por qué la opción D es la respuesta correcta?\nLa prioridad es el choque: bolos de 20 mL/kg de salina 0.9% y glucosa si hay hipoglucemia. La hidrocortisona IV en dosis de estrés (50-100 mg/m²) reemplaza el cortisol y, en dosis altas, tiene efecto mineralocorticoide. Luego se añade fludrocortisona y sal oral.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: El cariotipo y la 17-hidroxiprogesterona confirman el diagnóstico, pero retrasar reanimación hídrica y esteroidea en un paciente chocado es letal.\n• Opción C: La galactosemia causa disfunción hepática e ictericia, pero no explica la triada de crisis pierda-sal con hiperpigmentación escrotal.\n• Opción A: El SIADH cursa con normovolemia o hipervolemia y normokalemia; aquí hay deshidratación severa e hiperkalemia por hipoaldosteronismo.\n\n### La trampa del examen\nPensar en SIADH por la hiponatremia: el SIADH no produce hiperkalemia, acidosis ni choque. Tampoco es galactosemia, que da ictericia, falla hepática y cataratas.\n\n### Perlas de examen\n• El tamizaje neonatal mide la 17-hidroxiprogesterona (elevada en el déficit de 21-hidroxilasa).\n• Tomar 17-OH progesterona, cortisol, ACTH y renina antes de la hidrocortisona, sin retrasarla.\n• La hiperkalemia suele mejorar con salina e hidrocortisona; tratar con las medidas habituales si hay cambios en el ECG.",
   },
   {
     id: "ucc-conv-2025-07-05-12",
@@ -116,14 +116,14 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Hospitalizar al paciente de inmediato e iniciar monoterapia intravenosa empírica con Cefepime dentro de la primera hora del ingreso.",
+        text: "Iniciar terapia combinada endovenosa con Vancomicina más Piperacilina/Tazobactam por la presencia del catéter venoso central.",
+        distractorProfile: "premature_glycopeptide_use",
+        incorrectFeedback: "Sin eritema, secreción ni choque séptico, el catéter no justifica vancomicina empírica inicial por riesgo de resistencia.",
       },
       {
         id: "C",
         label: "C",
-        text: "Iniciar terapia combinada endovenosa con Vancomicina más Piperacilina/Tazobactam por la presencia del catéter venoso central.",
-        distractorProfile: "premature_glycopeptide_use",
-        incorrectFeedback: "Sin eritema, secreción ni choque séptico, el catéter no justifica vancomicina empírica inicial por riesgo de resistencia.",
+        text: "Hospitalizar al paciente de inmediato e iniciar monoterapia intravenosa empírica con Cefepime dentro de la primera hora del ingreso.",
       },
       {
         id: "D",
@@ -133,7 +133,7 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Sin neutrófilos, la bacteriemia progresa a choque en horas; esperar cultivos antes de medicar es mala praxis.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente cursa con un cuadro de Neutropenia Febril de alto riesgo. El antecedente de quimioterapia para leucemia mieloide aguda y un conteo de neutrófilos < 100/mm³ lo clasifican automáticamente como alto riesgo (o una escala MASCC < 21), requiriendo hospitalización y manejo antibiótico empírico de amplio espectro endovenoso con cobertura obligatoria contra Pseudomonas aeruginosa. La monoterapia con una cefalosporina de cuarta generación (Cefepime) o un carbapenémico es el estándar de oro. El antibiótico debe administrarse de forma urgente dentro de la primera hora de la consulta (\"la hora de oro\"), pues la mortalidad aumenta drásticamente por cada hora de retraso.",
     keyPoints: [
       "Paciente oncológico post-quimioterapia con fiebre (un pico ≥ 38.3°C o ≥ 38.0°C por una hora) + Neutrófilos < 500/mm³.",
@@ -141,7 +141,7 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       "Estabilidad hemodinámica inicial sin foco de piel evidente.",
       "Neutropenia febril de alto riesgo; manejo intrahospitalario urgente con Cefepime o Piperacilina/Tazobactam (Monoterapia antipseudomónica).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNeutropenia febril de alto riesgo (quimioterapia por leucemia, neutrófilos < 100) = hospitalizar + betalactámico antipseudomónico IV dentro de la primera hora.\n\n### ¿Qué está ocurriendo realmente?\nSin neutrófilos, el paciente no puede contener una infección ni formar pus, así que la fiebre puede ser el único signo de una bacteriemia que evoluciona a choque séptico en horas. La neutropenia profunda y prolongada tras la quimioterapia de una leucemia aguda define el alto riesgo.\n\n### ¿Por qué la opción B es la respuesta correcta?\nEl estándar es monoterapia empírica con un betalactámico con cobertura contra Pseudomonas: cefepime, piperacilina-tazobactam o un carbapenémico, tras tomar hemocultivos (central y periférico) y sin esperar resultados. La mortalidad aumenta con cada hora de retraso.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La estabilidad hemodinámica no quita el alto riesgo de neutropenia profunda (<100) en LMA; la terapia oral ambulatoria está contraindicada.\n• Opción C: Sin eritema, secreción ni choque séptico, el catéter no justifica vancomicina empírica inicial por riesgo de resistencia.\n• Opción D: Sin neutrófilos, la bacteriemia progresa a choque en horas; esperar cultivos antes de medicar es mala praxis.\n\n### La trampa del examen\nAgregar vancomicina de rutina por tener un catéter. Solo se añade si hay inestabilidad hemodinámica, infección evidente del catéter o de piel, neumonía, colonización por SAMR o hemocultivos con grampositivos.\n\n### Perlas de examen\n• Neutropenia febril: temperatura ≥ 38.3 °C (o ≥ 38 °C sostenida 1 hora) con neutrófilos < 500.\n• Escala MASCC ≥ 21: bajo riesgo, posible manejo oral ambulatorio (ciprofloxacino + amoxicilina-clavulánico).\n• Agregar antifúngico si la fiebre persiste 4-7 días pese al antibiótico.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNeutropenia febril de alto riesgo (quimioterapia por leucemia, neutrófilos < 100) = hospitalizar + betalactámico antipseudomónico IV dentro de la primera hora.\n\n### ¿Qué está ocurriendo realmente?\nSin neutrófilos, el paciente no puede contener una infección ni formar pus, así que la fiebre puede ser el único signo de una bacteriemia que evoluciona a choque séptico en horas. La neutropenia profunda y prolongada tras la quimioterapia de una leucemia aguda define el alto riesgo.\n\n### ¿Por qué la opción C es la respuesta correcta?\nEl estándar es monoterapia empírica con un betalactámico con cobertura contra Pseudomonas: cefepime, piperacilina-tazobactam o un carbapenémico, tras tomar hemocultivos (central y periférico) y sin esperar resultados. La mortalidad aumenta con cada hora de retraso.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La estabilidad hemodinámica no quita el alto riesgo de neutropenia profunda (<100) en LMA; la terapia oral ambulatoria está contraindicada.\n• Opción B: Sin eritema, secreción ni choque séptico, el catéter no justifica vancomicina empírica inicial por riesgo de resistencia.\n• Opción D: Sin neutrófilos, la bacteriemia progresa a choque en horas; esperar cultivos antes de medicar es mala praxis.\n\n### La trampa del examen\nAgregar vancomicina de rutina por tener un catéter. Solo se añade si hay inestabilidad hemodinámica, infección evidente del catéter o de piel, neumonía, colonización por SAMR o hemocultivos con grampositivos.\n\n### Perlas de examen\n• Neutropenia febril: temperatura ≥ 38.3 °C (o ≥ 38 °C sostenida 1 hora) con neutrófilos < 500.\n• Escala MASCC ≥ 21: bajo riesgo, posible manejo oral ambulatorio (ciprofloxacino + amoxicilina-clavulánico).\n• Agregar antifúngico si la fiebre persiste 4-7 días pese al antibiótico.",
   },
   {
     id: "ucc-conv-2025-07-05-14",
@@ -207,7 +207,9 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar Recambio Plasmático Terapéutico (plasmaféresis) de urgencia asociado a corticosteroides sistémicos.",
+        text: "Solicitar de manera urgente un aspirado y biopsia de médula ósea para descartar leucemia aguda.",
+        distractorProfile: "unnecessary_diagnostic_delay",
+        incorrectFeedback: "Los esquizocitos orientan a daño intravascular, no medular; retrasar plasmaféresis por aspirado de MO aumenta la mortalidad.",
       },
       {
         id: "C",
@@ -219,12 +221,10 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Solicitar de manera urgente un aspirado y biopsia de médula ósea para descartar leucemia aguda.",
-        distractorProfile: "unnecessary_diagnostic_delay",
-        incorrectFeedback: "Los esquizocitos orientan a daño intravascular, no medular; retrasar plasmaféresis por aspirado de MO aumenta la mortalidad.",
+        text: "Iniciar Recambio Plasmático Terapéutico (plasmaféresis) de urgencia asociado a corticosteroides sistémicos.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente presenta la pentada clásica (aunque solo se requiere la díada de anemia hemolítica microangiopática y trombocitopenia sin otra causa evidente) de la Púrpura Trombocitopénica Trombótica (PTT): anemia hemolítica no inmune (Coombs negativo con esquizocitos y LDH muy elevada), trombocitopenia severa, síntomas neurológicos fluctuantes, fiebre y disfunción renal leve, con tiempos de coagulación normales (lo que descarta CID). La PTT es una emergencia hematológica con mortalidad >90% sin tratamiento. El recambio plasmático (PEX) debe iniciarse de inmediato para remover los autoanticuerpos contra ADAMTS13 y aportar la enzima faltante, frenando la microtrombosis diseminada.",
     keyPoints: [
       "Anemia severa + Trombocitopenia marcada + Esquizocitos en frotis periférico.",
@@ -232,7 +232,7 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       "Alteración neurológica fluctuante, fiebre o falla renal.",
       "Púrpura Trombocitopénica Trombótica (PTT); el tratamiento es Plasmaféresis urgente + Esteroides. ¡Transfusión de plaquetas contraindicada!",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nAnemia hemolítica con esquizocitos + Coombs negativo + plaquetas muy bajas + tiempos de coagulación normales = PTT: plasmaféresis urgente + corticoides.\n\n### ¿Qué está ocurriendo realmente?\nEn la PTT un autoanticuerpo inhibe la ADAMTS13, la enzima que corta los multímeros grandes del factor de von Willebrand. Esos multímeros atrapan plaquetas y forman microtrombos en el cerebro y el riñón; los glóbulos rojos se fragmentan al pasar (esquizocitos, LDH alta, bilirrubina indirecta y reticulocitos altos). Como la cascada de coagulación no se consume, el TP y el TPTa son normales, a diferencia de la CID.\n\n### ¿Por qué la opción B es la respuesta correcta?\nEl recambio plasmático retira el autoanticuerpo y aporta ADAMTS13 del plasma del donante; redujo la mortalidad de más del 90% a cerca del 10-20%. Se combina con corticoides y, según disponibilidad, rituximab y caplacizumab.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La transfusión de plaquetas está contraindicada en PTT por aumentar la agregación microvascular trombótica en órganos diana.\n• Opción C: La IGIV es pilar de PTI, pero en PTT el problema es déficit de ADAMTS13 por inhibidores; la IGIV no detiene la microangiopatía.\n• Opción D: Los esquizocitos orientan a daño intravascular, no medular; retrasar plasmaféresis por aspirado de MO aumenta la mortalidad.\n\n### La trampa del examen\nTransfundir plaquetas: aporta más sustrato a los microtrombos y se asocia a eventos trombóticos y muerte. Solo se usan si hay sangrado que amenaza la vida.\n\n### Perlas de examen\n• La escala PLASMIC estima la probabilidad de déficit grave de ADAMTS13.\n• No es necesario tener la pentada completa: basta anemia microangiopática + trombocitopenia sin otra causa.\n• Tomar la muestra de ADAMTS13 antes del primer recambio, sin retrasarlo.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nAnemia hemolítica con esquizocitos + Coombs negativo + plaquetas muy bajas + tiempos de coagulación normales = PTT: plasmaféresis urgente + corticoides.\n\n### ¿Qué está ocurriendo realmente?\nEn la PTT un autoanticuerpo inhibe la ADAMTS13, la enzima que corta los multímeros grandes del factor de von Willebrand. Esos multímeros atrapan plaquetas y forman microtrombos en el cerebro y el riñón; los glóbulos rojos se fragmentan al pasar (esquizocitos, LDH alta, bilirrubina indirecta y reticulocitos altos). Como la cascada de coagulación no se consume, el TP y el TPTa son normales, a diferencia de la CID.\n\n### ¿Por qué la opción D es la respuesta correcta?\nEl recambio plasmático retira el autoanticuerpo y aporta ADAMTS13 del plasma del donante; redujo la mortalidad de más del 90% a cerca del 10-20%. Se combina con corticoides y, según disponibilidad, rituximab y caplacizumab.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La transfusión de plaquetas está contraindicada en PTT por aumentar la agregación microvascular trombótica en órganos diana.\n• Opción C: La IGIV es pilar de PTI, pero en PTT el problema es déficit de ADAMTS13 por inhibidores; la IGIV no detiene la microangiopatía.\n• Opción B: Los esquizocitos orientan a daño intravascular, no medular; retrasar plasmaféresis por aspirado de MO aumenta la mortalidad.\n\n### La trampa del examen\nTransfundir plaquetas: aporta más sustrato a los microtrombos y se asocia a eventos trombóticos y muerte. Solo se usan si hay sangrado que amenaza la vida.\n\n### Perlas de examen\n• La escala PLASMIC estima la probabilidad de déficit grave de ADAMTS13.\n• No es necesario tener la pentada completa: basta anemia microangiopática + trombocitopenia sin otra causa.\n• Tomar la muestra de ADAMTS13 antes del primer recambio, sin retrasarlo.",
   },
   {
     id: "ucc-conv-2025-07-05-16",
@@ -246,14 +246,14 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Suspender inmediatamente la prednisolona oral de forma abrupta y remitir para laparotomía exploratoria urgente por sospecha de apendicitis perforada.",
-        distractorProfile: "surgical_bias_and_adrenal_crisis",
-        incorrectFeedback: "La cirugía innecesaria empeora el pronóstico y suspender esteroides bruscamente tras 3 semanas genera insuficiencia suprarrenal aguda.",
+        text: "Mantener la terapia esteroidea e iniciar inmediatamente cobertura antibiótica empírica intravenosa con una cefalosporina de tercera generación (Cefotaxime o Ceftriaxona).",
       },
       {
         id: "B",
         label: "B",
-        text: "Mantener la terapia esteroidea e iniciar inmediatamente cobertura antibiótica empírica intravenosa con una cefalosporina de tercera generación (Cefotaxime o Ceftriaxona).",
+        text: "Suspender inmediatamente la prednisolona oral de forma abrupta y remitir para laparotomía exploratoria urgente por sospecha de apendicitis perforada.",
+        distractorProfile: "surgical_bias_and_adrenal_crisis",
+        incorrectFeedback: "La cirugía innecesaria empeora el pronóstico y suspender esteroides bruscamente tras 3 semanas genera insuficiencia suprarrenal aguda.",
       },
       {
         id: "C",
@@ -270,14 +270,14 @@ export const UCC_CONV_2025_07_05_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La albúmina con furosemida maneja edema refractario, pero ante peritonitis la prioridad absoluta es el antibiótico.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "Los niños con Síndrome Nefrótico activo tienen una susceptibilidad drásticamente aumentada a infecciones bacterianas graves, siendo la Peritonitis Bacteriana Espontánea (PBE) la complicación infecciosa intraabdominal más común. Esto ocurre debido a la pérdida urinaria de inmunoglobulinas (IgG), factores del complemento (factor B) y la inmunosupresión farmacológica por los corticoides. El agente etiológico causal número uno es el Streptococcus pneumoniae. Ante la presencia de un abdomen agudo peritoneal en este contexto, se debe iniciar de inmediato antibióticos de amplio espectro de tipo cefalosporina de tercera generación. Los esteroides no se deben suspender abruptamente para evitar una crisis suprarrenal iatrogénica por supresión del eje.",
     keyPoints: [
       "Paciente pediátrico con síndrome nefrótico (particularmente en manejo con corticoides o ascitis activa).",
       "Cuadro de dolor abdominal agudo, fiebre y signos de irritación peritoneal (Blumberg positivo).",
       "Peritonitis Bacteriana Espontánea (PBE) por S. pneumoniae; el manejo requiere Ceftriaxona/Cefotaxime IV y NO suspender los esteroides de golpe.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño con síndrome nefrótico activo + fiebre + abdomen agudo peritoneal = peritonitis bacteriana espontánea (neumococo). Antibiótico IV ya (cefalosporina de 3.ª generación) y mantener el esteroide.\n\n### ¿Qué está ocurriendo realmente?\nEl niño nefrótico pierde por la orina IgG y factor B del complemento, lo que reduce la opsonización de las bacterias encapsuladas. Además tiene ascitis y recibe esteroides. Por eso hace peritonitis primaria, sobre todo por Streptococcus pneumoniae (y también E. coli).\n\n### ¿Por qué la opción B es la respuesta correcta?\nTras tomar hemocultivos y cultivo de líquido ascítico se inicia cefotaxima o ceftriaxona IV. La prednisolona no se suspende de golpe: el paciente tiene el eje suprarrenal suprimido y la suspensión brusca puede provocar una crisis suprarrenal.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La cirugía innecesaria empeora el pronóstico y suspender esteroides bruscamente tras 3 semanas genera insuficiencia suprarrenal aguda.\n• Opción C: Fiebre alta y Blumberg positivo indican proceso infeccioso peritoneal; aumentar inmunosupresión sin ATB lleva a sepsis abdominal.\n• Opción D: La albúmina con furosemida maneja edema refractario, pero ante peritonitis la prioridad absoluta es el antibiótico.\n\n### La trampa del examen\nAtribuir el cuadro a una recaída del nefrótico y subir el esteroide, o ir a laparotomía por sospecha de apendicitis sin valorar la peritonitis primaria.\n\n### Perlas de examen\n• Otras complicaciones del nefrótico: trombosis (pérdida de antitrombina III), hiperlipidemia e infecciones.\n• Vacunar contra neumococo y varicela a los niños con síndrome nefrótico.\n• La albúmina con furosemida se usa para el edema refractario, no para tratar una infección.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño con síndrome nefrótico activo + fiebre + abdomen agudo peritoneal = peritonitis bacteriana espontánea (neumococo). Antibiótico IV ya (cefalosporina de 3.ª generación) y mantener el esteroide.\n\n### ¿Qué está ocurriendo realmente?\nEl niño nefrótico pierde por la orina IgG y factor B del complemento, lo que reduce la opsonización de las bacterias encapsuladas. Además tiene ascitis y recibe esteroides. Por eso hace peritonitis primaria, sobre todo por Streptococcus pneumoniae (y también E. coli).\n\n### ¿Por qué la opción A es la respuesta correcta?\nTras tomar hemocultivos y cultivo de líquido ascítico se inicia cefotaxima o ceftriaxona IV. La prednisolona no se suspende de golpe: el paciente tiene el eje suprarrenal suprimido y la suspensión brusca puede provocar una crisis suprarrenal.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: La cirugía innecesaria empeora el pronóstico y suspender esteroides bruscamente tras 3 semanas genera insuficiencia suprarrenal aguda.\n• Opción C: Fiebre alta y Blumberg positivo indican proceso infeccioso peritoneal; aumentar inmunosupresión sin ATB lleva a sepsis abdominal.\n• Opción D: La albúmina con furosemida maneja edema refractario, pero ante peritonitis la prioridad absoluta es el antibiótico.\n\n### La trampa del examen\nAtribuir el cuadro a una recaída del nefrótico y subir el esteroide, o ir a laparotomía por sospecha de apendicitis sin valorar la peritonitis primaria.\n\n### Perlas de examen\n• Otras complicaciones del nefrótico: trombosis (pérdida de antitrombina III), hiperlipidemia e infecciones.\n• Vacunar contra neumococo y varicela a los niños con síndrome nefrótico.\n• La albúmina con furosemida se usa para el edema refractario, no para tratar una infección.",
   },
   {
     id: "ucc-conv-2025-07-05-17",

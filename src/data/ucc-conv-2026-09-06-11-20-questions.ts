@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Antibioticoterapia empírica de amplio espectro, asumiendo una infección bacteriana oculta como causa del cuadro.",
-        distractorProfile: "wrong_etiologic_category",
-        incorrectFeedback: "Kawasaki es una vasculitis, no una infección bacteriana; los antibióticos no tienen ningún efecto sobre el proceso inflamatorio vascular subyacente y su uso solo retrasa el reconocimiento y tratamiento oportuno con IGIV.",
+        text: "Inmunoglobulina Intravenosa (IGIV) en dosis única alta, más Ácido Acetilsalicílico (Aspirina) en dosis antiinflamatoria.",
       },
       {
         id: "B",
         label: "B",
-        text: "Inmunoglobulina Intravenosa (IGIV) en dosis única alta, más Ácido Acetilsalicílico (Aspirina) en dosis antiinflamatoria.",
+        text: "Antibioticoterapia empírica de amplio espectro, asumiendo una infección bacteriana oculta como causa del cuadro.",
+        distractorProfile: "wrong_etiologic_category",
+        incorrectFeedback: "Kawasaki es una vasculitis, no una infección bacteriana; los antibióticos no tienen ningún efecto sobre el proceso inflamatorio vascular subyacente y su uso solo retrasa el reconocimiento y tratamiento oportuno con IGIV.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La anticoagulación plena se reserva para aneurismas coronarios grandes o gigantes con alto riesgo trombótico documentado; una dilatación leve inicial se maneja con el tratamiento estándar (IGIV + Aspirina) y seguimiento ecocardiográfico estrecho, no con anticoagulación agresiva de entrada.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con **Enfermedad de Kawasaki**, una vasculitis sistémica pediátrica de causa desconocida que afecta preferentemente vasos de mediano calibre, siendo su complicación más temida el desarrollo de **aneurismas de las arterias coronarias**. El diagnóstico es clínico, requiriendo fiebre ≥5 días más al menos 4 de los siguientes: conjuntivitis bilateral no purulenta, cambios orofaríngeos (labios fisurados, lengua aframbuesada), exantema polimorfo, cambios en extremidades (eritema/edema palmoplantar, descamación tardía) y adenopatía cervical. El tratamiento de primera línea, administrado idealmente dentro de los primeros 10 días de fiebre, es la **Inmunoglobulina Intravenosa (IGIV) en dosis única alta**, que ha demostrado reducir dramáticamente la incidencia de aneurismas coronarios, combinada con **Aspirina** en dosis antiinflamatoria inicial (que luego se reduce a dosis antiagregante una vez resuelta la fiebre).",
     keyPoints: [
     "Niño con fiebre ≥5 días + conjuntivitis bilateral + cambios orofaríngeos + exantema + cambios en manos/pies + adenopatía cervical.",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Corrección de la deshidratación y de las alteraciones hidroelectrolíticas (alcalosis, hipokalemia) antes de cualquier cirugía.",
+        text: "Prueba terapéutica con inhibidores de bomba de protones durante 2 semanas antes de considerar la cirugía.",
+        distractorProfile: "wrong_pharmacologic_approach",
+        incorrectFeedback: "El mecanismo de la estenosis pilórica es una obstrucción mecánica por hipertrofia de la capa muscular circular del píloro, no hiperacidez gástrica; los inhibidores de bomba no resuelven la obstrucción y solo retrasan el tratamiento definitivo.",
       },
       {
         id: "C",
         label: "C",
-        text: "Prueba terapéutica con inhibidores de bomba de protones durante 2 semanas antes de considerar la cirugía.",
-        distractorProfile: "wrong_pharmacologic_approach",
-        incorrectFeedback: "El mecanismo de la estenosis pilórica es una obstrucción mecánica por hipertrofia de la capa muscular circular del píloro, no hiperacidez gástrica; los inhibidores de bomba no resuelven la obstrucción y solo retrasan el tratamiento definitivo.",
+        text: "Corrección de la deshidratación y de las alteraciones hidroelectrolíticas (alcalosis, hipokalemia) antes de cualquier cirugía.",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Aunque la ecografía abdominal (visualizando el grosor y longitud del músculo pilórico) es el estudio confirmatorio de elección, obtenerla no exime de la corrección hidroelectrolítica obligatoria antes de la cirugía definitiva.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la estenosis del píloro.\n\nLa clave no es operar de inmediato.\nLa clave es:\nLactante de 3-6 semanas con vómito en proyectil no bilioso + hambre tras vomitar + oliva palpable + alcalosis hipoclorémica e hipopotasémica = estenosis del píloro: corregir líquidos y electrolitos antes de la piloromiotomía.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 5 semanas, varón.\n- Vómito en proyectil, no bilioso, tras cada toma.\n- Hambre después de vomitar.\n- Pérdida de peso.\n- Oliva palpable en el epigastrio.\n- Alcalosis metabólica hipoclorémica e hipopotasémica.\n\nEsto corresponde a:\nEstenosis hipertrófica del píloro.\n\nRecordemos la enfermedad:\n• Engrosamiento del músculo del píloro.\n• Más frecuente en varones primogénitos.\n• Se pierde ácido clorhídrico: alcalosis hipoclorémica.\n• El riñón pierde potasio: hipopotasemia.\n• Operar con alcalosis aumenta el riesgo de apnea posoperatoria.\n• Ecografía: músculo de 3 mm o más y canal de 15 mm o más.\n\nPor lo tanto:\nSe suspende la vía oral, se repone con solución salina y cloruro de potasio y, una vez corregidos los electrolitos, se hace la piloromiotomía.\n\n¿Por qué la opción B es la respuesta correcta?\nCorregir la alcalosis antes de operar reduce las complicaciones anestésicas.\n\n¿Por qué fallan las otras opciones?\n- Opción A (cirugía inmediata): aumenta el riesgo de apnea y arritmias.\n- Opción C (inhibidores de bomba): no resuelven la obstrucción mecánica.\n- Opción D (ecografía sin corregir): el diagnóstico es importante, pero lo urgente es corregir.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Obstrucción = cirugía urgente.\"\nPero el examen exige priorizar:\nLa corrección metabólica.\nEl dato decisivo es:\nAlcalosis hipoclorémica e hipopotasémica.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar con ecografía.\n2. Suspender la vía oral.\n3. Solución salina y potasio.\n4. Corregir la alcalosis.\n5. Piloromiotomía.\n\nPerlas de examen\n✅ Vómito en proyectil no bilioso.\n✅ Oliva palpable.\n✅ Alcalosis hipoclorémica e hipopotasémica.\n✅ Primero corregir.\n✅ Piloromiotomía de Ramstedt.\n\nReferencias\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• American Pediatric Surgical Association: Hypertrophic pyloric stenosis review.\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la estenosis del píloro.\n\nLa clave no es operar de inmediato.\nLa clave es:\nLactante de 3-6 semanas con vómito en proyectil no bilioso + hambre tras vomitar + oliva palpable + alcalosis hipoclorémica e hipopotasémica = estenosis del píloro: corregir líquidos y electrolitos antes de la piloromiotomía.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 5 semanas, varón.\n- Vómito en proyectil, no bilioso, tras cada toma.\n- Hambre después de vomitar.\n- Pérdida de peso.\n- Oliva palpable en el epigastrio.\n- Alcalosis metabólica hipoclorémica e hipopotasémica.\n\nEsto corresponde a:\nEstenosis hipertrófica del píloro.\n\nRecordemos la enfermedad:\n• Engrosamiento del músculo del píloro.\n• Más frecuente en varones primogénitos.\n• Se pierde ácido clorhídrico: alcalosis hipoclorémica.\n• El riñón pierde potasio: hipopotasemia.\n• Operar con alcalosis aumenta el riesgo de apnea posoperatoria.\n• Ecografía: músculo de 3 mm o más y canal de 15 mm o más.\n\nPor lo tanto:\nSe suspende la vía oral, se repone con solución salina y cloruro de potasio y, una vez corregidos los electrolitos, se hace la piloromiotomía.\n\n¿Por qué la opción C es la respuesta correcta?\nCorregir la alcalosis antes de operar reduce las complicaciones anestésicas.\n\n¿Por qué fallan las otras opciones?\n- Opción A (cirugía inmediata): aumenta el riesgo de apnea y arritmias.\n- Opción B (inhibidores de bomba): no resuelven la obstrucción mecánica.\n- Opción D (ecografía sin corregir): el diagnóstico es importante, pero lo urgente es corregir.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Obstrucción = cirugía urgente.\"\nPero el examen exige priorizar:\nLa corrección metabólica.\nEl dato decisivo es:\nAlcalosis hipoclorémica e hipopotasémica.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar con ecografía.\n2. Suspender la vía oral.\n3. Solución salina y potasio.\n4. Corregir la alcalosis.\n5. Piloromiotomía.\n\nPerlas de examen\n✅ Vómito en proyectil no bilioso.\n✅ Oliva palpable.\n✅ Alcalosis hipoclorémica e hipopotasémica.\n✅ Primero corregir.\n✅ Piloromiotomía de Ramstedt.\n\nReferencias\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• American Pediatric Surgical Association: Hypertrophic pyloric stenosis review.\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con **Estenosis Hipertrófica del Píloro**, la causa quirúrgica más común de vómito en lactantes, típicamente entre las 2 y 8 semanas de vida, con predominio en varones primogénitos. El vómito no bilioso \"en proyectil\" tras cada toma, con hambre persistente y la palpación de la clásica \"oliva pilórica\", son el cuadro clásico. La obstrucción mecánica genera pérdida masiva de ácido clorhídrico gástrico por el vómito repetido, produciendo una **alcalosis metabólica hipoclorémica e hipokalémica** característica. Aunque el tratamiento definitivo es quirúrgico (piloromiotomía de Ramstedt), esta **NO es una emergencia quirúrgica inmediata**: el paso prioritario e indispensable es la **corrección de la deshidratación y de las alteraciones electrolíticas** con líquidos IV antes de llevar al paciente a cirugía, ya que operar con alcalosis e hipokalemia no corregidas aumenta significativamente el riesgo de apnea postoperatoria por depresión del centro respiratorio central.",
     keyPoints: [
     "Lactante de 2-8 semanas con vómito no bilioso \"en proyectil\" + \"oliva pilórica\" palpable + alcalosis metabólica hipoclorémica/hipokalémica.",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Desbridamiento quirúrgico radical y urgente de todo el tejido necrótico, simultáneo al inicio de antibióticos de amplio espectro y reanimación.",
+        text: "Tomografía computarizada de tejidos blandos para delimitar con precisión la extensión antes de decidir la conducta quirúrgica.",
+        distractorProfile: "unnecessary_imaging_delay",
+        incorrectFeedback: "En un paciente con signos clínicos claros de fascitis necrotizante y toxicidad sistémica, esperar una TAC retrasa peligrosamente el desbridamiento; el diagnóstico y la decisión quirúrgica deben basarse en la sospecha clínica, explorando quirúrgicamente si es necesario para confirmar.",
       },
       {
         id: "C",
@@ -125,12 +127,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Tomografía computarizada de tejidos blandos para delimitar con precisión la extensión antes de decidir la conducta quirúrgica.",
-        distractorProfile: "unnecessary_imaging_delay",
-        incorrectFeedback: "En un paciente con signos clínicos claros de fascitis necrotizante y toxicidad sistémica, esperar una TAC retrasa peligrosamente el desbridamiento; el diagnóstico y la decisión quirúrgica deben basarse en la sospecha clínica, explorando quirúrgicamente si es necesario para confirmar.",
+        text: "Desbridamiento quirúrgico radical y urgente de todo el tejido necrótico, simultáneo al inicio de antibióticos de amplio espectro y reanimación.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con **Fascitis Necrotizante**, una infección de tejidos blandos rápidamente progresiva y potencialmente mortal que se disemina a lo largo de los planos fasciales. Las claves diagnósticas clásicas son el **dolor desproporcionado** en relación con los hallazgos cutáneos iniciales (que pueden parecer engañosamente leves al inicio), la progresión rápida, bullas hemorrágicas, crepitación (gas en tejidos por bacterias productoras de gas, frecuentemente polimicrobianas incluyendo anaerobios) y toxicidad sistémica con inestabilidad hemodinámica. Esta es una **emergencia quirúrgica absoluta**: el retraso en el desbridamiento se asocia directamente con aumento de la mortalidad, ya que ningún antibiótico puede penetrar adecuadamente el tejido necrótico y avascular. La conducta correcta es el **desbridamiento quirúrgico radical y urgente** (frecuentemente requiere múltiples reintervenciones), iniciado de forma simultánea con antibióticos de amplio espectro y reanimación hemodinámica agresiva, sin esperar estudios de imagen adicionales que solo retrasarían la cirugía.",
     keyPoints: [
       "Dolor DESPROPORCIONADO a los hallazgos cutáneos + progresión rápida + bullas hemorrágicas + crepitación/gas en tejidos.",
@@ -150,14 +150,14 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Placenta Previa; manejo expectante con reposo absoluto y vigilancia fetal continua sin necesidad de cesárea urgente.",
-        distractorProfile: "wrong_diagnosis_ignoring_pain_pattern",
-        incorrectFeedback: "La Placenta Previa se presenta clásicamente con sangrado INDOLORO y sin hipertonía uterina; el dolor continuo intenso y el útero \"leñoso\" descrito aquí son incompatibles con este diagnóstico y apuntan directamente al Abruptio Placentae.",
+        text: "Desprendimiento Prematuro de Placenta Normoinserta (Abruptio Placentae); cesárea de urgencia inmediata dado el compromiso fetal.",
       },
       {
         id: "B",
         label: "B",
-        text: "Desprendimiento Prematuro de Placenta Normoinserta (Abruptio Placentae); cesárea de urgencia inmediata dado el compromiso fetal.",
+        text: "Placenta Previa; manejo expectante con reposo absoluto y vigilancia fetal continua sin necesidad de cesárea urgente.",
+        distractorProfile: "wrong_diagnosis_ignoring_pain_pattern",
+        incorrectFeedback: "La Placenta Previa se presenta clásicamente con sangrado INDOLORO y sin hipertonía uterina; el dolor continuo intenso y el útero \"leñoso\" descrito aquí son incompatibles con este diagnóstico y apuntan directamente al Abruptio Placentae.",
       },
       {
         id: "C",
@@ -174,7 +174,7 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Vasa Previa se presenta típicamente con sangrado indoloro asociado a la ruptura de membranas y compromiso fetal agudo por hemorragia fetal directa, sin el hallazgo característico de útero hipertónico leñoso; además, realizar una amniocentesis retrasaría peligrosamente la resolución de una emergencia con bradicardia fetal ya establecida.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente cursa con un **Desprendimiento Prematuro de Placenta Normoinserta (Abruptio Placentae)**, una emergencia obstétrica en la que la placenta se separa de la pared uterina antes del parto, comprometiendo el intercambio de oxígeno feto-materno. Los factores de riesgo clásicos incluyen hipertensión (gestacional o crónica) y el consumo de cocaína (vasoconstrictor potente que puede desencadenar el desprendimiento súbitamente). El cuadro clínico característico es dolor abdominal intenso y CONTINUO (a diferencia del dolor intermitente del trabajo de parto normal), útero hipertónico \"leñoso\" que no se relaja, sangrado vaginal oscuro (aunque hasta un 20% puede ser un desprendimiento \"oculto\" sin sangrado externo visible), y compromiso fetal agudo evidenciado por la bradicardia sostenida. Ante el compromiso fetal documentado y la inestabilidad del cuadro, la conducta es la **cesárea de urgencia inmediata**, ya que cada minuto de retraso compromete gravemente el pronóstico fetal (y potencialmente materno, por el riesgo de coagulopatía de consumo asociada).",
     keyPoints: [
       "Sangrado vaginal + dolor abdominal CONTINUO (no cólico) + útero hipertónico \"leñoso\" que no se relaja.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Punción lumbar (esperando disociación albúmino-citológica); monitorización respiratoria estrecha e inicio de Inmunoglobulina IV o plasmaféresis.",
+        text: "Electromiografía únicamente como estudio confirmatorio; manejo ambulatorio con fisioterapia motora.",
+        distractorProfile: "underestimating_respiratory_risk",
+        incorrectFeedback: "Aunque la electromiografía es útil para apoyar el diagnóstico, el manejo ambulatorio es peligrosamente inadecuado en un paciente con debilidad progresiva y capacidad vital forzada ya reducida; este cuadro requiere hospitalización con monitorización respiratoria continua.",
       },
       {
         id: "C",
         label: "C",
-        text: "Electromiografía únicamente como estudio confirmatorio; manejo ambulatorio con fisioterapia motora.",
-        distractorProfile: "underestimating_respiratory_risk",
-        incorrectFeedback: "Aunque la electromiografía es útil para apoyar el diagnóstico, el manejo ambulatorio es peligrosamente inadecuado en un paciente con debilidad progresiva y capacidad vital forzada ya reducida; este cuadro requiere hospitalización con monitorización respiratoria continua.",
+        text: "Punción lumbar (esperando disociación albúmino-citológica); monitorización respiratoria estrecha e inicio de Inmunoglobulina IV o plasmaféresis.",
       },
       {
         id: "D",
@@ -218,8 +218,8 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El absceso epidural típicamente cursa con dolor de espalda localizado intenso, fiebre y progresión rápida a paraplejía con nivel sensitivo definido, no con el patrón ascendente simétrico y arreflexia generalizada característico de Guillain-Barré; además, no hay factores de riesgo infecciosos espinales descritos en la viñeta.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neurología porque evalúa el síndrome de Guillain-Barré con compromiso respiratorio.\n\nLa clave no es usar corticoides.\nLa clave es:\nDebilidad ascendente con arreflexia tras una diarrea = Guillain-Barré: punción lumbar (disociación albuminocitológica), vigilancia respiratoria estrecha e inmunoglobulina IV o plasmaféresis.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 24 años con diarrea hace 2 semanas.\n- Debilidad progresiva y ascendente de 4 días.\n- Dificultad para respirar profundo.\n- Fuerza 3/5 en las piernas y 4/5 en los brazos.\n- Arreflexia generalizada.\n- Sensibilidad y esfínteres normales.\n- Capacidad vital de 18 mL/kg.\n\nEsto corresponde a:\nSíndrome de Guillain-Barré con compromiso respiratorio incipiente.\n\nRecordemos la enfermedad:\n• Polirradiculoneuropatía autoinmune tras una infección (Campylobacter, virus).\n• Debilidad simétrica ascendente con arreflexia.\n• LCR: proteínas altas con pocas células.\n• Riesgos: falla respiratoria, disautonomía y disfagia.\n• Regla 20-30-40: capacidad vital menor de 20 mL/kg, presión inspiratoria máxima menos negativa que −30 o presión espiratoria máxima menor de 40 indican riesgo de intubación.\n\nPor lo tanto:\nSe hospitaliza en UCI, se mide la capacidad vital seriada, se inicia inmunoglobulina IV o plasmaféresis y se intuba si progresa la falla. Los corticoides no sirven.\n\n¿Por qué la opción B es la respuesta correcta?\nLa punción lumbar apoya el diagnóstico y el tratamiento inmunológico con vigilancia respiratoria es lo que salva al paciente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (resonancia cerebral y metilprednisolona): los corticoides no son eficaces.\n- Opción C (electromiografía y manejo ambulatorio): es peligroso con compromiso respiratorio.\n- Opción D (absceso epidural): tendría dolor de espalda y fiebre.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Debilidad = corticoides.\"\nPero el examen exige priorizar:\nEl tratamiento eficaz y el riesgo respiratorio.\nEl dato decisivo es:\nCapacidad vital de 18 mL/kg.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reconocer la debilidad ascendente con arreflexia.\n2. Punción lumbar.\n3. Medir la capacidad vital.\n4. Inmunoglobulina IV o plasmaféresis.\n5. UCI e intubación si es necesario.\n\nPerlas de examen\n✅ Disociación albuminocitológica.\n✅ Regla 20-30-40.\n✅ Inmunoglobulina IV o plasmaféresis.\n✅ Corticoides: no.\n✅ Antecedente: Campylobacter.\n\nReferencias\n• EAN/PNS Guideline on the management of Guillain-Barré syndrome (2023).\n• Leonhard SE, et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. Nat Rev Neurol (2019).\n• Adams y Victor. Principios de neurología.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neurología porque evalúa el síndrome de Guillain-Barré con compromiso respiratorio.\n\nLa clave no es usar corticoides.\nLa clave es:\nDebilidad ascendente con arreflexia tras una diarrea = Guillain-Barré: punción lumbar (disociación albuminocitológica), vigilancia respiratoria estrecha e inmunoglobulina IV o plasmaféresis.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 24 años con diarrea hace 2 semanas.\n- Debilidad progresiva y ascendente de 4 días.\n- Dificultad para respirar profundo.\n- Fuerza 3/5 en las piernas y 4/5 en los brazos.\n- Arreflexia generalizada.\n- Sensibilidad y esfínteres normales.\n- Capacidad vital de 18 mL/kg.\n\nEsto corresponde a:\nSíndrome de Guillain-Barré con compromiso respiratorio incipiente.\n\nRecordemos la enfermedad:\n• Polirradiculoneuropatía autoinmune tras una infección (Campylobacter, virus).\n• Debilidad simétrica ascendente con arreflexia.\n• LCR: proteínas altas con pocas células.\n• Riesgos: falla respiratoria, disautonomía y disfagia.\n• Regla 20-30-40: capacidad vital menor de 20 mL/kg, presión inspiratoria máxima menos negativa que −30 o presión espiratoria máxima menor de 40 indican riesgo de intubación.\n\nPor lo tanto:\nSe hospitaliza en UCI, se mide la capacidad vital seriada, se inicia inmunoglobulina IV o plasmaféresis y se intuba si progresa la falla. Los corticoides no sirven.\n\n¿Por qué la opción C es la respuesta correcta?\nLa punción lumbar apoya el diagnóstico y el tratamiento inmunológico con vigilancia respiratoria es lo que salva al paciente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (resonancia cerebral y metilprednisolona): los corticoides no son eficaces.\n- Opción B (electromiografía y manejo ambulatorio): es peligroso con compromiso respiratorio.\n- Opción D (absceso epidural): tendría dolor de espalda y fiebre.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Debilidad = corticoides.\"\nPero el examen exige priorizar:\nEl tratamiento eficaz y el riesgo respiratorio.\nEl dato decisivo es:\nCapacidad vital de 18 mL/kg.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reconocer la debilidad ascendente con arreflexia.\n2. Punción lumbar.\n3. Medir la capacidad vital.\n4. Inmunoglobulina IV o plasmaféresis.\n5. UCI e intubación si es necesario.\n\nPerlas de examen\n✅ Disociación albuminocitológica.\n✅ Regla 20-30-40.\n✅ Inmunoglobulina IV o plasmaféresis.\n✅ Corticoides: no.\n✅ Antecedente: Campylobacter.\n\nReferencias\n• EAN/PNS Guideline on the management of Guillain-Barré syndrome (2023).\n• Leonhard SE, et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. Nat Rev Neurol (2019).\n• Adams y Victor. Principios de neurología.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con **Síndrome de Guillain-Barré**, una polirradiculoneuropatía desmielinizante aguda autoinmune, frecuentemente desencadenada 1-3 semanas después de una infección gastrointestinal o respiratoria (clásicamente *Campylobacter jejuni* tras diarrea). El cuadro característico es debilidad ASCENDENTE y simétrica con **arreflexia**, sensibilidad relativamente preservada, y el riesgo más temido es la **falla respiratoria** por compromiso de los músculos respiratorios, motivo por el cual se debe monitorizar activamente la capacidad vital forzada (un valor menor a 20 mL/kg es una señal de alarma temprana de insuficiencia respiratoria inminente). El líquido cefalorraquídeo típicamente muestra **disociación albúmino-citológica** (proteínas elevadas con celularidad normal o mínimamente elevada). El tratamiento de elección es la **Inmunoglobulina Intravenosa (IGIV)** o la **plasmaféresis**, ambas con eficacia similar, iniciadas precozmente, junto con monitorización respiratoria estrecha en una unidad con capacidad de soporte ventilatorio inmediato si se requiere.",
     keyPoints: [
       "Debilidad ASCENDENTE simétrica + ARREFLEXIA generalizada, tras infección gastrointestinal o respiratoria reciente.",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Boerhaave (ruptura esofágica espontánea); esofagograma con contraste hidrosoluble (o TAC con contraste oral) para confirmar la perforación.",
+        text: "Tromboembolismo pulmonar masivo; angiotomografía de arterias pulmonares como estudio de elección.",
+        distractorProfile: "wrong_diagnosis_ignoring_temporal_sequence",
+        incorrectFeedback: "El TEP no explica el enfisema subcutáneo cervical ni la secuencia característica de dolor inmediatamente posterior al vómito forzado; estos hallazgos son mucho más específicos de una ruptura esofágica que de un evento tromboembólico pulmonar.",
       },
       {
         id: "C",
@@ -258,12 +260,10 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Tromboembolismo pulmonar masivo; angiotomografía de arterias pulmonares como estudio de elección.",
-        distractorProfile: "wrong_diagnosis_ignoring_temporal_sequence",
-        incorrectFeedback: "El TEP no explica el enfisema subcutáneo cervical ni la secuencia característica de dolor inmediatamente posterior al vómito forzado; estos hallazgos son mucho más específicos de una ruptura esofágica que de un evento tromboembólico pulmonar.",
+        text: "Síndrome de Boerhaave (ruptura esofágica espontánea); esofagograma con contraste hidrosoluble (o TAC con contraste oral) para confirmar la perforación.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un **Síndrome de Boerhaave**, una ruptura esofágica espontánea de espesor completo, causada por un aumento súbito y masivo de la presión intraesofágica durante el vómito forzado contra un cricofaríngeo que no se relaja adecuadamente (frecuentemente en el contexto de vómito inducido por alcohol). La tríada clásica (Tríada de Mackler) es vómito seguido de dolor torácico súbito intenso y enfisema subcutáneo. El contenido gástrico y la saliva contaminan el mediastino, generando una mediastinitis química y luego bacteriana rápidamente progresiva, con altísima mortalidad si el tratamiento se retrasa. Ante la sospecha, el estudio confirmatorio de elección es un **esofagograma con contraste hidrosoluble** (como Gastrografín, evitando el bario que es irritante si escapa al mediastino) o una TAC con contraste oral, que confirman la fuga esofágica y guían la decisión quirúrgica (reparación primaria, generalmente urgente).",
     keyPoints: [
       "Vómito intenso/forzado seguido INMEDIATAMENTE de dolor torácico súbito intenso + enfisema subcutáneo cervical.",
@@ -283,14 +283,14 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "No haberse realizado una angiotomografía suprarrenal antes de la cirugía para planear el abordaje quirúrgico.",
-        distractorProfile: "wrong_category_of_error",
-        incorrectFeedback: "Aunque la imagen preoperatoria es importante para la planeación quirúrgica, la inestabilidad hemodinámica extrema descrita se explica específicamente por un error farmacológico en la secuencia del bloqueo adrenérgico, no por la ausencia de un estudio de imagen.",
+        text: "No haber iniciado un bloqueo alfa-adrenérgico (ej. Fenoxibenzamina) ANTES del betabloqueador, permitiendo una vasoconstricción sin oposición.",
       },
       {
         id: "B",
         label: "B",
-        text: "No haber iniciado un bloqueo alfa-adrenérgico (ej. Fenoxibenzamina) ANTES del betabloqueador, permitiendo una vasoconstricción sin oposición.",
+        text: "No haberse realizado una angiotomografía suprarrenal antes de la cirugía para planear el abordaje quirúrgico.",
+        distractorProfile: "wrong_category_of_error",
+        incorrectFeedback: "Aunque la imagen preoperatoria es importante para la planeación quirúrgica, la inestabilidad hemodinámica extrema descrita se explica específicamente por un error farmacológico en la secuencia del bloqueo adrenérgico, no por la ausencia de un estudio de imagen.",
       },
       {
         id: "C",
@@ -307,7 +307,7 @@ export const UCC_CONV_2026_09_06_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La profilaxis antibiótica previene infecciones del sitio quirúrgico, pero no tiene ninguna relación fisiopatológica con las crisis hipertensivas y la inestabilidad hemodinámica que ocurren por liberación de catecolaminas durante la manipulación de un feocromocitoma inadecuadamente preparado.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presentaba un **Feocromocitoma**, un tumor secretor de catecolaminas (adrenalina y noradrenalina) que causa crisis hipertensivas severas, especialmente durante la manipulación quirúrgica del tumor (que libera catecolaminas almacenadas de forma masiva a la circulación). La regla de oro absoluta e innegociable en la preparación preoperatoria del feocromocitoma es iniciar **primero un bloqueo alfa-adrenérgico** (típicamente con Fenoxibenzamina, un alfabloqueante no selectivo e irreversible) durante al menos 10-14 días antes de la cirugía, y **solo después** añadir un betabloqueador si es necesario para controlar la taquicardia refleja. Si se administra un betabloqueador SIN bloqueo alfa previo, se bloquean los receptores beta-2 vasodilatadores mientras los receptores alfa vasoconstrictores quedan \"sin oposición\", generando una vasoconstricción extrema y periférica que puede desencadenar una **crisis hipertensiva catastrófica**, exactamente el escenario descrito en esta paciente.",
     keyPoints: [
     "Preparación preoperatoria de un Feocromocitoma con inestabilidad hemodinámica extrema intraoperatoria.",

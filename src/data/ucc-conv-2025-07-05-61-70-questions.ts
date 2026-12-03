@@ -63,14 +63,14 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Síndrome de Bartter.",
-        distractorProfile: "tubulopathy_overlap_trap",
-        incorrectFeedback: "El Bartter debuta en la lactancia con poliuria y retraso severo, y cursa con hipercalciuria, no hipocalciuria.",
+        text: "Síndrome de Gitelman.",
       },
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Gitelman.",
+        text: "Síndrome de Bartter.",
+        distractorProfile: "tubulopathy_overlap_trap",
+        incorrectFeedback: "El Bartter debuta en la lactancia con poliuria y retraso severo, y cursa con hipercalciuria, no hipocalciuria.",
       },
       {
         id: "C",
@@ -87,7 +87,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La ATR distal cursa con acidosis metabólica hiperclorémica, el opuesto de la alcalosis de este niño.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta una tubulopatía perdedora de sal autosómica recesiva. El Síndrome de Gitelman está causado por una mutación inactivante en el cotransportador de Sodio-Cloro (NCCT) en el túbulo contorneado distal, simulando el efecto crónico de un diurético tiazídico. Se diferencia clínicamente del Síndrome de Bartter (que afecta el asa de Henle imitando a la furosemida) en que Gitelman debuta de forma más tardía (etapa escolar o adolescencia), cursa con hipomagnesemia severa y presenta de manera característica hipocalciuria (debido al aumento de la reabsorción pasiva de calcio en el túbulo contorneado distal inducido por la inactivación del cotransportador).",
     keyPoints: [
       "Paciente pediátrico mayor o adulto joven con alcalosis metabólica, hipokalemia y normotensión arterial.",
@@ -95,7 +95,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       "Excreción de calcio en orina muy baja (hipocalciuria).",
       "Síndrome de Gitelman (daño en el túbulo contorneado distal, efecto tiazida).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nHipokalemia + alcalosis metabólica + hipomagnesemia + HIPOcalciuria con PA normal = síndrome de Gitelman.\n\n### ¿Qué está ocurriendo realmente?\nEn el Gitelman falla el cotransportador de sodio-cloro del túbulo distal (el sitio donde actúan las tiazidas). Se pierde sal, se activa la aldosterona y se eliminan potasio e hidrogeniones: hipokalemia y alcalosis con PA normal. Como con las tiazidas, aumenta la reabsorción de calcio (hipocalciuria) y se pierde magnesio.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa hipocalciuria y la hipomagnesemia son las claves que separan el Gitelman del Bartter. Suele diagnosticarse en niños mayores, adolescentes o adultos con calambres, debilidad o hallazgo casual. Se trata con suplementos de potasio y magnesio, y a veces con diuréticos ahorradores de potasio.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: El Bartter debuta en la lactancia con poliuria y retraso severo, y cursa con hipercalciuria, no hipocalciuria.\n• Opción C: El hiperaldosteronismo primario cursa invariablemente con hipertensión por expansión de volumen.\n• Opción D: La ATR distal cursa con acidosis metabólica hiperclorémica, el opuesto de la alcalosis de este niño.\n\n### La trampa del examen\nElegir Bartter: se parece a tomar furosemida (asa de Henle), se presenta antes (incluso prenatal con polihidramnios) y produce HIPERcalciuria y nefrocalcinosis.\n\n### Perlas de examen\n• Gitelman = 'como tiazida'; Bartter = 'como furosemida'.\n• Hiperaldosteronismo primario: hipokalemia y alcalosis CON hipertensión y renina baja.\n• Acidosis tubular distal: hipokalemia con acidosis metabólica hiperclorémica, no alcalosis.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nHipokalemia + alcalosis metabólica + hipomagnesemia + HIPOcalciuria con PA normal = síndrome de Gitelman.\n\n### ¿Qué está ocurriendo realmente?\nEn el Gitelman falla el cotransportador de sodio-cloro del túbulo distal (el sitio donde actúan las tiazidas). Se pierde sal, se activa la aldosterona y se eliminan potasio e hidrogeniones: hipokalemia y alcalosis con PA normal. Como con las tiazidas, aumenta la reabsorción de calcio (hipocalciuria) y se pierde magnesio.\n\n### ¿Por qué la opción A es la respuesta correcta?\nLa hipocalciuria y la hipomagnesemia son las claves que separan el Gitelman del Bartter. Suele diagnosticarse en niños mayores, adolescentes o adultos con calambres, debilidad o hallazgo casual. Se trata con suplementos de potasio y magnesio, y a veces con diuréticos ahorradores de potasio.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: El Bartter debuta en la lactancia con poliuria y retraso severo, y cursa con hipercalciuria, no hipocalciuria.\n• Opción C: El hiperaldosteronismo primario cursa invariablemente con hipertensión por expansión de volumen.\n• Opción D: La ATR distal cursa con acidosis metabólica hiperclorémica, el opuesto de la alcalosis de este niño.\n\n### La trampa del examen\nElegir Bartter: se parece a tomar furosemida (asa de Henle), se presenta antes (incluso prenatal con polihidramnios) y produce HIPERcalciuria y nefrocalcinosis.\n\n### Perlas de examen\n• Gitelman = 'como tiazida'; Bartter = 'como furosemida'.\n• Hiperaldosteronismo primario: hipokalemia y alcalosis CON hipertensión y renina baja.\n• Acidosis tubular distal: hipokalemia con acidosis metabólica hiperclorémica, no alcalosis.",
   },
   {
     id: "ucc-conv-2025-07-05-63",
@@ -116,7 +116,9 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar terapia de inducción inmunosupresora inmediata con pulsos intravenosos de Metilprednisolona seguidos de Ciclofosfamida o Rituximab.",
+        text: "Remitir de forma prioritaria a nefrología exclusivamente para inicio de hemodiálisis crónica ambulatoria.",
+        distractorProfile: "premature_abandonment",
+        incorrectFeedback: "Las semilunas celulares son agudas y potencialmente reversibles con inmunosupresión a tiempo; catalogar como ERC terminal es prematuro.",
       },
       {
         id: "C",
@@ -128,12 +130,10 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Remitir de forma prioritaria a nefrología exclusivamente para inicio de hemodiálisis crónica ambulatoria.",
-        distractorProfile: "premature_abandonment",
-        incorrectFeedback: "Las semilunas celulares son agudas y potencialmente reversibles con inmunosupresión a tiempo; catalogar como ERC terminal es prematuro.",
+        text: "Iniciar terapia de inducción inmunosupresora inmediata con pulsos intravenosos de Metilprednisolona seguidos de Ciclofosfamida o Rituximab.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta una variante extremadamente agresiva y rara de la Nefropatía por IgA (Enfermedad de Berger): una glomerulonefritis con semilunas (crecentérica) de rápido progreso, clínicamente evidenciada por la duplicación de la creatinina en poco tiempo y confirmada histológicamente por crescentes en >50% de los glomérulos. Aunque la Nefropatía por IgA estándar se trata de forma conservadora con bloqueo del SRAA e inhibidores de SGLT2 (y esteroides optimizados según el estudio TESTING si hay alto riesgo de progresión), la presencia de semilunas histológicas con deterioro rápido renal configura una Glomerulonefritis Rápidamente Progresiva (GNRP). El estándar de cuidado exige inmunosupresión agresiva idéntica al protocolo de vasculitis ANCA (Pulsos de metilprednisolona + Ciclofosfamida/Rituximab) para salvar la función del órgano.",
     keyPoints: [
       "Paciente con Nefropatía por IgA conocida o sospechada (hematuria sincrónica con faringitis).",
@@ -141,7 +141,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       "Biopsia con compromiso por semilunas o crescentes extracapilares > 50%.",
       "Variante crecentérica de IgA (GNRP); requiere de forma mandatoria inmunosupresión de inducción agresiva (Metilprednisolona + Ciclofosfamida).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la nefropatía IgA con semilunas.\n\nLa clave no es el tratamiento conservador.\nLa clave es:\nNefropatía IgA con semilunas en más del 50 % de glomérulos y falla renal rápida = forma rápidamente progresiva: pulsos de metilprednisolona y ciclofosfamida.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 24 años.\n- Hematuria con infecciones respiratorias.\n- Creatinina de 2,9.\n- Proteinuria y cilindros.\n- Biopsia: IgA con semilunas en 55 %.\n\nEsto corresponde a:\nNefropatía IgA rápidamente progresiva.\n\nRecordemos la enfermedad:\n• Hematuria a los pocos días de una infección.\n• Postestreptocócica: 2-3 semanas después.\n• Forma habitual: IECA o ARA II y SGLT2.\n• Con semilunas y falla rápida: tratar como vasculitis.\n\nPor lo tanto:\nSe dan pulsos de metilprednisolona y ciclofosfamida.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el tratamiento de la forma agresiva.\n\n¿Por qué fallan las otras opciones?\n- Opción A (conservador): es insuficiente.\n- Opción C (plasmaféresis): no es la primera.\n- Opción D (diálisis crónica): es prematura.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"IgA = benigna.\"\nPero el examen exige priorizar:\nLas semilunas.\nEl dato decisivo es:\nSemilunas en 55 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Biopsia.\n2. Pulsos.\n3. Ciclofosfamida.\n4. Soporte.\n5. Seguimiento.\n\nPerlas de examen\n✅ Hematuria con infección.\n✅ Semilunas: agresiva.\n✅ Pulsos.\n✅ Ciclofosfamida.\n✅ IECA en formas leves.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Rodrigues JC, et al. IgA Nephropathy. Clin J Am Soc Nephrol (2017).\n• Brenner y Rector. El riñón.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la nefropatía IgA con semilunas.\n\nLa clave no es el tratamiento conservador.\nLa clave es:\nNefropatía IgA con semilunas en más del 50 % de glomérulos y falla renal rápida = forma rápidamente progresiva: pulsos de metilprednisolona y ciclofosfamida.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 24 años.\n- Hematuria con infecciones respiratorias.\n- Creatinina de 2,9.\n- Proteinuria y cilindros.\n- Biopsia: IgA con semilunas en 55 %.\n\nEsto corresponde a:\nNefropatía IgA rápidamente progresiva.\n\nRecordemos la enfermedad:\n• Hematuria a los pocos días de una infección.\n• Postestreptocócica: 2-3 semanas después.\n• Forma habitual: IECA o ARA II y SGLT2.\n• Con semilunas y falla rápida: tratar como vasculitis.\n\nPor lo tanto:\nSe dan pulsos de metilprednisolona y ciclofosfamida.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el tratamiento de la forma agresiva.\n\n¿Por qué fallan las otras opciones?\n- Opción A (conservador): es insuficiente.\n- Opción B (diálisis crónica): es prematura.\n- Opción C (plasmaféresis): no es la primera.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"IgA = benigna.\"\nPero el examen exige priorizar:\nLas semilunas.\nEl dato decisivo es:\nSemilunas en 55 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Biopsia.\n2. Pulsos.\n3. Ciclofosfamida.\n4. Soporte.\n5. Seguimiento.\n\nPerlas de examen\n✅ Hematuria con infección.\n✅ Semilunas: agresiva.\n✅ Pulsos.\n✅ Ciclofosfamida.\n✅ IECA en formas leves.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Rodrigues JC, et al. IgA Nephropathy. Clin J Am Soc Nephrol (2017).\n• Brenner y Rector. El riñón.",
   },
   {
     id: "ucc-conv-2025-07-05-64",
@@ -155,14 +155,14 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Programar una videocolonoscopia total de urgencia bajo anestesia general para buscar pólipos juveniles.",
-        distractorProfile: "wrong_anatomic_site_investigation",
-        incorrectFeedback: "Los pólipos juveniles sangran escaso en estrías; la colonoscopia no visualiza el íleon proximal donde está el Meckel.",
+        text: "Realizar una gammagrafía con pertecnato de Tecnecio-99m (Meckel Scan).",
       },
       {
         id: "B",
         label: "B",
-        text: "Realizar una gammagrafía con pertecnato de Tecnecio-99m (Meckel Scan).",
+        text: "Programar una videocolonoscopia total de urgencia bajo anestesia general para buscar pólipos juveniles.",
+        distractorProfile: "wrong_anatomic_site_investigation",
+        incorrectFeedback: "Los pólipos juveniles sangran escaso en estrías; la colonoscopia no visualiza el íleon proximal donde está el Meckel.",
       },
       {
         id: "C",
@@ -179,7 +179,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Sin fiebre ni diarrea cólica sugestiva de enteritis, dar de alta a un niño con anemia aguda por sangrado masivo es negligencia.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta la descripción clínica clásica del Divertículo de Meckel complicado con sangrado: sangrado rectal masivo, intermitente e indoloro en un niño menor de 2 años (\"la regla de los dos\"). El divertículo de Meckel es un remanente del conducto onfalomesentérico que contiene tejido heterotópico, más comúnmente mucosa gástrica (50%). Esta mucosa gástrica ectópica produce ácido clorhídrico, el cual ulcera la mucosa ileal adyacente sana, provocando el sangrado profuso. El examen diagnóstico de elección (gold standard no invasivo) es la gammagrafía con pertecnato de Tecnecio-99m, el cual es captado selectivamente por las células mucosecretoras gástricas del divertículo, revelando su ubicación.",
     keyPoints: [
       "Niño pequeño (< 2-3 años) con hematoquecia o rectorragia masiva, macroscópica y COMPLETAMENTE INDOLORA.",
@@ -187,7 +187,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       "Anemia aguda secundaria con tiempos de coagulación normales.",
       "Divertículo de Meckel; el paso diagnóstico inicial de elección es la Gammagrafía con Tecnecio-99m.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño menor de 2 años con sangrado rectal abundante, indoloro e intermitente y abdomen normal = divertículo de Meckel: gammagrafía con tecnecio-99m (Meckel scan).\n\n### ¿Qué está ocurriendo realmente?\nEl divertículo de Meckel es un resto del conducto onfalomesentérico en el íleon. Puede contener mucosa gástrica ectópica que secreta ácido y ulcera la mucosa ileal vecina, produciendo un sangrado brusco, rojo o color ladrillo, sin dolor. La regla de los 2: 2% de la población, a 2 pies de la válvula ileocecal, 2 pulgadas de largo, síntomas antes de los 2 años.\n\n### ¿Por qué la opción B es la respuesta correcta?\nEl pertecnetato de tecnecio-99m es captado por la mucosa gástrica, incluida la ectópica, y muestra un foco en el abdomen. Es el estudio de elección. Si se confirma, o si la sospecha persiste con gammagrafía negativa, se hace laparoscopia con resección.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Los pólipos juveniles sangran escaso en estrías; la colonoscopia no visualiza el íleon proximal donde está el Meckel.\n• Opción C: La Angio-TC solo detecta sangrado muy activo (>0.5 mL/min) en el momento exacto y expone al lactante a alta radiación.\n• Opción D: Sin fiebre ni diarrea cólica sugestiva de enteritis, dar de alta a un niño con anemia aguda por sangrado masivo es negligencia.\n\n### La trampa del examen\nHacer una colonoscopia: no llega al íleon donde está el divertículo, y los pólipos juveniles suelen sangrar poco.\n\n### Perlas de examen\n• Los antagonistas H2 o los IBP aumentan la sensibilidad de la gammagrafía.\n• Complicaciones del Meckel: sangrado, obstrucción (invaginación, vólvulo) y diverticulitis.\n• En adultos, el Meckel suele dar obstrucción más que sangrado.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño menor de 2 años con sangrado rectal abundante, indoloro e intermitente y abdomen normal = divertículo de Meckel: gammagrafía con tecnecio-99m (Meckel scan).\n\n### ¿Qué está ocurriendo realmente?\nEl divertículo de Meckel es un resto del conducto onfalomesentérico en el íleon. Puede contener mucosa gástrica ectópica que secreta ácido y ulcera la mucosa ileal vecina, produciendo un sangrado brusco, rojo o color ladrillo, sin dolor. La regla de los 2: 2% de la población, a 2 pies de la válvula ileocecal, 2 pulgadas de largo, síntomas antes de los 2 años.\n\n### ¿Por qué la opción A es la respuesta correcta?\nEl pertecnetato de tecnecio-99m es captado por la mucosa gástrica, incluida la ectópica, y muestra un foco en el abdomen. Es el estudio de elección. Si se confirma, o si la sospecha persiste con gammagrafía negativa, se hace laparoscopia con resección.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: Los pólipos juveniles sangran escaso en estrías; la colonoscopia no visualiza el íleon proximal donde está el Meckel.\n• Opción C: La Angio-TC solo detecta sangrado muy activo (>0.5 mL/min) en el momento exacto y expone al lactante a alta radiación.\n• Opción D: Sin fiebre ni diarrea cólica sugestiva de enteritis, dar de alta a un niño con anemia aguda por sangrado masivo es negligencia.\n\n### La trampa del examen\nHacer una colonoscopia: no llega al íleon donde está el divertículo, y los pólipos juveniles suelen sangrar poco.\n\n### Perlas de examen\n• Los antagonistas H2 o los IBP aumentan la sensibilidad de la gammagrafía.\n• Complicaciones del Meckel: sangrado, obstrucción (invaginación, vólvulo) y diverticulitis.\n• En adultos, el Meckel suele dar obstrucción más que sangrado.",
   },
   {
     id: "ucc-conv-2025-07-05-65",
@@ -208,14 +208,14 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Realizar un ecocardiograma de estrés con Dobutamina a bajas dosis.",
+        text: "Solicitar una tomografía computarizada cardíaca para medición del score de calcio valvular aórtico de forma aislada.",
+        distractorProfile: "misapplied_alternative_modality",
+        incorrectFeedback: "El score de calcio es útil con FEVI conservada; con FEVI reducida, el reto con dobutamina es la primera línea obligatoria.",
       },
       {
         id: "C",
         label: "C",
-        text: "Solicitar una tomografía computarizada cardíaca para medición del score de calcio valvular aórtico de forma aislada.",
-        distractorProfile: "misapplied_alternative_modality",
-        incorrectFeedback: "El score de calcio es útil con FEVI conservada; con FEVI reducida, el reto con dobutamina es la primera línea obligatoria.",
+        text: "Realizar un ecocardiograma de estrés con Dobutamina a bajas dosis.",
       },
       {
         id: "D",
@@ -225,14 +225,14 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los betabloqueadores a dosis altas reducen aún más la inotropía de un ventrículo que falla en vencer la postcarga, precipitando choque.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente presenta un dilema diagnóstico clásico: Estenosis Aórtica de Bajo Flujo, Bajo Gradiente con FEVI reducida. Presenta un área valvular en rango severo (<1.0 cm²), pero un gradiente medio que no alcanza el umbral de severidad (debería ser ≥40 mmHg). Esto ocurre porque el ventrículo izquierdo está severamente dilatado y disfuncional (FEVI 32%), siendo incapaz de generar la fuerza (flujo) suficiente para abrir completamente una válvula rígida o para demostrar el gradiente real. El ecocardiograma de estrés con dobutamina a dosis bajas (hasta 20 mcg/kg/min) es el paso mandatorio para diferenciar entre: 1) Estenosis Aórtica Severa Verdadera (el área se mantiene fija <1.0 cm² y el gradiente sube >40 mmHg al aumentar el flujo) y 2) Pseudosevera (el ventrículo abre la válvula al recibir el inotrópico, demostrando un área real >1.0 cm²). Además, evalúa la presencia de reserva contráctil (aumento del volumen sistólico >20%).",
     keyPoints: [
       "Paciente con Estenosis Aórtica con Área Valvular < 1.0 cm² pero Gradiente Medio < 40 mmHg.",
       "Fracción de eyección del ventrículo izquierdo disminuida (FEVI < 50%).",
       "Estenosis Aórtica de Bajo Flujo / Bajo Gradiente clásica; requiere Ecocardiograma de estrés con Dobutamina para confirmar severidad real y evaluar reserva contráctil.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis aórtica con área < 1 cm² pero gradiente < 40 mmHg y FEVI baja = bajo flujo, bajo gradiente: ecocardiograma de estrés con dobutamina en dosis bajas para separar la estenosis grave verdadera de la seudoestenosis.\n\n### ¿Qué está ocurriendo realmente?\nCuando el ventrículo está débil (FEVI 32%), no logra abrir del todo una válvula que quizás no está tan estrecha, y tampoco genera un gradiente alto. Hay dos posibilidades: la válvula está realmente muy estrecha y el ventrículo falla por eso (estenosis grave verdadera), o la válvula es moderada y el ventrículo está enfermo por otra causa (seudoestenosis).\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa dobutamina aumenta la contractilidad y el flujo. Si el gradiente sube a ≥ 40 mmHg y el área sigue < 1 cm², la estenosis es grave verdadera y se reemplaza la válvula. Si el área aumenta por encima de 1 cm², es una seudoestenosis. Además evalúa la reserva contráctil, que pesa en el pronóstico quirúrgico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Operar sin diferenciar estenosis verdadera de pseudosevera expone a alta mortalidad si la falla es una miocardiopatía primaria.\n• Opción C: El score de calcio es útil con FEVI conservada; con FEVI reducida, el reto con dobutamina es la primera línea obligatoria.\n• Opción D: Los betabloqueadores a dosis altas reducen aún más la inotropía de un ventrículo que falla en vencer la postcarga, precipitando choque.\n\n### La trampa del examen\nDecidir la cirugía solo por el área o subestimar la estenosis por el gradiente bajo.\n\n### Perlas de examen\n• Estenosis aórtica grave: área < 1 cm², gradiente medio ≥ 40 mmHg, velocidad ≥ 4 m/s.\n• Si no hay reserva contráctil, el score de calcio por TC ayuda a definir la gravedad.\n• Tríada sintomática de la estenosis aórtica: angina, síncope y disnea.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nEstenosis aórtica con área < 1 cm² pero gradiente < 40 mmHg y FEVI baja = bajo flujo, bajo gradiente: ecocardiograma de estrés con dobutamina en dosis bajas para separar la estenosis grave verdadera de la seudoestenosis.\n\n### ¿Qué está ocurriendo realmente?\nCuando el ventrículo está débil (FEVI 32%), no logra abrir del todo una válvula que quizás no está tan estrecha, y tampoco genera un gradiente alto. Hay dos posibilidades: la válvula está realmente muy estrecha y el ventrículo falla por eso (estenosis grave verdadera), o la válvula es moderada y el ventrículo está enfermo por otra causa (seudoestenosis).\n\n### ¿Por qué la opción C es la respuesta correcta?\nLa dobutamina aumenta la contractilidad y el flujo. Si el gradiente sube a ≥ 40 mmHg y el área sigue < 1 cm², la estenosis es grave verdadera y se reemplaza la válvula. Si el área aumenta por encima de 1 cm², es una seudoestenosis. Además evalúa la reserva contráctil, que pesa en el pronóstico quirúrgico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Operar sin diferenciar estenosis verdadera de pseudosevera expone a alta mortalidad si la falla es una miocardiopatía primaria.\n• Opción B: El score de calcio es útil con FEVI conservada; con FEVI reducida, el reto con dobutamina es la primera línea obligatoria.\n• Opción D: Los betabloqueadores a dosis altas reducen aún más la inotropía de un ventrículo que falla en vencer la postcarga, precipitando choque.\n\n### La trampa del examen\nDecidir la cirugía solo por el área o subestimar la estenosis por el gradiente bajo.\n\n### Perlas de examen\n• Estenosis aórtica grave: área < 1 cm², gradiente medio ≥ 40 mmHg, velocidad ≥ 4 m/s.\n• Si no hay reserva contráctil, el score de calcio por TC ayuda a definir la gravedad.\n• Tríada sintomática de la estenosis aórtica: angina, síncope y disnea.",
   },
   {
     id: "ucc-conv-2025-07-05-66",
@@ -253,7 +253,9 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Vancomicina más Clindamicina intravenosas inmediatas.",
+        text: "Meropenem de forma aislada para cubrir bacilos Gram negativos intrahospitalarios.",
+        distractorProfile: "inappropriate_broad_spectrum",
+        incorrectFeedback: "El meropenem no cubre bien SAMR comunitario ni iguala la potencia antitoxina de la clindamicina.",
       },
       {
         id: "C",
@@ -265,12 +267,10 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Meropenem de forma aislada para cubrir bacilos Gram negativos intrahospitalarios.",
-        distractorProfile: "inappropriate_broad_spectrum",
-        incorrectFeedback: "El meropenem no cubre bien SAMR comunitario ni iguala la potencia antitoxina de la clindamicina.",
+        text: "Vancomicina más Clindamicina intravenosas inmediatas.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente presenta todos los criterios clínicos de un Síndrome de Choque Tóxico (SCT) Estafilocócico, clásicamente asociado al uso de tampones hiperabsorbentes en mujeres jóvenes (mediado por la toxina TSST-1 de Staphylococcus aureus). El manejo antibiótico empírico de esta emergencia requiere dos objetivos críticos: 1) Cobertura bactericida contra S. aureus, incluyendo cepas resistentes de la comunidad (SAMR) mediante el uso de Vancomicina y 2) Bloqueo de la síntesis de la toxina. La Clindamicina (un lincosamido que actúa en la subunidad ribosomal 50S) es obligatoria y mandatoria en el SCT porque apaga de forma inmediata la producción de la exotoxina bacteriana superantigénica, contrarrestando el \"efecto Eagle\" (la pérdida de eficacia de los beta-lactámicos en infecciones con alta carga bacteriana en fase estacionaria).",
     keyPoints: [
       "Paciente joven en choque con fiebre alta + eritrodermia macular difusa (quemadura solar).",
@@ -278,7 +278,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       "Afectación multiorgánica rápida con descamación palmoplantar posterior.",
       "Síndrome de Choque Tóxico por S. aureus; el tratamiento empírico exige Vancomicina + Clindamicina (esta última por su efecto antitoxina imprescindible).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de infectología porque evalúa el síndrome de choque tóxico.\n\nLa clave no es la ceftriaxona sola.\nLa clave es:\nChoque + fiebre + eritrodermia difusa + uso de tampones = choque tóxico estafilocócico: vancomicina + clindamicina y retirar el tampón.\n\n¿Qué está ocurriendo realmente?\nLa niña presenta:\n- 8 años.\n- Fiebre de 40 °C.\n- Choque.\n- Eritrodermia con palmas y plantas.\n- Ojos rojos y lengua de fresa.\n- Uso de tampones.\n\nEsto corresponde a:\nSíndrome de choque tóxico.\n\nRecordemos la enfermedad:\n• Toxina TSST-1 de S. aureus.\n• Actúa como superantígeno.\n• Clindamicina frena la producción de toxina.\n• Vancomicina cubre MRSA.\n• Descamación de palmas y plantas en 1-2 semanas.\n• Retirar el foco.\n\nPor lo tanto:\nSe retira el tampón, se reanima y se dan antibióticos.\n\n¿Por qué la opción B es la respuesta correcta?\nCubre el germen y frena la toxina.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ceftriaxona sola): no frena la toxina.\n- Opción C (penicilina y gentamicina): no cubre bien.\n- Opción D (meropenem): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Choque séptico = carbapenémico.\"\nPero el examen exige priorizar:\nLa toxina.\nEl dato decisivo es:\nTampones con eritrodermia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Retirar el foco.\n2. Reanimación.\n3. Vancomicina.\n4. Clindamicina.\n5. UCI.\n\nPerlas de examen\n✅ Tampones.\n✅ TSST-1.\n✅ Clindamicina.\n✅ Retirar el foco.\n✅ Descamación tardía.\n\nReferencias\n• CDC: Toxic Shock Syndrome (Other Than Streptococcal) case definition (2011).\n• IDSA: Practice Guidelines for Skin and Soft Tissue Infections (2014).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de infectología porque evalúa el síndrome de choque tóxico.\n\nLa clave no es la ceftriaxona sola.\nLa clave es:\nChoque + fiebre + eritrodermia difusa + uso de tampones = choque tóxico estafilocócico: vancomicina + clindamicina y retirar el tampón.\n\n¿Qué está ocurriendo realmente?\nLa niña presenta:\n- 8 años.\n- Fiebre de 40 °C.\n- Choque.\n- Eritrodermia con palmas y plantas.\n- Ojos rojos y lengua de fresa.\n- Uso de tampones.\n\nEsto corresponde a:\nSíndrome de choque tóxico.\n\nRecordemos la enfermedad:\n• Toxina TSST-1 de S. aureus.\n• Actúa como superantígeno.\n• Clindamicina frena la producción de toxina.\n• Vancomicina cubre MRSA.\n• Descamación de palmas y plantas en 1-2 semanas.\n• Retirar el foco.\n\nPor lo tanto:\nSe retira el tampón, se reanima y se dan antibióticos.\n\n¿Por qué la opción D es la respuesta correcta?\nCubre el germen y frena la toxina.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ceftriaxona sola): no frena la toxina.\n- Opción B (meropenem): no corresponde.\n- Opción C (penicilina y gentamicina): no cubre bien.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Choque séptico = carbapenémico.\"\nPero el examen exige priorizar:\nLa toxina.\nEl dato decisivo es:\nTampones con eritrodermia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Retirar el foco.\n2. Reanimación.\n3. Vancomicina.\n4. Clindamicina.\n5. UCI.\n\nPerlas de examen\n✅ Tampones.\n✅ TSST-1.\n✅ Clindamicina.\n✅ Retirar el foco.\n✅ Descamación tardía.\n\nReferencias\n• CDC: Toxic Shock Syndrome (Other Than Streptococcal) case definition (2011).\n• IDSA: Practice Guidelines for Skin and Soft Tissue Infections (2014).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
   },
   {
     id: "ucc-conv-2025-07-05-67",
@@ -292,14 +292,14 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar manejo empírico con diuréticos (Espironolactona + Furosemida) y solicitar una ecografía Doppler portal.",
-        distractorProfile: "misapplied_cirrhosis_algorithm",
-        incorrectFeedback: "Los diuréticos sirven con SAAG ≥1.1; con SAAG bajo el líquido es inflamatorio/tumoral local y solo causarán falla prerrenal.",
+        text: "Solicitar de forma prioritaria una Laparoscopia exploratoria con toma de biopsia peritoneal.",
       },
       {
         id: "B",
         label: "B",
-        text: "Solicitar de forma prioritaria una Laparoscopia exploratoria con toma de biopsia peritoneal.",
+        text: "Iniciar manejo empírico con diuréticos (Espironolactona + Furosemida) y solicitar una ecografía Doppler portal.",
+        distractorProfile: "misapplied_cirrhosis_algorithm",
+        incorrectFeedback: "Los diuréticos sirven con SAAG ≥1.1; con SAAG bajo el líquido es inflamatorio/tumoral local y solo causarán falla prerrenal.",
       },
       {
         id: "C",
@@ -316,7 +316,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La falla cardíaca cursa con SAAG alto (≥1.1) por presión hidrostática, incompatible con el gradiente de 0.9 hallado.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta una ascitis con un Gradiente de Albúmina Sérico-Ascítico (SAAG) bajo. Calculando el SAAG: Albúmina sérica (2.1) - Albúmina del líquido (1.2) = 0.9 g/dL. Un SAAG < 1.1 g/dL descarta de forma absoluta la presencia de hipertensión portal (como cirrosis o falla cardíaca) como causa de la ascitis. Dado que las proteínas en el líquido son altas (>2.5 g/dL) y hay un predominio linfocítico marcado asociado a fiebre y pérdida de peso, los dos diagnósticos diferenciales principales son la Carcinomatosis Peritoneal y la Tuberculosis Peritoneal. Las guías internacionales establecen que la laparoscopia directa con visualización de granulomas (siembras) y toma de biopsia peritoneal para histopatología y cultivo/PCR (GeneXpert) es el método de elección por su rendimiento diagnóstico cercano al 100%.",
     keyPoints: [
       "Líquido ascítico con gradiente SAAG < 1.1 g/dL (descarta hipertensión portal).",
@@ -324,7 +324,7 @@ export const UCC_CONV_2025_07_05_61_70_QUESTIONS: TrainingQuestion[] = [
       "Clínica constitucional con fiebre vespertina y pérdida de peso.",
       "Tuberculosis Peritoneal (o Carcinomatosis); el paso confirmatorio definitivo es la Laparoscopia con biopsia peritoneal (el cultivo de líquido tiene muy baja sensibilidad).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nAscitis con gradiente albúmina suero-ascitis < 1.1, proteínas altas y predominio de linfocitos = sospecha de tuberculosis peritoneal o carcinomatosis: laparoscopia con biopsia peritoneal.\n\n### ¿Qué está ocurriendo realmente?\nEl gradiente de albúmina (albúmina sérica menos albúmina del líquido) indica si hay hipertensión portal: ≥ 1.1 sí (cirrosis, falla cardíaca); < 1.1 no. Aquí es 0.9, con proteínas altas y linfocitos: el peritoneo está inflamado o infiltrado, como en la tuberculosis peritoneal o la carcinomatosis.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa laparoscopia permite ver los tubérculos o implantes sobre el peritoneo y tomar biopsias para histología (granulomas caseificantes) y cultivo. Es el estudio con mayor rendimiento, porque el cultivo y la baciloscopia del líquido son poco sensibles. El ADA alto en el líquido apoya el diagnóstico de tuberculosis.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Los diuréticos sirven con SAAG ≥1.1; con SAAG bajo el líquido es inflamatorio/tumoral local y solo causarán falla prerrenal.\n• Opción C: La PBE cursa con PMN ≥250/mm³ en cirróticos; este líquido es de predominio linfocítico, descartando infección bacteriana aguda.\n• Opción D: La falla cardíaca cursa con SAAG alto (≥1.1) por presión hidrostática, incompatible con el gradiente de 0.9 hallado.\n\n### La trampa del examen\nTratarla como ascitis cirrótica con diuréticos o como PBE, cuando el gradiente bajo y el predominio de linfocitos descartan esas causas.\n\n### Perlas de examen\n• Gradiente ≥ 1.1 con proteínas < 2.5: cirrosis; ≥ 1.1 con proteínas ≥ 2.5: causa cardíaca.\n• Gradiente < 1.1: tuberculosis, carcinomatosis, pancreatitis, síndrome nefrótico.\n• ADA > 39 UI/L en el líquido sugiere tuberculosis.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nAscitis con gradiente albúmina suero-ascitis < 1.1, proteínas altas y predominio de linfocitos = sospecha de tuberculosis peritoneal o carcinomatosis: laparoscopia con biopsia peritoneal.\n\n### ¿Qué está ocurriendo realmente?\nEl gradiente de albúmina (albúmina sérica menos albúmina del líquido) indica si hay hipertensión portal: ≥ 1.1 sí (cirrosis, falla cardíaca); < 1.1 no. Aquí es 0.9, con proteínas altas y linfocitos: el peritoneo está inflamado o infiltrado, como en la tuberculosis peritoneal o la carcinomatosis.\n\n### ¿Por qué la opción A es la respuesta correcta?\nLa laparoscopia permite ver los tubérculos o implantes sobre el peritoneo y tomar biopsias para histología (granulomas caseificantes) y cultivo. Es el estudio con mayor rendimiento, porque el cultivo y la baciloscopia del líquido son poco sensibles. El ADA alto en el líquido apoya el diagnóstico de tuberculosis.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: Los diuréticos sirven con SAAG ≥1.1; con SAAG bajo el líquido es inflamatorio/tumoral local y solo causarán falla prerrenal.\n• Opción C: La PBE cursa con PMN ≥250/mm³ en cirróticos; este líquido es de predominio linfocítico, descartando infección bacteriana aguda.\n• Opción D: La falla cardíaca cursa con SAAG alto (≥1.1) por presión hidrostática, incompatible con el gradiente de 0.9 hallado.\n\n### La trampa del examen\nTratarla como ascitis cirrótica con diuréticos o como PBE, cuando el gradiente bajo y el predominio de linfocitos descartan esas causas.\n\n### Perlas de examen\n• Gradiente ≥ 1.1 con proteínas < 2.5: cirrosis; ≥ 1.1 con proteínas ≥ 2.5: causa cardíaca.\n• Gradiente < 1.1: tuberculosis, carcinomatosis, pancreatitis, síndrome nefrótico.\n• ADA > 39 UI/L en el líquido sugiere tuberculosis.",
   },
   {
     id: "ucc-conv-2025-07-05-68",

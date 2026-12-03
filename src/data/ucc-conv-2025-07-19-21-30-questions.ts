@@ -17,14 +17,14 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Aumentar la dosis de Piridostigmina al doble y administrarla por sonda nasogástrica para revertir la crisis.",
-        distractorProfile: "deadly_cholinergic_overload",
-        incorrectFeedback: "Aumentar la dosis en una placa neuromuscular refractaria no mejora la fuerza motora (nicotínica), pero exacerba letalmente los efectos muscarínicos induciendo broncorrea masiva y bradicardia severa."
+        text: "Suspender temporalmente la Piridostigmina mientras la paciente se encuentre bajo ventilación mecánica invasiva."
       },
       {
         id: "B",
         label: "B",
-        text: "Suspender temporalmente la Piridostigmina mientras la paciente se encuentre bajo ventilación mecánica invasiva."
+        text: "Aumentar la dosis de Piridostigmina al doble y administrarla por sonda nasogástrica para revertir la crisis.",
+        distractorProfile: "deadly_cholinergic_overload",
+        incorrectFeedback: "Aumentar la dosis en una placa neuromuscular refractaria no mejora la fuerza motora (nicotínica), pero exacerba letalmente los efectos muscarínicos induciendo broncorrea masiva y bradicardia severa."
       },
       {
         id: "C",
@@ -41,8 +41,8 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Mantener el fármaco no previene ningún \"rebote\" porque el problema primario es autoinmune (exceso de anticuerpos), y mantenerlo expone al paciente a neumonías asociadas al ventilador por secreciones espesas."
       }
     ],
-    correctOptionId: "B",
-    explanation: "La paciente cursa con una Crisis Miasténica (falla respiratoria inminente evidenciada por CVF < 15 mL/kg y síntomas bulbares severos). El tratamiento pilar en la UCI es el soporte ventilatorio invasivo y la inmunomodulación rápida (IGIV o Plasmaféresis). Una regla de oro en el cuidado intensivo neurocrítico es que, una vez el paciente con crisis miasténica está intubado, los inhibidores de la acetilcolinesterasa (Piridostigmina) DEBEN SUSPENDERSE. Esto se hace por dos razones: 1) Evitar la hipersecreción traqueobronquial colinérgica que complica el manejo del ventilador y favorece neumonías asociadas al ventilador, y 2) Descartar que el cuadro tenga un componente de \"Crisis Colinérgica\" por sobredosis acumulativa del fármaco, permitiendo que la placa neuromuscular se \"limpie\" y recupere su sensibilidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en neurología esta pregunta tumba a la mayoría. El instinto médico te dice \"si el paciente está débil por falta de acetilcolina, dale más medicina\". ¡Falso! En la crisis miasténica severa, la placa motora está tan tapada por anticuerpos que la piridostigmina ya no tiene dónde actuar. Si le das más dosis (opción A o C), solo vas a hiperestimular los receptores muscarínicos del pulmón, inundando el tubo endotraqueal de mocos espesos (broncorrea colinérgica) y causando un SDRA o atelectasias masivas. Intubas, suspendes la pastilla, lavas la sangre con plasmaféresis y, días después, cuando la vayas a extubar, reinicias la piridostigmina.",
+    correctOptionId: "A",
+    explanation: "La paciente cursa con una Crisis Miasténica (falla respiratoria inminente evidenciada por CVF < 15 mL/kg y síntomas bulbares severos). El tratamiento pilar en la UCI es el soporte ventilatorio invasivo y la inmunomodulación rápida (IGIV o Plasmaféresis). Una regla de oro en el cuidado intensivo neurocrítico es que, una vez el paciente con crisis miasténica está intubado, los inhibidores de la acetilcolinesterasa (Piridostigmina) DEBEN SUSPENDERSE. Esto se hace por dos razones: 1) Evitar la hipersecreción traqueobronquial colinérgica que complica el manejo del ventilador y favorece neumonías asociadas al ventilador, y 2) Descartar que el cuadro tenga un componente de \"Crisis Colinérgica\" por sobredosis acumulativa del fármaco, permitiendo que la placa neuromuscular se \"limpie\" y recupere su sensibilidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en neurología esta pregunta tumba a la mayoría. El instinto médico te dice \"si el paciente está débil por falta de acetilcolina, dale más medicina\". ¡Falso! En la crisis miasténica severa, la placa motora está tan tapada por anticuerpos que la piridostigmina ya no tiene dónde actuar. Si le das más dosis (opción B o C), solo vas a hiperestimular los receptores muscarínicos del pulmón, inundando el tubo endotraqueal de mocos espesos (broncorrea colinérgica) y causando un SDRA o atelectasias masivas. Intubas, suspendes la pastilla, lavas la sangre con plasmaféresis y, días después, cuando la vayas a extubar, reinicias la piridostigmina.",
     keyPoints: [
       "Paciente con Miastenia Gravis que desarrolla debilidad bulbar/respiratoria (Crisis Miasténica).",
       "Indicación de intubación orotraqueal (CVF < 15-20 mL/kg).",
@@ -76,17 +76,17 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Indicar de forma prioritaria la realización de una biopsia renal percutánea."
+        text: "Doblar la dosis actual de Prednisolona y administrar pulsos de Metilprednisolona intravenosa.",
+        distractorProfile: "dangerous_steroid_overload",
+        incorrectFeedback: "Aumentar aún más las dosis de esteroides en un paciente francamente corticorresistente no inducirá remisión, pero precipitará complicaciones agudas como cataratas, osteopenia severa y supresión suprarrenal."
       },
       {
         id: "D",
         label: "D",
-        text: "Doblar la dosis actual de Prednisolona y administrar pulsos de Metilprednisolona intravenosa.",
-        distractorProfile: "dangerous_steroid_overload",
-        incorrectFeedback: "Aumentar aún más las dosis de esteroides en un paciente francamente corticorresistente no inducirá remisión, pero precipitará complicaciones agudas como cataratas, osteopenia severa y supresión suprarrenal."
+        text: "Indicar de forma prioritaria la realización de una biopsia renal percutánea."
       }
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "El paciente presenta un Síndrome Nefrótico Corticorresistente (SNCR), definido formalmente por la persistencia de proteinuria en rango nefrótico a pesar de haber completado 4 a 6 semanas (dependiendo de la guía ISKDC o KDIGO) de tratamiento con corticosteroides a dosis plenas. En pediatría, el síndrome nefrótico típico (usualmente de Cambios Mínimos) no se biopsia de entrada porque asume una alta tasa de respuesta a esteroides. SIN EMBARGO, ante la instauración de corticorresistencia, el algoritmo cambia radicalmente: la indicación de biopsia renal percutánea se vuelve ABSOLUTA. Esto es debido a que la etiología probable deja de ser Cambios Mínimos y cambia hacia Glomeruloesclerosis Focal y Segmentaria (GEFS) o patologías genéticas podocitarias, las cuales requieren confirmación histológica antes de exponer al niño a inmunosupresores de alta toxicidad celular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en pediatría, la aguja de biopsia se guarda celosamente hasta que el esteroide fracasa. Un niño de 4 años con síndrome nefrótico debe \"secarse\" (remitir la proteinuria) en menos de 4 semanas. Si llegas a la semana 6 y la orina sigue espumosa con proteínas altísimas, el diagnóstico ya no es una simple enfermedad de cambios mínimos benigna. Tiene alta probabilidad de ser una GEFS. No puedes empezar a darle Tacrolimus o Ciclosporina (Opción B) a ciegas sin ver primero bajo el microscopio electrónico si los podocitos están esclerosados o si hay una mutación genética, porque si es genético (mutación de nefrina/podocina), los inmunosupresores no le servirán de nada y solo le destrozarán la médula ósea.",
     keyPoints: [
       "Niño con síndrome nefrótico que NO remite la proteinuria tras 4 a 6 semanas de esteroides a dosis plenas.",
@@ -107,14 +107,14 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar manejo inmediato con AINEs (Ibuprofeno a dosis altas) asociados a Colchicina por 3 meses.",
-        distractorProfile: "automatic_guideline_misapplication",
-        incorrectFeedback: "El tratamiento con AINEs y colchicina es el estándar para la pericarditis aguda viral/idiopática, pero es completamente ineficaz en la pericarditis urémica, donde la causa inflamatoria es la acumulación de toxinas no dializadas."
+        text: "Coordinar el inicio de una sesión de Hemodiálisis de urgencia intensiva."
       },
       {
         id: "B",
         label: "B",
-        text: "Coordinar el inicio de una sesión de Hemodiálisis de urgencia intensiva."
+        text: "Iniciar manejo inmediato con AINEs (Ibuprofeno a dosis altas) asociados a Colchicina por 3 meses.",
+        distractorProfile: "automatic_guideline_misapplication",
+        incorrectFeedback: "El tratamiento con AINEs y colchicina es el estándar para la pericarditis aguda viral/idiopática, pero es completamente ineficaz en la pericarditis urémica, donde la causa inflamatoria es la acumulación de toxinas no dializadas."
       },
       {
         id: "C",
@@ -131,8 +131,8 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los corticosteroides sistémicos se reservan para pericarditis autoinmunes severas o refractarias (ej. Lupus) y no depuran la causa primaria de la inflamación tóxica urémica."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente cursa con una Pericarditis Urémica clásica, diagnosticada por la clínica (dolor pericárdico), el frote rudo patognomónico y el contexto de síndrome urémico severo (BUN > 100 mg/dL por abandono de diálisis). A diferencia de la pericarditis aguda viral/idiopática, la fisiopatología de la pericarditis urémica es puramente tóxica/inflamatoria por retención de toxinas nitrogenadas. Por lo tanto, NO responde al manejo convencional con AINEs o Colchicina. Las guías internacionales establecen que la presencia de frote o pericarditis clínica en un paciente con ERC es una INDICACIÓN ABSOLUTA de diálisis de urgencia (o intensificación del esquema dialítico si ya lo recibe). El derrame pericárdico es leve y no tiene signos ecográficos ni clínicos de taponamiento (no hay colapso de VD, no hay pulso paradójico), por lo que el drenaje invasivo no está indicado.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Mucho ojo con no actuar en modo \"piloto automático\", Colega. Si ves \"pericarditis\", el cerebro grita \"¡Ibuprofeno y Colchicina!\" (Opción A). Pero el paciente tiene la creatinina en 11 y el BUN en 145; los AINEs son inútiles contra las toxinas urémicas y agravarían el riesgo de sangrado pericárdico por la disfunción plaquetaria de la uremia. La diálisis es el único mecanismo capaz de \"lavar\" la urea de la sangre y desinflamar el pericardio. Tampoco debes puncionar (Opción C) un derrame de 8 mm en un paciente urémico estable; la aguja rozará el ventrículo y causarás una hemorragia miocárdica iatrogénica letal.",
+    correctOptionId: "A",
+    explanation: "El paciente cursa con una Pericarditis Urémica clásica, diagnosticada por la clínica (dolor pericárdico), el frote rudo patognomónico y el contexto de síndrome urémico severo (BUN > 100 mg/dL por abandono de diálisis). A diferencia de la pericarditis aguda viral/idiopática, la fisiopatología de la pericarditis urémica es puramente tóxica/inflamatoria por retención de toxinas nitrogenadas. Por lo tanto, NO responde al manejo convencional con AINEs o Colchicina. Las guías internacionales establecen que la presencia de frote o pericarditis clínica en un paciente con ERC es una INDICACIÓN ABSOLUTA de diálisis de urgencia (o intensificación del esquema dialítico si ya lo recibe). El derrame pericárdico es leve y no tiene signos ecográficos ni clínicos de taponamiento (no hay colapso de VD, no hay pulso paradójico), por lo que el drenaje invasivo no está indicado.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Mucho ojo con no actuar en modo \"piloto automático\", Colega. Si ves \"pericarditis\", el cerebro grita \"¡Ibuprofeno y Colchicina!\" (Opción B). Pero el paciente tiene la creatinina en 11 y el BUN en 145; los AINEs son inútiles contra las toxinas urémicas y agravarían el riesgo de sangrado pericárdico por la disfunción plaquetaria de la uremia. La diálisis es el único mecanismo capaz de \"lavar\" la urea de la sangre y desinflamar el pericardio. Tampoco debes puncionar (Opción C) un derrame de 8 mm en un paciente urémico estable; la aguja rozará el ventrículo y causarás una hemorragia miocárdica iatrogénica letal.",
     keyPoints: [
       "Paciente con Enfermedad Renal Crónica / elevación marcada de BUN (> 80-100 mg/dL).",
       "Dolor torácico pleurítico que mejora al sentarse + frote pericárdico a la auscultación.",
@@ -160,7 +160,9 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Ceftazidima intravenosa asociada a Tobramicina intravenosa."
+        text: "Tobramicina inhalada de forma exclusiva sin necesidad de manejo sistémico por la estabilidad hemodinámica.",
+        distractorProfile: "inappropriate_acute_management",
+        incorrectFeedback: "Los antibióticos inhalados (como tobramicina o colistina) se utilizan crónicamente para suprimir la carga bacteriana ambulatoria, pero carecen de la penetración alveolar profunda requerida para resolver un episodio inflamatorio agudo lobar."
       },
       {
         id: "C",
@@ -172,12 +174,10 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Tobramicina inhalada de forma exclusiva sin necesidad de manejo sistémico por la estabilidad hemodinámica.",
-        distractorProfile: "inappropriate_acute_management",
-        incorrectFeedback: "Los antibióticos inhalados (como tobramicina o colistina) se utilizan crónicamente para suprimir la carga bacteriana ambulatoria, pero carecen de la penetración alveolar profunda requerida para resolver un episodio inflamatorio agudo lobar."
+        text: "Ceftazidima intravenosa asociada a Tobramicina intravenosa."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con una exacerbación pulmonar aguda en el contexto de una Fibrosis Quística (FQ) con colonización crónica confirmada por *Pseudomonas aeruginosa*. Las guías de la Cystic Fibrosis Foundation (CFF) establecen categóricamente que, para tratar una exacerbación aguda en un paciente colonizado por *Pseudomonas*, el tratamiento de elección EXIGE una terapia combinada intravenosa con **dos** antibióticos de diferentes clases con actividad antipseudomónica (terapia dual). Esto se realiza para asegurar un efecto bactericida sinérgico y, fundamentalmente, para prevenir la aparición in vivo de cepas extremadamente resistentes. La combinación clásica recomendada es un beta-lactámico antipseudomónico (Ceftazidima, Cefepime, Meropenem o Piperacilina-Tazobactam) asociado a un aminoglucósido (Tobramicina o Amikacina).",
     keyPoints: [
       "Niño/adulto con Fibrosis Quística colonizado por *Pseudomonas aeruginosa*.",
@@ -199,7 +199,7 @@ La paciente presenta:
 • Exacerbación aguda: caída del VEF1, esputo purulento, tos.
 • Colonización crónica por Pseudomonas aeruginosa mucoide.
 
-¿Por qué la opción B es la respuesta correcta?
+¿Por qué la opción D es la respuesta correcta?
 La combinación de Ceftazidima (beta-lactámico antipseudomónico) más Tobramicina (aminoglucósido) asegura un efecto sinérgico y previene la rápida resistencia que surge durante el tratamiento agudo hospitalario de cepas formadoras de biopelículas.
 
 ¿Por qué NO cefepime en monoterapia?
