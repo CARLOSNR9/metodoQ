@@ -1213,7 +1213,7 @@ export const MIR_OFICIAL_2022_LOTE_1_QUESTIONS: TrainingQuestion[] = [
     officialExam: { year: 2022, number: 80 },
     statement: "Lactante de 2 meses de edad con catarro de vías altas de 3 días de evolución, que comienza con dificultad respiratoria moderada y auscultación pulmonar con sibilancias espiratorias. La saturación de oxígeno es de 89%. Se aísla virus respiratorio sincitial en el exudado nasofaríngeo. ¿Cuál de los siguientes tratamientos considera más indicado para este cuadro?:",
     options: [
-      { id: "1", label: "1", text: "Rivabirina oral." },
+      { id: "1", label: "1", text: "Ribavirina oral." },
       { id: "2", label: "2", text: "Salbutamol nebulizado." },
       { id: "3", label: "3", text: "Oxígeno suplementario." },
       { id: "4", label: "4", text: "Corticoides intravenosos." },
