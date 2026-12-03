@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_19_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar profilaxis con Isoniazida (con piridoxina) por 9 meses o Rifampicina por 4 meses, y diferir el inicio del Infliximab al menos por 1 mes tras haber empezado la profilaxis."
+        text: "Repetir el tamizaje con Prueba de Tuberculina (PPD); si resulta negativa (< 5 mm), se descarta la TB latente y se inicia el biológico.",
+        distractorProfile: "test_downgrading_error",
+        incorrectFeedback: "El IGRA es superior en especificidad al PPD. Si el IGRA es positivo, no se debe buscar un PPD negativo para \"descartar\" la infección, pues un PPD negativo en este escenario reflejaría anergia por la propia inmunosupresión de la AR, no ausencia de infección."
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_19_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Repetir el tamizaje con Prueba de Tuberculina (PPD); si resulta negativa (< 5 mm), se descarta la TB latente y se inicia el biológico.",
-        distractorProfile: "test_downgrading_error",
-        incorrectFeedback: "El IGRA es superior en especificidad al PPD. Si el IGRA es positivo, no se debe buscar un PPD negativo para \"descartar\" la infección, pues un PPD negativo en este escenario reflejaría anergia por la propia inmunosupresión de la AR, no ausencia de infección."
+        text: "Iniciar profilaxis con Isoniazida (con piridoxina) por 9 meses o Rifampicina por 4 meses, y diferir el inicio del Infliximab al menos por 1 mes tras haber empezado la profilaxis."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con Infección Tuberculosa Latente (ITBL), demostrada por un IGRA positivo en ausencia de síntomas y con radiografía de tórax normal (lo que descarta TB activa). El Factor de Necrosis Tumoral alfa (TNF-α) es la molécula maestra que mantiene a los macrófagos estructurados alrededor del granuloma tuberculoso. Si se administra un fármaco anti-TNF (Infliximab, Adalimumab, Etanercept) a una paciente con ITBL, el granuloma se \"desmorona\" y la paciente sufrirá una reactivación tuberculosa fulminante (a menudo miliar o extrapulmonar). Las guías mundiales exigen iniciar tratamiento para la TB latente (usualmente Isoniazida x 9 meses o Rifampicina x 4 meses) y diferir obligatoriamente el inicio del biológico al menos durante 3 a 4 semanas (1 mes) para asegurar que el bacilo latente esté bajo control bactericida.",
     keyPoints: [
       "Paciente que iniciará Terapia Biológica (especialmente anti-TNF).",
@@ -64,7 +64,7 @@ La paciente presenta:
 • Radiografía de tórax normal (excluye TB activa).
 • IGRA (QuantiFERON-TB) positivo (confirma infección latente).
 
-¿Por qué la opción B es la respuesta correcta?
+¿Por qué la opción D es la respuesta correcta?
 El IGRA positivo indica que el bacilo Mycobacterium tuberculosis está vivo, pero "encerrado" dentro de granulomas pulmonares asintomáticos mantenidos por el TNF-alfa del propio paciente. Si administramos Infliximab (Anti-TNF), destruimos la cerradura del granuloma, causando una diseminación miliar letal. La regla de oro es iniciar profilaxis mono-fármaco (Isoniazida o Rifampicina) para matar los bacilos latentes y esperar al menos 1 mes antes de iniciar el biológico para asegurar que la profilaxis esté haciendo efecto.
 
 ¿Por qué fallan las otras opciones?
@@ -108,14 +108,14 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Administrar dosis repetidas de Carbón Activado por sonda nasogástrica para adsorber el metal en la luz intestinal.",
-        distractorProfile: "wrong_toxicological_adsorbent",
-        incorrectFeedback: "El carbón activado no posee capacidad de adsorción física sobre los metales pesados o iones elementales como el hierro, el litio o el potasio, resultando en un procedimiento fútil y con riesgo de broncoaspiración."
+        text: "Iniciar de inmediato infusión intravenosa continua de Deferoxamina a 15 mg/kg/hora."
       },
       {
         id: "B",
         label: "B",
-        text: "Iniciar de inmediato infusión intravenosa continua de Deferoxamina a 15 mg/kg/hora."
+        text: "Administrar dosis repetidas de Carbón Activado por sonda nasogástrica para adsorber el metal en la luz intestinal.",
+        distractorProfile: "wrong_toxicological_adsorbent",
+        incorrectFeedback: "El carbón activado no posee capacidad de adsorción física sobre los metales pesados o iones elementales como el hierro, el litio o el potasio, resultando en un procedimiento fútil y con riesgo de broncoaspiración."
       },
       {
         id: "C",
@@ -132,8 +132,8 @@ Referencias
         incorrectFeedback: "El jarabe de ipecacuana está retirado y proscrito a nivel mundial en toxicología por falta de eficacia y riesgo de broncoaspiración letal. Dar leche no impide la absorción tóxica a nivel intestinal."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente cursa con una Intoxicación Aguda por Hierro en su primera fase (toxicidad gastrointestinal severa con necrosis mucosa directa, hemorragia y choque temprano). El diagnóstico de gravedad está sustentado por la sintomatología tóxica (hematemesis, choque), las pastillas visibles en la radiografía y, categóricamente, por un Hierro Sérico > 500 mcg/dL (rango de toxicidad sistémica grave con riesgo inminente de disfunción mitocondrial celular, acidosis metabólica y falla hepática aguda). La terapia antidótica OBLIGATORIA ante síntomas severos o hierro >500 es el agente quelante **Deferoxamina intravenosa**. Esta molécula se une al hierro férrico libre en la sangre formando ferrioxamina, un compuesto hidrosoluble que es excretado por el riñón (tiñendo clásicamente la orina de color \"vino tinto\" o \"rosado\").\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un error de triaje toxicológico clásico. Todos los niños que comen cosas tóxicas reciben Carbón Activado, ¿verdad? ¡Falso! Los metales pesados (Hierro, Litio, Plomo) y los alcoholes NO se pegan al carbón activado, pasa derecho. Al meterle carbón (Opción A) solo lograrás que el niño vomite negro y el hierro seguirá quemando su estómago y absorbiéndose. El hierro tampoco se puede sacar con Hemodiálisis (Opción C) porque es una molécula que en la sangre viaja unida a proteínas con altísima afinidad y tiene un gran volumen de distribución; la máquina no lo atrapa. La Deferoxamina es la única que tiene la fuerza química para arrancarle el hierro a los tejidos y botarlo por la orina.",
+    correctOptionId: "A",
+    explanation: "El paciente cursa con una Intoxicación Aguda por Hierro en su primera fase (toxicidad gastrointestinal severa con necrosis mucosa directa, hemorragia y choque temprano). El diagnóstico de gravedad está sustentado por la sintomatología tóxica (hematemesis, choque), las pastillas visibles en la radiografía y, categóricamente, por un Hierro Sérico > 500 mcg/dL (rango de toxicidad sistémica grave con riesgo inminente de disfunción mitocondrial celular, acidosis metabólica y falla hepática aguda). La terapia antidótica OBLIGATORIA ante síntomas severos o hierro >500 es el agente quelante **Deferoxamina intravenosa**. Esta molécula se une al hierro férrico libre en la sangre formando ferrioxamina, un compuesto hidrosoluble que es excretado por el riñón (tiñendo clásicamente la orina de color \"vino tinto\" o \"rosado\").\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un error de triaje toxicológico clásico. Todos los niños que comen cosas tóxicas reciben Carbón Activado, ¿verdad? ¡Falso! Los metales pesados (Hierro, Litio, Plomo) y los alcoholes NO se pegan al carbón activado, pasa derecho. Al meterle carbón (Opción B) solo lograrás que el niño vomite negro y el hierro seguirá quemando su estómago y absorbiéndose. El hierro tampoco se puede sacar con Hemodiálisis (Opción C) porque es una molécula que en la sangre viaja unida a proteínas con altísima afinidad y tiene un gran volumen de distribución; la máquina no lo atrapa. La Deferoxamina es la única que tiene la fuerza química para arrancarle el hierro a los tejidos y botarlo por la orina.",
     keyPoints: [
       "Preescolar con ingesta accidental de vitaminas/pastillas prenatales + Vómitos sanguinolentos.",
       "Rx de abdomen con pastillas radiopacas.",
@@ -168,17 +168,17 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Diltiazem o Verapamilo intravenoso en infusión."
+        text: "Metoprolol intravenoso, por ser cardioselectivo (beta-1), minimizando el riesgo de broncoespasmo.",
+        distractorProfile: "relative_contraindication_overlooked",
+        incorrectFeedback: "Aunque el metoprolol es beta-1 selectivo, la selectividad se pierde a dosis más altas. En pacientes con asma severo y broncoespasmo activo, incluso pequeñas afinidades beta-2 pueden desencadenar broncoconstricción fatal."
       },
       {
         id: "D",
         label: "D",
-        text: "Metoprolol intravenoso, por ser cardioselectivo (beta-1), minimizando el riesgo de broncoespasmo.",
-        distractorProfile: "relative_contraindication_overlooked",
-        incorrectFeedback: "Aunque el metoprolol es beta-1 selectivo, la selectividad se pierde a dosis más altas. En pacientes con asma severo y broncoespasmo activo, incluso pequeñas afinidades beta-2 pueden desencadenar broncoconstricción fatal."
+        text: "Diltiazem o Verapamilo intravenoso en infusión."
       }
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "La paciente cursa con una FA de respuesta rápida en un contexto complejo: **asma severa reagudizada**. El objetivo terapéutico en el paciente estable es el control de la frecuencia cardíaca. Sin embargo, el uso de Beta-bloqueadores (incluso los cardioselectivos como el Metoprolol o Bisoprolol) en un paciente con asma severa descompensada y broncoespasmo activo acarrea un riesgo muy alto de bloquear los pocos receptores beta-2 funcionales en el pulmón, empeorando el broncoespasmo y causando insuficiencia ventilatoria aguda. Las guías de la AHA/ACC para FA establecen que en pacientes con asma o EPOC severo broncoconstricto, el medicamento de PRIMERA LÍNEA para el control de frecuencia nodal debe ser un Calcioantagonista no dihidropiridínico (Diltiazem o Verapamilo), los cuales frenan eficientemente el nodo AV sin interactuar con los receptores bronquiales.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Aquí el instinto traiciona al internista. Uno se siente muy seguro con el Metoprolol porque el libro dice que es \"beta-1 selectivo\". Falso sentido de seguridad: en medio de un ataque de asma, los pulmones están hiperreactivos y cualquier molécula que antagonice los receptores (porque el metoprolol se \"desborda\" hacia el beta-2 a dosis terapéuticas) sellará los bronquios. Los bloqueadores de calcio (Diltiazem) hacen el trabajo eléctrico en el corazón sin asomarse a los pulmones. La Adenosina (Opción B) no solo no detiene una Fibrilación Auricular (solo la enlentece por 10 segundos), sino que es un potente broncoconstrictor primario que ahogaría a esta paciente al instante.",
     keyPoints: [
       "Paciente ESTABLE con Fibrilación Auricular rápida (RVR).",
@@ -200,9 +200,7 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Parálisis de Bell idiopática; iniciar de inmediato un ciclo corto de Prednisolona oral y lágrimas artificiales.",
-        distractorProfile: "default_diagnosis_ignores_red_flags",
-        incorrectFeedback: "Asumir una parálisis de Bell idiopática y administrar esteroides cuando hay una infección purulenta activa no drenada contigua al nervio facial, facilita la diseminación intracraneal de la infección (meningitis o absceso epidural)."
+        text: "Parálisis facial periférica secundaria a Otitis Media Aguda complicada; requiere Miringotomía de urgencia y cobertura antibiótica parenteral."
       },
       {
         id: "B",
@@ -214,7 +212,9 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Parálisis facial periférica secundaria a Otitis Media Aguda complicada; requiere Miringotomía de urgencia y cobertura antibiótica parenteral."
+        text: "Parálisis de Bell idiopática; iniciar de inmediato un ciclo corto de Prednisolona oral y lágrimas artificiales.",
+        distractorProfile: "default_diagnosis_ignores_red_flags",
+        incorrectFeedback: "Asumir una parálisis de Bell idiopática y administrar esteroides cuando hay una infección purulenta activa no drenada contigua al nervio facial, facilita la diseminación intracraneal de la infección (meningitis o absceso epidural)."
       },
       {
         id: "D",
@@ -224,8 +224,8 @@ Referencias
         incorrectFeedback: "Los accidentes cerebrovasculares supratentoriales producen una parálisis facial CENTRAL, la cual respeta los músculos de la frente y el cierre del ojo debido a la inervación cortical bilateral del núcleo facial superior."
       }
     ],
-    correctOptionId: "C",
-    explanation: "El paciente presenta una Parálisis Facial PERIFÉRICA (compromete tanto el tercio superior como el inferior del rostro, a diferencia de la parálisis central que respeta la frente por inervación cruzada bilateral). Aunque la causa más frecuente en pediatría es idiopática (Parálisis de Bell), la semiología manda: la presencia de una **Otitis Media Aguda (OMA)** purulenta ipsilateral a la parálisis descarta el diagnóstico de \"idiopática\". El nervio facial (VII par) transcurre a través del canal de Falopio dentro del oído medio; la inflamación purulenta a presión de la OMA puede erosionar el conducto o transmitir toxinas inflamatorias que comprimen el nervio causando su parálisis aguda. Esta es una **complicación supurativa severa de la OMA**, y su manejo no son esteroides, sino liberar inmediatamente el pus a presión del oído (Miringotomía / tubo de timpanostomía) asociado a antibióticos intravenosos de amplio espectro (ej. Ceftriaxona).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un escenario donde la semiología y la otoscopia son el juez supremo. Si el oído estuviera sano, el diagnóstico sería Parálisis de Bell y el tratamiento con Corticoides (Opción A) sería perfecto. Pero si ves un tímpano abombado y lleno de pus que está asfixiando al nervio facial que pasa justo por ahí, los esteroides solos no curarán el foco infeccioso, y el pus terminará erosionando la mastoides. La opción D (ACV) se descarta fácil: un infarto cerebral motor daría una parálisis CENTRAL (el niño sí podría arrugar la frente, porque la frente tiene doble inervación desde ambos hemisferios).",
+    correctOptionId: "A",
+    explanation: "El paciente presenta una Parálisis Facial PERIFÉRICA (compromete tanto el tercio superior como el inferior del rostro, a diferencia de la parálisis central que respeta la frente por inervación cruzada bilateral). Aunque la causa más frecuente en pediatría es idiopática (Parálisis de Bell), la semiología manda: la presencia de una **Otitis Media Aguda (OMA)** purulenta ipsilateral a la parálisis descarta el diagnóstico de \"idiopática\". El nervio facial (VII par) transcurre a través del canal de Falopio dentro del oído medio; la inflamación purulenta a presión de la OMA puede erosionar el conducto o transmitir toxinas inflamatorias que comprimen el nervio causando su parálisis aguda. Esta es una **complicación supurativa severa de la OMA**, y su manejo no son esteroides, sino liberar inmediatamente el pus a presión del oído (Miringotomía / tubo de timpanostomía) asociado a antibióticos intravenosos de amplio espectro (ej. Ceftriaxona).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un escenario donde la semiología y la otoscopia son el juez supremo. Si el oído estuviera sano, el diagnóstico sería Parálisis de Bell y el tratamiento con Corticoides (Opción C) sería perfecto. Pero si ves un tímpano abombado y lleno de pus que está asfixiando al nervio facial que pasa justo por ahí, los esteroides solos no curarán el foco infeccioso, y el pus terminará erosionando la mastoides. La opción D (ACV) se descarta fácil: un infarto cerebral motor daría una parálisis CENTRAL (el niño sí podría arrugar la frente, porque la frente tiene doble inervación desde ambos hemisferios).",
     keyPoints: [
       "Niño con Parálisis Facial Periférica (no arruga la frente, ojo abierto, boca desviada).",
       "Otoscopia ANORMAL ipsilateral (OMA purulenta) o antecedente de otitis mal tratada.",

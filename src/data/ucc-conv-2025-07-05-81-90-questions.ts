@@ -17,14 +17,14 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Utilizar un bajalenguas para visualizar directamente la faringe y confirmar la presencia de la \"epiglottis en cereza\".",
-        distractorProfile: "fatal_airway_manipulation",
-        incorrectFeedback: "Manipular la orofaringe con bajalenguas en epiglotitis puede desencadenar laringoespasmo reflejo y oclusión completa de la vía aérea.",
+        text: "Trasladar de inmediato al paciente bajo monitorización estricta a quirófano para asegurar la vía aérea mediante intubación endotraqueal controlada.",
       },
       {
         id: "B",
         label: "B",
-        text: "Trasladar de inmediato al paciente bajo monitorización estricta a quirófano para asegurar la vía aérea mediante intubación endotraqueal controlada.",
+        text: "Utilizar un bajalenguas para visualizar directamente la faringe y confirmar la presencia de la \"epiglottis en cereza\".",
+        distractorProfile: "fatal_airway_manipulation",
+        incorrectFeedback: "Manipular la orofaringe con bajalenguas en epiglotitis puede desencadenar laringoespasmo reflejo y oclusión completa de la vía aérea.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Trasladar a radiología a un niño en riesgo de colapso respiratorio retrasa el aseguramiento de la vía aérea y puede precipitar paro.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La epiglotitis aguda (causada clásicamente por Haemophilus influenzae tipo b) es una emergencia de la vía aérea pediátrica potencialmente mortal debido al riesgo inminente de oclusión laringea completa. El paciente presenta signos clásicos de obstrucción severa y agotamiento (sialorrea por imposibilidad de tragar saliva, posición en trípode). Cualquier intento de manipular la cavidad oral con un bajalenguas o el estrés de trasladarlo a radiología puede desencadenar un laringoespasmo reflejo fatal. El manejo de elección dicta mantener al paciente tranquilo junto a sus padres y movilizarlo directamente a quirófano o a una sala de reanimación equipada, donde un anestesiólogo o cirujano pediátrico pueda intubarlo bajo anestesia inhalatoria de forma controlada.",
     keyPoints: [
       "Niño pequeño con fiebre alta súbita, estridor, babeo (sialorrea) y postura en trípode.",
@@ -49,7 +49,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       "Alto riesgo de colapso respiratorio por obstrucción mecánica.",
       "Epiglotitis Aguda; el paso inicial es el aseguramiento de la vía aérea en un ambiente controlado (quirófano), contraindicando bajalenguas o exámenes retrasados.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la epiglotitis.\n\nLa clave no es examinar la garganta.\nLa clave es:\nNiño no vacunado con fiebre alta, babeo, posición en trípode y estridor = epiglotitis: no manipular; vía aérea en quirófano.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 3 años sin vacunas conocidas.\n- Fiebre alta de 6 horas.\n- No puede tragar.\n- Posición en trípode.\n- Babeo.\n- Estridor.\n- Sin tos perruna.\n\nEsto corresponde a:\nEpiglotitis aguda.\n\nRecordemos la enfermedad:\n• Causa: Haemophilus influenzae tipo b.\n• Rara con vacunación.\n• No usar bajalenguas.\n• No acostar.\n• No enviar a radiología.\n• Intubar en quirófano con equipo.\n\nPor lo tanto:\nSe traslada a quirófano para asegurar la vía aérea y luego antibióticos.\n\n¿Por qué la opción B es la respuesta correcta?\nAsegura la vía aérea con seguridad.\n\n¿Por qué fallan las otras opciones?\n- Opción A (bajalenguas): puede causar obstrucción.\n- Opción C (adrenalina): es para crup.\n- Opción D (radiografía): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar.\"\nPero el examen exige priorizar:\nLa vía aérea.\nEl dato decisivo es:\nBabeo en trípode.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. No manipular.\n2. Mantener tranquilo.\n3. Quirófano.\n4. Intubar.\n5. Antibióticos.\n\nPerlas de examen\n✅ Babeo.\n✅ Trípode.\n✅ Sin bajalenguas.\n✅ Hib.\n✅ Quirófano.\n\nReferencias\n• Nelson. Tratado de pediatría.\n• Cummings. Otorrinolaringología: cirugía de cabeza y cuello.\n• American Academy of Pediatrics: Red Book, Haemophilus influenzae.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la epiglotitis.\n\nLa clave no es examinar la garganta.\nLa clave es:\nNiño no vacunado con fiebre alta, babeo, posición en trípode y estridor = epiglotitis: no manipular; vía aérea en quirófano.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 3 años sin vacunas conocidas.\n- Fiebre alta de 6 horas.\n- No puede tragar.\n- Posición en trípode.\n- Babeo.\n- Estridor.\n- Sin tos perruna.\n\nEsto corresponde a:\nEpiglotitis aguda.\n\nRecordemos la enfermedad:\n• Causa: Haemophilus influenzae tipo b.\n• Rara con vacunación.\n• No usar bajalenguas.\n• No acostar.\n• No enviar a radiología.\n• Intubar en quirófano con equipo.\n\nPor lo tanto:\nSe traslada a quirófano para asegurar la vía aérea y luego antibióticos.\n\n¿Por qué la opción A es la respuesta correcta?\nAsegura la vía aérea con seguridad.\n\n¿Por qué fallan las otras opciones?\n- Opción B (bajalenguas): puede causar obstrucción.\n- Opción C (adrenalina): es para crup.\n- Opción D (radiografía): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hay que confirmar.\"\nPero el examen exige priorizar:\nLa vía aérea.\nEl dato decisivo es:\nBabeo en trípode.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. No manipular.\n2. Mantener tranquilo.\n3. Quirófano.\n4. Intubar.\n5. Antibióticos.\n\nPerlas de examen\n✅ Babeo.\n✅ Trípode.\n✅ Sin bajalenguas.\n✅ Hib.\n✅ Quirófano.\n\nReferencias\n• Nelson. Tratado de pediatría.\n• Cummings. Otorrinolaringología: cirugía de cabeza y cuello.\n• American Academy of Pediatrics: Red Book, Haemophilus influenzae.",
   },
   {
     id: "ucc-conv-2025-07-05-82",
@@ -70,7 +70,9 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Evaluar de forma prioritaria al paciente para manejo terapéutico definitivo (resección quirúrgica, ablación por radiofrecuencia o evaluación de trasplante) sin necesidad de biopsia tisular.",
+        text: "Iniciar tratamiento sistémico de primera línea con Sorafenib de forma empírica por sospecha de malignidad avanzada.",
+        distractorProfile: "premature_systemic_therapy",
+        incorrectFeedback: "El sorafenib es para CHC avanzado (BCLC C); una lesión única de 2.2 cm es candidata a terapia curativa, no sistémica empírica.",
       },
       {
         id: "C",
@@ -82,12 +84,10 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar tratamiento sistémico de primera línea con Sorafenib de forma empírica por sospecha de malignidad avanzada.",
-        distractorProfile: "premature_systemic_therapy",
-        incorrectFeedback: "El sorafenib es para CHC avanzado (BCLC C); una lesión única de 2.2 cm es candidata a terapia curativa, no sistémica empírica.",
+        text: "Evaluar de forma prioritaria al paciente para manejo terapéutico definitivo (resección quirúrgica, ablación por radiofrecuencia o evaluación de trasplante) sin necesidad de biopsia tisular.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "En un paciente con cirrosis hepática establecida, el diagnóstico de Carcinoma Hepatocelular (CHC) se realiza de forma puramente IMAGENOLÓGICA mediante criterios no invasivos validados internacionalmente (AASLD/EASL y el sistema LI-RADS). Una lesión >1 cm que muestra el patrón de vascularización típico en un estudio dinámico (TC o RMN trifásica): hiperrealce arterial seguido de lavado (\"wash-out\") en fase venosa, se clasifica como LI-RADS 5 (definitivo para CHC). En este escenario, la biopsia percutánea NO está indicada de rutina y está desaconsejada, ya que añade un riesgo innecesario de siembra tumoral en el trayecto de la aguja (~1-3%) y complicaciones hemorrágicas, sin cambiar la conducta que ya está definida por la imagen.",
     keyPoints: [
       "Paciente cirrótico con nódulo hepático > 1 cm detectado en tamizaje.",
@@ -95,7 +95,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       "Dilema sobre realizar biopsia histológica versus tratar directamente.",
       "Carcinoma Hepatocelular confirmado por criterios no invasivos; el paciente pasa directo a estadificación de Barcelona (BCLC) y propuesta de tratamiento sin biopsia.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nCirrótico con lesión hepática LI-RADS 5 (realce arterial + lavado en fase venosa) = carcinoma hepatocelular diagnosticado por imagen. No se necesita biopsia: se pasa al tratamiento según el estadio (BCLC).\n\n### ¿Qué está ocurriendo realmente?\nEl carcinoma hepatocelular se nutre de sangre arterial, mientras que el hígado normal recibe sobre todo sangre portal. Por eso el tumor brilla en la fase arterial (wash-in) y se lava antes que el resto del hígado (wash-out). En un hígado cirrótico este patrón es tan específico que equivale al diagnóstico.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLas guías de la AASLD, la EASL y el sistema LI-RADS permiten diagnosticar el carcinoma hepatocelular sin biopsia en cirróticos con lesión ≥ 1 cm y patrón típico. La biopsia es innecesaria y tiene riesgo de sangrado y de siembra tumoral. Se estadifica con BCLC para decidir entre resección, ablación, trasplante, quimioembolización o tratamiento sistémico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: En cirrótico con lesión LI-RADS 5, la biopsia no está indicada y añade riesgo de siembra tumoral y hemorragia sin cambiar la conducta.\n• Opción C: El diagnóstico ya es definitivo por imagen; repetir RMN y esperar 6 meses retrasa un tratamiento potencialmente curable.\n• Opción D: El sorafenib es para CHC avanzado (BCLC C); una lesión única de 2.2 cm es candidata a terapia curativa, no sistémica empírica.\n\n### La trampa del examen\nExigir una biopsia 'obligatoria' o esperar 6 meses con otra imagen.\n\n### Perlas de examen\n• Tamizaje en cirróticos: ecografía ± alfafetoproteína cada 6 meses.\n• Criterios de Milán para trasplante: 1 tumor ≤ 5 cm o hasta 3 tumores ≤ 3 cm, sin invasión vascular ni metástasis.\n• La biopsia se reserva para lesiones atípicas (LI-RADS 3-4) o hígado no cirrótico.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nCirrótico con lesión hepática LI-RADS 5 (realce arterial + lavado en fase venosa) = carcinoma hepatocelular diagnosticado por imagen. No se necesita biopsia: se pasa al tratamiento según el estadio (BCLC).\n\n### ¿Qué está ocurriendo realmente?\nEl carcinoma hepatocelular se nutre de sangre arterial, mientras que el hígado normal recibe sobre todo sangre portal. Por eso el tumor brilla en la fase arterial (wash-in) y se lava antes que el resto del hígado (wash-out). En un hígado cirrótico este patrón es tan específico que equivale al diagnóstico.\n\n### ¿Por qué la opción D es la respuesta correcta?\nLas guías de la AASLD, la EASL y el sistema LI-RADS permiten diagnosticar el carcinoma hepatocelular sin biopsia en cirróticos con lesión ≥ 1 cm y patrón típico. La biopsia es innecesaria y tiene riesgo de sangrado y de siembra tumoral. Se estadifica con BCLC para decidir entre resección, ablación, trasplante, quimioembolización o tratamiento sistémico.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: En cirrótico con lesión LI-RADS 5, la biopsia no está indicada y añade riesgo de siembra tumoral y hemorragia sin cambiar la conducta.\n• Opción C: El diagnóstico ya es definitivo por imagen; repetir RMN y esperar 6 meses retrasa un tratamiento potencialmente curable.\n• Opción B: El sorafenib es para CHC avanzado (BCLC C); una lesión única de 2.2 cm es candidata a terapia curativa, no sistémica empírica.\n\n### La trampa del examen\nExigir una biopsia 'obligatoria' o esperar 6 meses con otra imagen.\n\n### Perlas de examen\n• Tamizaje en cirróticos: ecografía ± alfafetoproteína cada 6 meses.\n• Criterios de Milán para trasplante: 1 tumor ≤ 5 cm o hasta 3 tumores ≤ 3 cm, sin invasión vascular ni metástasis.\n• La biopsia se reserva para lesiones atípicas (LI-RADS 3-4) o hígado no cirrótico.",
   },
   {
     id: "ucc-conv-2025-07-05-83",
@@ -109,14 +109,14 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Programar la realización de una biopsia de la arteria temporal izquierda y diferir el uso de medicamentos hasta obtener el reporte histológico.",
-        distractorProfile: "dangerous_diagnostic_delay",
-        incorrectFeedback: "Diferir el esteroide por esperar la biopsia expone a ceguera irreversible; la histología no se altera si se biopsia dentro de 2 semanas.",
+        text: "Iniciar inmediatamente pulsos endovenosos de Metilprednisolona (500 a 1000 mg diarios por 3 días) antes de realizar cualquier estudio invasivo.",
       },
       {
         id: "B",
         label: "B",
-        text: "Iniciar inmediatamente pulsos endovenosos de Metilprednisolona (500 a 1000 mg diarios por 3 días) antes de realizar cualquier estudio invasivo.",
+        text: "Programar la realización de una biopsia de la arteria temporal izquierda y diferir el uso de medicamentos hasta obtener el reporte histológico.",
+        distractorProfile: "dangerous_diagnostic_delay",
+        incorrectFeedback: "Diferir el esteroide por esperar la biopsia expone a ceguera irreversible; la histología no se altera si se biopsia dentro de 2 semanas.",
       },
       {
         id: "C",
@@ -133,14 +133,14 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La pérdida visual es por vasculitis inflamatoria de arterias ciliares, no embólica; la anticoagulación no detiene el proceso inmunológico.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta un cuadro clínico clásico y altamente sugestivo de Arteritis de Células Gigantes (ACG o Arteritis de Horton) complicada con neuropatía óptica isquémica anterior aguda (pérdida visual/amaurosis). La ACG es una vasculitis de vasos grandes que afecta de forma preferente a personas mayores de 50 años. Ante la aparición de síntomas visuales (\"amenaza de ceguera\"), el tratamiento inmunosupresor sistémico con corticosteroides a altas dosis (pulsos de metilprednisolona IV) es una emergencia médica extrema e inmediata. No se debe retrasar el inicio del esteroide bajo ninguna circunstancia por esperar la realización de la biopsia de la arteria temporal; la histopatología no se alterará significativamente si la biopsia se realiza dentro de las primeras dos semanas de iniciado el medicamento.",
     keyPoints: [
       "Paciente anciano con cefalea unilateral de novo + claudicación mandibular + VSG marcadamente elevada (> 50-100 mm/h).",
       "Aparición aguda de síntomas visuales isquémicos (amaurosis fugax o defectos de campo).",
       "Arteritis de Células Gigantes (Horton) con riesgo de ceguera irreversible; la conducta obligatoria es dar pulsos de metilprednisolona IV (500-1000 mg/día por 3 días) de inmediato; la biopsia de la arteria temporal se hace después, sin retrasar el esteroide.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nArteritis de células gigantes con pérdida visual = pulsos de metilprednisolona IV de inmediato. La biopsia se toma después, sin retrasar el esteroide.\n\n### ¿Qué está ocurriendo realmente?\nLa arteritis de células gigantes es una vasculitis de grandes vasos en mayores de 50 años. Afecta las ramas de la carótida externa (cefalea temporal, claudicación mandibular, arteria temporal engrosada y sin pulso) y las arterias ciliares posteriores que irrigan el nervio óptico. La pérdida visual por neuropatía óptica isquémica es a menudo irreversible y puede afectar el otro ojo en días.\n\n### ¿Por qué la opción B es la respuesta correcta?\nAnte síntomas visuales se dan pulsos de metilprednisolona IV (500-1000 mg/día por 3 días) y luego prednisona oral en dosis altas. La biopsia de la arteria temporal o el Doppler (signo del halo) se hacen en los días siguientes: los hallazgos persisten 1-2 semanas tras iniciar el esteroide.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Diferir el esteroide por esperar la biopsia expone a ceguera irreversible; la histología no se altera si se biopsia dentro de 2 semanas.\n• Opción C: Prednisona oral a dosis bajas y estudio ambulatorio son insuficientes ante amenaza visual aguda; se requieren pulsos IV inmediatos.\n• Opción D: La pérdida visual es por vasculitis inflamatoria de arterias ciliares, no embólica; la anticoagulación no detiene el proceso inmunológico.\n\n### La trampa del examen\nEsperar la biopsia, o usar dosis bajas de prednisona: son insuficientes para proteger la visión.\n\n### Perlas de examen\n• La VSG y la PCR suelen estar muy elevadas.\n• Asociada a polimialgia reumática (dolor y rigidez de cinturas).\n• El tocilizumab ayuda a reducir los corticoides y las recaídas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nArteritis de células gigantes con pérdida visual = pulsos de metilprednisolona IV de inmediato. La biopsia se toma después, sin retrasar el esteroide.\n\n### ¿Qué está ocurriendo realmente?\nLa arteritis de células gigantes es una vasculitis de grandes vasos en mayores de 50 años. Afecta las ramas de la carótida externa (cefalea temporal, claudicación mandibular, arteria temporal engrosada y sin pulso) y las arterias ciliares posteriores que irrigan el nervio óptico. La pérdida visual por neuropatía óptica isquémica es a menudo irreversible y puede afectar el otro ojo en días.\n\n### ¿Por qué la opción A es la respuesta correcta?\nAnte síntomas visuales se dan pulsos de metilprednisolona IV (500-1000 mg/día por 3 días) y luego prednisona oral en dosis altas. La biopsia de la arteria temporal o el Doppler (signo del halo) se hacen en los días siguientes: los hallazgos persisten 1-2 semanas tras iniciar el esteroide.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: Diferir el esteroide por esperar la biopsia expone a ceguera irreversible; la histología no se altera si se biopsia dentro de 2 semanas.\n• Opción C: Prednisona oral a dosis bajas y estudio ambulatorio son insuficientes ante amenaza visual aguda; se requieren pulsos IV inmediatos.\n• Opción D: La pérdida visual es por vasculitis inflamatoria de arterias ciliares, no embólica; la anticoagulación no detiene el proceso inmunológico.\n\n### La trampa del examen\nEsperar la biopsia, o usar dosis bajas de prednisona: son insuficientes para proteger la visión.\n\n### Perlas de examen\n• La VSG y la PCR suelen estar muy elevadas.\n• Asociada a polimialgia reumática (dolor y rigidez de cinturas).\n• El tocilizumab ayuda a reducir los corticoides y las recaídas.",
   },
   {
     id: "ucc-conv-2025-07-05-84",
@@ -161,7 +161,9 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar reanimación hídrica agresiva con cristaloides isotónicos, administrar antibióticos de amplio espectro (Ampicilina + Gentamicina + Metronidazol) e instaurar descompresión rectal mecánica mediante irrigaciones con solución salina tibia.",
+        text: "Suspender la vía oral e iniciar una infusión de Prostaglandina E1 por sospecha de cardiopatía congénita obstructiva izquierda.",
+        distractorProfile: "wrong_system_pathology",
+        incorrectFeedback: "El cuadro es abdominal y séptico por Hirschsprung; la prostaglandina E1 no tiene rol en un colon aganglionar con enterocolitis.",
       },
       {
         id: "C",
@@ -173,12 +175,10 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Suspender la vía oral e iniciar una infusión de Prostaglandina E1 por sospecha de cardiopatía congénita obstructiva izquierda.",
-        distractorProfile: "wrong_system_pathology",
-        incorrectFeedback: "El cuadro es abdominal y séptico por Hirschsprung; la prostaglandina E1 no tiene rol en un colon aganglionar con enterocolitis.",
+        text: "Iniciar reanimación hídrica agresiva con cristaloides isotónicos, administrar antibióticos de amplio espectro (Ampicilina + Gentamicina + Metronidazol) e instaurar descompresión rectal mecánica mediante irrigaciones con solución salina tibia.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una Enterocolitis asociada a Enfermedad de Hirschsprung (EAH), la complicación más grave y potencialmente mortal del megacolon aganglionar congénito. Se manifiesta por la tríada de retraso en la expulsión de meconio (>48 horas), distensión abdominal masiva y posterior diarrea fétida explosiva con choque séptico/tóxico. La EAH es una emergencia médica de estabilización inmediata. El manejo inicial fundamental NO es la cirugía de entrada, sino revertir el choque con líquidos, cubrir la translocación bacteriana masiva con antibióticos dirigidos (incluyendo anaerobios) y realizar la descompresión mecánica del colon retenido mediante irrigaciones rectales salinas repetidas con sonda lubricada, lo cual alivia la estasis, disminuye la presión intraluminal y frena la necrosis mucosa. El colon por enema está estrictamente contraindicado en la fase aguda por riesgo de perforación.",
     keyPoints: [
       "Neonato con antecedente de retraso en meconio que desarrolla distensión, vómito bilioso y diarrea fétida con sangre.",
@@ -186,7 +186,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       "Signos de respuesta inflamatoria sistémica y choque.",
       "Enterocolitis asociada a Enfermedad de Hirschsprung; estabilización médica agresiva (antibióticos + irrigaciones rectales de descompresión) antes de cualquier cirugía electiva/diagnóstica.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la enterocolitis en la enfermedad de Hirschsprung.\n\nLa clave no es operar de inmediato.\nLa clave es:\nNeonato con retraso en el meconio + distensión + diarrea fétida con sangre + salida explosiva al tacto + choque = enterocolitis de Hirschsprung: reanimación, antibióticos e irrigaciones rectales.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- 14 días.\n- Meconio a las 60 horas.\n- Distensión y vómito bilioso.\n- Diarrea explosiva y fétida con sangre.\n- Fiebre e hipotensión.\n- Salida explosiva al tacto.\n\nEsto corresponde a:\nEnterocolitis asociada a Hirschsprung.\n\nRecordemos la enfermedad:\n• Falta de células nerviosas en el colon distal.\n• Retraso del meconio (más de 48 horas).\n• Enterocolitis: complicación grave.\n• Manejo inicial: reanimación, antibióticos y descompresión.\n• Diagnóstico definitivo: biopsia rectal.\n• Cirugía después.\n\nPor lo tanto:\nSe reanima, se dan antibióticos y se hacen irrigaciones.\n\n¿Por qué la opción B es la respuesta correcta?\nEstabiliza al paciente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (laparotomía): no es el primer paso.\n- Opción C (enema de bario): está contraindicado en la enterocolitis.\n- Opción D (prostaglandina): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Distensión = cirugía.\"\nPero el examen exige priorizar:\nLa estabilización.\nEl dato decisivo es:\nChoque con enterocolitis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reanimar.\n2. Antibióticos.\n3. Irrigaciones.\n4. Biopsia.\n5. Cirugía.\n\nPerlas de examen\n✅ Meconio tardío.\n✅ Salida explosiva.\n✅ Enterocolitis.\n✅ Irrigaciones.\n✅ Biopsia rectal.\n\nReferencias\n• Gosain A, et al. Guidelines for the diagnosis and management of Hirschsprung-associated enterocolitis. Pediatr Surg Int (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cirugía pediátrica porque evalúa la enterocolitis en la enfermedad de Hirschsprung.\n\nLa clave no es operar de inmediato.\nLa clave es:\nNeonato con retraso en el meconio + distensión + diarrea fétida con sangre + salida explosiva al tacto + choque = enterocolitis de Hirschsprung: reanimación, antibióticos e irrigaciones rectales.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- 14 días.\n- Meconio a las 60 horas.\n- Distensión y vómito bilioso.\n- Diarrea explosiva y fétida con sangre.\n- Fiebre e hipotensión.\n- Salida explosiva al tacto.\n\nEsto corresponde a:\nEnterocolitis asociada a Hirschsprung.\n\nRecordemos la enfermedad:\n• Falta de células nerviosas en el colon distal.\n• Retraso del meconio (más de 48 horas).\n• Enterocolitis: complicación grave.\n• Manejo inicial: reanimación, antibióticos y descompresión.\n• Diagnóstico definitivo: biopsia rectal.\n• Cirugía después.\n\nPor lo tanto:\nSe reanima, se dan antibióticos y se hacen irrigaciones.\n\n¿Por qué la opción D es la respuesta correcta?\nEstabiliza al paciente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (laparotomía): no es el primer paso.\n- Opción B (prostaglandina): no corresponde.\n- Opción C (enema de bario): está contraindicado en la enterocolitis.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Distensión = cirugía.\"\nPero el examen exige priorizar:\nLa estabilización.\nEl dato decisivo es:\nChoque con enterocolitis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reanimar.\n2. Antibióticos.\n3. Irrigaciones.\n4. Biopsia.\n5. Cirugía.\n\nPerlas de examen\n✅ Meconio tardío.\n✅ Salida explosiva.\n✅ Enterocolitis.\n✅ Irrigaciones.\n✅ Biopsia rectal.\n\nReferencias\n• Gosain A, et al. Guidelines for the diagnosis and management of Hirschsprung-associated enterocolitis. Pediatr Surg Int (2017).\n• Holcomb y Ashcraft. Cirugía pediátrica.\n• Nelson. Tratado de pediatría.",
   },
   {
     id: "ucc-conv-2025-07-05-85",
@@ -245,14 +245,14 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Realizar una biopsia percutánea con aguja fina guiada por ecografía para confirmar el diagnóstico histológico antes de estadificar.",
-        distractorProfile: "contraindicated_biopsy",
-        incorrectFeedback: "La biopsia percutánea rompe la cápsula del tumor de Wilms, siembra el peritoneo y sube el estadio, obligando a radioterapia iatrogénica.",
+        text: "Solicitar una Tomografía Computarizada (TC) con contraste de abdomen y tórax para evaluar la extensión local, la relación con grandes vasos y buscar metástasis pulmonares.",
       },
       {
         id: "B",
         label: "B",
-        text: "Solicitar una Tomografía Computarizada (TC) con contraste de abdomen y tórax para evaluar la extensión local, la relación con grandes vasos y buscar metástasis pulmonares.",
+        text: "Realizar una biopsia percutánea con aguja fina guiada por ecografía para confirmar el diagnóstico histológico antes de estadificar.",
+        distractorProfile: "contraindicated_biopsy",
+        incorrectFeedback: "La biopsia percutánea rompe la cápsula del tumor de Wilms, siembra el peritoneo y sube el estadio, obligando a radioterapia iatrogénica.",
       },
       {
         id: "C",
@@ -269,7 +269,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Iniciar quimioterapia solo con un parcial de orina, sin estadificación ni confirmación imagenológica, es inaceptable.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El cuadro describe la presentación clásica del Tumor de Wilms (nefroblastoma): masa abdominal palpable unilateral, lisa, que respeta la línea media en un niño de la primera infancia, asociada a hipertensión arterial (por activación del eje RAA secundario a isquemia renal por compresión tumoral) y hematuria microscópica. Tras el hallazgo físico, el paso inmediato mandatorio es la realización de imágenes seccionales contrastadas (TC de abdomen y pelvis) para evaluar el origen de la masa, la presencia de trombo tumoral en la vena renal o vena cava inferior, y el estado del riñón contralateral. Adicionalmente, se exige la TC de tórax debido a que el pulmón es el sitio número uno de metástasis a distancia de este tumor.",
     keyPoints: [
       "Preescolar sano con masa abdominal lisa unilateral que no cruza la línea media + hipertensión.",
@@ -277,7 +277,7 @@ export const UCC_CONV_2025_07_05_81_90_QUESTIONS: TrainingQuestion[] = [
       "Discusión sobre realizar biopsia inicial.",
       "Estadificación por TC contrastada de abdomen y tórax. La biopsia con aguja está CONTRAINDICADA en el tumor de Wilms resecable por riesgo de ruptura capsular y siembra peritoneal.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño con masa abdominal lisa que NO cruza la línea media + hipertensión + hematuria = tumor de Wilms: TAC de abdomen y tórax antes de cualquier intervención. No se biopsia de entrada.\n\n### ¿Qué está ocurriendo realmente?\nEl tumor de Wilms (nefroblastoma) es el tumor renal más frecuente en la infancia (2-5 años). Suele ser una masa grande y asintomática que los padres notan al bañar al niño; la hipertensión se debe a la producción de renina. Tiende a invadir la vena renal y la cava, y metastatiza sobre todo al pulmón.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLa TAC con contraste de abdomen y tórax define la extensión local, si hay compromiso del riñón contralateral, si hay trombo en la vena renal o la cava, y si hay metástasis pulmonares. Con eso se estadifica y se decide entre nefrectomía primaria (protocolo norteamericano) o quimioterapia previa (protocolo europeo).\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: La biopsia percutánea rompe la cápsula del tumor de Wilms, siembra el peritoneo y sube el estadio, obligando a radioterapia iatrogénica.\n• Opción C: Operar sin imágenes impide detectar trombo tumoral en vena cava, metástasis pulmonares o tumor bilateral que cambian el abordaje.\n• Opción D: Iniciar quimioterapia solo con un parcial de orina, sin estadificación ni confirmación imagenológica, es inaceptable.\n\n### La trampa del examen\nBiopsiar la masa de forma percutánea: puede romper la cápsula y diseminar el tumor, lo que sube el estadio.\n\n### Perlas de examen\n• Neuroblastoma: masa que cruza la línea media, calcificada, con catecolaminas urinarias elevadas.\n• Síndromes asociados: WAGR, Denys-Drash y Beckwith-Wiedemann.\n• Palpar la masa con suavidad para no romperla.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nNiño con masa abdominal lisa que NO cruza la línea media + hipertensión + hematuria = tumor de Wilms: TAC de abdomen y tórax antes de cualquier intervención. No se biopsia de entrada.\n\n### ¿Qué está ocurriendo realmente?\nEl tumor de Wilms (nefroblastoma) es el tumor renal más frecuente en la infancia (2-5 años). Suele ser una masa grande y asintomática que los padres notan al bañar al niño; la hipertensión se debe a la producción de renina. Tiende a invadir la vena renal y la cava, y metastatiza sobre todo al pulmón.\n\n### ¿Por qué la opción A es la respuesta correcta?\nLa TAC con contraste de abdomen y tórax define la extensión local, si hay compromiso del riñón contralateral, si hay trombo en la vena renal o la cava, y si hay metástasis pulmonares. Con eso se estadifica y se decide entre nefrectomía primaria (protocolo norteamericano) o quimioterapia previa (protocolo europeo).\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: La biopsia percutánea rompe la cápsula del tumor de Wilms, siembra el peritoneo y sube el estadio, obligando a radioterapia iatrogénica.\n• Opción C: Operar sin imágenes impide detectar trombo tumoral en vena cava, metástasis pulmonares o tumor bilateral que cambian el abordaje.\n• Opción D: Iniciar quimioterapia solo con un parcial de orina, sin estadificación ni confirmación imagenológica, es inaceptable.\n\n### La trampa del examen\nBiopsiar la masa de forma percutánea: puede romper la cápsula y diseminar el tumor, lo que sube el estadio.\n\n### Perlas de examen\n• Neuroblastoma: masa que cruza la línea media, calcificada, con catecolaminas urinarias elevadas.\n• Síndromes asociados: WAGR, Denys-Drash y Beckwith-Wiedemann.\n• Palpar la masa con suavidad para no romperla.",
   },
   {
     id: "ucc-conv-2025-07-05-87",

@@ -17,13 +17,13 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Nefropatía por contraste hiperosmolar inducida por el procedimiento angiográfico.",
-        incorrectFeedback: "La nefropatía por contraste aparece en 24-72 horas y no explica la livedo reticularis, los dedos azules con pulsos palpables, la eosinofilia ni la eosinofiluria. Esa tríada tras un cateterismo indica ateroembolia de colesterol.",
+        text: "Enfermedad Ateroembólica Renal (Embolia de cristales de colesterol).",
       },
       {
         id: "B",
         label: "B",
-        text: "Enfermedad Ateroembólica Renal (Embolia de cristales de colesterol).",
+        text: "Nefropatía por contraste hiperosmolar inducida por el procedimiento angiográfico.",
+        incorrectFeedback: "La nefropatía por contraste aparece en 24-72 horas y no explica la livedo reticularis, los dedos azules con pulsos palpables, la eosinofilia ni la eosinofiluria. Esa tríada tras un cateterismo indica ateroembolia de colesterol.",
       },
       {
         id: "C",
@@ -38,7 +38,7 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Una trombosis arterial aguda dejaría la extremidad fría y SIN pulsos distales. Aquí los pulsos pedios y tibiales son palpables: la isquemia es de pequeñas arteriolas por cristales de colesterol.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con una Ateroembolia por Cristales de Colesterol, una complicación iatrogénica clásica y devastadora posterior a procedimientos endovasculares invasivos (cateterismo, angiografías, cirugía aórtica). Al manipular catéteres dentro de una aorta severamente ateroesclerótica, el cardiólogo \"raspa\" accidentalmente las placas de ateroma, liberando una lluvia de cristales de colesterol hacia la circulación sistémica. Estos cristales viajan hacia las arteriolas distales, impactando en los riñones (Falla Renal Aguda) y en la piel de las extremidades inferiores. La tríada clínica patognomónica es: Falla renal aguda de instauración subaguda (días a semanas post-cateterismo), lesiones isquémicas distales (\"Síndrome del dedo azul\" y livedo reticularis con pulsos normales, ya que el tapón es microvascular), y un hallazgo de laboratorio pivote: Eosinofilia sérica y Eosinofiluria, producto de la fuerte reacción inmunológica contra el material lipídico extraño expuesto en la sangre. No existe tratamiento curativo, el manejo es puramente de soporte.",
     keyPoints: [
       "Paciente sometido a Cateterismo Cardíaco o cirugía de aorta en los últimos días/semanas.",
@@ -71,17 +71,17 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Administrar dosis de carga intravenosa de Fenitoína (o Fosfenitoína), Ácido Valproico o Levetiracetam.",
+        text: "Instaurar infusión continua de Ketamina por vía intraósea o central.",
+        incorrectFeedback: "La ketamina se considera en el estatus superrefractario, no en la segunda línea. El paso protocolizado tras dos dosis de benzodiacepina es una carga de fenitoína/fosfenitoína, valproato o levetiracetam.",
       },
       {
         id: "D",
         label: "D",
-        text: "Instaurar infusión continua de Ketamina por vía intraósea o central.",
-        incorrectFeedback: "La ketamina se considera en el estatus superrefractario, no en la segunda línea. El paso protocolizado tras dos dosis de benzodiacepina es una carga de fenitoína/fosfenitoína, valproato o levetiracetam.",
+        text: "Administrar dosis de carga intravenosa de Fenitoína (o Fosfenitoína), Ácido Valproico o Levetiracetam.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa el orden de los fármacos en el estatus epiléptico.\n\nLa clave no es seguir dando benzodiacepinas.\nLa clave es:\nEstatus epiléptico que no cede con 2 dosis de benzodiacepina = segunda línea: fenitoína (o fosfenitoína), ácido valproico o levetiracetam IV.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 5 años con epilepsia focal.\n- Convulsión de 15 minutos al ingreso.\n- Vía aérea asegurada y vía periférica.\n- Dos dosis de diazepam sin respuesta.\n- 25 minutos de convulsión.\n- Glucosa y electrolitos normales.\n\nEsto corresponde a:\nEstatus epiléptico establecido, resistente a benzodiacepinas.\n\nRecordemos las fases del tratamiento:\n• 0-5 minutos: estabilizar, glucosa, oxígeno.\n• 5-20 minutos: primera línea, benzodiacepinas (máximo 2 dosis).\n• 20-40 minutos: segunda línea, fenitoína o fosfenitoína, ácido valproico o levetiracetam (eficacia similar, estudio ESETT).\n• Más de 40 minutos: tercera línea, intubación con midazolam, propofol o barbitúricos en infusión.\n• Con más dosis de benzodiacepinas aumenta la depresión respiratoria y baja su eficacia.\n\nPor lo tanto:\nSe administra una dosis de carga de levetiracetam (60 mg/kg), fenitoína o fosfenitoína (20 mg/kg) o ácido valproico (40 mg/kg) IV. Si no cede, se pasa a la tercera línea con intubación y coma anestésico.\n\n¿Por qué la opción C es la respuesta correcta?\nSon los fármacos de segunda línea protocolizados después de dos dosis fallidas de benzodiacepina.\n\n¿Por qué fallan las otras opciones?\n- Opción A (más benzodiacepinas): se limitan a dos dosis por el riesgo respiratorio y la pérdida de eficacia.\n- Opción B (coma barbitúrico): es la tercera línea.\n- Opción D (ketamina): se reserva para el estatus superrefractario.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Si no cede, más diazepam.\"\nPero el examen exige priorizar:\nEl paso siguiente del protocolo.\nEl dato decisivo es:\nDos dosis de benzodiacepina sin respuesta.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. ABC, glucosa y acceso venoso.\n2. Benzodiacepina (máximo 2 dosis).\n3. Segunda línea: levetiracetam, fenitoína o valproato.\n4. Tercera línea: intubación e infusión anestésica.\n5. Buscar la causa.\n\nPerlas de examen\n✅ Estatus: convulsión de más de 5 minutos.\n✅ Primera línea: benzodiacepinas, máximo 2 dosis.\n✅ Segunda línea: levetiracetam, fenitoína o valproato.\n✅ Valproato: evitar en menores de 2 años y en enfermedad hepática o mitocondrial.\n✅ Tercera línea: coma anestésico.\n\nReferencias\n• American Epilepsy Society: Guideline on the Treatment of Convulsive Status Epilepticus (2016).\n• Kapur J, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT). N Engl J Med (2019).\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "C",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa el orden de los fármacos en el estatus epiléptico.\n\nLa clave no es seguir dando benzodiacepinas.\nLa clave es:\nEstatus epiléptico que no cede con 2 dosis de benzodiacepina = segunda línea: fenitoína (o fosfenitoína), ácido valproico o levetiracetam IV.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 5 años con epilepsia focal.\n- Convulsión de 15 minutos al ingreso.\n- Vía aérea asegurada y vía periférica.\n- Dos dosis de diazepam sin respuesta.\n- 25 minutos de convulsión.\n- Glucosa y electrolitos normales.\n\nEsto corresponde a:\nEstatus epiléptico establecido, resistente a benzodiacepinas.\n\nRecordemos las fases del tratamiento:\n• 0-5 minutos: estabilizar, glucosa, oxígeno.\n• 5-20 minutos: primera línea, benzodiacepinas (máximo 2 dosis).\n• 20-40 minutos: segunda línea, fenitoína o fosfenitoína, ácido valproico o levetiracetam (eficacia similar, estudio ESETT).\n• Más de 40 minutos: tercera línea, intubación con midazolam, propofol o barbitúricos en infusión.\n• Con más dosis de benzodiacepinas aumenta la depresión respiratoria y baja su eficacia.\n\nPor lo tanto:\nSe administra una dosis de carga de levetiracetam (60 mg/kg), fenitoína o fosfenitoína (20 mg/kg) o ácido valproico (40 mg/kg) IV. Si no cede, se pasa a la tercera línea con intubación y coma anestésico.\n\n¿Por qué la opción D es la respuesta correcta?\nSon los fármacos de segunda línea protocolizados después de dos dosis fallidas de benzodiacepina.\n\n¿Por qué fallan las otras opciones?\n- Opción A (más benzodiacepinas): se limitan a dos dosis por el riesgo respiratorio y la pérdida de eficacia.\n- Opción B (coma barbitúrico): es la tercera línea.\n- Opción C (ketamina): se reserva para el estatus superrefractario.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Si no cede, más diazepam.\"\nPero el examen exige priorizar:\nEl paso siguiente del protocolo.\nEl dato decisivo es:\nDos dosis de benzodiacepina sin respuesta.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. ABC, glucosa y acceso venoso.\n2. Benzodiacepina (máximo 2 dosis).\n3. Segunda línea: levetiracetam, fenitoína o valproato.\n4. Tercera línea: intubación e infusión anestésica.\n5. Buscar la causa.\n\nPerlas de examen\n✅ Estatus: convulsión de más de 5 minutos.\n✅ Primera línea: benzodiacepinas, máximo 2 dosis.\n✅ Segunda línea: levetiracetam, fenitoína o valproato.\n✅ Valproato: evitar en menores de 2 años y en enfermedad hepática o mitocondrial.\n✅ Tercera línea: coma anestésico.\n\nReferencias\n• American Epilepsy Society: Guideline on the Treatment of Convulsive Status Epilepticus (2016).\n• Kapur J, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT). N Engl J Med (2019).\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un Estatus Epiléptico Convulsivo Refractario Temprano. El algoritmo de reanimación pediátrica y neurológica es estricto y tiene fases temporales.\nFase 1 (0-10 min): Benzodiacepinas de primera línea (Diazepam, Lorazepam, Midazolam). Las guías prohíben dar más de DOS dosis de benzodiacepinas por el inaceptable riesgo de depresión respiratoria y porque el cerebro \"internaliza\" los receptores GABA en una convulsión prolongada, haciéndose resistente al fármaco.\nFase 2 (10-30 min): Si las dos dosis de benzodiacepinas fallan, se pasa inmediatamente a la SEGUNDA LÍNEA. Esta consiste en \"impregnar\" el cerebro con un fármaco antiepiléptico de acción prolongada. Las tres opciones con el mismo nivel de evidencia son: Fenitoína (o Fosfenitoína), Ácido Valproico IV o Levetiracetam IV.\nFase 3 (>30 min): Si falla la segunda línea, el estatus es refractario y exige inducción de coma con anestésicos (Midazolam en infusión, Propofol o Tiopental) más intubación endotraqueal.",
     keyPoints: [
       "Niño en convulsión continua que NO cede a dos dosis de Diazepam/Midazolam.",
@@ -101,13 +101,13 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Suspender intervenciones profilácticas para evitar el desarrollo de microorganismos multirresistentes en la luz intestinal.",
-        incorrectFeedback: "Tras un episodio de PBE la recurrencia llega al 70% en un año con alta mortalidad; la profilaxis secundaria es obligatoria e indefinida (o hasta el trasplante). El riesgo de resistencia no justifica suspenderla.",
+        text: "Prescribir fluoroquinolonas orales (como Ciprofloxacino o Norfloxacino) o Trimetoprima-Sulfametoxazol (TMP-SMX) a dosis bajas de manera indefinida o hasta el trasplante hepático.",
       },
       {
         id: "B",
         label: "B",
-        text: "Prescribir fluoroquinolonas orales (como Ciprofloxacino o Norfloxacino) o Trimetoprima-Sulfametoxazol (TMP-SMX) a dosis bajas de manera indefinida o hasta el trasplante hepático.",
+        text: "Suspender intervenciones profilácticas para evitar el desarrollo de microorganismos multirresistentes en la luz intestinal.",
+        incorrectFeedback: "Tras un episodio de PBE la recurrencia llega al 70% en un año con alta mortalidad; la profilaxis secundaria es obligatoria e indefinida (o hasta el trasplante). El riesgo de resistencia no justifica suspenderla.",
       },
       {
         id: "C",
@@ -122,7 +122,7 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Las paracentesis seriadas tratan la ascitis a tensión o refractaria, pero no previenen la translocación bacteriana. La prevención de una nueva PBE requiere profilaxis antibiótica oral indefinida.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente tiene historia de un episodio previo confirmado de Peritonitis Bacteriana Espontánea (PBE). En el paciente cirrótico, la PBE es una complicación letal mediada por translocación bacteriana (usualmente enterobacterias como E. coli o Klebsiella) desde el intestino hacia el líquido ascítico. Las estadísticas dictan que un paciente que sobrevive a un episodio de PBE tiene una tasa de recurrencia del 70% en el primer año, con una mortalidad acumulada casi prohibitiva. Por lo tanto, las directrices de la AASLD y EASL obligan a instaurar una Profilaxis Secundaria universal e INDEFINIDA en todo paciente cirrótico que haya tenido al menos un episodio de PBE. El régimen de oro consiste en la descontaminación intestinal selectiva crónica utilizando dosis bajas de Ciprofloxacino, Norfloxacino o TMP-SMX todos los días, para frenar la translocación de Gram negativos. Esta terapia solo se suspende si la ascitis desaparece permanentemente o si el paciente recibe un trasplante hepático.",
     keyPoints: [
       "Cirrótico con Ascitis.",
@@ -149,7 +149,8 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Staphylococcus aureus.",
+        text: "Stenotrophomonas maltophilia.",
+        incorrectFeedback: "Stenotrophomonas maltophilia es un colonizador oportunista ocasional en pacientes mayores expuestos a muchos antibióticos; no es el patógeno más frecuente en lactantes y preescolares.",
       },
       {
         id: "C",
@@ -160,11 +161,10 @@ export const UCC_CONV_2026_08_09_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Stenotrophomonas maltophilia.",
-        incorrectFeedback: "Stenotrophomonas maltophilia es un colonizador oportunista ocasional en pacientes mayores expuestos a muchos antibióticos; no es el patógeno más frecuente en lactantes y preescolares.",
+        text: "Staphylococcus aureus.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una neumonía / exacerbación pulmonar aguda en el contexto de Fibrosis Quística (FQ). La clave de esta pregunta radica en el reloj biológico de la enfermedad. El moco espeso y deshidratado del pulmón fibroquístico cambia de \"dueño bacteriano\" a medida que el niño crece. En la edad de la lactancia y preescolar (0 a 5 años), el agente patógeno abrumadoramente más frecuente y el colonizador primario inicial de la vía aérea es el Staphylococcus aureus (a menudo asociado temporalmente con Haemophilus influenzae). Por esta razón, el tratamiento inicial de una exacerbación en un niño de 2 años sin aislamientos previos debe priorizar cobertura agresiva anti-estafilocócica. A medida que el tejido pulmonar se daña, el ambiente cambia; es solo en la preadolescencia y adultez temprana cuando la temida Pseudomonas aeruginosa desplaza al estafilococo y se convierte en el patógeno rey, indomable y letal de la vía aérea de la FQ.",
     keyPoints: [
       "Paciente con Fibrosis Quística con exacerbación respiratoria.",

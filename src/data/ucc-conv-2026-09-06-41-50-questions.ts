@@ -24,14 +24,14 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Evitar ESTRICTAMENTE el tacto vaginal digital hasta descartar Placenta Previa mediante Ecografía Transvaginal.",
+        text: "Amniorrexis artificial inmediata para inducir el trabajo de parto y controlar el sangrado.",
+        distractorProfile: "dangerous_procedure_before_diagnosis",
+        incorrectFeedback: "Romper artificialmente las membranas sin haber descartado primero placenta previa es extremadamente peligroso, ya que el procedimiento requiere manipulación cervical que puede lacerar vasos placentarios previos y desencadenar hemorragia masiva incontrolable.",
       },
       {
         id: "C",
         label: "C",
-        text: "Amniorrexis artificial inmediata para inducir el trabajo de parto y controlar el sangrado.",
-        distractorProfile: "dangerous_procedure_before_diagnosis",
-        incorrectFeedback: "Romper artificialmente las membranas sin haber descartado primero placenta previa es extremadamente peligroso, ya que el procedimiento requiere manipulación cervical que puede lacerar vasos placentarios previos y desencadenar hemorragia masiva incontrolable.",
+        text: "Evitar ESTRICTAMENTE el tacto vaginal digital hasta descartar Placenta Previa mediante Ecografía Transvaginal.",
       },
       {
         id: "D",
@@ -41,8 +41,8 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Aunque las maniobras de Leopold en sí no son tan riesgosas como el tacto vaginal, no son la prioridad diagnóstica ante sangrado del tercer trimestre; el paso urgente e indispensable es confirmar la localización placentaria mediante ecografía antes de cualquier otra maniobra exploratoria.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la placenta previa.\n\nLa clave no es hacer tacto vaginal.\nLa clave es:\nSangrado vaginal rojo, indoloro, en el tercer trimestre con útero relajado = placenta previa hasta demostrar lo contrario: no hacer tacto vaginal hasta confirmar la localización de la placenta con ecografía transvaginal.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 33 años con 33 semanas y cesárea previa.\n- Sangrado vaginal rojo, indoloro, súbito, mientras dormía.\n- Sin contracciones.\n- Útero relajado e indoloro.\n- Monitoreo fetal tranquilizador.\n- Sin ecografías en el embarazo.\n\nEsto corresponde a:\nSospecha de placenta previa.\n\nRecordemos la enfermedad:\n• La placenta cubre total o parcialmente el orificio cervical.\n• Factores: cesárea previa, multiparidad, edad, tabaco y cirugías uterinas.\n• Sangrado indoloro y rojo, a menudo repetido.\n• Abruptio: sangrado doloroso con útero hipertónico.\n• El tacto vaginal puede desprender la placenta y causar un sangrado masivo.\n• La ecografía transvaginal es segura y precisa.\n• Con cesárea previa y placenta previa, buscar acretismo.\n\nPor lo tanto:\nSe estabiliza, se confirma con ecografía transvaginal, se da maduración pulmonar (antes de 34 semanas) y manejo expectante si el sangrado cede y el feto está bien. Se programa cesárea hacia las 36-37 semanas o antes si el sangrado es grave.\n\n¿Por qué la opción B es la respuesta correcta?\nEl tacto vaginal está contraindicado hasta descartar placenta previa, y la ecografía transvaginal es el estudio de elección.\n\n¿Por qué fallan las otras opciones?\n- Opción A (tacto vaginal seguro): puede causar un sangrado masivo.\n- Opción C (amniotomía): es peligrosa sin conocer la placenta.\n- Opción D (Leopold vigorosas): no son la prioridad.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"La ecografía transvaginal es peligrosa en la placenta previa.\"\nPero el examen exige priorizar:\nLo que realmente desprende la placenta: el tacto digital.\nEl dato decisivo es:\nSangrado indoloro con útero relajado.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. No hacer tacto vaginal.\n2. Ecografía transvaginal.\n3. Estabilizar y monitorizar.\n4. Corticoides antes de 34 semanas.\n5. Cesárea programada o urgente según el sangrado.\n\nPerlas de examen\n✅ Sangrado indoloro, rojo y con útero relajado.\n✅ No hacer tacto vaginal.\n✅ Ecografía transvaginal: segura.\n✅ Factor: cesárea previa.\n✅ Buscar acretismo.\n\nReferencias\n• RCOG Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta (2018).\n• ACOG/SMFM Obstetric Care Consensus: Placenta Accreta Spectrum (2018).\n• Williams. Obstetricia.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de obstetricia porque evalúa la placenta previa.\n\nLa clave no es hacer tacto vaginal.\nLa clave es:\nSangrado vaginal rojo, indoloro, en el tercer trimestre con útero relajado = placenta previa hasta demostrar lo contrario: no hacer tacto vaginal hasta confirmar la localización de la placenta con ecografía transvaginal.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 33 años con 33 semanas y cesárea previa.\n- Sangrado vaginal rojo, indoloro, súbito, mientras dormía.\n- Sin contracciones.\n- Útero relajado e indoloro.\n- Monitoreo fetal tranquilizador.\n- Sin ecografías en el embarazo.\n\nEsto corresponde a:\nSospecha de placenta previa.\n\nRecordemos la enfermedad:\n• La placenta cubre total o parcialmente el orificio cervical.\n• Factores: cesárea previa, multiparidad, edad, tabaco y cirugías uterinas.\n• Sangrado indoloro y rojo, a menudo repetido.\n• Abruptio: sangrado doloroso con útero hipertónico.\n• El tacto vaginal puede desprender la placenta y causar un sangrado masivo.\n• La ecografía transvaginal es segura y precisa.\n• Con cesárea previa y placenta previa, buscar acretismo.\n\nPor lo tanto:\nSe estabiliza, se confirma con ecografía transvaginal, se da maduración pulmonar (antes de 34 semanas) y manejo expectante si el sangrado cede y el feto está bien. Se programa cesárea hacia las 36-37 semanas o antes si el sangrado es grave.\n\n¿Por qué la opción C es la respuesta correcta?\nEl tacto vaginal está contraindicado hasta descartar placenta previa, y la ecografía transvaginal es el estudio de elección.\n\n¿Por qué fallan las otras opciones?\n- Opción A (tacto vaginal seguro): puede causar un sangrado masivo.\n- Opción B (amniotomía): es peligrosa sin conocer la placenta.\n- Opción D (Leopold vigorosas): no son la prioridad.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"La ecografía transvaginal es peligrosa en la placenta previa.\"\nPero el examen exige priorizar:\nLo que realmente desprende la placenta: el tacto digital.\nEl dato decisivo es:\nSangrado indoloro con útero relajado.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. No hacer tacto vaginal.\n2. Ecografía transvaginal.\n3. Estabilizar y monitorizar.\n4. Corticoides antes de 34 semanas.\n5. Cesárea programada o urgente según el sangrado.\n\nPerlas de examen\n✅ Sangrado indoloro, rojo y con útero relajado.\n✅ No hacer tacto vaginal.\n✅ Ecografía transvaginal: segura.\n✅ Factor: cesárea previa.\n✅ Buscar acretismo.\n\nReferencias\n• RCOG Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta (2018).\n• ACOG/SMFM Obstetric Care Consensus: Placenta Accreta Spectrum (2018).\n• Williams. Obstetricia.",
+    correctOptionId: "C",
     explanation: "La paciente presenta un cuadro clásico de **Placenta Previa**: sangrado vaginal indoloro, de color rojo rutilante, sin actividad uterina asociada, en el tercer trimestre, con un factor de riesgo relevante (cesárea previa, que aumenta el riesgo de anomalías de implantación placentaria). La regla de oro absoluta ante sospecha de sangrado del tercer trimestre de origen no confirmado es **evitar estrictamente el tacto vaginal digital** (y cualquier maniobra que introduzca dedos o instrumentos al canal cervical), ya que si efectivamente existe una placenta previa (placenta que cubre total o parcialmente el orificio cervical interno), el examen digital puede desgarrar vasos placentarios y desencadenar una **hemorragia masiva incontrolable**, poniendo en riesgo inmediato la vida materna y fetal. El estudio de elección, seguro y no invasivo, para confirmar o descartar la localización placentaria es la **Ecografía Transvaginal** (contrario a la intuición, es segura en este contexto y superior a la transabdominal para visualizar la relación exacta entre la placenta y el orificio cervical interno).",
     keyPoints: [
     "Sangrado vaginal del tercer trimestre, rojo rutilante, INDOLORO, sin contracciones, útero relajado.",
@@ -69,7 +69,9 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Shock Tóxico Estafilocócico; el paso más importante es la remoción INMEDIATA del cuerpo extraño (el tampón) y desbridamiento de cualquier foco local si existe.",
+        text: "Escarlatina complicada; el tratamiento principal es Penicilina oral en dosis estándar de forma ambulatoria.",
+        distractorProfile: "severe_underdiagnosis_of_shock_state",
+        incorrectFeedback: "El manejo ambulatorio con penicilina oral es completamente insuficiente e inadecuado ante un cuadro de shock con hipotensión y falla multiorgánica; independientemente del nombre exacto, este cuadro requiere hospitalización urgente con reanimación agresiva y remoción del foco causal.",
       },
       {
         id: "C",
@@ -81,12 +83,10 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Escarlatina complicada; el tratamiento principal es Penicilina oral en dosis estándar de forma ambulatoria.",
-        distractorProfile: "severe_underdiagnosis_of_shock_state",
-        incorrectFeedback: "El manejo ambulatorio con penicilina oral es completamente insuficiente e inadecuado ante un cuadro de shock con hipotensión y falla multiorgánica; independientemente del nombre exacto, este cuadro requiere hospitalización urgente con reanimación agresiva y remoción del foco causal.",
+        text: "Síndrome de Shock Tóxico Estafilocócico; el paso más importante es la remoción INMEDIATA del cuerpo extraño (el tampón) y desbridamiento de cualquier foco local si existe.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con un **Síndrome de Shock Tóxico Estafilocócico**, causado por toxinas superantigénicas (típicamente la Toxina del Síndrome de Shock Tóxico-1, TSST-1) producidas por *Staphylococcus aureus*, clásicamente asociado al uso prolongado de tampones de alta absorción durante la menstruación, aunque también puede ocurrir por heridas quirúrgicas o cutáneas infectadas. El cuadro característico incluye fiebre alta súbita, hipotensión, un exantema eritematoso difuso \"similar a quemadura solar\", compromiso multiorgánico (renal, hepático, hematológico), y la **descamación característica de palmas y plantas 1-2 semanas después** de la fase aguda. El paso terapéutico crucial, además de la reanimación hemodinámica agresiva y los antibióticos antiestafilocócicos, es la **remoción inmediata de la fuente del foco toxígeno** (en este caso, el tampón retenido), ya que mientras la fuente de producción de toxina permanezca in situ, el shock puede persistir y ser refractario al tratamiento de soporte, independientemente de cuán agresivo sea este último.",
     keyPoints: [
       "Mujer joven con uso de tampón de alta absorción + fiebre alta + hipotensión + exantema difuso \"quemadura solar\" + falla multiorgánica.",
@@ -106,14 +106,14 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar Naloxona intravenosa, ante la posibilidad de una sobredosis de opioides concomitante no reportada.",
-        distractorProfile: "irrelevant_alternative_diagnosis",
-        incorrectFeedback: "No hay hallazgos clínicos que sugieran intoxicación por opioides (como miosis puntiforme o depresión respiratoria); la tríada de oftalmoplejía, ataxia y confusión en el contexto de alcoholismo crónico apunta específicamente a deficiencia de Tiamina, no a toxicidad opioide.",
+        text: "Administrar Tiamina (Vitamina B1) parenteral ANTES o simultáneamente con cualquier solución glucosada.",
       },
       {
         id: "B",
         label: "B",
-        text: "Administrar Tiamina (Vitamina B1) parenteral ANTES o simultáneamente con cualquier solución glucosada.",
+        text: "Administrar Naloxona intravenosa, ante la posibilidad de una sobredosis de opioides concomitante no reportada.",
+        distractorProfile: "irrelevant_alternative_diagnosis",
+        incorrectFeedback: "No hay hallazgos clínicos que sugieran intoxicación por opioides (como miosis puntiforme o depresión respiratoria); la tríada de oftalmoplejía, ataxia y confusión en el contexto de alcoholismo crónico apunta específicamente a deficiencia de Tiamina, no a toxicidad opioide.",
       },
       {
         id: "C",
@@ -130,8 +130,8 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay evidencia de intoxicación alcohólica aguda grave con riesgo vital inminente que justifique diálisis de emergencia; el problema clínico central es la deficiencia de Tiamina causando daño neurológico, que se trata con reposición vitamínica, no con procedimientos de depuración extracorpórea.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neurología porque evalúa la encefalopatía de Wernicke.\n\nLa clave no es dar primero la glucosa.\nLa clave es:\nAlcohólico desnutrido con confusión + nistagmo u oftalmoplejía + ataxia = encefalopatía de Wernicke: tiamina IV antes o junto con cualquier solución con glucosa.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con alcoholismo crónico.\n- Una semana casi sin comer.\n- Confusión progresiva por 3 días.\n- Nistagmo horizontal y limitación de la abducción de los ojos.\n- Ataxia de la marcha.\n\nEsto corresponde a:\nEncefalopatía de Wernicke.\n\nRecordemos la fisiopatología:\n• La tiamina es cofactor de enzimas que usan la glucosa en el cerebro.\n• En alcohólicos y desnutridos se agotan sus reservas.\n• Si se da glucosa sin tiamina, se consume la poca que queda y empeora el daño.\n• Se afectan los cuerpos mamilares, el tálamo y el tronco.\n• Tríada: confusión, alteraciones oculares y ataxia (completa en una minoría).\n• Sin tratamiento evoluciona al síndrome de Korsakoff.\n\nPor lo tanto:\nSe administra tiamina IV en dosis altas (por ejemplo, 500 mg cada 8 horas por 2-3 días), antes o junto con la dextrosa, y se repone el magnesio. Se continúa la tiamina oral después.\n\n¿Por qué la opción B es la respuesta correcta?\nLa tiamina corrige el déficit que causa la lesión y evita que la glucosa la empeore.\n\n¿Por qué fallan las otras opciones?\n- Opción A (naloxona): no hay signos de intoxicación por opioides.\n- Opción C (flumazenil): no hay uso de benzodiacepinas y puede causar convulsiones.\n- Opción D (hemodiálisis): no hay intoxicación alcohólica grave que la justifique.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Paciente desnutrido = dextrosa primero.\"\nPero el examen exige priorizar:\nEl déficit de tiamina.\nEl dato decisivo es:\nConfusión, oftalmoplejía y ataxia en un alcohólico.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar en alcohólicos y desnutridos con confusión.\n2. Tiamina IV en dosis altas.\n3. Luego o junto: glucosa.\n4. Reponer el magnesio.\n5. Tiamina oral de mantenimiento.\n\nPerlas de examen\n✅ Tríada: confusión, oftalmoplejía y ataxia.\n✅ Tiamina antes o con la glucosa.\n✅ Cuerpos mamilares.\n✅ Korsakoff: amnesia y confabulación.\n✅ Reponer magnesio.\n\nReferencias\n• EFNS Guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (2010).\n• Adams y Victor. Principios de neurología.\n• Tintinalli. Medicina de urgencias.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neurología porque evalúa la encefalopatía de Wernicke.\n\nLa clave no es dar primero la glucosa.\nLa clave es:\nAlcohólico desnutrido con confusión + nistagmo u oftalmoplejía + ataxia = encefalopatía de Wernicke: tiamina IV antes o junto con cualquier solución con glucosa.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 52 años con alcoholismo crónico.\n- Una semana casi sin comer.\n- Confusión progresiva por 3 días.\n- Nistagmo horizontal y limitación de la abducción de los ojos.\n- Ataxia de la marcha.\n\nEsto corresponde a:\nEncefalopatía de Wernicke.\n\nRecordemos la fisiopatología:\n• La tiamina es cofactor de enzimas que usan la glucosa en el cerebro.\n• En alcohólicos y desnutridos se agotan sus reservas.\n• Si se da glucosa sin tiamina, se consume la poca que queda y empeora el daño.\n• Se afectan los cuerpos mamilares, el tálamo y el tronco.\n• Tríada: confusión, alteraciones oculares y ataxia (completa en una minoría).\n• Sin tratamiento evoluciona al síndrome de Korsakoff.\n\nPor lo tanto:\nSe administra tiamina IV en dosis altas (por ejemplo, 500 mg cada 8 horas por 2-3 días), antes o junto con la dextrosa, y se repone el magnesio. Se continúa la tiamina oral después.\n\n¿Por qué la opción A es la respuesta correcta?\nLa tiamina corrige el déficit que causa la lesión y evita que la glucosa la empeore.\n\n¿Por qué fallan las otras opciones?\n- Opción B (naloxona): no hay signos de intoxicación por opioides.\n- Opción C (flumazenil): no hay uso de benzodiacepinas y puede causar convulsiones.\n- Opción D (hemodiálisis): no hay intoxicación alcohólica grave que la justifique.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Paciente desnutrido = dextrosa primero.\"\nPero el examen exige priorizar:\nEl déficit de tiamina.\nEl dato decisivo es:\nConfusión, oftalmoplejía y ataxia en un alcohólico.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar en alcohólicos y desnutridos con confusión.\n2. Tiamina IV en dosis altas.\n3. Luego o junto: glucosa.\n4. Reponer el magnesio.\n5. Tiamina oral de mantenimiento.\n\nPerlas de examen\n✅ Tríada: confusión, oftalmoplejía y ataxia.\n✅ Tiamina antes o con la glucosa.\n✅ Cuerpos mamilares.\n✅ Korsakoff: amnesia y confabulación.\n✅ Reponer magnesio.\n\nReferencias\n• EFNS Guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (2010).\n• Adams y Victor. Principios de neurología.\n• Tintinalli. Medicina de urgencias.",
+    correctOptionId: "A",
     explanation: "El paciente presenta la tríada clásica (aunque frecuentemente incompleta en la práctica clínica real) de la **Encefalopatía de Wernicke**: confusión, oftalmoplejía/nistagmo, y ataxia de la marcha, causada por una **deficiencia aguda de Tiamina (Vitamina B1)**, típicamente en el contexto de alcoholismo crónico con desnutrición asociada. La regla de oro terapéutica absoluta e innegociable es que la **Tiamina parenteral debe administrarse ANTES o, como mínimo, de forma SIMULTÁNEA** con cualquier solución que contenga glucosa. La razón fisiopatológica es que la glucosa es metabolizada utilizando la Tiamina como cofactor enzimático esencial (en el ciclo de Krebs y en la vía de las pentosas fosfato); si se administra glucosa a un paciente con reservas de Tiamina ya críticamente depletadas SIN reponer primero la Tiamina, se consume abruptamente el poco cofactor restante, precipitando o **empeorando agudamente e irreversiblemente** el daño neuronal de la Encefalopatía de Wernicke, pudiendo progresar hacia el Síndrome de Korsakoff (amnesia anterógrada y confabulación permanentes).",
     keyPoints: [
     "Paciente con alcoholismo crónico/desnutrición + Confusión + Oftalmoplejía/Nistagmo + Ataxia de la marcha (Tríada de Wernicke).",
@@ -158,14 +158,14 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Epifisiólisis Femoral Proximal (Deslizamiento de la Epífisis Femoral Capital); restricción INMEDIATA de carga de peso y fijación quirúrgica urgente (típicamente con tornillo percutáneo) para prevenir progresión del deslizamiento.",
+        text: "Enfermedad de Legg-Calvé-Perthes; manejo con órtesis de abducción durante varios meses, sin necesidad de cirugía inmediata.",
+        distractorProfile: "wrong_diagnosis_wrong_age_group",
+        incorrectFeedback: "La Enfermedad de Legg-Calvé-Perthes (necrosis avascular idiopática de la cabeza femoral) es característica de niños más pequeños (típicamente 4-8 años), no de adolescentes obesos; el hallazgo radiográfico de deslizamiento epifisario (no de fragmentación/colapso de la cabeza femoral) confirma la Epifisiólisis, no el Perthes.",
       },
       {
         id: "C",
         label: "C",
-        text: "Enfermedad de Legg-Calvé-Perthes; manejo con órtesis de abducción durante varios meses, sin necesidad de cirugía inmediata.",
-        distractorProfile: "wrong_diagnosis_wrong_age_group",
-        incorrectFeedback: "La Enfermedad de Legg-Calvé-Perthes (necrosis avascular idiopática de la cabeza femoral) es característica de niños más pequeños (típicamente 4-8 años), no de adolescentes obesos; el hallazgo radiográfico de deslizamiento epifisario (no de fragmentación/colapso de la cabeza femoral) confirma la Epifisiólisis, no el Perthes.",
+        text: "Epifisiólisis Femoral Proximal (Deslizamiento de la Epífisis Femoral Capital); restricción INMEDIATA de carga de peso y fijación quirúrgica urgente (típicamente con tornillo percutáneo) para prevenir progresión del deslizamiento.",
       },
       {
         id: "D",
@@ -175,7 +175,7 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay fiebre, elevación de marcadores inflamatorios ni hallazgos radiográficos de destrucción ósea infecciosa descritos en esta viñeta; el hallazgo específico de desplazamiento epifisario en la radiografía es diagnóstico de Epifisiólisis Femoral Proximal, no de un proceso infeccioso óseo.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "El paciente presenta una **Epifisiólisis Femoral Proximal** (Deslizamiento de la Epífisis Femoral Capital, SCFE por sus siglas en inglés), la patología de cadera más común en adolescentes, con fuerte asociación a la **obesidad** (el exceso de peso genera fuerzas de cizallamiento sobre la placa de crecimiento aún abierta y vulnerable de la cabeza femoral). El cuadro clásico es dolor de cadera que frecuentemente se refiere y confunde inicialmente con dolor de rodilla (por la inervación compartida del nervio obturador), cojera, limitación de la rotación interna, y el característico Signo de Drehmann (rotación externa obligada al flexionar pasivamente la cadera). Una vez confirmado el diagnóstico radiográficamente, la conducta es la **restricción inmediata de la carga de peso** (para prevenir mayor deslizamiento de la epífisis) y la **fijación quirúrgica urgente**, generalmente mediante la colocación percutánea de un tornillo que estabiliza la epífisis in situ, previniendo la progresión hacia complicaciones graves como la necrosis avascular de la cabeza femoral o la condrólisis.",
     keyPoints: [
     "Adolescente con obesidad + dolor de cadera que se refiere/confunde con dolor de RODILLA + cojera + limitación de rotación interna + Signo de Drehmann positivo.",
@@ -202,7 +202,9 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "La pulsioximetría convencional NO distingue entre oxihemoglobina y carboxihemoglobina, dando lecturas falsamente normales; se debe solicitar Cooximetría (gasometría con medición específica de carboxihemoglobina).",
+        text: "El equipo de pulsioximetría está descalibrado; debe repetirse la medición con un equipo nuevo antes de continuar el estudio.",
+        distractorProfile: "wrong_attribution_to_equipment_malfunction",
+        incorrectFeedback: "El problema no es una falla técnica del equipo específico, sino una limitación inherente y bien conocida de la tecnología de pulsioximetría convencional para diferenciar carboxihemoglobina de oxihemoglobina; repetir con otro equipo convencional dará el mismo resultado engañoso.",
       },
       {
         id: "C",
@@ -214,12 +216,10 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "El equipo de pulsioximetría está descalibrado; debe repetirse la medición con un equipo nuevo antes de continuar el estudio.",
-        distractorProfile: "wrong_attribution_to_equipment_malfunction",
-        incorrectFeedback: "El problema no es una falla técnica del equipo específico, sino una limitación inherente y bien conocida de la tecnología de pulsioximetría convencional para diferenciar carboxihemoglobina de oxihemoglobina; repetir con otro equipo convencional dará el mismo resultado engañoso.",
+        text: "La pulsioximetría convencional NO distingue entre oxihemoglobina y carboxihemoglobina, dando lecturas falsamente normales; se debe solicitar Cooximetría (gasometría con medición específica de carboxihemoglobina).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "Esta familia presenta una **Intoxicación por Monóxido de Carbono (CO)**, típicamente originada por combustión incompleta de gas en espacios cerrados y mal ventilados (calentadores, estufas, motores), una causa frecuente e importante de intoxicación accidental, especialmente en climas fríos. El CO se une a la hemoglobina con una afinidad aproximadamente 200 veces mayor que el oxígeno, formando **carboxihemoglobina**, que desplaza al oxígeno y además altera la curva de disociación de la hemoglobina, dificultando la liberación de oxígeno a los tejidos (hipoxia tisular real a pesar de \"saturación normal\"). La razón crítica por la que la **pulsioximetría convencional es engañosa** es que este dispositivo mide la absorción de luz a solo dos longitudes de onda, y **no puede distinguir entre oxihemoglobina y carboxihemoglobina**, interpretando erróneamente ambas como si fueran oxihemoglobina normal, generando lecturas falsamente normales o incluso elevadas mientras el paciente está gravemente hipóxico a nivel tisular. El estudio correcto es la **Cooximetría** (parte de una gasometría arterial o venosa con el equipo adecuado), que mide directamente el nivel de carboxihemoglobina.",
     keyPoints: [
       "Múltiples personas de un mismo hogar con cefalea/confusión/síncope, exposición a fuente de combustión en espacio cerrado.",
@@ -284,14 +284,14 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Migraña con aura; tratamiento agudo con un Triptán oral de acción rápida como primera línea.",
-        distractorProfile: "wrong_diagnosis_missing_autonomic_features",
-        incorrectFeedback: "Los síntomas autonómicos ipsilaterales (lagrimeo, congestión nasal, Horner parcial) y la agitación del paciente durante el episodio, junto con la periodicidad circadiana característica en \"racimos\", son específicos de la cefalea en racimos y no forman parte del cuadro típico de migraña.",
+        text: "Cefalea en Racimos (Cluster Headache); tratamiento agudo de primera línea con Oxígeno al 100% de alto flujo y/o Sumatriptán subcutáneo.",
       },
       {
         id: "B",
         label: "B",
-        text: "Cefalea en Racimos (Cluster Headache); tratamiento agudo de primera línea con Oxígeno al 100% de alto flujo y/o Sumatriptán subcutáneo.",
+        text: "Migraña con aura; tratamiento agudo con un Triptán oral de acción rápida como primera línea.",
+        distractorProfile: "wrong_diagnosis_missing_autonomic_features",
+        incorrectFeedback: "Los síntomas autonómicos ipsilaterales (lagrimeo, congestión nasal, Horner parcial) y la agitación del paciente durante el episodio, junto con la periodicidad circadiana característica en \"racimos\", son específicos de la cefalea en racimos y no forman parte del cuadro típico de migraña.",
       },
       {
         id: "C",
@@ -308,7 +308,7 @@ export const UCC_CONV_2026_09_06_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Cefalea Tensional típicamente es bilateral, de intensidad leve a moderada tipo \"opresiva/banda\", sin los síntomas autonómicos marcados ni la severidad extrema descritos en esta viñeta, que son característicos de la cefalea en racimos.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con **Cefalea en Racimos (Cluster Headache)**, una cefalea trigémino-autonómica caracterizada por episodios de dolor severo, estrictamente unilateral, periorbitario/temporal, de corta duración (15-180 minutos), que ocurren de forma agrupada (\"en racimo\") durante semanas o meses, frecuentemente con periodicidad circadiana notable (mismo horario cada día/noche). La clave diagnóstica es la asociación con **síntomas autonómicos ipsilaterales** (lagrimeo, congestión nasal, ptosis/miosis parcial) y la **agitación/inquietud** del paciente durante el episodio (contrastando marcadamente con la migraña, donde el paciente busca reposo en oscuridad y quietud). El tratamiento agudo de primera línea, para abortar rápidamente el episodio en curso, es el **Oxígeno al 100% con mascarilla de alto flujo** (típicamente 12-15 L/min durante 15-20 minutos) y/o el **Sumatriptán subcutáneo** (de acción más rápida que la vía oral), ambos con evidencia sólida de eficacia específicamente en esta entidad.",
     keyPoints: [
       "Dolor UNILATERAL periorbitario/temporal severo, de corta duración, en \"racimos\" (agrupados en el tiempo, periodicidad circadiana).",

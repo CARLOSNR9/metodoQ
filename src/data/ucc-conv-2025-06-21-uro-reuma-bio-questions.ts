@@ -25,7 +25,10 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Analgesia (AINE o ketorolaco según función renal), hidratación oral si tolera, antiemético y manejo ambulatorio con control urológico en 48–72 horas.",
+        text: "Colocación de catéter doble J de urgencia en todos los pacientes con hidroureteronefrosis leve.",
+        distractorProfile: "doble_j_rutinario",
+        incorrectFeedback:
+          "El doble J urgente se indica en obstrucción infectada, anuria, embarazo complicado o dolor refractario; no en cólico simple con hidroureteronefrosis leve.",
       },
       {
         id: "C",
@@ -38,13 +41,10 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Colocación de catéter doble J de urgencia en todos los pacientes con hidroureteronefrosis leve.",
-        distractorProfile: "doble_j_rutinario",
-        incorrectFeedback:
-          "El doble J urgente se indica en obstrucción infectada, anuria, embarazo complicado o dolor refractario; no en cólico simple con hidroureteronefrosis leve.",
+        text: "Analgesia (AINE o ketorolaco según función renal), hidratación oral si tolera, antiemético y manejo ambulatorio con control urológico en 48–72 horas.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Cólico renal por litiasis ureteral no complicada (6 mm, sin fiebre ni piuria): manejo médico con analgesia (AINE/ketorolaco), antieméticos e hidratación; seguimiento ambulatorio urológico. Intervención urgente si infección, anuria o dolor intratable.\n\nLos AINE (ketorolaco, diclofenaco) son los analgésicos de elección porque además reducen la presión en la vía urinaria. Los cálculos ≤ 5-6 mm se expulsan solos en la mayoría de los casos; la tamsulosina puede facilitar la expulsión de los cálculos distales de 5-10 mm.",
     keyPoints: [
@@ -52,7 +52,7 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       "ATB solo si pielonefritis obstructiva (fiebre + piuria).",
       "Doble J urgente: obstrucción infectada o complicaciones.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urología porque evalúa el cólico renal no complicado.\n\nLa clave no es el doble J.\nLa clave es:\nCálculo de 6 mm, sin fiebre ni falla renal = AINE, antiemético y manejo ambulatorio con control urológico.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 38 años.\n- Dolor lumbar cólico.\n- Irradiación a la ingle.\n- Sin fiebre.\n- Creatinina normal.\n- Cálculo de 6 mm.\n- Hidronefrosis leve.\n\nEsto corresponde a:\nCólico renal no complicado.\n\nRecordemos el manejo:\n• AINE: primera línea.\n• Menos de 10 mm: puede expulsarse.\n• Tamsulosina en distales.\n• Derivar: fiebre, falla renal, dolor refractario, riñón único.\n\nPor lo tanto:\nSe maneja ambulatorio.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (antibiótico): sin infección.\n- Opción C (litotricia urgente): no indicada.\n- Opción D (doble J a todos): excesivo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hidronefrosis = derivar.\"\nPero el examen exige priorizar:\nLos signos de complicación.\nEl dato decisivo es:\nSin fiebre ni falla renal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. AINE.\n2. Imagen.\n3. Descartar complicación.\n4. Casa.\n5. Urología.\n\nPerlas de examen\n✅ AINE.\n✅ Menos de 10 mm.\n✅ Fiebre: derivar.\n✅ TAC sin contraste.\n✅ Tamsulosina.\n\nReferencias\n• EAU Guidelines on Urolithiasis (2024).\n• AUA Guideline: Surgical Management of Stones (2016).\n• Campbell-Walsh. Urología.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urología porque evalúa el cólico renal no complicado.\n\nLa clave no es el doble J.\nLa clave es:\nCálculo de 6 mm, sin fiebre ni falla renal = AINE, antiemético y manejo ambulatorio con control urológico.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 38 años.\n- Dolor lumbar cólico.\n- Irradiación a la ingle.\n- Sin fiebre.\n- Creatinina normal.\n- Cálculo de 6 mm.\n- Hidronefrosis leve.\n\nEsto corresponde a:\nCólico renal no complicado.\n\nRecordemos el manejo:\n• AINE: primera línea.\n• Menos de 10 mm: puede expulsarse.\n• Tamsulosina en distales.\n• Derivar: fiebre, falla renal, dolor refractario, riñón único.\n\nPor lo tanto:\nSe maneja ambulatorio.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (antibiótico): sin infección.\n- Opción B (doble J a todos): excesivo.\n- Opción C (litotricia urgente): no indicada.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Hidronefrosis = derivar.\"\nPero el examen exige priorizar:\nLos signos de complicación.\nEl dato decisivo es:\nSin fiebre ni falla renal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. AINE.\n2. Imagen.\n3. Descartar complicación.\n4. Casa.\n5. Urología.\n\nPerlas de examen\n✅ AINE.\n✅ Menos de 10 mm.\n✅ Fiebre: derivar.\n✅ TAC sin contraste.\n✅ Tamsulosina.\n\nReferencias\n• EAU Guidelines on Urolithiasis (2024).\n• AUA Guideline: Surgical Management of Stones (2016).\n• Campbell-Walsh. Urología.",
   },
   {
     id: "ucc-conv-2025-06-21-40",
@@ -125,7 +125,10 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar ceftriaxona intravenosa (o fluoroquinolona parenteral según resistencia local), hidratación, analgesia y hospitalización con urocultivo previo.",
+        text: "Manejo ambulatorio con ciprofloxacino oral únicamente sin evaluar ingreso.",
+        distractorProfile: "ambulatorio_pielonefritis_complicada",
+        incorrectFeedback:
+          "Diabetes, fiebre alta y posible obstrucción leve ameritan hospitalización y ATB parenteral inicial en pielonefritis complicada.",
       },
       {
         id: "C",
@@ -138,21 +141,18 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Manejo ambulatorio con ciprofloxacino oral únicamente sin evaluar ingreso.",
-        distractorProfile: "ambulatorio_pielonefritis_complicada",
-        incorrectFeedback:
-          "Diabetes, fiebre alta y posible obstrucción leve ameritan hospitalización y ATB parenteral inicial en pielonefritis complicada.",
+        text: "Iniciar ceftriaxona intravenosa (o fluoroquinolona parenteral según resistencia local), hidratación, analgesia y hospitalización con urocultivo previo.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
-      "La paciente presenta un cuadro florido de Pielonefritis Aguda. Al tener diabetes mellitus y una ecografía que ya muestra una dilatación de la vía urinaria, se clasifica como una Pielonefritis Complicada. El manejo estándar y seguro exige hospitalización, hemocultivos/urocultivos y el inicio inmediato de antibioterapia empírica intravenosa (Ceftriaxona o Ciprofloxacino según epidemiología local) junto con soporte hídrico.\n\n¿Por qué se descartan las otras opciones?\n• Opción A (Nitrofurantoína): Es un antiséptico urinario excelente para cistitis no complicadas porque se concentra en la orina de la vejiga, pero JAMÁS alcanza niveles tisulares terapéuticos en el parénquima renal ni en la sangre. Tratar una pielonefritis con nitrofurantoína es equivalente a darle un placebo y condenar a la paciente a la urosepsis.\n• Opción C (Retrasar ATB para TAC): Ante un cuadro clínico y paraclínico tan claro de infección renal severa, diferir el inicio de los antibióticos para priorizar una tomografía aumenta exponencialmente el riesgo de choque séptico. La TAC se reserva si el paciente no mejora tras 48-72 horas de tratamiento (para descartar absceso renal o pionefrosis).\n• Opción D (Ciprofloxacino oral ambulatorio): Aunque el ciprofloxacino oral tiene excelente biodisponibilidad y penetra el parénquima renal, mandarla a casa con taquicardia (115 lpm), fiebre de 39.2°C, leucocitosis severa y diabetes descompensada es un riesgo inaceptable de mortalidad ambulatoria.",
+      "La paciente presenta un cuadro florido de Pielonefritis Aguda. Al tener diabetes mellitus y una ecografía que ya muestra una dilatación de la vía urinaria, se clasifica como una Pielonefritis Complicada. El manejo estándar y seguro exige hospitalización, hemocultivos/urocultivos y el inicio inmediato de antibioterapia empírica intravenosa (Ceftriaxona o Ciprofloxacino según epidemiología local) junto con soporte hídrico.\n\n¿Por qué se descartan las otras opciones?\n• Opción A (Nitrofurantoína): Es un antiséptico urinario excelente para cistitis no complicadas porque se concentra en la orina de la vejiga, pero JAMÁS alcanza niveles tisulares terapéuticos en el parénquima renal ni en la sangre. Tratar una pielonefritis con nitrofurantoína es equivalente a darle un placebo y condenar a la paciente a la urosepsis.\n• Opción C (Retrasar ATB para TAC): Ante un cuadro clínico y paraclínico tan claro de infección renal severa, diferir el inicio de los antibióticos para priorizar una tomografía aumenta exponencialmente el riesgo de choque séptico. La TAC se reserva si el paciente no mejora tras 48-72 horas de tratamiento (para descartar absceso renal o pionefrosis).\n• Opción B (Ciprofloxacino oral ambulatorio): Aunque el ciprofloxacino oral tiene excelente biodisponibilidad y penetra el parénquima renal, mandarla a casa con taquicardia (115 lpm), fiebre de 39.2°C, leucocitosis severa y diabetes descompensada es un riesgo inaceptable de mortalidad ambulatoria.",
     keyPoints: [
       "Pielonefritis: no nitrofurantoína (no llega al parénquima).",
       "Complicada (diabetes, obstrucción): ATB IV + hospitalización.",
       "No retrasar ATB para TAC en cuadro febril claro.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urología porque evalúa la pielonefritis complicada.\n\nLa clave no es la nitrofurantoína.\nLa clave es:\nPielonefritis con fiebre alta, taquicardia, hipotensión relativa y diabetes = hospitalizar con urocultivo y antibiótico IV (ceftriaxona).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 48 años, diabética.\n- Fiebre y escalofríos.\n- Dolor lumbar.\n- Disuria.\n- Puñopercusión positiva.\n- Presión de 100/65.\n- Leve dilatación pielocalicial.\n\nEsto corresponde a:\nPielonefritis aguda complicada.\n\nRecordemos el manejo:\n• Urocultivo antes.\n• Ceftriaxona IV.\n• Nitrofurantoína: no llega al riñón.\n• Imagen si no mejora en 48-72 horas.\n• Descartar obstrucción o absceso.\n\nPor lo tanto:\nSe hospitaliza con ceftriaxona.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (nitrofurantoína): no sirve.\n- Opción C (TAC antes del antibiótico): retrasa.\n- Opción D (ciprofloxacino ambulatorio): no para este caso.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Infección urinaria = nitrofurantoína.\"\nPero el examen exige priorizar:\nEl riñón.\nEl dato decisivo es:\nFiebre con dolor lumbar.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Urocultivo.\n2. Ceftriaxona.\n3. Líquidos.\n4. Imagen si no mejora.\n5. Ajustar.\n\nPerlas de examen\n✅ Sin nitrofurantoína.\n✅ Ceftriaxona.\n✅ Urocultivo.\n✅ Diabetes.\n✅ Imagen a las 72 horas.\n\nReferencias\n• EAU Guidelines on Urological Infections (2024).\n• IDSA Guideline: Acute uncomplicated cystitis and pyelonephritis in women (2011).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urología porque evalúa la pielonefritis complicada.\n\nLa clave no es la nitrofurantoína.\nLa clave es:\nPielonefritis con fiebre alta, taquicardia, hipotensión relativa y diabetes = hospitalizar con urocultivo y antibiótico IV (ceftriaxona).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 48 años, diabética.\n- Fiebre y escalofríos.\n- Dolor lumbar.\n- Disuria.\n- Puñopercusión positiva.\n- Presión de 100/65.\n- Leve dilatación pielocalicial.\n\nEsto corresponde a:\nPielonefritis aguda complicada.\n\nRecordemos el manejo:\n• Urocultivo antes.\n• Ceftriaxona IV.\n• Nitrofurantoína: no llega al riñón.\n• Imagen si no mejora en 48-72 horas.\n• Descartar obstrucción o absceso.\n\nPor lo tanto:\nSe hospitaliza con ceftriaxona.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo indicado.\n\n¿Por qué fallan las otras opciones?\n- Opción A (nitrofurantoína): no sirve.\n- Opción B (ciprofloxacino ambulatorio): no para este caso.\n- Opción C (TAC antes del antibiótico): retrasa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Infección urinaria = nitrofurantoína.\"\nPero el examen exige priorizar:\nEl riñón.\nEl dato decisivo es:\nFiebre con dolor lumbar.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Urocultivo.\n2. Ceftriaxona.\n3. Líquidos.\n4. Imagen si no mejora.\n5. Ajustar.\n\nPerlas de examen\n✅ Sin nitrofurantoína.\n✅ Ceftriaxona.\n✅ Urocultivo.\n✅ Diabetes.\n✅ Imagen a las 72 horas.\n\nReferencias\n• EAU Guidelines on Urological Infections (2024).\n• IDSA Guideline: Acute uncomplicated cystitis and pyelonephritis in women (2011).\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
   },
   {
     id: "ucc-conv-2025-06-21-42",
@@ -275,15 +275,15 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Referir a nefrología/reumatología para biopsia renal y tratamiento con corticoides sistémicos ± micofenolato o ciclofosfamida según clase histológica.",
-      },
-      {
-        id: "C",
-        label: "C",
         text: "Iniciar antibióticos empíricos por sospecha de glomerulonefritis postinfecciosa.",
         distractorProfile: "atb_lupus_nefritis",
         incorrectFeedback:
           "El perfil inmunológico (anti-dsDNA, complemento bajo) y clínica sistémica orientan a nefritis lúpica, no a GN postinfecciosa bacteriana.",
+      },
+      {
+        id: "C",
+        label: "C",
+        text: "Referir a nefrología/reumatología para biopsia renal y tratamiento con corticoides sistémicos ± micofenolato o ciclofosfamida según clase histológica.",
       },
       {
         id: "D",
@@ -294,15 +294,15 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
           "La nefritis lúpica activa sin inmunosupresión progresa a insuficiencia renal terminal; el diurético solo no trata la inflamación glomerular.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation:
-      "La paciente presenta un brote severo de Lupus Eritematoso Sistémico (LES) con compromiso renal agudo (Nefritis Lúpica). La presencia de hipertensión de novo, edema, proteinuria en rango nefrótico (>3g/24h), falla renal aguda (creatinina 1.6 mg/dL) y un sedimento urinario \"telescopado\" (cilindros granulosos y eritrocitos dismórficos) indican inflamación glomerular activa grave. Todo paciente con sospecha de nefritis lúpica requiere una Biopsia Renal Urgente para clasificar histológicamente la lesión (Clases I a VI de la ISN/RPS) y guiar la terapia inmunosupresora de inducción agresiva (usualmente Megadosis de Metilprednisolona seguidas de Ciclofosfamida o Micofenolato Mofetilo).\n\n¿Por qué se descartan las otras opciones?\n• Opción A (AINEs ambulatorios): El ibuprofeno está contraindicado en un paciente con falla renal aguda (empeoraría la tasa de filtración glomerular por vasoconstricción de la arteriola aferente). Dar manejo ambulatorio a un brote lúpico severo es negligencia.\n• Opción C (Glomerulonefritis postinfecciosa): Aunque la GN postinfecciosa causa síndrome nefrítico y baja el complemento (C3), no explica los ANAs positivos a títulos altos, los anti-dsDNA positivos, ni la afectación sistémica (rash malar, artralgias).\n• Opción D (Restricción hídrica y diurético): Los diuréticos mejorarán temporalmente el edema, pero no detendrán la destrucción inmunomediada del glomérulo. Sin inmunosupresión pesada e inmediata, esta paciente terminará en diálisis permanente en pocas semanas.",
+      "La paciente presenta un brote severo de Lupus Eritematoso Sistémico (LES) con compromiso renal agudo (Nefritis Lúpica). La presencia de hipertensión de novo, edema, proteinuria en rango nefrótico (>3g/24h), falla renal aguda (creatinina 1.6 mg/dL) y un sedimento urinario \"telescopado\" (cilindros granulosos y eritrocitos dismórficos) indican inflamación glomerular activa grave. Todo paciente con sospecha de nefritis lúpica requiere una Biopsia Renal Urgente para clasificar histológicamente la lesión (Clases I a VI de la ISN/RPS) y guiar la terapia inmunosupresora de inducción agresiva (usualmente Megadosis de Metilprednisolona seguidas de Ciclofosfamida o Micofenolato Mofetilo).\n\n¿Por qué se descartan las otras opciones?\n• Opción A (AINEs ambulatorios): El ibuprofeno está contraindicado en un paciente con falla renal aguda (empeoraría la tasa de filtración glomerular por vasoconstricción de la arteriola aferente). Dar manejo ambulatorio a un brote lúpico severo es negligencia.\n• Opción B (Glomerulonefritis postinfecciosa): Aunque la GN postinfecciosa causa síndrome nefrítico y baja el complemento (C3), no explica los ANAs positivos a títulos altos, los anti-dsDNA positivos, ni la afectación sistémica (rash malar, artralgias).\n• Opción D (Restricción hídrica y diurético): Los diuréticos mejorarán temporalmente el edema, pero no detendrán la destrucción inmunomediada del glomérulo. Sin inmunosupresión pesada e inmediata, esta paciente terminará en diálisis permanente en pocas semanas.",
     keyPoints: [
       "Nefritis lúpica: proteinuria + sedimento activo + anti-dsDNA + complemento bajo.",
       "Biopsia renal guía tratamiento.",
       "Inmunosupresión precoz previene ERC terminal.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la nefritis lúpica.\n\nLa clave no es el ibuprofeno.\nLa clave es:\nLupus con proteinuria, falla renal y sedimento activo = nefritis lúpica: biopsia renal y corticoides con micofenolato o ciclofosfamida.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 29 años.\n- Edema.\n- Rash malar.\n- Artralgias.\n- Hipertensión.\n- ANA y anti-dsDNA positivos.\n- Complemento bajo.\n- Proteinuria de 3,2 g.\n- Creatinina de 1,6.\n- Eritrocitos dismórficos.\n\nEsto corresponde a:\nNefritis lúpica.\n\nRecordemos la enfermedad:\n• Biopsia: define la clase.\n• Clase III-IV: inducción con micofenolato o ciclofosfamida + corticoide.\n• Hidroxicloroquina para todos.\n• IECA para proteinuria.\n• Evitar AINE.\n\nPor lo tanto:\nSe remite para biopsia y tratamiento.\n\n¿Por qué la opción B es la respuesta correcta?\nEs la conducta indicada.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ibuprofeno): nefrotóxico.\n- Opción C (postinfecciosa): no corresponde.\n- Opción D (solo diurético): insuficiente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Se puede tratar sin biopsia.\"\nPero el examen exige priorizar:\nLa clase histológica.\nEl dato decisivo es:\nSedimento activo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Biopsia.\n2. Corticoide.\n3. Micofenolato.\n4. Hidroxicloroquina.\n5. IECA.\n\nPerlas de examen\n✅ Anti-dsDNA.\n✅ Complemento bajo.\n✅ Biopsia.\n✅ Micofenolato.\n✅ Hidroxicloroquina.\n\nReferencias\n• KDIGO Clinical Practice Guideline for Lupus Nephritis (2024).\n• EULAR/ERA-EDTA recommendations for lupus nephritis (2019).\n• Kelley y Firestein. Tratado de reumatología.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la nefritis lúpica.\n\nLa clave no es el ibuprofeno.\nLa clave es:\nLupus con proteinuria, falla renal y sedimento activo = nefritis lúpica: biopsia renal y corticoides con micofenolato o ciclofosfamida.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 29 años.\n- Edema.\n- Rash malar.\n- Artralgias.\n- Hipertensión.\n- ANA y anti-dsDNA positivos.\n- Complemento bajo.\n- Proteinuria de 3,2 g.\n- Creatinina de 1,6.\n- Eritrocitos dismórficos.\n\nEsto corresponde a:\nNefritis lúpica.\n\nRecordemos la enfermedad:\n• Biopsia: define la clase.\n• Clase III-IV: inducción con micofenolato o ciclofosfamida + corticoide.\n• Hidroxicloroquina para todos.\n• IECA para proteinuria.\n• Evitar AINE.\n\nPor lo tanto:\nSe remite para biopsia y tratamiento.\n\n¿Por qué la opción C es la respuesta correcta?\nEs la conducta indicada.\n\n¿Por qué fallan las otras opciones?\n- Opción A (ibuprofeno): nefrotóxico.\n- Opción B (postinfecciosa): no corresponde.\n- Opción D (solo diurético): insuficiente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Se puede tratar sin biopsia.\"\nPero el examen exige priorizar:\nLa clase histológica.\nEl dato decisivo es:\nSedimento activo.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Biopsia.\n2. Corticoide.\n3. Micofenolato.\n4. Hidroxicloroquina.\n5. IECA.\n\nPerlas de examen\n✅ Anti-dsDNA.\n✅ Complemento bajo.\n✅ Biopsia.\n✅ Micofenolato.\n✅ Hidroxicloroquina.\n\nReferencias\n• KDIGO Clinical Practice Guideline for Lupus Nephritis (2024).\n• EULAR/ERA-EDTA recommendations for lupus nephritis (2019).\n• Kelley y Firestein. Tratado de reumatología.",
   },
   {
     id: "ucc-conv-2025-06-21-45",
@@ -375,7 +375,10 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Artrocentesis diagnóstica de urgencia, iniciar antibiótico empírico intravenoso tras obtener muestra y drenaje articular (artroscopia o lavado abierto según respuesta).",
+        text: "Iniciar metotrexato y prednisolona por sospecha de artritis reumatoide de inicio agudo.",
+        distractorProfile: "inmunosupresion_artritis_septica",
+        incorrectFeedback:
+          "La inmunosupresión en artritis séptica no tratada es catastrófica; el cuadro febril monoarticular requiere artrocentesis y ATB.",
       },
       {
         id: "C",
@@ -388,13 +391,10 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar metotrexato y prednisolona por sospecha de artritis reumatoide de inicio agudo.",
-        distractorProfile: "inmunosupresion_artritis_septica",
-        incorrectFeedback:
-          "La inmunosupresión en artritis séptica no tratada es catastrófica; el cuadro febril monoarticular requiere artrocentesis y ATB.",
+        text: "Artrocentesis diagnóstica de urgencia, iniciar antibiótico empírico intravenoso tras obtener muestra y drenaje articular (artroscopia o lavado abierto según respuesta).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Monoartritis aguda febril en paciente diabético: artritis séptica hasta probar lo contrario. Artrocentesis urgente (Gram, cultivo, cristales), ATB IV empírico (antiestafilocócico según contexto) y drenaje articular.\n\nLa artrocentesis es diagnóstica (leucocitos > 50.000 con predominio de neutrófilos, Gram, cultivo y cristales) y se hace antes del antibiótico. Luego se inicia antibiótico IV empírico (cubriendo S. aureus, con vancomicina si hay riesgo de SAMR, más una cefalosporina de 3.ª generación si hay riesgo de gramnegativos) y se drena la articulación con punciones repetidas, artroscopia o cirugía.",
     keyPoints: [
@@ -402,7 +402,7 @@ export const UCC_CONV_2025_06_21_URO_REUMA_BIO_QUESTIONS: TrainingQuestion[] = [
       "Artrocentesis urgente antes/durante ATB.",
       "Drenaje + ATB IV; no AINE ambulatorio ni inmunosupresores.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la artritis séptica.\n\nLa clave no es tratar como gota.\nLa clave es:\nMonoartritis aguda con fiebre en diabético = artritis séptica hasta demostrar lo contrario: artrocentesis urgente, antibiótico IV y drenaje.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, diabético.\n- Rodilla caliente y roja.\n- Fiebre de 38,8 °C.\n- No puede caminar.\n- Leucocitosis y PCR alta.\n\nEsto corresponde a:\nArtritis séptica.\n\nRecordemos la enfermedad:\n• S. aureus: el más frecuente.\n• Líquido: más de 50.000 leucocitos.\n• Gram y cultivo.\n• Antibiótico tras la muestra.\n• Drenaje: artroscopia o abierto.\n\nPor lo tanto:\nSe punciona y se trata.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el manejo urgente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (gota): sin confirmar.\n- Opción C (observar): destrucción articular.\n- Opción D (AR): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Monoartritis = gota.\"\nPero el examen exige priorizar:\nLa infección.\nEl dato decisivo es:\nFiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Artrocentesis.\n2. Cultivos.\n3. Antibiótico.\n4. Drenaje.\n5. Rehabilitación.\n\nPerlas de examen\n✅ S. aureus.\n✅ Artrocentesis.\n✅ Más de 50.000.\n✅ Drenaje.\n✅ Urgencia.\n\nReferencias\n• Mathews CJ, et al. Bacterial septic arthritis in adults. Lancet (2010).\n• BSR/BOA Guideline: Management of the hot swollen joint in adults (2006).\n• Kelley y Firestein. Tratado de reumatología.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa la artritis séptica.\n\nLa clave no es tratar como gota.\nLa clave es:\nMonoartritis aguda con fiebre en diabético = artritis séptica hasta demostrar lo contrario: artrocentesis urgente, antibiótico IV y drenaje.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años, diabético.\n- Rodilla caliente y roja.\n- Fiebre de 38,8 °C.\n- No puede caminar.\n- Leucocitosis y PCR alta.\n\nEsto corresponde a:\nArtritis séptica.\n\nRecordemos la enfermedad:\n• S. aureus: el más frecuente.\n• Líquido: más de 50.000 leucocitos.\n• Gram y cultivo.\n• Antibiótico tras la muestra.\n• Drenaje: artroscopia o abierto.\n\nPor lo tanto:\nSe punciona y se trata.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el manejo urgente.\n\n¿Por qué fallan las otras opciones?\n- Opción A (gota): sin confirmar.\n- Opción B (AR): no corresponde.\n- Opción C (observar): destrucción articular.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Monoartritis = gota.\"\nPero el examen exige priorizar:\nLa infección.\nEl dato decisivo es:\nFiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Artrocentesis.\n2. Cultivos.\n3. Antibiótico.\n4. Drenaje.\n5. Rehabilitación.\n\nPerlas de examen\n✅ S. aureus.\n✅ Artrocentesis.\n✅ Más de 50.000.\n✅ Drenaje.\n✅ Urgencia.\n\nReferencias\n• Mathews CJ, et al. Bacterial septic arthritis in adults. Lancet (2010).\n• BSR/BOA Guideline: Management of the hot swollen joint in adults (2006).\n• Kelley y Firestein. Tratado de reumatología.",
   },
   {
     id: "ucc-conv-2025-06-21-47",

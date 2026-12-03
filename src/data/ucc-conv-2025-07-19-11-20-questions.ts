@@ -17,14 +17,14 @@ export const UCC_CONV_2025_07_19_11_20_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Suspender la anticoagulación debido a la trombocitopenia e iniciar terapia biológica con Rituximab y Ciclofosfamida de forma inmediata.",
-        distractorProfile: "fear_of_thrombocytopenia_trap",
-        incorrectFeedback: "Suspender la anticoagulación en el CAPS es letal; la trombocitopenia es consuntiva (trombótica) y frenar la cascada de coagulación es el primer pilar para detener el daño microvascular."
+        text: "Iniciar triple terapia obligatoria con Anticoagulación plena (Heparina IV), Glucocorticoides a altas dosis (pulsos) y Recambio Plasmático Terapéutico (Plasmaféresis) y/o Inmunoglobulina IV."
       },
       {
         id: "B",
         label: "B",
-        text: "Iniciar triple terapia obligatoria con Anticoagulación plena (Heparina IV), Glucocorticoides a altas dosis (pulsos) y Recambio Plasmático Terapéutico (Plasmaféresis) y/o Inmunoglobulina IV."
+        text: "Suspender la anticoagulación debido a la trombocitopenia e iniciar terapia biológica con Rituximab y Ciclofosfamida de forma inmediata.",
+        distractorProfile: "fear_of_thrombocytopenia_trap",
+        incorrectFeedback: "Suspender la anticoagulación en el CAPS es letal; la trombocitopenia es consuntiva (trombótica) y frenar la cascada de coagulación es el primer pilar para detener el daño microvascular."
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_19_11_20_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El problema del CAPS es la microtrombosis difusa (microangiopatía), no un macro-trombo único; los fibrinolíticos elevan el riesgo de sangrado cerebral sin resolver la cascada inmunológica subyacente."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente cursa con un Síndrome Antifosfolípido Catastrófico (CAPS), la variante más letal del SAF (mortalidad >50%). Se define por el desarrollo de trombosis en tres o más órganos, sistemas o tejidos en menos de una semana (en este caso: pulmón, riñón y piel), con confirmación de microangiopatía trombótica (esquizocitos/trombocitopenia). El desencadenante clásico es la suspensión de la anticoagulación o una infección. Las guías internacionales (Task Force for CAPS) establecen que la supervivencia exige una \"terapia triple\" agresiva e inmediata: Anticoagulación (para frenar la trombosis en cascada), Corticosteroides a dosis de pulso (para frenar el SIRS/tormenta de citoquinas) y Plasmaféresis y/o IGIV (para remover/neutralizar los anticuerpos antifosfolípidos circulantes y citoquinas).",
     keyPoints: [
       "Paciente con SAF conocido (o joven con trombosis atípicas).",
@@ -67,11 +67,11 @@ La MAT se manifiesta en el laboratorio por:
 
 Si ves que las plaquetas bajan a 35,000, el instinto básico es "peligro de sangrado, hay que parar la anticoagulación". ¡GRAVE ERROR! En el CAPS, las plaquetas bajas indican que la coagulación intravascular está descontrolada. El pilar del tratamiento es mantener y optimizar la anticoagulación parenteral de inmediato para detener el consumo, asociado a pulsos de esteroides y plasmaféresis para limpiar los anticuerpos destructivos.
 
-### ¿Por qué la opción B es la respuesta correcta?
+### ¿Por qué la opción A es la respuesta correcta?
 La Task Force internacional para el Síndrome Antifosfolípido Catastrófico establece que el único manejo que ha demostrado mejorar la supervivencia es la Terapia Triple: Anticoagulación completa (Heparina), Inmunosupresión severa (Corticoides a dosis altas) y recambio inmunológico (Plasmaféresis o Inmunoglobulina Intravenosa).
 
 ### ¿Por qué fallan las otras opciones?
-• Opción A (Suspender anticoagulación): Es el error más frecuente y letal. La trombocitopenia en este contexto es por consumo trombótico, no por sangrado activo. Suspender la heparina acelerará los infartos de los órganos.
+• Opción B (Suspender anticoagulación): Es el error más frecuente y letal. La trombocitopenia en este contexto es por consumo trombótico, no por sangrado activo. Suspender la heparina acelerará los infartos de los órganos.
 • Opción C (Transfusión de plaquetas): Echarle plaquetas nuevas a un paciente con CAPS (o cualquier MAT como PTT/SUH) es "echar leña al fuego", pues provees más sustrato fresco para formar más trombos y empeorar la isquemia.
 • Opción D (Pasar a Rivaroxabán): Los Anticoagulantes Orales Directos (DOACs) han demostrado ser inferiores e inseguros en pacientes con SAF de alto riesgo (triple positividad o historia de trombosis arterial/CAPS). El manejo inicial debe ser siempre parenteral.
 
@@ -193,14 +193,14 @@ En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no 
       {
         id: "A",
         label: "A",
-        text: "Administrar Amiodarona en infusión continua durante 20 minutos.",
-        distractorProfile: "secondary_slow_antiarrhythmic",
-        incorrectFeedback: "La amiodarona es un antiarrítmico de segunda línea, requiere una infusión lenta y no es el tratamiento de rescate rápido de elección para terminar un circuito de reentrada nodal estable."
+        text: "Administrar Adenosina intravenosa en bolo rápido por una vía periférica proximal, seguida inmediatamente de un bolo de solución salina (técnica de doble jeringa)."
       },
       {
         id: "B",
         label: "B",
-        text: "Administrar Adenosina intravenosa en bolo rápido por una vía periférica proximal, seguida inmediatamente de un bolo de solución salina (técnica de doble jeringa)."
+        text: "Administrar Amiodarona en infusión continua durante 20 minutos.",
+        distractorProfile: "secondary_slow_antiarrhythmic",
+        incorrectFeedback: "La amiodarona es un antiarrítmico de segunda línea, requiere una infusión lenta y no es el tratamiento de rescate rápido de elección para terminar un circuito de reentrada nodal estable."
       },
       {
         id: "C",
@@ -217,7 +217,7 @@ En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no 
         incorrectFeedback: "La cardioversión eléctrica sincronizada es el primer paso mandatorio ÚNICAMENTE si el paciente presenta signos claros de inestabilidad hemodinámica (choque, hipotensión profunda, alteración mental)."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La lactante presenta una Taquicardia Supraventricular (TSV) paroxística, identificada por frecuencia >220 lpm en lactantes, QRS estrecho y ausencia de ondas P. Dado que la paciente se encuentra hemodinámicamente ESTABLE (PA normal, llenado capilar conservado), las guías de reanimación pediátrica (PALS/AHA) indican maniobras vagales como primera línea (hielo en el rostro en lactantes). Si estas fallan, el fármaco de elección absoluto es la Adenosina. La adenosina tiene una vida media ultracorta (<10 segundos), por lo que DEBE administrarse como un bolo rápido (push) por una vía venosa lo más proximal posible al corazón, seguido inmediatamente de un bolo rápido de solución salina normal usando una llave de tres vías para empujar la medicación antes de que sea metabolizada por los eritrocitos.",
     keyPoints: [
       "Lactante con FC > 220 lpm o niño con FC > 180 lpm con QRS estrecho.",
@@ -240,7 +240,7 @@ La paciente presenta:
 • Paciente hemodinámicamente estable (PA y llenado capilar adecuados).
 • Fallo de maniobras vagales (hielo en el rostro).
 
-¿Por qué la opción B es la respuesta correcta?
+¿Por qué la opción A es la respuesta correcta?
 La adenosina intravenosa en bolo rápido (técnica de doble jeringa) es el fármaco de elección indiscutible para la TSV estable en pediatría que no revierte con maniobras vagales.
 
 ¿Por qué NO amiodarona?
@@ -294,7 +294,9 @@ Referencias
       {
         id: "B",
         label: "B",
-        text: "Manejo médico empírico exclusivo con Metronidazol vía oral o intravenoso durante 7 a 10 días, seguido de un amebicida luminal."
+        text: "Albendazol asociado a Praziquantel por riesgo de origen hidatídico parasitario.",
+        distractorProfile: "wrong_parasitology",
+        incorrectFeedback: "El albendazol y el praziquantel son la terapia de elección para el Quiste Hidatídico (Echinococcus granulosus), el cual se presenta como un quiste multilocular calcificado en personas con exposición a ovejas/perros de pastoreo, no para la amebiasis."
       },
       {
         id: "C",
@@ -306,12 +308,10 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Albendazol asociado a Praziquantel por riesgo de origen hidatídico parasitario.",
-        distractorProfile: "wrong_parasitology",
-        incorrectFeedback: "El albendazol y el praziquantel son la terapia de elección para el Quiste Hidatídico (Echinococcus granulosus), el cual se presenta como un quiste multilocular calcificado en personas con exposición a ovejas/perros de pastoreo, no para la amebiasis."
+        text: "Manejo médico empírico exclusivo con Metronidazol vía oral o intravenoso durante 7 a 10 días, seguido de un amebicida luminal."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un Absceso Hepático Amebiano clásico (AHA). Las características clínicas (fiebre, dolor en CSD, viaje a zona endémica del trópico), radiológicas (lesión única en lóbulo derecho) y la serología positiva confirman el diagnóstico. A diferencia del absceso piógeno (bacteriano), el AHA responde espectacularmente bien al manejo médico exclusivo. Las guías recomiendan terapia con nitroimidazoles (Metronidazol o Tinidazol) como primera línea, con resolución de la fiebre usualmente en 72 horas, seguido de un agente luminal (Paromomicina o Iodoquinol) para erradicar los quistes intestinales. El drenaje percutáneo NO se realiza de rutina y se reserva para excepciones absolutas: alto riesgo de ruptura (lesiones >10 cm o muy cerca de la cápsula hepática), ubicación en el lóbulo izquierdo (riesgo de ruptura al pericardio), embarazo, o falta de respuesta médica tras 3 a 5 días de metronidazol.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** No dejes que tu instinto de cirujano te gane aquí. En el absceso piógeno (el que hacen los ancianos diabéticos, con múltiples microabscesos o por colecistitis), el drenaje más antibióticos es la norma. Pero en el amebiano (el joven viajero con lesión única derecha), meterle una aguja es un riesgo innecesario. El metronidazol llega al hígado a niveles tan altos que licúa a la Entamoeba en días. La lesión descrita tiene 6 cm y está lejos de la cápsula; no cumple ningún criterio de drenaje intervencionista.",
     keyPoints: [
       "Hombre joven con dolor CSD, fiebre y viaje a zona tropical endémica.",
@@ -377,14 +377,14 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Cambiar a Inhibidor de Bomba de Protones (IBP) vía oral a dosis doble (40 mg cada 12 horas) y dieta blanda líquida.",
-        distractorProfile: "oral_conversion_premature",
-        incorrectFeedback: "La terapia oral intermitente no asegura un pH gástrico constantemente > 6.0 en las primeras 72 horas, permitiendo la digestión péptica del coágulo hemostático y favoreciendo el resangrado de alto riesgo."
+        text: "Iniciar infusión continua de Inhibidor de Bomba de Protones a 8 mg/hora por 72 horas ininterrumpidas."
       },
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión continua de Inhibidor de Bomba de Protones a 8 mg/hora por 72 horas ininterrumpidas."
+        text: "Cambiar a Inhibidor de Bomba de Protones (IBP) vía oral a dosis doble (40 mg cada 12 horas) y dieta blanda líquida.",
+        distractorProfile: "oral_conversion_premature",
+        incorrectFeedback: "La terapia oral intermitente no asegura un pH gástrico constantemente > 6.0 en las primeras 72 horas, permitiendo la digestión péptica del coágulo hemostático y favoreciendo el resangrado de alto riesgo."
       },
       {
         id: "C",
@@ -401,7 +401,7 @@ Referencias
         incorrectFeedback: "El sucralfato es un agente tópico ineficaz para estabilizar un coágulo arterial en el lecho ulceroso frente a los efectos líticos del ácido gástrico sostenido, careciendo de evidencia en guías modernas de sangrado agudo."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursó con una Hemorragia Digestiva Alta No Variceal por úlcera péptica con estigmas endoscópicos de alto riesgo (Forrest I o IIa/IIb). La hemostasia endoscópica combinada fue exitosa. Sin embargo, para que el coágulo plaquetario recién formado no se degrade y se consolide, se requiere mantener el pH gástrico constantemente por encima de 6.0 (la pepsina y el ácido clorhídrico destruyen los coágulos a pH < 5.0). Las guías internacionales recomiendan fuertemente que TODOS los pacientes con úlceras de alto riesgo (después del manejo endoscópico) reciban infusión intravenosa continua de un IBP a dosis altas (8 mg/h) durante 72 horas, ya que esto ha demostrado reducir la tasa de resangrado, cirugía de rescate y mortalidad.",
     keyPoints: [
       "Úlcera péptica sangrante activa (Forrest I) o con estigmas de alto riesgo (Forrest IIa: vaso visible, o IIb: coágulo adherido).",
@@ -424,11 +424,11 @@ El problema es que el ambiente gástrico es hostil. El ácido clorhídrico y la 
 Para garantizar que el coágulo sobreviva y se organice, se necesita suprimir la secreción ácida a niveles donde la pepsina sea inútil (pH consistentemente > 6.0) durante los primeros 3 días (72 horas), que es el periodo de máximo riesgo de resangrado.
 La única forma de asegurar esto, evitando los valles nocturnos de pH, es mediante un Inhibidor de la Bomba de Protones (IBP) en infusión continua (dosis de carga 80 mg + 8 mg/h).
 
-### ¿Por qué la opción B es la respuesta correcta?
+### ¿Por qué la opción A es la respuesta correcta?
 Las guías internacionales (ACG, ESGE, Baveno) son categóricas: tras la hemostasia endoscópica de úlceras pépticas de alto riesgo, se debe administrar infusión intravenosa continua de IBP a 8 mg/h durante 72 horas para estabilizar el coágulo y prevenir el resangrado mortal.
 
 ### ¿Por qué fallan las otras opciones?
-• Opción A (Pasar a Vía Oral): En las úlceras de alto riesgo, los IBPs orales (o en bolo IV intermitente) permiten "escapes ácidos" en la madrugada (el pH cae a 2-3). En ese momento, la pepsina destruye el coágulo y el paciente sufre una hemorragia masiva.
+• Opción B (Pasar a Vía Oral): En las úlceras de alto riesgo, los IBPs orales (o en bolo IV intermitente) permiten "escapes ácidos" en la madrugada (el pH cae a 2-3). En ese momento, la pepsina destruye el coágulo y el paciente sufre una hemorragia masiva.
 • Opción C (Terlipresina u Octreótide IV): Estos son los análogos de somatostatina/vasopresina que se usan para reducir la presión portal en la **hemorragia digestiva por várices esofágicas** en pacientes cirróticos, no tienen ninguna eficacia comprobada en la úlcera péptica.
 • Opción D (Transfusión rutinaria): Las transfusiones en hemorragia digestiva no son rutinarias. La estrategia es restrictiva (transfundir solo si Hb < 7 g/dL, o < 9 g/dL con cardiopatía). Transfundir en exceso aumenta la presión arterial y puede empujar el coágulo, provocando resangrado.
 

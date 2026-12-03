@@ -17,14 +17,14 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Proceder a la intubación orotraqueal selectiva del bronquio principal derecho para aislar el sangrado.",
-        distractorProfile: "anatomical_error",
-        incorrectFeedback: "Intubar selectivamente el bronquio derecho dirige la ventilación a la zona de hemorragia y deja sin ventilar el pulmón sano.",
+        text: "Posicionar al paciente en decúbito lateral derecho e iniciar maniobras para intubación orotraqueal urgente.",
       },
       {
         id: "B",
         label: "B",
-        text: "Posicionar al paciente en decúbito lateral derecho e iniciar maniobras para intubación orotraqueal urgente.",
+        text: "Proceder a la intubación orotraqueal selectiva del bronquio principal derecho para aislar el sangrado.",
+        distractorProfile: "anatomical_error",
+        incorrectFeedback: "Intubar selectivamente el bronquio derecho dirige la ventilación a la zona de hemorragia y deja sin ventilar el pulmón sano.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El ácido tranexámico es coadyuvante; diferir la vía aérea avanzada con SatO2 84% y sangrado activo es negligencia fatal.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con una Hemoptisis Masiva (o amenazante para la vida, definida por >100 mL/h o repercusión hemodinámica/gasométrica). La causa primaria de muerte en la hemoptisis masiva no es la exanguinación, sino la asfixia por inundación del pulmón sano. El principio universal de rescate es \"proteger el pulmón sano\". Esto se logra posicionando inmediatamente al paciente sobre el lado que sangra (decúbito lateral derecho, o \"pulmón enfermo hacia abajo\") para que la gravedad evite que la sangre inunde el pulmón izquierdo. Dado el compromiso hemodinámico y la hipoxemia severa, la intubación orotraqueal (idealmente con tubo de doble luz o al menos un tubo simple avanzado) es el siguiente paso mandatorio antes de la arteriografía o cirugía.",
     keyPoints: [
       "Paciente con hemoptisis masiva y compromiso respiratorio.",
@@ -49,7 +49,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       "Pregunta sobre manejo inicial de vía aérea y posicionamiento.",
       "Posicionar al paciente en decúbito lateral sobre el lado afectado (pulmón malo abajo) + Intubación orotraqueal para evitar asfixia.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nHemoptisis masiva = proteger el pulmón sano: acostar al paciente sobre el lado que SANGRA (decúbito lateral derecho) e intubar con tubo grueso.\n\n### ¿Qué está ocurriendo realmente?\nEn la hemoptisis masiva el paciente no muere por la pérdida de sangre, sino por asfixia: bastan unos 400 mL en los espacios aéreos para impedir el intercambio de gases. La cavidad residual (probablemente por tuberculosis previa) está en el pulmón derecho, que es el que sangra.\n\n### ¿Por qué la opción B es la respuesta correcta?\nAl poner el pulmón que sangra hacia abajo, la gravedad mantiene la sangre de ese lado y protege el pulmón izquierdo, que es el que oxigena. Con insuficiencia respiratoria inminente se intuba con un tubo de calibre grande, que permite la broncoscopia para localizar y controlar el sangrado (o intubación selectiva del pulmón sano si es necesario). Después: embolización de arterias bronquiales.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Intubar selectivamente el bronquio derecho dirige la ventilación a la zona de hemorragia y deja sin ventilar el pulmón sano.\n• Opción C: Con el pulmón enfermo arriba, la gravedad drena la sangre hacia el pulmón sano izquierdo causando asfixia inmediata.\n• Opción D: El ácido tranexámico es coadyuvante; diferir la vía aérea avanzada con SatO2 84% y sangrado activo es negligencia fatal.\n\n### La trampa del examen\nAcostar al paciente sobre el lado sano: la sangre inunda el único pulmón que funciona. También es un error intubar selectivamente el bronquio del lado que sangra.\n\n### Perlas de examen\n• La embolización de arterias bronquiales es el tratamiento de elección para controlar el sangrado.\n• Causas frecuentes: tuberculosis (y sus secuelas), bronquiectasias, cáncer y aspergiloma.\n• El ácido tranexámico puede ayudar, pero no reemplaza el manejo de la vía aérea.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nHemoptisis masiva = proteger el pulmón sano: acostar al paciente sobre el lado que SANGRA (decúbito lateral derecho) e intubar con tubo grueso.\n\n### ¿Qué está ocurriendo realmente?\nEn la hemoptisis masiva el paciente no muere por la pérdida de sangre, sino por asfixia: bastan unos 400 mL en los espacios aéreos para impedir el intercambio de gases. La cavidad residual (probablemente por tuberculosis previa) está en el pulmón derecho, que es el que sangra.\n\n### ¿Por qué la opción A es la respuesta correcta?\nAl poner el pulmón que sangra hacia abajo, la gravedad mantiene la sangre de ese lado y protege el pulmón izquierdo, que es el que oxigena. Con insuficiencia respiratoria inminente se intuba con un tubo de calibre grande, que permite la broncoscopia para localizar y controlar el sangrado (o intubación selectiva del pulmón sano si es necesario). Después: embolización de arterias bronquiales.\n\n### ¿Por qué fallan las otras opciones?\n• Opción B: Intubar selectivamente el bronquio derecho dirige la ventilación a la zona de hemorragia y deja sin ventilar el pulmón sano.\n• Opción C: Con el pulmón enfermo arriba, la gravedad drena la sangre hacia el pulmón sano izquierdo causando asfixia inmediata.\n• Opción D: El ácido tranexámico es coadyuvante; diferir la vía aérea avanzada con SatO2 84% y sangrado activo es negligencia fatal.\n\n### La trampa del examen\nAcostar al paciente sobre el lado sano: la sangre inunda el único pulmón que funciona. También es un error intubar selectivamente el bronquio del lado que sangra.\n\n### Perlas de examen\n• La embolización de arterias bronquiales es el tratamiento de elección para controlar el sangrado.\n• Causas frecuentes: tuberculosis (y sus secuelas), bronquiectasias, cáncer y aspergiloma.\n• El ácido tranexámico puede ayudar, pero no reemplaza el manejo de la vía aérea.",
   },
   {
     id: "ucc-conv-2025-07-05-42",
@@ -63,9 +63,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Iniciar infusión de Prostaglandina E1 (Alprostadil) para reabrir el ductus arterioso.",
-        distractorProfile: "wrong_age_intervention",
-        incorrectFeedback: "La prostaglandina E1 es vital en el neonato; a los 8 meses el ductus está cerrado y fibrótico, siendo inútil.",
+        text: "Administrar un bolo intravenoso de Fenilefrina o Esmolol/Propranolol para vencer el espasmo del tracto de salida.",
       },
       {
         id: "B",
@@ -77,7 +75,9 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Administrar un bolo intravenoso de Fenilefrina o Esmolol/Propranolol para vencer el espasmo del tracto de salida.",
+        text: "Iniciar infusión de Prostaglandina E1 (Alprostadil) para reabrir el ductus arterioso.",
+        distractorProfile: "wrong_age_intervention",
+        incorrectFeedback: "La prostaglandina E1 es vital en el neonato; a los 8 meses el ductus está cerrado y fibrótico, siendo inútil.",
       },
       {
         id: "D",
@@ -87,7 +87,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La cianosis con desaparición del soplo en Fallot tiene fisiopatología clara; la ruptura de pared libre es de IAM en adultos.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "A",
     explanation: "El paciente cursa con una Crisis Hipóxica (Tet spell) refractaria a las medidas de primera línea. En la Tetralogía de Fallot, la crisis ocurre por un espasmo dinámico del infundíbulo del ventrículo derecho, lo que bloquea completamente el flujo hacia la arteria pulmonar (de ahí la desaparición repentina del soplo sistólico, pues ya no hay flujo turbulento) y fuerza un cortocircuito masivo de derecha a izquierda a través de la CIV. Si la posición genupectoral (que aumenta la resistencia vascular sistémica - RVS), el oxígeno y la morfina fallan, se debe utilizar un agente vasoconstrictor alfa-puro (Fenilefrina) para aumentar drásticamente la RVS y forzar la sangre hacia los pulmones, o un beta-bloqueador intravenoso (Esmolol o Propranolol) para relajar el espasmo infundibular muscular.",
     keyPoints: [
       "Lactante con Tetralogía de Fallot que presenta crisis de cianosis profunda desencadenada por llanto/esfuerzo.",
@@ -95,7 +95,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       "Falla de las medidas iniciales (genupectoral, O2, morfina).",
       "Fármacos que aumenten la RVS (Fenilefrina) o relajen el infundíbulo (Propranolol/Esmolol). Evitar inotrópicos positivos.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología pediátrica porque evalúa la crisis hipercianótica de la tetralogía de Fallot.\n\nLa clave no es la prostaglandina.\nLa clave es:\nCrisis hipercianótica que no mejora con posición, oxígeno y morfina = fenilefrina (sube la resistencia sistémica) o betabloqueador (relaja el infundíbulo).\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 8 meses con tetralogía de Fallot.\n- Llanto intenso.\n- Cianosis profunda y letargia.\n- Saturación de 65 %.\n- El soplo desaparece.\n- Sin mejoría con rodillas al pecho, oxígeno y morfina.\n\nEsto corresponde a:\nCrisis hipercianótica.\n\nRecordemos la fisiopatología:\n• El infundíbulo del ventrículo derecho se contrae.\n• Pasa menos sangre al pulmón y más sangre azul a la aorta.\n• El soplo desaparece porque pasa menos sangre por la estenosis.\n• Rodillas al pecho: suben la resistencia sistémica.\n• Fenilefrina: sube la resistencia sistémica.\n• Betabloqueador: relaja el infundíbulo.\n• Líquidos IV también ayudan.\n\nPor lo tanto:\nSe dan líquidos, fenilefrina o betabloqueador, y se programa la cirugía.\n\n¿Por qué la opción C es la respuesta correcta?\nEs el siguiente paso farmacológico.\n\n¿Por qué fallan las otras opciones?\n- Opción A (prostaglandina): es para neonatos con ductus.\n- Opción B (digoxina y furosemida): empeoran.\n- Opción D (pericardiocentesis): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Soplo que desaparece = mejoría.\"\nPero el examen exige priorizar:\nLa fisiopatología.\nEl dato decisivo es:\nSoplo que desaparece con cianosis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Rodillas al pecho.\n2. Oxígeno.\n3. Morfina.\n4. Líquidos.\n5. Fenilefrina o betabloqueador.\n\nPerlas de examen\n✅ Soplo desaparece en la crisis.\n✅ Rodillas al pecho.\n✅ Morfina.\n✅ Fenilefrina.\n✅ Betabloqueador.\n\nReferencias\n• Park MK. Park's Pediatric Cardiology for Practitioners.\n• Nelson. Tratado de pediatría.\n• Allen HD, et al. Moss and Adams' Heart Disease in Infants, Children, and Adolescents.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología pediátrica porque evalúa la crisis hipercianótica de la tetralogía de Fallot.\n\nLa clave no es la prostaglandina.\nLa clave es:\nCrisis hipercianótica que no mejora con posición, oxígeno y morfina = fenilefrina (sube la resistencia sistémica) o betabloqueador (relaja el infundíbulo).\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 8 meses con tetralogía de Fallot.\n- Llanto intenso.\n- Cianosis profunda y letargia.\n- Saturación de 65 %.\n- El soplo desaparece.\n- Sin mejoría con rodillas al pecho, oxígeno y morfina.\n\nEsto corresponde a:\nCrisis hipercianótica.\n\nRecordemos la fisiopatología:\n• El infundíbulo del ventrículo derecho se contrae.\n• Pasa menos sangre al pulmón y más sangre azul a la aorta.\n• El soplo desaparece porque pasa menos sangre por la estenosis.\n• Rodillas al pecho: suben la resistencia sistémica.\n• Fenilefrina: sube la resistencia sistémica.\n• Betabloqueador: relaja el infundíbulo.\n• Líquidos IV también ayudan.\n\nPor lo tanto:\nSe dan líquidos, fenilefrina o betabloqueador, y se programa la cirugía.\n\n¿Por qué la opción A es la respuesta correcta?\nEs el siguiente paso farmacológico.\n\n¿Por qué fallan las otras opciones?\n- Opción B (digoxina y furosemida): empeoran.\n- Opción C (prostaglandina): es para neonatos con ductus.\n- Opción D (pericardiocentesis): no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Soplo que desaparece = mejoría.\"\nPero el examen exige priorizar:\nLa fisiopatología.\nEl dato decisivo es:\nSoplo que desaparece con cianosis.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Rodillas al pecho.\n2. Oxígeno.\n3. Morfina.\n4. Líquidos.\n5. Fenilefrina o betabloqueador.\n\nPerlas de examen\n✅ Soplo desaparece en la crisis.\n✅ Rodillas al pecho.\n✅ Morfina.\n✅ Fenilefrina.\n✅ Betabloqueador.\n\nReferencias\n• Park MK. Park's Pediatric Cardiology for Practitioners.\n• Nelson. Tratado de pediatría.\n• Allen HD, et al. Moss and Adams' Heart Disease in Infants, Children, and Adolescents.",
   },
   {
     id: "ucc-conv-2025-07-05-43",
@@ -116,7 +116,9 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar profilaxis secundaria indefinida con Norfloxacino 400 mg/día o Ciprofloxacino 500 mg/día vía oral.",
+        text: "Iniciar profilaxis con Rifaximina 550 mg dos veces al día de manera exclusiva como prevención primaria de PBE.",
+        distractorProfile: "wrong_drug_indication",
+        incorrectFeedback: "La rifaximina es pilar de la encefalopatía hepática; no reemplaza a quinolonas o TMP-SMX en profilaxis secundaria de PBE.",
       },
       {
         id: "C",
@@ -128,12 +130,10 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar profilaxis con Rifaximina 550 mg dos veces al día de manera exclusiva como prevención primaria de PBE.",
-        distractorProfile: "wrong_drug_indication",
-        incorrectFeedback: "La rifaximina es pilar de la encefalopatía hepática; no reemplaza a quinolonas o TMP-SMX en profilaxis secundaria de PBE.",
+        text: "Iniciar profilaxis secundaria indefinida con Norfloxacino 400 mg/día o Ciprofloxacino 500 mg/día vía oral.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "Los pacientes con cirrosis hepática que han sobrevivido a un episodio de Peritonitis Bacteriana Espontánea (PBE) tienen un riesgo altísimo de recurrencia (hasta un 70% en el primer año). Según las guías internacionales (AASLD, EASL), todo paciente con antecedente de PBE documentada debe recibir profilaxis secundaria a largo plazo de manera indefinida (hasta el trasplante hepático o el fallecimiento). Los fármacos de elección son las fluoroquinolonas orales (Norfloxacino 400 mg/día, Ciprofloxacino 500 mg/día) o Trimetoprima-Sulfametoxazol (Bactrim) en zonas de alta resistencia local.",
     keyPoints: [
       "Paciente cirrótico tratado exitosamente de un episodio de PBE.",
@@ -141,7 +141,7 @@ export const UCC_CONV_2025_07_05_41_50_QUESTIONS: TrainingQuestion[] = [
       "Decisión sobre manejo preventivo.",
       "Profilaxis secundaria indefinida para PBE obligatoria (Fluoroquinolonas o TMP-SMX).",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nTras un episodio de PBE = profilaxis secundaria indefinida (norfloxacino, ciprofloxacino o TMP-SMX) hasta el trasplante o la resolución de la ascitis.\n\n### ¿Qué está ocurriendo realmente?\nEn la cirrosis, las bacterias intestinales atraviesan la pared del intestino y colonizan una ascitis con pocas defensas (proteínas bajas). Quien ya tuvo una PBE tiene hasta un 70% de probabilidad de repetirla en un año, con alta mortalidad.\n\n### ¿Por qué la opción B es la respuesta correcta?\nLas guías de la AASLD y la EASL recomiendan profilaxis secundaria indefinida con norfloxacino 400 mg/día o ciprofloxacino 500 mg/día (o TMP-SMX). Reduce la recurrencia y mejora la supervivencia. Estos pacientes también deben ser evaluados para trasplante hepático.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Omitir la profilaxis secundaria tras PBE es mala praxis por la alta mortalidad asociada a la recurrencia.\n• Opción C: Las cefalosporinas IM no son estándar para profilaxis prolongada por complicaciones en coagulópatas y resistencia; se prefiere la vía oral.\n• Opción D: La rifaximina es pilar de la encefalopatía hepática; no reemplaza a quinolonas o TMP-SMX en profilaxis secundaria de PBE.\n\n### La trampa del examen\nSuspender los antibióticos al resolver el episodio y 'esperar a la fiebre'. La siguiente PBE puede presentarse sin fiebre y con deterioro renal.\n\n### Perlas de examen\n• Diagnóstico de PBE: ≥ 250 polimorfonucleares/mm³ en el líquido ascítico.\n• Albúmina IV los días 1 y 3 del tratamiento reduce el síndrome hepatorrenal y la mortalidad.\n• Profilaxis primaria si las proteínas del líquido son bajas (< 1.5 g/dL) con disfunción renal o hepática avanzada.",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\n\nLa clave es:\nTras un episodio de PBE = profilaxis secundaria indefinida (norfloxacino, ciprofloxacino o TMP-SMX) hasta el trasplante o la resolución de la ascitis.\n\n### ¿Qué está ocurriendo realmente?\nEn la cirrosis, las bacterias intestinales atraviesan la pared del intestino y colonizan una ascitis con pocas defensas (proteínas bajas). Quien ya tuvo una PBE tiene hasta un 70% de probabilidad de repetirla en un año, con alta mortalidad.\n\n### ¿Por qué la opción D es la respuesta correcta?\nLas guías de la AASLD y la EASL recomiendan profilaxis secundaria indefinida con norfloxacino 400 mg/día o ciprofloxacino 500 mg/día (o TMP-SMX). Reduce la recurrencia y mejora la supervivencia. Estos pacientes también deben ser evaluados para trasplante hepático.\n\n### ¿Por qué fallan las otras opciones?\n• Opción A: Omitir la profilaxis secundaria tras PBE es mala praxis por la alta mortalidad asociada a la recurrencia.\n• Opción C: Las cefalosporinas IM no son estándar para profilaxis prolongada por complicaciones en coagulópatas y resistencia; se prefiere la vía oral.\n• Opción B: La rifaximina es pilar de la encefalopatía hepática; no reemplaza a quinolonas o TMP-SMX en profilaxis secundaria de PBE.\n\n### La trampa del examen\nSuspender los antibióticos al resolver el episodio y 'esperar a la fiebre'. La siguiente PBE puede presentarse sin fiebre y con deterioro renal.\n\n### Perlas de examen\n• Diagnóstico de PBE: ≥ 250 polimorfonucleares/mm³ en el líquido ascítico.\n• Albúmina IV los días 1 y 3 del tratamiento reduce el síndrome hepatorrenal y la mortalidad.\n• Profilaxis primaria si las proteínas del líquido son bajas (< 1.5 g/dL) con disfunción renal o hepática avanzada.",
   },
   {
     id: "ucc-conv-2025-07-05-44",

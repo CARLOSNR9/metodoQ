@@ -24,7 +24,9 @@ export const UCC_CONV_2025_07_19_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar Aciclovir intravenoso a dosis de 10 mg/kg/dosis cada 8 horas sin esperar confirmación virológica."
+        text: "Iniciar pulsos de Metilprednisolona por sospecha de Encefalomielitis Diseminada Aguda (ADEM) post-infecciosa.",
+        distractorProfile: "wrong_demyelinating_disease",
+        incorrectFeedback: "El ADEM es un cuadro desmielinizante subagudo que suele cursar con signos multifocales de sustancia blanca, pero típicamente carece de fiebre aguda severa de 39°C o eritrocitos abundantes en el LCR, y usar esteroides solos en una infección viral activa empeora la replicación herpética."
       },
       {
         id: "C",
@@ -36,12 +38,10 @@ export const UCC_CONV_2025_07_19_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar pulsos de Metilprednisolona por sospecha de Encefalomielitis Diseminada Aguda (ADEM) post-infecciosa.",
-        distractorProfile: "wrong_demyelinating_disease",
-        incorrectFeedback: "El ADEM es un cuadro desmielinizante subagudo que suele cursar con signos multifocales de sustancia blanca, pero típicamente carece de fiebre aguda severa de 39°C o eritrocitos abundantes en el LCR, y usar esteroides solos en una infección viral activa empeora la replicación herpética."
+        text: "Iniciar Aciclovir intravenoso a dosis de 10 mg/kg/dosis cada 8 horas sin esperar confirmación virológica."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una Encefalitis Viral aguda, siendo el Virus del Herpes Simple (VHS tipo 1 en niños mayores/adultos) la etiología más letal, tratable y frecuente. Clínicamente debuta con fiebre, alteración del sensorio, síntomas psiquiátricos y focalización neurológica (convulsiones focales por tropismo hacia el lóbulo temporal/frontobasal). El LCR muestra un perfil aséptico (pleocitosis linfocítica, glucosa normal), pero el hallazgo \"pivote\" es la presencia elevada y constante de eritrocitos en todos los tubos, reflejando la naturaleza necrotizante y hemorrágica del virus en el parénquima cerebral. Ante la sola sospecha clínica de Encefalitis Herpética, el inicio de Aciclovir IV es OBLIGATORIO en urgencias. Retrasar el Aciclovir esperando una PCR o una Resonancia Magnética empeora irremediablemente el pronóstico neurocognitivo.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, aquí te evalúan el \"reflejo medular\" del infectólogo. Si la viñeta dijera que el niño tiene solo fiebre y rigidez de nuca con PMN altos y glucosa por el piso, piensas en bacterias (Ceftriaxona). Pero si el niño se pone \"loco\" (alteración del lóbulo temporal), convulsiona, y el LCR te sale con linfocitos y SANGRE que no aclara entre los tubos, el herpes le está necrosando y licuando las venas temporales. La RMN (Opción C) mostraría el clásico edema hiperintenso bitemporal asimétrico, pero mandarlo al resonador sin haberle colgado la bolsa de Aciclovir es una negligencia que le costará el lóbulo temporal y la memoria al paciente.",
     keyPoints: [
       "Niño o adulto con fiebre, confusión, alteraciones conductuales y convulsiones focales.",
@@ -156,14 +156,14 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
       {
         id: "B",
         label: "B",
-        text: "Flebotomías terapéuticas seriadas (meta Hto < 45%) combinadas con Ácido Acetilsalicílico (AAS) a dosis bajas y terapia citorreductora con Hidroxiurea."
+        text: "Iniciar terapia dirigida con Imatinib mesilato de manera indefinida.",
+        distractorProfile: "wrong_molecular_target",
+        incorrectFeedback: "El Imatinib es un inhibidor de tirosina quinasa dirigido contra la proteína de fusión BCR-ABL (Cromosoma Filadelfia), patognomónica de la Leucemia Mieloide Crónica (LMC), no teniendo actividad terapéutica en la mutación JAK2 de la PV."
       },
       {
         id: "C",
         label: "C",
-        text: "Iniciar terapia dirigida con Imatinib mesilato de manera indefinida.",
-        distractorProfile: "wrong_molecular_target",
-        incorrectFeedback: "El Imatinib es un inhibidor de tirosina quinasa dirigido contra la proteína de fusión BCR-ABL (Cromosoma Filadelfia), patognomónica de la Leucemia Mieloide Crónica (LMC), no teniendo actividad terapéutica en la mutación JAK2 de la PV."
+        text: "Flebotomías terapéuticas seriadas (meta Hto < 45%) combinadas con Ácido Acetilsalicílico (AAS) a dosis bajas y terapia citorreductora con Hidroxiurea."
       },
       {
         id: "D",
@@ -173,8 +173,8 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
         incorrectFeedback: "El paciente no necesita sangre nueva, necesita evacuar el exceso; además, la ferropenia iatrogénica inducida por las flebotomías es de hecho \"beneficiosa\" en la PV porque frena la formación de nuevos glóbulos rojos; suplementar hierro anulará el efecto de la sangría."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente cursa con Policitemia Vera (PV), una neoplasia mieloproliferativa crónica caracterizada por la mutación JAK2 (que independiza la producción de glóbulos rojos del estímulo de la eritropoyetina, de ahí la EPO suprimida). La complicación primaria y causa de muerte es la hiperviscosidad sanguínea que produce trombosis masivas (ACV, IAM, trombosis esplácnica). El paciente se clasifica como de **Alto Riesgo** (por tener > 60 años o antecedente de trombosis). En pacientes de bajo riesgo, las flebotomías (sangrías) con meta de Hematocrito < 45% más Aspirina (AAS) a bajas dosis son suficientes. Pero en pacientes de ALTO RIESGO, las guías internacionales hematológicas exigen la adición de una terapia citorreductora para frenar la médula ósea, siendo la **Hidroxiurea** el fármaco de primera línea de elección.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en la Policitemia Vera, el agua caliente de la ducha desgranula los mastocitos y basófilos clonales, liberando histamina a chorros que enloquece al paciente con picor (prurito aquagénico). Tienes que saber diferenciar la terapia según el riesgo. Si el paciente tuviera 45 años, la opción A (sangrías y aspirina sola) sería correcta. Pero al tener más de 60, su riesgo trombótico se dispara exponencialmente; si no le das la Hidroxiurea, hará un ACV a pesar de las flebotomías. ¿Por qué Imatinib (Opción C) es incorrecta? Porque Imatinib es la bala mágica del cromosoma Filadelfia (t9;22) en la Leucemia Mieloide Crónica, no del gen JAK2 de la Policitemia.",
+    correctOptionId: "C",
+    explanation: "El paciente cursa con Policitemia Vera (PV), una neoplasia mieloproliferativa crónica caracterizada por la mutación JAK2 (que independiza la producción de glóbulos rojos del estímulo de la eritropoyetina, de ahí la EPO suprimida). La complicación primaria y causa de muerte es la hiperviscosidad sanguínea que produce trombosis masivas (ACV, IAM, trombosis esplácnica). El paciente se clasifica como de **Alto Riesgo** (por tener > 60 años o antecedente de trombosis). En pacientes de bajo riesgo, las flebotomías (sangrías) con meta de Hematocrito < 45% más Aspirina (AAS) a bajas dosis son suficientes. Pero en pacientes de ALTO RIESGO, las guías internacionales hematológicas exigen la adición de una terapia citorreductora para frenar la médula ósea, siendo la **Hidroxiurea** el fármaco de primera línea de elección.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en la Policitemia Vera, el agua caliente de la ducha desgranula los mastocitos y basófilos clonales, liberando histamina a chorros que enloquece al paciente con picor (prurito aquagénico). Tienes que saber diferenciar la terapia según el riesgo. Si el paciente tuviera 45 años, la opción A (sangrías y aspirina sola) sería correcta. Pero al tener más de 60, su riesgo trombótico se dispara exponencialmente; si no le das la Hidroxiurea, hará un ACV a pesar de las flebotomías. ¿Por qué Imatinib (Opción B) es incorrecta? Porque Imatinib es la bala mágica del cromosoma Filadelfia (t9;22) en la Leucemia Mieloide Crónica, no del gen JAK2 de la Policitemia.",
     keyPoints: [
       "Paciente rubicundo con prurito post-ducha caliente y esplenomegalia.",
       "Hemoglobina/Hematocrito muy elevados con Eritropoyetina (EPO) suprimida y JAK2 positivo.",
@@ -202,7 +202,9 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
       {
         id: "B",
         label: "B",
-        text: "Cubrir las asas intestinales expuestas con apósitos estériles embebidos en solución salina tibia e introducirlas inmediatamente dentro de una bolsa plástica estéril (silo improvisado)."
+        text: "No cubrir las asas, mantenerlas expuestas al calor de la cuna radiante para evitar la colonización bacteriana por apósitos húmedos.",
+        distractorProfile: "catastrophic_dehydration",
+        incorrectFeedback: "El calor directo de la cuna radiante sobre las asas desnudas actuará como un horno, evaporando todo el líquido extracelular y necrosando (quemando) el tejido mesentérico irreversiblemente."
       },
       {
         id: "C",
@@ -214,12 +216,10 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
       {
         id: "D",
         label: "D",
-        text: "No cubrir las asas, mantenerlas expuestas al calor de la cuna radiante para evitar la colonización bacteriana por apósitos húmedos.",
-        distractorProfile: "catastrophic_dehydration",
-        incorrectFeedback: "El calor directo de la cuna radiante sobre las asas desnudas actuará como un horno, evaporando todo el líquido extracelular y necrosando (quemando) el tejido mesentérico irreversiblemente."
+        text: "Cubrir las asas intestinales expuestas con apósitos estériles embebidos en solución salina tibia e introducirlas inmediatamente dentro de una bolsa plástica estéril (silo improvisado)."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El neonato presenta una Gastrosquisis, un defecto de la pared abdominal congénito donde los intestinos protruyen libremente (sin saco) a través de un orificio típicamente localizado a la derecha del ombligo. Debido a la falta de cobertura de las asas, el líquido intravascular, la temperatura y las proteínas se evaporan masivamente hacia el ambiente, causando hipotermia, choque hipovolémico y necrosis por desecación en cuestión de minutos. La regla de oro en sala de partos es la protección mecánica y térmica inmediata: las asas deben envolverse en gasas/apósitos humedecidos con solución salina tibia, y todo el hemicuerpo inferior del neonato (incluyendo el defecto) debe envolverse en una bolsa plástica estéril transparente (una bolsa de recolección de fluidos o silo) para atrapar el calor y la humedad, prevenir la infección e iniciar hidratación agresiva intravenosa.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, esta es una pregunta de maniobras físicas de supervivencia. La gastrosquisis no tiene \"paracaídas\" (el saco del onfalocele). Las tripas están literalmente sudando litros de plasma hacia la sala de partos. Si pones gasas secas (Opción A), la gasa se pegará a la serosa del intestino, arrancándola cuando el cirujano intente retirarla. Si fuerzas el intestino hacia adentro con tus manos (Opción C), aumentarás súbitamente la presión intraabdominal, colapsando la vena cava inferior y provocando un paro cardíaco instantáneo por falta de retorno venoso (Síndrome Compartimental Abdominal). Moja, envuelve en plástico y reanima con líquidos.",
     keyPoints: [
       "Defecto de pared abdominal en neonato CON asas flotando libres y SIN saco (Gastrosquisis).",
@@ -241,14 +241,14 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
       {
         id: "A",
         label: "A",
-        text: "Intoxicación por Etilenglicol; causa acidosis láctica masiva con compensación respiratoria hiperactiva pura.",
-        distractorProfile: "single_disorder_trap",
-        incorrectFeedback: "El etilenglicol (anticongelante) produce una Acidosis Metabólica severa pura con Anion Gap muy alto (y gap osmolar alto), y la baja de CO2 es netamente compensatoria. El pH resultante siempre es ácido (<7.35), no se queda normal/alcalótico en 7.43."
+        text: "Intoxicación por Salicilatos (Aspirina); causa inicialmente una alcalosis respiratoria primaria por estimulación del centro bulbar, combinada con una acidosis metabólica primaria de anión gap elevado."
       },
       {
         id: "B",
         label: "B",
-        text: "Intoxicación por Salicilatos (Aspirina); causa inicialmente una alcalosis respiratoria primaria por estimulación del centro bulbar, combinada con una acidosis metabólica primaria de anión gap elevado."
+        text: "Intoxicación por Etilenglicol; causa acidosis láctica masiva con compensación respiratoria hiperactiva pura.",
+        distractorProfile: "single_disorder_trap",
+        incorrectFeedback: "El etilenglicol (anticongelante) produce una Acidosis Metabólica severa pura con Anion Gap muy alto (y gap osmolar alto), y la baja de CO2 es netamente compensatoria. El pH resultante siempre es ácido (<7.35), no se queda normal/alcalótico en 7.43."
       },
       {
         id: "C",
@@ -265,7 +265,7 @@ El examinador pone el valor de "TFG 22 mL/min" específicamente para invalidar e
         incorrectFeedback: "El metanol genera ácido fórmico y produce acidosis metabólica grave pura de anión gap alto (no cetoacidosis pura, ni alcalosis respiratoria), dejando el pH invariablemente desplomado (< 7.20)."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta un trastorno ácido-base MIXTO característico y patognomónico de la intoxicación por Salicilatos (Aspirina): pH casi normal (7.43) engañoso, que es producto del choque entre dos fuerzas primarias independientes. Por un lado, una PaCO2 excesivamente baja (18 mmHg) que indica una Alcalosis Respiratoria primaria (el ácido acetilsalicílico estimula de forma directa el centro respiratorio del tronco encefálico forzando hiperventilación). Por otro lado, un HCO3 bajísimo (12 mEq/L) con un Anión Gap francamente elevado (26 mEq/L), lo que indica una Acidosis Metabólica primaria paralela (secundaria a la acumulación de ácidos orgánicos por desacoplamiento de la fosforilación oxidativa celular). El tratamiento exige alcalinización urinaria y sérica con Bicarbonato de Sodio y, en casos de disfunción neurológica o renal grave, hemodiálisis.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Para leer bien los gases arteriales en el examen, usa la fórmula de Winters. En una acidosis metabólica simple, por cada punto que baja el bicarbonato, el CO2 debería bajar 1.2 puntos por hiperventilación compensatoria. Aquí, el bicarbonato bajó 12 puntos; el CO2 esperado debería ser ~26. Sin embargo, el CO2 está en 18 (mucho más barrido de lo normal). Esto significa que la hiperventilación no es solo \"compensación\", sino que hay un problema primario hiperventilando el tórax independientemente del bicarbonato. La Aspirina cruza al bulbo raquídeo y prende el centro respiratorio como un motor a fondo. Un pH normal escondiendo dos trastornos masivos es el sello toxicológico de los salicilatos.",
     keyPoints: [
       "Adulto o joven con hiperventilación primaria, confusión y tinnitus (zumbido de oídos).",

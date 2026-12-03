@@ -17,9 +17,7 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar Labetalol intravenoso en bolos para controlar de forma dual la presión arterial y la frecuencia cardíaca.",
-        distractorProfile: "contraindicated_in_cocaine_use",
-        incorrectFeedback: "Está ABSOLUTAMENTE CONTRAINDICADO el uso de bloqueadores beta (incluso los mixtos como el Labetalol) debido al fenómeno de 'estimulación alfa sin oposición', que agrava el vasoespasmo coronario."
+        text: "Administrar Fentaminilo intravenoso e iniciar infusión de Phentolamina (o Nitroprusiato) para control vascular periférico."
       },
       {
         id: "B",
@@ -31,7 +29,9 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Administrar Fentaminilo intravenoso e iniciar infusión de Phentolamina (o Nitroprusiato) para control vascular periférico."
+        text: "Administrar Labetalol intravenoso en bolos para controlar de forma dual la presión arterial y la frecuencia cardíaca.",
+        distractorProfile: "contraindicated_in_cocaine_use",
+        incorrectFeedback: "Está ABSOLUTAMENTE CONTRAINDICADO el uso de bloqueadores beta (incluso los mixtos como el Labetalol) debido al fenómeno de 'estimulación alfa sin oposición', que agrava el vasoespasmo coronario."
       },
       {
         id: "D",
@@ -41,7 +41,7 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La causa principal de la isquemia es el vasoespasmo adrenérgico, no una oclusión trombótica primaria. Los trombolíticos no son la primera línea en este contexto sin evidencia de IAMCEST persistente tras vasodilatadores."
       }
     ],
-    correctOptionId: "C",
+    correctOptionId: "A",
     explanation: "El paciente presenta un síndrome coronario agudo inducido por cocaína. La fisiopatología se basa en un vasoespasmo coronario severo mediado por receptores alfa-adrenérgicos, asociado a aumento de la demanda miocárdica (taquicardia, hipertensión) y un estado protrombótico. La primera línea de manejo son las benzodiacepinas (Lorazepam/Diazepam) para disminuir el tono simpático central, junto con Nitroglicerina. Si hay refractariedad, el uso de vasodilatadores puros o bloqueadores alfa puros (Phentolamina) es el paso a seguir. Está ABSOLUTAMENTE CONTRAINDICADO el uso de bloqueadores beta (incluso los mixtos como el Labetalol según las guías de la AHA) debido al fenómeno de 'estimulación alfa sin oposición', el cual agrava el vasoespasmo coronario y la hipertensión sistémica de forma letal.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, esta es una trampa clásica de ACLS/AHA. El estudiante ve a un paciente hipertenso y taquicárdico infartándose y su reflejo medular es poner un beta-bloqueador para bajar el doble producto. En el contexto de cocaína, si bloqueas los receptores beta-2 (que vasodilatan), dejas a las catecolaminas actuando libremente sobre los receptores alfa-1, cerrando las coronarias como una guillotina. Las guías más recientes de la AHA mantienen la contraindicación de TODOS los beta-bloqueadores (incluso el Labetalol) en las primeras 24 horas del consumo de cocaína.",
     keyPoints: [
       "Paciente joven con dolor torácico agudo + signos de hiperactividad simpática (midriasis, agitación, HTA) + consumo de cocaína.",
@@ -69,7 +69,9 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Iniciar Amilorida por vía oral y prescribir una dieta baja en sodio."
+        text: "Iniciar suplementación agresiva con Cloruro de Potasio y suspender de inmediato el aporte de agua libre.",
+        distractorProfile: "dangerous_intervention_water_deprivation",
+        incorrectFeedback: "Suspender el aporte de agua libre en un paciente con DIN y poliuria masiva causará una hipernatremia letal rápidamente."
       },
       {
         id: "C",
@@ -81,12 +83,10 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Iniciar suplementación agresiva con Cloruro de Potasio y suspender de inmediato el aporte de agua libre.",
-        distractorProfile: "dangerous_intervention_water_deprivation",
-        incorrectFeedback: "Suspender el aporte de agua libre en un paciente con DIN y poliuria masiva causará una hipernatremia letal rápidamente."
+        text: "Iniciar Amilorida por vía oral y prescribir una dieta baja en sodio."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta una Diabetes Insípida Nefrogénica (DIN) clásica, en este caso inducida por la toxicidad crónica del Litio. La falta de respuesta a la desmopresina exógena (el riñón no concentra la orina) confirma que el problema no es central (falta de hormona), sino tubular (resistencia a la ADH). El litio entra a las células principales del túbulo colector a través de los canales de sodio epiteliales (ENaC), donde interfiere con la inserción de las acuaporinas. El tratamiento farmacológico específico es la Amilorida, un diurético ahorrador de potasio que bloquea directamente el canal ENaC, impidiendo que el litio penetre en la célula tubular y permitiendo la recuperación progresiva de la sensibilidad a la ADH. Se asocia con dieta baja en sodio para disminuir la carga osmolar distal.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Aquí el detalle fino es la farmacología renal. Uno pensaría que dar un diurético (Amilorida o Tiazidas) a alguien que orina 7 litros al día es una locura. Sin embargo, en la DIN, inducir una leve depleción de volumen en el túbulo proximal fuerza al riñón a reabsorber más agua de forma pasiva al principio de la nefrona, reduciendo el volumen que llega al túbulo colector enfermo. La Amilorida tiene el 'superpoder' adicional de cerrar la puerta (ENaC) por donde el litio entra a intoxicar la célula.",
     keyPoints: [
       "Paciente psiquiátrico (usuario de litio) con poliuria y polidipsia + Hipernatremia.",
@@ -107,14 +107,14 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Solicitar una serie de vías digestivas altas (SEGD) con bario para confirmar la posición del ángulo de Treitz.",
-        distractorProfile: "diagnostic_delay_in_unstable_patient",
-        incorrectFeedback: "Este estudio es el estándar de oro, pero solo en el paciente estable. En un lactante chocado con isquemia intestinal aguda, llevarlo a imagenología retrasa la laparotomía salvavidas."
+        text: "Llevar de forma urgente a quirófano para laparotomía exploratoria por sospecha de vólvulo de intestino medio."
       },
       {
         id: "B",
         label: "B",
-        text: "Llevar de forma urgente a quirófano para laparotomía exploratoria por sospecha de vólvulo de intestino medio."
+        text: "Solicitar una serie de vías digestivas altas (SEGD) con bario para confirmar la posición del ángulo de Treitz.",
+        distractorProfile: "diagnostic_delay_in_unstable_patient",
+        incorrectFeedback: "Este estudio es el estándar de oro, pero solo en el paciente estable. En un lactante chocado con isquemia intestinal aguda, llevarlo a imagenología retrasa la laparotomía salvavidas."
       },
       {
         id: "C",
@@ -131,8 +131,8 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La isquemia mesentérica en evolución continuará empeorando el estado de choque; la cirugía es en sí misma parte de la reanimación (control de daños)."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El cuadro clínico es el de una catástrofe abdominal neonatal: Vómitos biliosos en un neonato/lactante menor deben considerarse Malrotación Intestinal con Vólvulo de Intestino Medio hasta que se demuestre lo contrario. La presencia de inestabilidad hemodinámica (choque), abdomen tenso (peritonitis) y moco sanguinolento (isquemia mucosa) indica que el intestino ya está estrangulado y sufriendo necrosis. En este escenario crítico, está CONTRAINDICADO perder tiempo en estudios de imagen diagnósticos (como las vías digestivas altas, que es el gold standard solo en el paciente estable). La laparotomía de extrema urgencia es obligatoria para destorcer el vólvulo (Procedimiento de Ladd) antes de que se necrose todo el intestino delgado (intestino corto irreversible).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en cirugía pediátrica, 'vómito bilioso en el neonato = vólvulo hasta que se pruebe lo contrario'. El cirujano tiene una ventana de escasas horas para evitar que ese bebé pierda todo su intestino delgado. La trampa (Opción A) es el estudio con contraste: es el estándar de oro, sí, pero solo si el niño te sonríe y está estable. Si el niño está chocado y sangrando, pasarlo a la sala de rayos X es una condena a muerte. El diagnóstico se hace con el bisturí en la sala de cirugía.",
+    correctOptionId: "A",
+    explanation: "El cuadro clínico es el de una catástrofe abdominal neonatal: Vómitos biliosos en un neonato/lactante menor deben considerarse Malrotación Intestinal con Vólvulo de Intestino Medio hasta que se demuestre lo contrario. La presencia de inestabilidad hemodinámica (choque), abdomen tenso (peritonitis) y moco sanguinolento (isquemia mucosa) indica que el intestino ya está estrangulado y sufriendo necrosis. En este escenario crítico, está CONTRAINDICADO perder tiempo en estudios de imagen diagnósticos (como las vías digestivas altas, que es el gold standard solo en el paciente estable). La laparotomía de extrema urgencia es obligatoria para destorcer el vólvulo (Procedimiento de Ladd) antes de que se necrose todo el intestino delgado (intestino corto irreversible).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en cirugía pediátrica, 'vómito bilioso en el neonato = vólvulo hasta que se pruebe lo contrario'. El cirujano tiene una ventana de escasas horas para evitar que ese bebé pierda todo su intestino delgado. La trampa (Opción B) es el estudio con contraste: es el estándar de oro, sí, pero solo si el niño te sonríe y está estable. Si el niño está chocado y sangrando, pasarlo a la sala de rayos X es una condena a muerte. El diagnóstico se hace con el bisturí en la sala de cirugía.",
     keyPoints: [
       "Neonato/Lactante menor (< 1 mes) con vómitos biliosos súbitos.",
       "Signos de isquemia intestinal (choque, abdomen agudo, sangrado rectal).",
@@ -159,7 +159,9 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Peritonitis Secundaria (perforación de víscera hueca); solicitar TC de abdomen urgente, iniciar Piperacilina/Tazobactam + Fluconazol y solicitar valoración por cirugía general."
+        text: "Peritonitis tuberculosa; aislar al paciente, enviar prueba de GeneXpert en líquido e iniciar terapia antifímica empírica (HRZE).",
+        distractorProfile: "wrong_etiology",
+        incorrectFeedback: "La peritonitis tuberculosa suele presentar predominio linfocitario crónico y el Gram no evidenciaría flora entérica mixta y levaduras."
       },
       {
         id: "C",
@@ -171,12 +173,10 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Peritonitis tuberculosa; aislar al paciente, enviar prueba de GeneXpert en líquido e iniciar terapia antifímica empírica (HRZE).",
-        distractorProfile: "wrong_etiology",
-        incorrectFeedback: "La peritonitis tuberculosa suele presentar predominio linfocitario crónico y el Gram no evidenciaría flora entérica mixta y levaduras."
+        text: "Peritonitis Secundaria (perforación de víscera hueca); solicitar TC de abdomen urgente, iniciar Piperacilina/Tazobactam + Fluconazol y solicitar valoración por cirugía general."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cirrótico presenta una infección del líquido ascítico, pero los hallazgos bioquímicos y microbiológicos descartan categóricamente una Peritonitis Bacteriana Espontánea (PBE). Según los Criterios de Runyon, se sospecha una Peritonitis Secundaria (ruptura o perforación de víscera intraabdominal) si el líquido cumple al menos dos de los siguientes tres criterios: Proteínas totales > 1 g/dL, Glucosa < 50 mg/dL o LDH superior al límite sérico normal. Este paciente cumple los tres. Además, el Gram polimicrobiano (incluyendo levaduras, típicas del tracto GI) es el sello de una perforación intestinal. El manejo de la PBE es médico, pero el de la peritonitis secundaria es QUIRÚRGICO, requiriendo cobertura de ultra-amplio espectro y cirugía urgente de control de daños.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Esta es la trampa suprema del paciente hepatópata. Todo el mundo asume que si el PMN es > 250 en un cirrótico, es PBE. Pero la PBE es monomicrobiana (usualmente E. coli) y no consume glucosa ni altera drásticamente las proteínas. Si ves hongos (levaduras) o múltiples tipos de bacterias flotando en el ascítico, el intestino se rompió y derramó su contenido a la cavidad. Ponerle Ceftriaxona (Opción A) y dejarlo en el piso de medicina interna resultará en la muerte del paciente por sepsis intrabdominal no controlada; hay que llamar al cirujano.",
     keyPoints: [
       "Cirrótico con líquido ascítico infectado (PMN > 250).",
@@ -242,14 +242,14 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Hormona Adrenocorticotropa (ACTH) intramuscular.",
-        distractorProfile: "standard_but_wrong_for_this_subtype",
-        incorrectFeedback: "Es la terapia estándar para West idiopático, pero superada por Vigabatrina cuando hay Esclerosis Tuberosa subyacente."
+        text: "Vigabatrina por vía oral."
       },
       {
         id: "B",
         label: "B",
-        text: "Vigabatrina por vía oral."
+        text: "Hormona Adrenocorticotropa (ACTH) intramuscular.",
+        distractorProfile: "standard_but_wrong_for_this_subtype",
+        incorrectFeedback: "Es la terapia estándar para West idiopático, pero superada por Vigabatrina cuando hay Esclerosis Tuberosa subyacente."
       },
       {
         id: "C",
@@ -266,8 +266,8 @@ export const UCC_CONV_2025_07_19_01_10_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los corticoides se usan si no hay ACTH en casos idiopáticos, pero no es la elección frente a Vigabatrina en Esclerosis Tuberosa."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente presenta Espasmos Infantiles (Síndrome de West), caracterizados por la tríada: espasmos en flexión/extensión, patrón de hipsarritmia en el EEG y detención/regresión del neurodesarrollo. La etiología más frecuente de los espasmos infantiles sintomáticos es el Complejo Esclerosis Tuberosa (CET), el cual se sospecha clínicamente en este paciente por las máculas hipomelanóticas en hoja de fresno (ash-leaf spots). Aunque el tratamiento general de primera línea para el Síndrome de West idiopático es la ACTH o los corticosteroides a altas dosis, las guías internacionales establecen de forma unánime que cuando el Síndrome de West es secundario a Esclerosis Tuberosa, el fármaco de elección absoluta y de primera línea es la Vigabatrina, por tener una eficacia drásticamente superior en este subgrupo genético.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Otra 'perla de oro' pediátrica. El evaluador quiere ver si diferencias la epilepsia mioclónica común del síndrome sindrómico. El ACTH (Opción A) es el estándar general, pero la Vigabatrina (un inhibidor de la GABA-transaminasa) tiene un efecto casi mágico, dirigido y específico sobre los tuberes corticales de la esclerosis tuberosa. Eso sí, recuerda para tu práctica que la vigabatrina tiene como efecto adverso temido la constricción del campo visual irreversible, por lo que requiere controles estrictos de oftalmología pediátrica.",
+    correctOptionId: "A",
+    explanation: "El paciente presenta Espasmos Infantiles (Síndrome de West), caracterizados por la tríada: espasmos en flexión/extensión, patrón de hipsarritmia en el EEG y detención/regresión del neurodesarrollo. La etiología más frecuente de los espasmos infantiles sintomáticos es el Complejo Esclerosis Tuberosa (CET), el cual se sospecha clínicamente en este paciente por las máculas hipomelanóticas en hoja de fresno (ash-leaf spots). Aunque el tratamiento general de primera línea para el Síndrome de West idiopático es la ACTH o los corticosteroides a altas dosis, las guías internacionales establecen de forma unánime que cuando el Síndrome de West es secundario a Esclerosis Tuberosa, el fármaco de elección absoluta y de primera línea es la Vigabatrina, por tener una eficacia drásticamente superior en este subgrupo genético.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Otra 'perla de oro' pediátrica. El evaluador quiere ver si diferencias la epilepsia mioclónica común del síndrome sindrómico. El ACTH (Opción B) es el estándar general, pero la Vigabatrina (un inhibidor de la GABA-transaminasa) tiene un efecto casi mágico, dirigido y específico sobre los tuberes corticales de la esclerosis tuberosa. Eso sí, recuerda para tu práctica que la vigabatrina tiene como efecto adverso temido la constricción del campo visual irreversible, por lo que requiere controles estrictos de oftalmología pediátrica.",
     keyPoints: [
       "Lactante con espasmos en salvas al despertar + EEG con Hipsarritmia = Síndrome de West.",
       "Manchas hipocrómicas en 'hoja de fresno' = Esclerosis Tuberosa.",

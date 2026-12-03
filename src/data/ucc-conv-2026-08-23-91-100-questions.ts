@@ -17,7 +17,8 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Biopsia rectal por succión de la mucosa y submucosa (mínimo a 2 cm de la línea pectínea) que demuestra ausencia de células ganglionares en los plexos de Meissner y Auerbach e hipertrofia de fibras colinérgicas con Acetilcolinesterasa (AChE) positiva.",
+        text: "Colon por enema baritado inmediato para mapeo de la zona de transición con posterior resección profiláctica sin biopsia.",
+        incorrectFeedback: "El enema de contraste ayuda a ubicar la zona de transición, pero no confirma el diagnóstico, y nunca se reseca sin confirmación histológica de la aganglionosis.",
       },
       {
         id: "B",
@@ -34,11 +35,10 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Colon por enema baritado inmediato para mapeo de la zona de transición con posterior resección profiláctica sin biopsia.",
-        incorrectFeedback: "El enema de contraste ayuda a ubicar la zona de transición, pero no confirma el diagnóstico, y nunca se reseca sin confirmación histológica de la aganglionosis.",
+        text: "Biopsia rectal por succión de la mucosa y submucosa (mínimo a 2 cm de la línea pectínea) que demuestra ausencia de células ganglionares en los plexos de Meissner y Auerbach e hipertrofia de fibras colinérgicas con Acetilcolinesterasa (AChE) positiva.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation: "El paciente cursa con Enfermedad de Hirschsprung (Megacolon Aganglionar Congénito). Fisiopatológicamente, se produce por una falla en la migración cefalocaudal de las células de la cresta neural durante las semanas 5 a 12 de gestación. Esto deja un segmento distal del intestino (siempre iniciando en el esfínter anal interno y extendiéndose en longitud variable en dirección proximal, afectando en el 80% de los casos al rectosigmoides) completamente privado de células ganglionares en los plexos mientérico (Auerbach) y submucoso (Meissner). El segmento aganglionar no se puede relajar (permanece tónico y contraído), produciendo una obstrucción intestinal funcional. La clínica neonatal es patognomónica: retraso en la expulsión del meconio (>48 horas), distensión y la salida explosiva de heces/gas tras el tacto rectal.\nEl estándar de oro diagnóstico indiscutido es la Biopsia Rectal por Succión: se debe tomar por encima de la línea pectínea (para no confundir con la zona de aganglionosis fisiológica del esfínter) e incluir submucosa. Muestra dos hallazgos patognomónicos:\nAusencia de células ganglionares parasimpáticas.\nHipertrofia de filetes nerviosos no mielinizados con tinción positiva para Acetilcolinesterasa (AChE).",
     keyPoints: [
       "Neonato con retraso en la expulsión del meconio + distensión + colon distal colapsado con dilatación proximal.",
@@ -64,13 +64,13 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Desfibrilación Eléctrica No Sincronizada a máxima energía (360 J monofásico o 200 J bifásico) e inicio inmediato de compresiones torácicas.",
+        text: "Bolo de Amiodarona 300 mg IV en infusión rápida durante 10 minutos.",
+        incorrectFeedback: "La amiodarona se administra después de la tercera descarga en la FV o TV sin pulso refractaria; no reemplaza la desfibrilación inmediata. Además, en el paro se da en bolo, no en infusión de 10 minutos.",
       },
       {
         id: "C",
         label: "C",
-        text: "Bolo de Amiodarona 300 mg IV en infusión rápida durante 10 minutos.",
-        incorrectFeedback: "La amiodarona se administra después de la tercera descarga en la FV o TV sin pulso refractaria; no reemplaza la desfibrilación inmediata. Además, en el paro se da en bolo, no en infusión de 10 minutos.",
+        text: "Desfibrilación Eléctrica No Sincronizada a máxima energía (360 J monofásico o 200 J bifásico) e inicio inmediato de compresiones torácicas.",
       },
       {
         id: "D",
@@ -79,8 +79,8 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La TV sin pulso es un ritmo desfibrilable: la prioridad es la descarga inmediata con RCP. La adrenalina se da después de la segunda descarga, y la intubación no debe retrasar la desfibrilación.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reanimación porque evalúa la taquicardia ventricular sin pulso.\n\nLa clave no es la cardioversión sincronizada.\nLa clave es:\nTaquicardia ventricular sin pulso = ritmo desfibrilable: desfibrilación no sincronizada inmediata y RCP.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 62 años con infarto anterior revascularizado hace 48 horas.\n- Colapso súbito en reposo.\n- Taquicardia ventricular monomórfica a 180.\n- Inconsciente y sin pulso.\n\nEsto corresponde a:\nParo cardíaco por taquicardia ventricular sin pulso.\n\nRecordemos el algoritmo:\n• Con pulso e inestable: cardioversión sincronizada.\n• Sin pulso: desfibrilación (descarga no sincronizada).\n• Ritmos desfibrilables: fibrilación ventricular y taquicardia ventricular sin pulso.\n• Después de la descarga: 2 minutos de compresiones.\n• Adrenalina tras la segunda descarga; amiodarona tras la tercera.\n\nPor lo tanto:\nSe desfibrila de inmediato (bifásico 120-200 J o monofásico 360 J), se reanudan las compresiones por 2 minutos y se sigue el algoritmo. Tras el retorno de la circulación se buscan las causas (isquemia, electrolitos) y se evalúa un desfibrilador implantable.\n\n¿Por qué la opción B es la respuesta correcta?\nLa desfibrilación no sincronizada es el tratamiento inmediato de la taquicardia ventricular sin pulso.\n\n¿Por qué fallan las otras opciones?\n- Opción A (cardioversión sincronizada): es para la taquicardia con pulso.\n- Opción C (amiodarona primero): va después de la tercera descarga.\n- Opción D (adrenalina sin descargas): el ritmo es desfibrilable.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Taquicardia ventricular = cardioversión sincronizada.\"\nPero el examen exige priorizar:\nLa presencia de pulso.\nEl dato decisivo es:\nPulsos ausentes.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Verificar el pulso.\n2. Sin pulso: RCP y desfibrilación.\n3. 2 minutos de compresiones.\n4. Adrenalina y amiodarona según el algoritmo.\n5. Buscar causas reversibles.\n\nPerlas de examen\n✅ Sin pulso: desfibrilar.\n✅ Con pulso e inestable: cardioversión sincronizada.\n✅ Bifásico: 120-200 J.\n✅ Monofásico: 360 J.\n✅ Amiodarona tras la tercera descarga.\n\nReferencias\n• AHA: Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (2020, actualización 2025).\n• European Resuscitation Council Guidelines (2021).\n• Tintinalli. Medicina de urgencias.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reanimación porque evalúa la taquicardia ventricular sin pulso.\n\nLa clave no es la cardioversión sincronizada.\nLa clave es:\nTaquicardia ventricular sin pulso = ritmo desfibrilable: desfibrilación no sincronizada inmediata y RCP.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 62 años con infarto anterior revascularizado hace 48 horas.\n- Colapso súbito en reposo.\n- Taquicardia ventricular monomórfica a 180.\n- Inconsciente y sin pulso.\n\nEsto corresponde a:\nParo cardíaco por taquicardia ventricular sin pulso.\n\nRecordemos el algoritmo:\n• Con pulso e inestable: cardioversión sincronizada.\n• Sin pulso: desfibrilación (descarga no sincronizada).\n• Ritmos desfibrilables: fibrilación ventricular y taquicardia ventricular sin pulso.\n• Después de la descarga: 2 minutos de compresiones.\n• Adrenalina tras la segunda descarga; amiodarona tras la tercera.\n\nPor lo tanto:\nSe desfibrila de inmediato (bifásico 120-200 J o monofásico 360 J), se reanudan las compresiones por 2 minutos y se sigue el algoritmo. Tras el retorno de la circulación se buscan las causas (isquemia, electrolitos) y se evalúa un desfibrilador implantable.\n\n¿Por qué la opción C es la respuesta correcta?\nLa desfibrilación no sincronizada es el tratamiento inmediato de la taquicardia ventricular sin pulso.\n\n¿Por qué fallan las otras opciones?\n- Opción A (cardioversión sincronizada): es para la taquicardia con pulso.\n- Opción B (amiodarona primero): va después de la tercera descarga.\n- Opción D (adrenalina sin descargas): el ritmo es desfibrilable.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Taquicardia ventricular = cardioversión sincronizada.\"\nPero el examen exige priorizar:\nLa presencia de pulso.\nEl dato decisivo es:\nPulsos ausentes.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Verificar el pulso.\n2. Sin pulso: RCP y desfibrilación.\n3. 2 minutos de compresiones.\n4. Adrenalina y amiodarona según el algoritmo.\n5. Buscar causas reversibles.\n\nPerlas de examen\n✅ Sin pulso: desfibrilar.\n✅ Con pulso e inestable: cardioversión sincronizada.\n✅ Bifásico: 120-200 J.\n✅ Monofásico: 360 J.\n✅ Amiodarona tras la tercera descarga.\n\nReferencias\n• AHA: Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (2020, actualización 2025).\n• European Resuscitation Council Guidelines (2021).\n• Tintinalli. Medicina de urgencias.",
+    correctOptionId: "C",
     explanation: "En el algoritmo de Soporte Vital Cardiovascular Avanzado (ACLS) para Paro Cardíaco, los ritmos se dividen estrictamente en dos categorías:\nRitmos Desfibrilables: Fibrilación Ventricular (FV) y Taquicardia Ventricular SIN PULSO (TVSP).\nRitmos NO Desfibrilables: Asistolia y Actividad Eléctrica Sin Pulso (AESP).\nEl punto crítico evaluado aquí es la distinción entre Cardioversión Sincronizada y Desfibrilación:\nCardioversión Sincronizada: Se usa en pacientes CON PULSO que tienen taquiarritmias inestables (ej. TV con pulso, TSV inestable, FA rápida inestable). El desfibrilador lee la onda R para no descargar durante la repolarización (onda T) y evitar precipitar FV.\nDesfibrilación No Sincronizada: Se usa en ritmos SIN PULSO (FV y TVSP). Al no haber pulso ni perfusión, el paciente está en Paro Cardíaco. Intentar \"sincronizar\" un ritmo en un paciente en paro retrasará la descarga (o el desfibrilador se negará a descargar si no detecta ondas R claras). La indicación de ORO ante una TV sin pulso es la Desfibrilación inmediata no sincronizada a máxima energía, seguida de 2 minutos de RCP de alta calidad.",
     keyPoints: [
       "Taquicardia de QRS ancho + pérdida de conciencia + ausencia de pulso carotídeo y femoral.",
@@ -106,7 +106,8 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Tratamiento médico con Agonistas Dopaminérgicos (Cabergolina o Bromocriptina) por vía oral.",
+        text: "Análogos de Somatostatina (Octreotide) en infusión mensual.",
+        incorrectFeedback: "Los análogos de somatostatina se usan en la acromegalia (adenomas productores de GH), no en el prolactinoma.",
       },
       {
         id: "C",
@@ -117,11 +118,10 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Análogos de Somatostatina (Octreotide) en infusión mensual.",
-        incorrectFeedback: "Los análogos de somatostatina se usan en la acromegalia (adenomas productores de GH), no en el prolactinoma.",
+        text: "Tratamiento médico con Agonistas Dopaminérgicos (Cabergolina o Bromocriptina) por vía oral.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente cursa con un Prolactinoma (Macroadenoma hipofisiario secretor de Prolactina). Es el tumor funcional de la hipófisis más frecuente. La hiperprolactinemia inhibe la secreción pulsátil de GnRH en el hipotálamo, causando hypogonadismo (amenorrea e infertilidad) y galactorrea. Al crecer el tumor (>1 cm = Macroadenoma), se extiende hacia arriba fuera de la silla turca y comprime el Quiasma Óptico (donde se cruzan las fibras nasales de la retina que ven el campo visual temporal), produciendo el signo neuro-oftalmológico patognomónico: Hemianopsia Bitemporal.\nAquí reside la gran \"excepción quirúrgica\" de la neurocirugía endocrina: A diferencia de TODOS los demás tumores hipofisiarios compresivos (que se operan si comprimen la vía óptica), los Prolactinomas se tratan de PRIMERA LÍNEA con manejo MÉDICO, incluso si son macroadenomas y causan alteración visual. Los Agonistas Dopaminérgicos (Cabergolina de elección por mayor potencia y tolerancia, o Bromocriptina) simulan a la dopamina endógena (el inhibidor fisiológico de la prolactina). Este tratamiento no solo normaliza los niveles de prolactina y devuelve los ciclos menstruales, sino que induce una reducción (encogimiento) masiva y rápida del tamaño del tumor en el 80-90% de los casos, liberando el quiasma óptico y recuperando la visión sin necesidad de bisturí. La cirugía transesfenoidal se reserva solo si hay falla o intolerancia al tratamiento médico.",
     keyPoints: [
       "Amenorrea + galactorrea + prolactina muy elevada + macroadenoma que comprime el quiasma.",
@@ -141,13 +141,13 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Síndrome de Gilles de la Tourette; profilaxis con Haloperidol por 5 años.",
-        incorrectFeedback: "El Tourette produce tics motores y vocales, no corea con signo del ordeñador. Además, el soplo de insuficiencia mitral orienta a fiebre reumática, que requiere profilaxis con penicilina.",
+        text: "Corea de Sydenham (Mal de San Vito) como criterio mayor de Fiebre Reumática; profilaxis con Penicilina G Benzatínica intramuscular cada 3 a 4 semanas.",
       },
       {
         id: "B",
         label: "B",
-        text: "Corea de Sydenham (Mal de San Vito) como criterio mayor de Fiebre Reumática; profilaxis con Penicilina G Benzatínica intramuscular cada 3 a 4 semanas.",
+        text: "Síndrome de Gilles de la Tourette; profilaxis con Haloperidol por 5 años.",
+        incorrectFeedback: "El Tourette produce tics motores y vocales, no corea con signo del ordeñador. Además, el soplo de insuficiencia mitral orienta a fiebre reumática, que requiere profilaxis con penicilina.",
       },
       {
         id: "C",
@@ -162,7 +162,7 @@ export const UCC_CONV_2026_08_23_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "PANDAS es un concepto controvertido de TOC o tics de inicio brusco tras una infección estreptocócica, sin carditis. La corea con insuficiencia mitral es un criterio mayor de fiebre reumática y exige profilaxis prolongada con penicilina benzatínica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con la Corea de Sydenham, la manifestación neurológica patognomónica y criterio mayor de Jones para el diagnóstico de Fiebre Reumática Aguda. Ocurre semanas o meses después de una infección faríngea no tratada por Streptococcus pyogenes (Estreptococo del Grupo A). Fisiopatológicamente, se produce por mimetismo molecular: los anticuerpos generados contra la bacteria reaccionan cruzadamente contra los ganglios basales (núcleo caudado y putamen) en el cerebro y contra las válvulas cardíacas (carditis reumática, afectando principalmente la válvula mitral).\nClínica de la Corea de Sydenham:\nMovimientos involuntarios rápidos e incoordinados (corea) que cesan al dormir.\nSigno del ordeñador (Milkmaid's grip): Incapacidad para mantener una prensión sostenida al apretar la mano del médico.\nSigno de la lengua en dardo (Snake tongue): Incapacidad para mantener la lengua protruida.\nLabilidad emocional y cambios de conducta.\nUna vez diagnosticada la Fiebre Reumática, para prevenir nuevos brotes que destruyan la válvula mitral, el niño DEBE recibir Profilaxis Secundaria Antibiótica de larga duración: inyecciones de Penicilina G Benzatínica IM cada 3 a 4 semanas (durante al menos 10 años o hasta cumplir 21 años si no hubo carditis grave, o de por vida si hay daño valvular severo).",
     keyPoints: [
       "Niño con movimientos coreicos + signo del ordeñador + labilidad emocional + soplo de insuficiencia mitral.",

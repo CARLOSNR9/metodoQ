@@ -17,14 +17,14 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Ascitis exudativa por peritonitis bacteriana espontánea incipiente, dado el nivel de proteínas.",
-        distractorProfile: "pbe_misdiagnosis",
-        incorrectFeedback: "Los leucocitos polimorfonucleares (PMN) en el líquido son 45/mm³ (30% de 150), lo cual está muy por debajo del umbral diagnóstico de ≥ 250 PMN/mm³ para Peritonitis Bacteriana Espontánea (PBE).",
+        text: "Ascitis secundaria a hipertensión portal pura, confirmada por un Gradiente de Albúmina Suero-Ascitis (GASA) mayor o igual a 1.1 g/dL.",
       },
       {
         id: "B",
         label: "B",
-        text: "Ascitis secundaria a hipertensión portal pura, confirmada por un Gradiente de Albúmina Suero-Ascitis (GASA) mayor o igual a 1.1 g/dL.",
+        text: "Ascitis exudativa por peritonitis bacteriana espontánea incipiente, dado el nivel de proteínas.",
+        distractorProfile: "pbe_misdiagnosis",
+        incorrectFeedback: "Los leucocitos polimorfonucleares (PMN) en el líquido son 45/mm³ (30% de 150), lo cual está muy por debajo del umbral diagnóstico de ≥ 250 PMN/mm³ para Peritonitis Bacteriana Espontánea (PBE).",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La falla cardíaca derecha produce ascitis por hipertensión portal post-hepática (GASA ≥ 1.1 g/dL), pero a diferencia de la cirrosis, el hígado congestionado es rico en proteínas linfáticas, por lo que las proteínas totales en el líquido ascítico cardíaco son clásicamente ≥ 2.5 g/dL.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El abordaje del líquido ascítico de novo depende matemáticamente del Gradiente de Albúmina Suero-Ascitis (GASA). Este se calcula restando la albúmina del líquido ascítico de la albúmina sérica concomitante. En este paciente: 2.9 (suero) - 0.8 (ascitis) = 2.1 g/dL. Un GASA ≥ 1.1 g/dL indica con una precisión >97% que la ascitis es impulsada por presión hidrostática capilar alta (Hipertensión Portal). Un GASA < 1.1 g/dL apuntaría a causas sin hipertensión portal (tuberculosis, carcinomatosis, síndrome nefrótico). Además, las proteínas totales en el líquido < 2.5 g/dL diferencian la cirrosis (hígado fibroso que filtra pocas proteínas) de la falla cardíaca (hígado congestionado que filtra muchas proteínas, usualmente > 2.5 g/dL).",
     keyPoints: [
       "Líquido ascítico nuevo, calcula siempre el GASA (Albúmina sérica menos Albúmina en líquido). Si es ≥ 1.1 = Hipertensión Portal (Cirrosis, Falla Cardíaca, Budd-Chiari). Si es < 1.1 = Inflamación/Cáncer (TBC, Carcinomatosis, Páncreas).",
@@ -74,18 +74,18 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Exantema Súbito (Roséola Infantum); Herpesvirus Humano tipo 6 (VHH-6).",
-      },
-      {
-        id: "D",
-        label: "D",
         text: "Eritema Infeccioso (Quinta Enfermedad); Parvovirus B19.",
         distractorProfile: "wrong_rash_morphology",
         incorrectFeedback: "El eritema infeccioso ocurre en niños ligeramente mayores y su exantema clásico inicia en las mejillas como un eritema intenso (\"signo de la bofetada\") y luego se disemina al tronco y extremidades con un patrón reticular (encaje).",
       },
+      {
+        id: "D",
+        label: "D",
+        text: "Exantema Súbito (Roséola Infantum); Herpesvirus Humano tipo 6 (VHH-6).",
+      },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa los exantemas de la infancia según el momento en que aparece la erupción.\n\nLa clave no es pensar en sarampión o rubéola.\nLa clave es:\nLactante con fiebre alta de 3-5 días y buen estado + exantema rosado en el tronco que aparece cuando cede la fiebre = exantema súbito (roséola) por herpesvirus humano 6.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 10 meses de edad.\n- Fiebre de 40 °C por 3 días con buen estado general.\n- Sin foco infeccioso.\n- La fiebre desaparece de golpe.\n- Horas después: exantema maculopapular rosado en el tronco que se extiende al cuello y la cara.\n\nEsto corresponde a:\nExantema súbito (roséola infantum).\n\nRecordemos los exantemas:\n• Sarampión: fiebre con tos, coriza y conjuntivitis; manchas de Koplik; exantema con la fiebre.\n• Rubéola: fiebre leve con adenopatías retroauriculares y occipitales.\n• Exantema súbito (HHV-6): fiebre alta y luego exantema cuando cede la fiebre; 6 meses a 2 años.\n• Eritema infeccioso (parvovirus B19): mejillas \"abofeteadas\" y exantema en encaje.\n• Escarlatina: exantema áspero en \"papel de lija\" con lengua en fresa.\n• Varicela: vesículas en diferentes estadios.\n\nPor lo tanto:\nEs una enfermedad benigna que se resuelve sola. Se da manejo de la fiebre e hidratación. Se explica a los padres que las convulsiones febriles pueden aparecer en la fase de fiebre alta.\n\n¿Por qué la opción C es la respuesta correcta?\nLa aparición del exantema cuando desaparece la fiebre, en un lactante con buen estado, es característica del exantema súbito.\n\n¿Por qué fallan las otras opciones?\n- Opción A (sarampión): el exantema aparece con la fiebre y el niño se ve enfermo.\n- Opción B (rubéola): el exantema aparece con fiebre leve y adenopatías.\n- Opción D (eritema infeccioso): empieza en las mejillas como \"bofetada\".\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Fiebre con exantema = sarampión.\"\nPero el examen exige priorizar:\nEl momento en que aparece el exantema.\nEl dato decisivo es:\nExantema que aparece después de que cede la fiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la relación entre la fiebre y el exantema.\n2. Exantema tras la fiebre en un lactante: roséola.\n3. Manejo de soporte.\n4. Advertir sobre convulsiones febriles.\n5. No se necesitan pruebas en casos típicos.\n\nPerlas de examen\n✅ Agente: herpesvirus humano 6 (y 7).\n✅ Edad: 6 meses a 2 años.\n✅ Fiebre alta y luego exantema.\n✅ Complicación: convulsiones febriles.\n✅ Es benigno y autolimitado.\n\nReferencias\n• American Academy of Pediatrics: Red Book, Human Herpesvirus 6 and 7.\n• Nelson. Tratado de pediatría.\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
-    correctOptionId: "C",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa los exantemas de la infancia según el momento en que aparece la erupción.\n\nLa clave no es pensar en sarampión o rubéola.\nLa clave es:\nLactante con fiebre alta de 3-5 días y buen estado + exantema rosado en el tronco que aparece cuando cede la fiebre = exantema súbito (roséola) por herpesvirus humano 6.\n\n¿Qué está ocurriendo realmente?\nEl lactante presenta:\n- 10 meses de edad.\n- Fiebre de 40 °C por 3 días con buen estado general.\n- Sin foco infeccioso.\n- La fiebre desaparece de golpe.\n- Horas después: exantema maculopapular rosado en el tronco que se extiende al cuello y la cara.\n\nEsto corresponde a:\nExantema súbito (roséola infantum).\n\nRecordemos los exantemas:\n• Sarampión: fiebre con tos, coriza y conjuntivitis; manchas de Koplik; exantema con la fiebre.\n• Rubéola: fiebre leve con adenopatías retroauriculares y occipitales.\n• Exantema súbito (HHV-6): fiebre alta y luego exantema cuando cede la fiebre; 6 meses a 2 años.\n• Eritema infeccioso (parvovirus B19): mejillas \"abofeteadas\" y exantema en encaje.\n• Escarlatina: exantema áspero en \"papel de lija\" con lengua en fresa.\n• Varicela: vesículas en diferentes estadios.\n\nPor lo tanto:\nEs una enfermedad benigna que se resuelve sola. Se da manejo de la fiebre e hidratación. Se explica a los padres que las convulsiones febriles pueden aparecer en la fase de fiebre alta.\n\n¿Por qué la opción D es la respuesta correcta?\nLa aparición del exantema cuando desaparece la fiebre, en un lactante con buen estado, es característica del exantema súbito.\n\n¿Por qué fallan las otras opciones?\n- Opción A (sarampión): el exantema aparece con la fiebre y el niño se ve enfermo.\n- Opción B (rubéola): el exantema aparece con fiebre leve y adenopatías.\n- Opción C (eritema infeccioso): empieza en las mejillas como \"bofetada\".\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Fiebre con exantema = sarampión.\"\nPero el examen exige priorizar:\nEl momento en que aparece el exantema.\nEl dato decisivo es:\nExantema que aparece después de que cede la fiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la relación entre la fiebre y el exantema.\n2. Exantema tras la fiebre en un lactante: roséola.\n3. Manejo de soporte.\n4. Advertir sobre convulsiones febriles.\n5. No se necesitan pruebas en casos típicos.\n\nPerlas de examen\n✅ Agente: herpesvirus humano 6 (y 7).\n✅ Edad: 6 meses a 2 años.\n✅ Fiebre alta y luego exantema.\n✅ Complicación: convulsiones febriles.\n✅ Es benigno y autolimitado.\n\nReferencias\n• American Academy of Pediatrics: Red Book, Human Herpesvirus 6 and 7.\n• Nelson. Tratado de pediatría.\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.",
+    correctOptionId: "D",
     explanation: "El paciente cursa con Exantema Súbito (Roséola o Sexta Enfermedad), una infección viral clásica y benigna de los lactantes (típicamente entre los 6 y 15 meses de edad). Su patrón temporal es su sello de identidad en los exámenes: 3 a 4 días de fiebre altísima en un lactante que luce \"demasiado bien\" para tener tanta temperatura, seguida de una caída abrupta de la fiebre (defervescencia) coincidiendo exactamente con la aparición súbita de un exantema maculopapular que inicia en el tronco y va hacia la periferia. Es la causa viral más frecuente de crisis febriles en lactantes.",
     keyPoints: [
       "Lactante < 2 años. Fiebre muy alta sin foco por 3 días -> La fiebre se quita de golpe -> \"Brote\" (exantema rosado en el tronco).",
@@ -105,9 +105,7 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Anticuerpos Anti-Membrana Basal Glomerular (Anti-MBG).",
-        distractorProfile: "goodpasture_trap",
-        incorrectFeedback: "El Síndrome de Goodpasture causa hemorragia alveolar y glomerulonefritis (Síndrome Pulmón-Riñón), pero a diferencia de la GPA (Wegener), NO afecta en absoluto el tracto respiratorio superior (sinusitis destructiva o nariz en silla de montar).",
+        text: "Anticuerpos Anticitoplasma de Neutrófilos con patrón citoplasmático (c-ANCA) y especificidad anti-Proteinasa 3 (anti-PR3).",
       },
       {
         id: "B",
@@ -119,7 +117,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Anticuerpos Anticitoplasma de Neutrófilos con patrón citoplasmático (c-ANCA) y especificidad anti-Proteinasa 3 (anti-PR3).",
+        text: "Anticuerpos Anti-Membrana Basal Glomerular (Anti-MBG).",
+        distractorProfile: "goodpasture_trap",
+        incorrectFeedback: "El Síndrome de Goodpasture causa hemorragia alveolar y glomerulonefritis (Síndrome Pulmón-Riñón), pero a diferencia de la GPA (Wegener), NO afecta en absoluto el tracto respiratorio superior (sinusitis destructiva o nariz en silla de montar).",
       },
       {
         id: "D",
@@ -129,7 +129,7 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El p-ANCA (MPO) se asocia típicamente con la Poliangeítis Microscópica (PAM) o la Granulomatosis Eosinofílica con Poliangeítis (Churg-Strauss). La PAM causa nefritis y alveolitis, pero rara vez forma granulomas destructivos en la nariz o pulmón.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "A",
     explanation: "El paciente cursa con Granulomatosis con Poliangeítis (antiguamente Granulomatosis de Wegener). Es una vasculitis necrotizante de vasos pequeños que ataca implacablemente tres sistemas de forma simultánea: 1) Tracto Respiratorio Superior (rinosinusitis crónica destructiva, costras, perforación del tabique y nariz en silla de montar); 2) Tracto Respiratorio Inferior (nódulos pulmonares cavitados, hemoptisis); y 3) Riñón (Glomerulonefritis rápidamente progresiva con cilindros eritrocitarios). El sello serológico casi patognomónico (>90% de especificidad y sensibilidad en enfermedad activa generalizada) es la presencia de anticuerpos c-ANCA, dirigidos específicamente contra la enzima Proteinasa 3 (PR3) de los neutrófilos.",
     keyPoints: [
       "Adulto con tríada letal: Daño Vía Aérea Superior (nariz rota/senos paranasales) + Daño Pulmonar (nódulos/cavernas) + Daño Renal (Nefritis).",
@@ -156,7 +156,9 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Observar expectante hasta los 6 meses de edad corregida; si no desciende espontáneamente, programar orquidopexia idealmente antes de los 12 a 18 meses de vida.",
+        text: "Observar expectante hasta el inicio de la pubertad (12 años), ya que el pico de testosterona facilitará el descenso testicular tardío.",
+        distractorProfile: "gross_negligence_cancer_risk",
+        incorrectFeedback: "Esperar a la pubertad es una conducta negligente. La exposición prolongada a la temperatura intraabdominal destruye irreversiblemente las espermatogonias (esterilidad segura) y aumenta en más de 40 veces el riesgo relativo de cáncer testicular.",
       },
       {
         id: "C",
@@ -168,12 +170,10 @@ export const UCC_CONV_2026_08_09_51_60_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Observar expectante hasta el inicio de la pubertad (12 años), ya que el pico de testosterona facilitará el descenso testicular tardío.",
-        distractorProfile: "gross_negligence_cancer_risk",
-        incorrectFeedback: "Esperar a la pubertad es una conducta negligente. La exposición prolongada a la temperatura intraabdominal destruye irreversiblemente las espermatogonias (esterilidad segura) y aumenta en más de 40 veces el riesgo relativo de cáncer testicular.",
+        text: "Observar expectante hasta los 6 meses de edad corregida; si no desciende espontáneamente, programar orquidopexia idealmente antes de los 12 a 18 meses de vida.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta Criptorquidia (testículo no descendido). Fisiológicamente, los testículos pueden continuar su descenso espontáneo durante los primeros meses de vida debido a los picos de testosterona neonatal (mini-pubertad). Sin embargo, este descenso espontáneo es extremadamente raro después de los 6 meses de edad. Si el testículo permanece en el abdomen o canal inguinal después de esta edad, se expone a una temperatura corporal alta que induce apoptosis de las células germinales (causando infertilidad) y eleva drásticamente el riesgo de transformación maligna (seminoma). Las directrices urológicas modernas indican observar hasta los 6 meses, y si no desciende, la cirugía (Orquidopexia) debe realizarse entre los 6 y los 12 meses de edad (máximo 18 meses) para maximizar la preservación de la espermatogénesis y facilitar la detección temprana de cáncer en la adultez.",
     keyPoints: [
       "Lactante con testículo no palpable en escroto.",

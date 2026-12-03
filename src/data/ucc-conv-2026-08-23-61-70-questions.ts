@@ -58,13 +58,13 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Borramiento (fusión) difuso de los pedicelos de los podocitos en la membrana basal glomerular.",
+        text: "Engrosamiento uniforme de la membrana basal con depósitos subepiteliales de IgG en forma de espículas (spikes).",
+        incorrectFeedback: "El engrosamiento de la membrana basal con espículas y depósitos subepiteliales es típico de la nefropatía membranosa, causa frecuente en ADULTOS. En niños de 2-6 años predomina la enfermedad de cambios mínimos.",
       },
       {
         id: "B",
         label: "B",
-        text: "Engrosamiento uniforme de la membrana basal con depósitos subepiteliales de IgG en forma de espículas (spikes).",
-        incorrectFeedback: "El engrosamiento de la membrana basal con espículas y depósitos subepiteliales es típico de la nefropatía membranosa, causa frecuente en ADULTOS. En niños de 2-6 años predomina la enfermedad de cambios mínimos.",
+        text: "Borramiento (fusión) difuso de los pedicelos de los podocitos en la membrana basal glomerular.",
       },
       {
         id: "C",
@@ -79,7 +79,7 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La esclerosis segmentaria corresponde a la glomeruloesclerosis focal y segmentaria, una causa menos frecuente en niños y que suele ser corticorresistente. La lesión típica a esta edad es el borramiento de los pedicelos (cambios mínimos).",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "B",
     explanation: "El paciente cursa con un debut puro de Enfermedad de Cambios Mínimos (ECM), la causa subyacente de más del 80-90% de los casos de Síndrome Nefrótico Idiopático en niños entre 2 y 6 años de edad. Es una podocitopatía mediada por una supuesta disfunción de las células T, las cuales secretan citocinas que alteran la carga eléctrica negativa de la barrera de filtración. Clínicamente es un nefrótico puro (muchísimo edema, colesterol alto y albúmina baja) sin características nefríticas (no hay sangre, no hay falla renal, no hay hipertensión). El nombre \"Cambios Mínimos\" deriva de que si le haces una biopsia a este riñón y la miras en un microscopio de luz convencional o con inmunofluorescencia, el riñón se ve absolutamente NORMAL (no hay cicatrices, no hay complejos inmunes). El único defecto físico solo puede ser visto si amplías la imagen miles de veces con un Microscopio Electrónico: allí observarás la retracción o fusión (borramiento) masiva de los pedicelos (los \"pies\" de los podocitos que abrazan los capilares), dejando el filtro abierto para que la albúmina se escape a la orina. (Nota clínica: Por protocolo, a estos niños NUNCA se les biopsia en su primer episodio; se les trata empíricamente con Corticosteroides a altas dosis y, al responder mágicamente en un 95% de los casos, el diagnóstico de ECM queda sellado).",
     keyPoints: [
       "Niño de 2 a 8 años con Anasarca (Hinchazón) y Orina espumosa.",
@@ -100,7 +100,8 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Enfermedad de Addison (Insuficiencia Adrenal Primaria); la hiperpigmentación se debe al exceso compensatorio de proopiomelanocortina (POMC) y ACTH hipofisiaria que co-estimulan a los melanocitos.",
+        text: "Enfermedad de Cushing primaria; el exceso de cortisol estimula directamente la producción de melanina en el estrato basal.",
+        incorrectFeedback: "El Cushing cursa con cortisol ALTO, no bajo. La enfermedad de Cushing (por ACTH) puede pigmentar por la ACTH, no por el cortisol, y no explica la falta de respuesta a la cosintropina.",
       },
       {
         id: "B",
@@ -117,11 +118,10 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Enfermedad de Cushing primaria; el exceso de cortisol estimula directamente la producción de melanina en el estrato basal.",
-        incorrectFeedback: "El Cushing cursa con cortisol ALTO, no bajo. La enfermedad de Cushing (por ACTH) puede pigmentar por la ACTH, no por el cortisol, y no explica la falta de respuesta a la cosintropina.",
+        text: "Enfermedad de Addison (Insuficiencia Adrenal Primaria); la hiperpigmentación se debe al exceso compensatorio de proopiomelanocortina (POMC) y ACTH hipofisiaria que co-estimulan a los melanocitos.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation: "El paciente cursa con Enfermedad de Addison (Insuficiencia Suprarrenal Primaria). En esta patología (cuya etiología principal es la destrucción autoinmune en países desarrollados, o por Tuberculosis en zonas rurales/endémicas), toda la corteza de la glándula suprarrenal está destruida. Al faltar la Aldosterona, el riñón bota la sal y retiene potasio (Sodio bajo, Potasio alto, Hipotensión). Al faltar el Cortisol, el paciente está asténico, hipoglucémico y deprimido. La clave visual inconfundible de esta viñeta es la hiperpigmentación de piel y mucosas. Fisiopatológicamente, la hipófisis en el cerebro detecta que el cortisol está en el piso, por lo que entra en pánico y comienza a fabricar toneladas de ACTH para intentar \"despertar\" a las suprarrenales muertas. La ACTH se escinde de una proteína madre gigante llamada POMC (Proopiomelanocortina), la cual también contiene la hormona estimulante de los melanocitos (MSH). Todo este \"coctel\" hormonal inunda la sangre y estimula a las células de la piel (melanocitos) a producir melanina, bronceando al paciente. El Test de Estimulación con Cosintropina es la prueba de oro: si inyectas ACTH sintética y la glándula no responde (el cortisol no sube a > 18 mcg/dL), confirmas que la glándula suprarrenal está físicamente destrozada.",
     keyPoints: [
       "Paciente con astenia, hipotensión y pérdida de peso.",
@@ -142,13 +142,13 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Ácido Ursodesoxicólico (UDCA) oral en dosis continuas y altas.",
+        text: "Corticosteroides sistémicos a dosis altas (Prednisona) combinados con Azatioprina.",
+        incorrectFeedback: "Prednisona más azatioprina es el tratamiento de la hepatitis AUTOINMUNE (ANA, anti-músculo liso, IgG alta). En la colangitis biliar primaria (AMA positivo) los esteroides no son útiles; la primera línea es el ácido ursodesoxicólico.",
       },
       {
         id: "B",
         label: "B",
-        text: "Corticosteroides sistémicos a dosis altas (Prednisona) combinados con Azatioprina.",
-        incorrectFeedback: "Prednisona más azatioprina es el tratamiento de la hepatitis AUTOINMUNE (ANA, anti-músculo liso, IgG alta). En la colangitis biliar primaria (AMA positivo) los esteroides no son útiles; la primera línea es el ácido ursodesoxicólico.",
+        text: "Ácido Ursodesoxicólico (UDCA) oral en dosis continuas y altas.",
       },
       {
         id: "C",
@@ -163,8 +163,8 @@ export const UCC_CONV_2026_08_23_61_70_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La D-penicilamina es un quelante para la enfermedad de Wilson. En la colangitis biliar primaria no está indicada; el tratamiento es el ácido ursodesoxicólico.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de hepatología porque evalúa la colangitis biliar primaria.\n\nLa clave no es usar inmunosupresores.\nLa clave es:\nMujer de mediana edad con fatiga + prurito intenso + colestasis (fosfatasa alcalina muy alta) + vías biliares normales + antimitocondriales positivos = colangitis biliar primaria: ácido ursodesoxicólico.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 48 años con fatiga y prurito nocturno intenso.\n- Hiperpigmentación por rascado.\n- Ictericia leve y hepatoesplenomegalia.\n- Bilirrubina directa de 2,8.\n- Fosfatasa alcalina de 980 y GGT alta.\n- Transaminasas casi normales.\n- Vías biliares normales en la ecografía.\n- Antimitocondriales positivos.\n\nEsto corresponde a:\nColangitis biliar primaria.\n\nRecordemos la enfermedad:\n• Es una destrucción autoinmune de los conductos biliares pequeños dentro del hígado.\n• Más frecuente en mujeres de 40 a 60 años.\n• Marcador: anticuerpos antimitocondriales (muy específicos).\n• Síntomas: fatiga y prurito; luego ictericia.\n• Se asocia a Sjögren, enfermedad tiroidea, osteoporosis e hipercolesterolemia.\n• Colangitis esclerosante primaria: hombres con colitis ulcerativa, conductos grandes.\n\nPor lo tanto:\nSe inicia ácido ursodesoxicólico 13-15 mg/kg al día de por vida. Si no hay respuesta, se añade ácido obeticólico o fibratos. Se trata el prurito (colestiramina) y la osteoporosis. El trasplante hepático se considera en la enfermedad avanzada.\n\n¿Por qué la opción A es la respuesta correcta?\nEl ácido ursodesoxicólico mejora la bioquímica, frena la progresión y retrasa la necesidad de trasplante.\n\n¿Por qué fallan las otras opciones?\n- Opción B (prednisona y azatioprina): es el tratamiento de la hepatitis autoinmune.\n- Opción C (colestiramina o rifampicina): alivia el prurito, pero no cambia la evolución.\n- Opción D (D-penicilamina): es para la enfermedad de Wilson.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Enfermedad autoinmune = corticoides.\"\nPero el examen exige priorizar:\nEl tipo de enfermedad hepática.\nEl dato decisivo es:\nColestasis con antimitocondriales positivos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Colestasis: ecografía para ver las vías biliares.\n2. Vías normales: antimitocondriales.\n3. Positivos: colangitis biliar primaria.\n4. Ácido ursodesoxicólico.\n5. Tratar el prurito y la osteoporosis.\n\nPerlas de examen\n✅ Mujeres de mediana edad.\n✅ Antimitocondriales positivos.\n✅ Fosfatasa alcalina muy alta.\n✅ Tratamiento: ácido ursodesoxicólico.\n✅ Segunda línea: ácido obeticólico o fibratos.\n\nReferencias\n• AASLD Practice Guidance: Primary Biliary Cholangitis (2018, actualización 2021).\n• EASL Clinical Practice Guidelines: The diagnosis and management of patients with primary biliary cholangitis (2017).\n• Sleisenger y Fordtran. Enfermedades gastrointestinales y hepáticas.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de hepatología porque evalúa la colangitis biliar primaria.\n\nLa clave no es usar inmunosupresores.\nLa clave es:\nMujer de mediana edad con fatiga + prurito intenso + colestasis (fosfatasa alcalina muy alta) + vías biliares normales + antimitocondriales positivos = colangitis biliar primaria: ácido ursodesoxicólico.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 48 años con fatiga y prurito nocturno intenso.\n- Hiperpigmentación por rascado.\n- Ictericia leve y hepatoesplenomegalia.\n- Bilirrubina directa de 2,8.\n- Fosfatasa alcalina de 980 y GGT alta.\n- Transaminasas casi normales.\n- Vías biliares normales en la ecografía.\n- Antimitocondriales positivos.\n\nEsto corresponde a:\nColangitis biliar primaria.\n\nRecordemos la enfermedad:\n• Es una destrucción autoinmune de los conductos biliares pequeños dentro del hígado.\n• Más frecuente en mujeres de 40 a 60 años.\n• Marcador: anticuerpos antimitocondriales (muy específicos).\n• Síntomas: fatiga y prurito; luego ictericia.\n• Se asocia a Sjögren, enfermedad tiroidea, osteoporosis e hipercolesterolemia.\n• Colangitis esclerosante primaria: hombres con colitis ulcerativa, conductos grandes.\n\nPor lo tanto:\nSe inicia ácido ursodesoxicólico 13-15 mg/kg al día de por vida. Si no hay respuesta, se añade ácido obeticólico o fibratos. Se trata el prurito (colestiramina) y la osteoporosis. El trasplante hepático se considera en la enfermedad avanzada.\n\n¿Por qué la opción B es la respuesta correcta?\nEl ácido ursodesoxicólico mejora la bioquímica, frena la progresión y retrasa la necesidad de trasplante.\n\n¿Por qué fallan las otras opciones?\n- Opción A (prednisona y azatioprina): es el tratamiento de la hepatitis autoinmune.\n- Opción C (colestiramina o rifampicina): alivia el prurito, pero no cambia la evolución.\n- Opción D (D-penicilamina): es para la enfermedad de Wilson.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Enfermedad autoinmune = corticoides.\"\nPero el examen exige priorizar:\nEl tipo de enfermedad hepática.\nEl dato decisivo es:\nColestasis con antimitocondriales positivos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Colestasis: ecografía para ver las vías biliares.\n2. Vías normales: antimitocondriales.\n3. Positivos: colangitis biliar primaria.\n4. Ácido ursodesoxicólico.\n5. Tratar el prurito y la osteoporosis.\n\nPerlas de examen\n✅ Mujeres de mediana edad.\n✅ Antimitocondriales positivos.\n✅ Fosfatasa alcalina muy alta.\n✅ Tratamiento: ácido ursodesoxicólico.\n✅ Segunda línea: ácido obeticólico o fibratos.\n\nReferencias\n• AASLD Practice Guidance: Primary Biliary Cholangitis (2018, actualización 2021).\n• EASL Clinical Practice Guidelines: The diagnosis and management of patients with primary biliary cholangitis (2017).\n• Sleisenger y Fordtran. Enfermedades gastrointestinales y hepáticas.",
+    correctOptionId: "B",
     explanation: "La paciente cursa con Colangitis Biliar Primaria (CBP), antiguamente conocida como Cirrosis Biliar Primaria. Es una enfermedad autoinmune clásica y casi exclusiva de mujeres de mediana edad (40-60 años). Fisiopatológicamente, los linfocitos T atacan y destruyen progresivamente los conductillos biliares intrahepáticos pequeños y microscópicos. Como los canales grandes están sanos, la ecografía abdominal se verá paradójicamente normal (sin dilatación de la vía extrahepática). Al no poder evacuar la bilis, los ácidos biliares se acumulan en la piel (causando un prurito enloquecedor) y la sangre presenta un clásico patrón bioquímico colestásico puro: Fosfatasa Alcalina y GGT por las nubes, con transaminasas (AST/ALT) casi normales. El sello diagnóstico absoluto (sensibilidad >95%) es el título elevado de Anticuerpos Antimitocondriales (AMA). El único fármaco de primera línea que modifica el curso natural de la enfermedad, mejora la sobrevida y retrasa la llegada a la cirrosis terminal es el Ácido Ursodesoxicólico (UDCA), un ácido biliar hidrofílico y no tóxico que desplaza a los ácidos biliares endógenos destructivos y protege a los hepatocitos.",
     keyPoints: [
       "Mujer de mediana edad con Fatiga extrema + Prurito incontrolable (sin rash aparente).",

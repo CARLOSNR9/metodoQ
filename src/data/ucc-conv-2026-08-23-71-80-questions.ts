@@ -17,13 +17,13 @@ export const UCC_CONV_2026_08_23_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Deficiencia de Galactosa-1-Fosfato Uridiltransferasa (GALT); debió prevenirse suspendiendo la lactancia materna desde el día 1.",
-        incorrectFeedback: "La galactosemia se presenta en los primeros días de vida con ictericia, vómito, falla hepática, cataratas y sepsis por E. coli, no con olor a ratón, eccema y discapacidad intelectual progresiva.",
+        text: "Deficiencia de Fenilalanina Hidroxilasa (PAH); debió prevenirse mediante el tamizaje metabólico neonatal del talón y restricción dietética temprana.",
       },
       {
         id: "B",
         label: "B",
-        text: "Deficiencia de Fenilalanina Hidroxilasa (PAH); debió prevenirse mediante el tamizaje metabólico neonatal del talón y restricción dietética temprana.",
+        text: "Deficiencia de Galactosa-1-Fosfato Uridiltransferasa (GALT); debió prevenirse suspendiendo la lactancia materna desde el día 1.",
+        incorrectFeedback: "La galactosemia se presenta en los primeros días de vida con ictericia, vómito, falla hepática, cataratas y sepsis por E. coli, no con olor a ratón, eccema y discapacidad intelectual progresiva.",
       },
       {
         id: "C",
@@ -38,7 +38,7 @@ export const UCC_CONV_2026_08_23_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El déficit de tirosinasa causa albinismo, pero no discapacidad intelectual, olor a ratón ni eccema. La hipopigmentación de la fenilcetonuria se debe a la falta de tirosina por el déficit de fenilalanina hidroxilasa.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con Fenilcetonuria (PKU), el error innato del metabolismo de los aminoácidos más famoso y evaluado en pediatría. Se hereda de forma autosómica recesiva y se debe a la ausencia de la enzima Fenilalanina Hidroxilasa (PAH), la cual convierte la fenilalanina en tirosina. Al no poder metabolizarse, la fenilalanina se acumula en niveles neurotóxicos en el cerebro, causando retraso mental irreversible y convulsiones. La falta de tirosina (que es precursora de la melanina) explica por qué el niño tiene piel pálida, cabello rubio y ojos azules a pesar de la genética de sus padres. El rasgo clínico supremo en los exámenes es el olor corporal a \"ratón\" o moho (musty odor), producto de la excreción de ácido fenilacético por la orina y el sudor. La tragedia de este caso es que el daño cerebral de la PKU es 100% prevenible si se diagnostica en la primera semana de vida mediante la prueba del talón (tamizaje neonatal) y se instaura una dieta estricta libre de fenilalanina.",
     keyPoints: [
       "Niño con retraso mental, convulsiones y eccema cutáneo severo.",
@@ -59,13 +59,13 @@ export const UCC_CONV_2026_08_23_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Depósitos mesangiales granulares de IgA con patrón en \"cielo estrellado\".",
-        incorrectFeedback: "Los depósitos mesangiales de IgA son de la nefropatía por IgA o la vasculitis por IgA, que no suelen producir hemorragia alveolar con glomerulonefritis rápidamente progresiva. Un síndrome pulmón-riñón con ANCA negativos y complemento normal sugiere enfermedad anti-MBG.",
+        text: "Depósitos lineales intensos y continuos de Inmunoglobulina G (IgG) a lo largo de la membrana basal glomerular.",
       },
       {
         id: "B",
         label: "B",
-        text: "Depósitos lineales intensos y continuos de Inmunoglobulina G (IgG) a lo largo de la membrana basal glomerular.",
+        text: "Depósitos mesangiales granulares de IgA con patrón en \"cielo estrellado\".",
+        incorrectFeedback: "Los depósitos mesangiales de IgA son de la nefropatía por IgA o la vasculitis por IgA, que no suelen producir hemorragia alveolar con glomerulonefritis rápidamente progresiva. Un síndrome pulmón-riñón con ANCA negativos y complemento normal sugiere enfermedad anti-MBG.",
       },
       {
         id: "C",
@@ -80,8 +80,8 @@ export const UCC_CONV_2026_08_23_71_80_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Las espículas subepiteliales de IgG son de la nefropatía membranosa (síndrome nefrótico), no de un síndrome pulmón-riñón con cilindros eritrocitarios.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa el síndrome pulmón-riñón por anticuerpos antimembrana basal.\n\nLa clave no es pensar en las vasculitis ANCA.\nLa clave es:\nHemorragia alveolar + glomerulonefritis rápidamente progresiva + ANCA negativos + complemento normal = enfermedad antimembrana basal glomerular (Goodpasture): depósito lineal de IgG en la biopsia.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 28 años previamente sano.\n- Hemoptisis y falla respiratoria con intubación.\n- Infiltrados alveolares difusos.\n- Orina oscura.\n- Creatinina de 4,5 y cilindros hemáticos.\n- ANCA negativos y complemento normal.\n\nEsto corresponde a:\nEnfermedad antimembrana basal glomerular (síndrome de Goodpasture).\n\nRecordemos los patrones de la inmunofluorescencia:\n• Lineal: anticuerpos antimembrana basal.\n• Granular: complejos inmunes (lupus, postinfecciosa, IgA).\n• Pauciinmune: vasculitis ANCA.\n• Espículas subepiteliales: nefropatía membranosa.\n• El antígeno es la cadena alfa-3 del colágeno IV, presente en los glomérulos y los alvéolos.\n\nPor lo tanto:\nSe inicia plasmaféresis diaria, corticoides en dosis altas y ciclofosfamida, con soporte ventilatorio y diálisis si se requiere.\n\n¿Por qué la opción B es la respuesta correcta?\nEl depósito lineal de IgG en la membrana basal es la lesión característica de la enfermedad antimembrana basal.\n\n¿Por qué fallan las otras opciones?\n- Opción A (IgA mesangial): rara vez produce hemorragia alveolar.\n- Opción C (pauciinmune): corresponde a las vasculitis ANCA, que aquí son negativas.\n- Opción D (espículas subepiteliales): corresponden a la nefropatía membranosa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Pulmón-riñón = vasculitis ANCA.\"\nPero el examen exige priorizar:\nLos ANCA negativos.\nEl dato decisivo es:\nHemorragia alveolar con glomerulonefritis y ANCA negativos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante hemoptisis con glomerulonefritis.\n2. Anticuerpos antimembrana basal y ANCA.\n3. Biopsia renal.\n4. Plasmaféresis, corticoides y ciclofosfamida.\n5. Soporte.\n\nPerlas de examen\n✅ Depósito lineal de IgG.\n✅ Colágeno IV, cadena alfa-3.\n✅ ANCA negativos en la forma pura.\n✅ Plasmaféresis.\n✅ El tabaquismo favorece la hemorragia pulmonar.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Brenner y Rector. El riñón.\n• Harrison. Principios de medicina interna.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa el síndrome pulmón-riñón por anticuerpos antimembrana basal.\n\nLa clave no es pensar en las vasculitis ANCA.\nLa clave es:\nHemorragia alveolar + glomerulonefritis rápidamente progresiva + ANCA negativos + complemento normal = enfermedad antimembrana basal glomerular (Goodpasture): depósito lineal de IgG en la biopsia.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 28 años previamente sano.\n- Hemoptisis y falla respiratoria con intubación.\n- Infiltrados alveolares difusos.\n- Orina oscura.\n- Creatinina de 4,5 y cilindros hemáticos.\n- ANCA negativos y complemento normal.\n\nEsto corresponde a:\nEnfermedad antimembrana basal glomerular (síndrome de Goodpasture).\n\nRecordemos los patrones de la inmunofluorescencia:\n• Lineal: anticuerpos antimembrana basal.\n• Granular: complejos inmunes (lupus, postinfecciosa, IgA).\n• Pauciinmune: vasculitis ANCA.\n• Espículas subepiteliales: nefropatía membranosa.\n• El antígeno es la cadena alfa-3 del colágeno IV, presente en los glomérulos y los alvéolos.\n\nPor lo tanto:\nSe inicia plasmaféresis diaria, corticoides en dosis altas y ciclofosfamida, con soporte ventilatorio y diálisis si se requiere.\n\n¿Por qué la opción A es la respuesta correcta?\nEl depósito lineal de IgG en la membrana basal es la lesión característica de la enfermedad antimembrana basal.\n\n¿Por qué fallan las otras opciones?\n- Opción B (IgA mesangial): rara vez produce hemorragia alveolar.\n- Opción C (pauciinmune): corresponde a las vasculitis ANCA, que aquí son negativas.\n- Opción D (espículas subepiteliales): corresponden a la nefropatía membranosa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Pulmón-riñón = vasculitis ANCA.\"\nPero el examen exige priorizar:\nLos ANCA negativos.\nEl dato decisivo es:\nHemorragia alveolar con glomerulonefritis y ANCA negativos.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante hemoptisis con glomerulonefritis.\n2. Anticuerpos antimembrana basal y ANCA.\n3. Biopsia renal.\n4. Plasmaféresis, corticoides y ciclofosfamida.\n5. Soporte.\n\nPerlas de examen\n✅ Depósito lineal de IgG.\n✅ Colágeno IV, cadena alfa-3.\n✅ ANCA negativos en la forma pura.\n✅ Plasmaféresis.\n✅ El tabaquismo favorece la hemorragia pulmonar.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• Brenner y Rector. El riñón.\n• Harrison. Principios de medicina interna.",
+    correctOptionId: "A",
     explanation: "El paciente cursa con el Síndrome de Goodpasture (Enfermedad por Anticuerpos Anti-MBG). Es el prototipo del \"Síndrome Pulmón-Riñón\" fulminante en varones jóvenes. La enfermedad es causada por autoanticuerpos dirigidos contra la cadena alfa-3 del colágeno tipo IV, una proteína que es fundamental tanto en la Membrana Basal Glomerular (riñón) como en la Membrana Basal Alveolar (pulmones). Clínicamente debuta como una Glomerulonefritis Rápidamente Progresiva (GNRP con semilunas, cilindros eritrocitarios y creatinina volando en días) combinada con Hemorragia Alveolar Masiva (hemoptisis que asfixia al paciente). El diagnóstico de oro absoluto es la biopsia renal con Inmunofluorescencia, la cual mostrará el infame y patognomónico patrón de Depósitos LINEALES y continuos de IgG dibujando la membrana de los capilares glomerulares. (El tratamiento de urgencia para evitar la muerte por asfixia y salvar el riñón es la Plasmaféresis diaria inmediata para lavar los anticuerpos de la sangre, combinada con ciclofosfamida y esteroides).",
     keyPoints: [
       "Hombre joven con Hemoptisis severa (Hemorragia pulmonar) + Falla renal aguda con sangre en orina (Síndrome Nefrítico).",
@@ -113,16 +113,16 @@ export const UCC_CONV_2026_08_23_71_80_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Porque la paciente cursa con Preeclampsia y presión arterial severamente elevada (165/105); los alcaloides del ergot inducen una potente vasoconstricción periférica que precipitará un ACV hemorrágico o crisis hipertensiva letal.",
+        text: "Porque en el posparto inmediato, la Metilergonovina penetra la barrera hematoencefálica y causa depresión respiratoria central intratable.",
+        incorrectFeedback: "La metilergonovina no produce depresión respiratoria central. Su peligro es la vasoconstricción, que en la preeclampsia puede desencadenar una crisis hipertensiva o un ACV.",
       },
       {
         id: "D",
         label: "D",
-        text: "Porque en el posparto inmediato, la Metilergonovina penetra la barrera hematoencefálica y causa depresión respiratoria central intratable.",
-        incorrectFeedback: "La metilergonovina no produce depresión respiratoria central. Su peligro es la vasoconstricción, que en la preeclampsia puede desencadenar una crisis hipertensiva o un ACV.",
+        text: "Porque la paciente cursa con Preeclampsia y presión arterial severamente elevada (165/105); los alcaloides del ergot inducen una potente vasoconstricción periférica que precipitará un ACV hemorrágico o crisis hipertensiva letal.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "D",
     explanation: "La paciente presenta una Atonía Uterina (la causa número 1 de Hemorragia Postparto). Cuando el útero no se contrae para \"estrangular\" las arterias espirales sangrantes, la oxitocina a altas dosis es la primera línea indiscutida. Si la oxitocina falla, el médico debe recurrir a uterotónicos de segunda línea. La Metilergonovina (Ergonovina/Methergine) es un derivado de los alcaloides del cornezuelo del centeno (ergot). Es un uterotónico formidable, pero actúa causando una intensa y violenta vasoconstricción arterial periférica generalizada, además de contraer el útero. La regla absoluta e inquebrantable de la obstetricia de urgencias es que la Metilergonovina está TOTAL Y ABSOLUTAMENTE CONTRAINDICADA en cualquier paciente con Hipertensión Arterial, Preeclampsia o Eclampsia. Si le inyectas este fármaco a una mujer que ya tiene los vasos espásticos y una presión en 165/105, la presión sistólica subirá instantáneamente a más de 220 mmHg, destrozando una arteria cerebral y matando a la paciente por un Accidente Cerebrovascular (ACV) Hemorrágico o edema agudo de pulmón. El fármaco de elección correcto de segunda línea en esta paciente hipertensa sería el Misoprostol (vía rectal/sublingual) o el Ácido Tranexámico.",
     keyPoints: [
       "Hemorragia Postparto por Atonía uterina que no responde a Oxitocina.",

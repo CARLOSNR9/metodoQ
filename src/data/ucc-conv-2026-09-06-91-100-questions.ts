@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Leucemia Linfoblástica Aguda; se requiere aspirado de médula ósea urgente antes de cualquier otra consideración diagnóstica o terapéutica.",
-        distractorProfile: "wrong_diagnosis_missing_isolated_thrombocytopenia_clue",
-        incorrectFeedback: "La Leucemia Linfoblástica Aguda típicamente se presenta con alteración de múltiples líneas celulares (anemia, alteración leucocitaria con posibles blastos), hepatoesplenomegalia y/o adenopatías, hallazgos ausentes en esta niña con trombocitopenia estrictamente aislada y resto de líneas celulares normales, características típicas de PTI.",
+        text: "Púrpura Trombocitopénica Inmune (PTI); en una niña clínicamente bien sin sangrado significativo, la conducta apropiada es la OBSERVACIÓN CLÍNICA, reservando el tratamiento farmacológico para sangrado significativo o plaquetas extremadamente bajas con factores de riesgo adicionales.",
       },
       {
         id: "B",
         label: "B",
-        text: "Púrpura Trombocitopénica Inmune (PTI); en una niña clínicamente bien sin sangrado significativo, la conducta apropiada es la OBSERVACIÓN CLÍNICA, reservando el tratamiento farmacológico para sangrado significativo o plaquetas extremadamente bajas con factores de riesgo adicionales.",
+        text: "Leucemia Linfoblástica Aguda; se requiere aspirado de médula ósea urgente antes de cualquier otra consideración diagnóstica o terapéutica.",
+        distractorProfile: "wrong_diagnosis_missing_isolated_thrombocytopenia_clue",
+        incorrectFeedback: "La Leucemia Linfoblástica Aguda típicamente se presenta con alteración de múltiples líneas celulares (anemia, alteración leucocitaria con posibles blastos), hepatoesplenomegalia y/o adenopatías, hallazgos ausentes en esta niña con trombocitopenia estrictamente aislada y resto de líneas celulares normales, características típicas de PTI.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La CID típicamente ocurre en el contexto de una enfermedad sistémica grave subyacente (sepsis, trauma) con alteración de los tiempos de coagulación y el fibrinógeno, hallazgos no descritos en esta niña, cuyo cuadro de trombocitopenia aislada tras infección viral reciente en un paciente clínicamente bien es característico de PTI.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta una **Púrpura Trombocitopénica Inmune (PTI)**, la causa más frecuente de trombocitopenia aislada en niños previamente sanos, típicamente desencadenada por una respuesta inmune (con producción de anticuerpos que causan destrucción plaquetaria) tras una infección viral reciente (como el cuadro respiratorio referido 2 semanas antes). La clave diagnóstica es la **trombocitopenia AISLADA** (sin anemia, sin alteración leucocitaria, sin hallazgos morfológicos anómalos en el frotis que sugieran un proceso maligno infiltrativo de médula ósea), en un niño que por lo demás luce **clínicamente bien**. Un punto crucial y frecuentemente contraintuitivo del manejo moderno de la PTI pediátrica es que, en un niño **clínicamente estable sin sangrado significativo** (solo petequias/equimosis cutáneas, sin sangrado de mucosas importante ni hemorragia interna), la conducta recomendada por las guías actuales es la **observación clínica cuidadosa**, incluso con recuentos plaquetarios muy bajos como en este caso, ya que la PTI pediátrica tiene un curso frecuentemente autolimitado (resolución espontánea en semanas a meses en la mayoría de los casos) y el tratamiento farmacológico (corticoides, inmunoglobulina IV) conlleva sus propios riesgos y efectos secundarios sin necesariamente cambiar el curso final de la enfermedad; el tratamiento se reserva para sangrado mucocutáneo significativo, hemorragia interna, o situaciones de alto riesgo específicas.",
     keyPoints: [
     "Niño previamente sano, con antecedente de infección viral 1-3 semanas antes, ahora con Trombocitopenia AISLADA (resto de líneas celulares normales) + Petequias/equimosis, SIN otros síntomas sistémicos.",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome Neuroléptico Maligno; se diferencia del Síndrome Serotoninérgico por presentar rigidez \"en tubo de plomo\" con reflejos NORMALES/DISMINUIDOS (sin clonus ni hiperreflexia) y una instalación más lenta (días); tratamiento específico con Dantroleno y/o Bromocriptina, además de suspender el antipsicótico.",
+        text: "Catatonia maligna primaria; se diferencia por la ausencia total de rigidez muscular; tratamiento exclusivo con Benzodiacepinas en altas dosis.",
+        distractorProfile: "wrong_diagnosis_contradicts_key_finding",
+        incorrectFeedback: "La rigidez muscular \"en tubo de plomo\" está explícitamente presente y es un hallazgo central en esta viñeta, no ausente; el contexto claro de reciente aumento de dosis de un antipsicótico dopaminérgico bloqueador hace mucho más probable el Síndrome Neuroléptico Maligno que una catatonia primaria.",
       },
       {
         id: "C",
         label: "C",
-        text: "Catatonia maligna primaria; se diferencia por la ausencia total de rigidez muscular; tratamiento exclusivo con Benzodiacepinas en altas dosis.",
-        distractorProfile: "wrong_diagnosis_contradicts_key_finding",
-        incorrectFeedback: "La rigidez muscular \"en tubo de plomo\" está explícitamente presente y es un hallazgo central en esta viñeta, no ausente; el contexto claro de reciente aumento de dosis de un antipsicótico dopaminérgico bloqueador hace mucho más probable el Síndrome Neuroléptico Maligno que una catatonia primaria.",
+        text: "Síndrome Neuroléptico Maligno; se diferencia del Síndrome Serotoninérgico por presentar rigidez \"en tubo de plomo\" con reflejos NORMALES/DISMINUIDOS (sin clonus ni hiperreflexia) y una instalación más lenta (días); tratamiento específico con Dantroleno y/o Bromocriptina, además de suspender el antipsicótico.",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Esta viñeta describe explícitamente diaforesis profusa (piel húmeda, no seca), y el antecedente claro de aumento reciente de dosis de un antipsicótico es la pista contextual clave que apunta directamente al Síndrome Neuroléptico Maligno, que además requiere tratamiento farmacológico específico, no solo enfriamiento.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de toxicología porque evalúa cómo diferenciar el síndrome neuroléptico maligno del serotoninérgico.\n\nLa clave no es confundir los reflejos.\nLa clave es:\nAntipsicótico + rigidez en tubo de plomo + fiebre + inestabilidad autonómica + reflejos normales o disminuidos + CPK alta, de instalación en días = síndrome neuroléptico maligno: suspender el antipsicótico, dantroleno y/o bromocriptina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 40 años con esquizofrenia en haloperidol.\n- Aumento reciente de la dosis.\n- Fiebre de 40 °C, rigidez en tubo de plomo y confusión por 3 días.\n- Sudoración, taquicardia y presión variable.\n- Reflejos normales o disminuidos, sin clonus.\n- CPK de 12.000 y leucocitosis.\n\nEsto corresponde a:\nSíndrome neuroléptico maligno.\n\nRecordemos la diferencia:\n• Neuroléptico maligno: bloqueo de dopamina; días; rigidez en tubo de plomo; reflejos lentos.\n• Serotoninérgico: exceso de serotonina; horas; clonus e hiperreflexia.\n• Catatonia maligna: puede parecerse; responde a benzodiacepinas.\n• Golpe de calor: piel seca y caliente.\n\nPor lo tanto:\nSe suspende el antipsicótico, se ingresa a UCI, se enfría, se hidrata, se dan benzodiacepinas y, en casos moderados a graves, dantroleno y bromocriptina o amantadina. Se protege el riñón.\n\n¿Por qué la opción B es la respuesta correcta?\nIdentifica el síndrome, el hallazgo que lo diferencia y el tratamiento específico.\n\n¿Por qué fallan las otras opciones?\n- Opción A (serotoninérgico): no hay clonus ni hiperreflexia.\n- Opción C (catatonia sin rigidez): hay rigidez.\n- Opción D (golpe de calor): hay sudoración profusa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Fiebre con rigidez = cualquier síndrome tóxico.\"\nPero el examen exige priorizar:\nLos reflejos y el fármaco.\nEl dato decisivo es:\nRigidez en tubo de plomo con reflejos disminuidos tras subir el haloperidol.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Suspender el antipsicótico.\n2. UCI, enfriamiento e hidratación.\n3. Benzodiacepinas.\n4. Dantroleno y bromocriptina.\n5. Proteger el riñón.\n\nPerlas de examen\n✅ Neuroléptico maligno: reflejos lentos.\n✅ Serotoninérgico: clonus.\n✅ CPK muy alta.\n✅ Dantroleno y bromocriptina.\n✅ Instalación en días.\n\nReferencias\n• Strawn JR, et al. Neuroleptic malignant syndrome. Am J Psychiatry (2007).\n• Goldfrank's Toxicologic Emergencies.\n• Kaplan y Sadock. Sinopsis de psiquiatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de toxicología porque evalúa cómo diferenciar el síndrome neuroléptico maligno del serotoninérgico.\n\nLa clave no es confundir los reflejos.\nLa clave es:\nAntipsicótico + rigidez en tubo de plomo + fiebre + inestabilidad autonómica + reflejos normales o disminuidos + CPK alta, de instalación en días = síndrome neuroléptico maligno: suspender el antipsicótico, dantroleno y/o bromocriptina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 40 años con esquizofrenia en haloperidol.\n- Aumento reciente de la dosis.\n- Fiebre de 40 °C, rigidez en tubo de plomo y confusión por 3 días.\n- Sudoración, taquicardia y presión variable.\n- Reflejos normales o disminuidos, sin clonus.\n- CPK de 12.000 y leucocitosis.\n\nEsto corresponde a:\nSíndrome neuroléptico maligno.\n\nRecordemos la diferencia:\n• Neuroléptico maligno: bloqueo de dopamina; días; rigidez en tubo de plomo; reflejos lentos.\n• Serotoninérgico: exceso de serotonina; horas; clonus e hiperreflexia.\n• Catatonia maligna: puede parecerse; responde a benzodiacepinas.\n• Golpe de calor: piel seca y caliente.\n\nPor lo tanto:\nSe suspende el antipsicótico, se ingresa a UCI, se enfría, se hidrata, se dan benzodiacepinas y, en casos moderados a graves, dantroleno y bromocriptina o amantadina. Se protege el riñón.\n\n¿Por qué la opción C es la respuesta correcta?\nIdentifica el síndrome, el hallazgo que lo diferencia y el tratamiento específico.\n\n¿Por qué fallan las otras opciones?\n- Opción A (serotoninérgico): no hay clonus ni hiperreflexia.\n- Opción B (catatonia sin rigidez): hay rigidez.\n- Opción D (golpe de calor): hay sudoración profusa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Fiebre con rigidez = cualquier síndrome tóxico.\"\nPero el examen exige priorizar:\nLos reflejos y el fármaco.\nEl dato decisivo es:\nRigidez en tubo de plomo con reflejos disminuidos tras subir el haloperidol.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Suspender el antipsicótico.\n2. UCI, enfriamiento e hidratación.\n3. Benzodiacepinas.\n4. Dantroleno y bromocriptina.\n5. Proteger el riñón.\n\nPerlas de examen\n✅ Neuroléptico maligno: reflejos lentos.\n✅ Serotoninérgico: clonus.\n✅ CPK muy alta.\n✅ Dantroleno y bromocriptina.\n✅ Instalación en días.\n\nReferencias\n• Strawn JR, et al. Neuroleptic malignant syndrome. Am J Psychiatry (2007).\n• Goldfrank's Toxicologic Emergencies.\n• Kaplan y Sadock. Sinopsis de psiquiatría.",
+    correctOptionId: "C",
     explanation: "El paciente presenta un **Síndrome Neuroléptico Maligno**, una reacción idiosincrática potencialmente mortal al uso de antipsicóticos (bloqueadores de receptores dopaminérgicos, como el Haloperidol), caracterizada por la tétrada clásica de **fiebre alta**, **rigidez muscular generalizada \"en tubo de plomo\"**, **alteración del estado mental**, e **inestabilidad autonómica** (diaforesis, taquicardia, presión arterial lábil), con **CPK marcadamente elevada** reflejando la rigidez muscular sostenida y el daño muscular asociado (con riesgo de rabdomiólisis secundaria). Como se estableció previamente en esta edición, la clave diferencial fundamental frente al Síndrome Serotoninérgico es el **examen neurológico**: en el Síndrome Neuroléptico Maligno, los **reflejos osteotendinosos son normales o están DISMINUIDOS**, sin clonus ni hiperreflexia (el sistema nervioso está \"congelado\" por el bloqueo dopaminérgico), y la instalación es característicamente **más lenta**, desarrollándose a lo largo de **días** tras el inicio o aumento de dosis del antipsicótico (a diferencia de las horas del Síndrome Serotoninérgico). El tratamiento específico, además de la suspensión inmediata del antipsicótico causal y medidas de soporte (hidratación, enfriamiento), incluye el **Dantroleno** (relajante muscular directo que reduce la liberación de calcio del retículo sarcoplásmico) y/o la **Bromocriptina** (agonista dopaminérgico que contrarresta el bloqueo dopaminérgico causal).",
     keyPoints: [
       "Paciente en tratamiento con Antipsicótico (o suspensión de agonista dopaminérgico) + Fiebre alta + Rigidez \"en tubo de plomo\" + Alteración mental, de instalación en DÍAS.",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Enfermedad Inflamatoria Pélvica complicada con Absceso Tubo-Ovárico; manejo inicial con antibioticoterapia de amplio espectro intravenosa (cobertura para gérmenes aerobios, anaerobios y de transmisión sexual), reservando el drenaje (percutáneo o quirúrgico) para falta de respuesta al tratamiento médico o deterioro clínico.",
+        text: "Endometriosis con endometrioma complicado; manejo con anticonceptivos hormonales combinados como primera línea.",
+        distractorProfile: "wrong_diagnosis_missing_acute_infectious_presentation",
+        incorrectFeedback: "La fiebre, el flujo purulento y el dolor agudo a la movilización cervical no son características de un endometrioma (que típicamente es un hallazgo crónico sin fiebre ni secreción purulenta); este cuadro agudo infeccioso es característico de Enfermedad Inflamatoria Pélvica con absceso tubo-ovárico.",
       },
       {
         id: "C",
@@ -125,12 +127,10 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Endometriosis con endometrioma complicado; manejo con anticonceptivos hormonales combinados como primera línea.",
-        distractorProfile: "wrong_diagnosis_missing_acute_infectious_presentation",
-        incorrectFeedback: "La fiebre, el flujo purulento y el dolor agudo a la movilización cervical no son características de un endometrioma (que típicamente es un hallazgo crónico sin fiebre ni secreción purulenta); este cuadro agudo infeccioso es característico de Enfermedad Inflamatoria Pélvica con absceso tubo-ovárico.",
+        text: "Enfermedad Inflamatoria Pélvica complicada con Absceso Tubo-Ovárico; manejo inicial con antibioticoterapia de amplio espectro intravenosa (cobertura para gérmenes aerobios, anaerobios y de transmisión sexual), reservando el drenaje (percutáneo o quirúrgico) para falta de respuesta al tratamiento médico o deterioro clínico.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "La paciente presenta una **Enfermedad Inflamatoria Pélvica (EIP)** complicada con un **Absceso Tubo-Ovárico**, la complicación más grave de la EIP no tratada o tratada inadecuadamente, típicamente causada por una infección ascendente desde el tracto genital inferior (frecuentemente relacionada con *Chlamydia trachomatis* o *Neisseria gonorrhoeae*, aunque los abscesos tubo-ováricos suelen ser polimicrobianos, incluyendo flora anaerobia). Los hallazgos clásicos de dolor pélvico, fiebre, flujo purulento, dolor a la movilización cervical (Signo del Candelero) y dolor anexial bilateral, junto con la confirmación ecográfica de una masa anexial compleja compatible con absceso, establecen el diagnóstico. En una paciente **hemodinámicamente estable**, sin signos de rotura del absceso (peritonitis generalizada) ni sepsis severa, el manejo inicial apropiado es la **antibioticoterapia de amplio espectro intravenosa**, con cobertura que incluya gérmenes aerobios gram negativos, anaerobios, y los patógenos de transmisión sexual clásicos, administrada durante al menos 24-48 horas con reevaluación clínica estrecha; el **drenaje** (ya sea percutáneo guiado por imagen o quirúrgico) se **reserva** para los casos que no muestran mejoría clínica con el tratamiento médico, que se deterioran, o que presentan abscesos de gran tamaño con alto riesgo de rotura.",
     keyPoints: [
     "Mujer joven sexualmente activa con Dolor pélvico bilateral + Fiebre + Flujo purulento + Dolor a la movilización cervical + Masa anexial compleja (absceso) en ecografía, ESTABLE hemodinámicamente.",
@@ -150,14 +150,14 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Tuberculosis Ganglionar; la hipercalcemia se debe a metástasis óseas líticas directas de la infección micobacteriana.",
-        distractorProfile: "wrong_diagnosis_and_wrong_mechanism",
-        incorrectFeedback: "La biopsia mostró granulomas NO caseificantes sin evidencia de microorganismos, hallazgo que descarta tuberculosis (que produce granulomas CASEIFICANTES con necrosis); además, la tuberculosis no causa hipercalcemia por metástasis óseas líticas como mecanismo característico, siendo este un mecanismo incorrecto.",
+        text: "Sarcoidosis; la hipercalcemia se debe a la producción autónoma y no regulada de Calcitriol (Vitamina D activa) por los macrófagos dentro de los granulomas, independiente del control normal de la PTH.",
       },
       {
         id: "B",
         label: "B",
-        text: "Sarcoidosis; la hipercalcemia se debe a la producción autónoma y no regulada de Calcitriol (Vitamina D activa) por los macrófagos dentro de los granulomas, independiente del control normal de la PTH.",
+        text: "Tuberculosis Ganglionar; la hipercalcemia se debe a metástasis óseas líticas directas de la infección micobacteriana.",
+        distractorProfile: "wrong_diagnosis_and_wrong_mechanism",
+        incorrectFeedback: "La biopsia mostró granulomas NO caseificantes sin evidencia de microorganismos, hallazgo que descarta tuberculosis (que produce granulomas CASEIFICANTES con necrosis); además, la tuberculosis no causa hipercalcemia por metástasis óseas líticas como mecanismo característico, siendo este un mecanismo incorrecto.",
       },
       {
         id: "C",
@@ -174,7 +174,7 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay antecedente de exposición ocupacional a sílice descrito, y el patrón de adenopatías hiliares bilaterales simétricas con eritema nodoso y granulomas no caseificantes es característico de Sarcoidosis, no de Silicosis; además, el depósito de sílice en el hueso no es un mecanismo reconocido de hipercalcemia.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta **Sarcoidosis**, una enfermedad granulomatosa multisistémica de causa no completamente esclarecida, que predomina en mujeres afrodescendientes jóvenes-adultas y afecta clásicamente los pulmones y el sistema linfático torácico. El hallazgo radiográfico de **adenopatías hiliares bilaterales simétricas** es altamente característico, junto con las manifestaciones extrapulmonares clásicas: **Eritema Nodoso** (nódulos subcutáneos dolorosos, frecuentemente en las piernas), artralgias, y adenopatías periféricas. El diagnóstico se confirma mediante biopsia que demuestra **granulomas NO caseificantes** (bien formados, sin la necrosis central característica de los granulomas tuberculosos), tras excluir infecciones (como tuberculosis) mediante tinciones y cultivos apropiados. La **hipercalcemia**, presente en un subgrupo de pacientes con sarcoidosis, tiene un mecanismo fisiopatológico fascinante y distintivo: los **macrófagos activados dentro de los granulomas sarcoideos expresan de forma autónoma y no regulada la enzima 1-alfa-hidroxilasa**, que convierte la vitamina D inactiva en su forma activa, el **Calcitriol**, de forma **independiente del control fisiológico normal** que ejerce la PTH sobre esta conversión (que normalmente ocurre solo en el riñón, bajo estricta regulación). Este exceso de Calcitriol aumenta la absorción intestinal de calcio, causando hipercalcemia, mientras que la **PTH permanece suprimida** (respuesta fisiológica normal y apropiada a la hipercalcemia resultante).",
     keyPoints: [
       "Mujer joven (frecuentemente afrodescendiente) con Tos seca crónica + Adenopatías hiliares BILATERALES simétricas + Eritema Nodoso + Artralgias.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Dengue con signos de alarma (progresando a Dengue Grave); el signo de alarma clave es la hemoconcentración (Hematocrito en ascenso) que refleja fuga capilar/plasmática; el pilar del manejo es la REPOSICIÓN CUIDADOSA Y MONITORIZADA de líquidos intravenosos, evitando tanto la hipovolemia como la sobrecarga.",
+        text: "Malaria por Plasmodium falciparum; el signo de alarma principal es la parasitemia elevada; el pilar del manejo es Artesunato intravenoso exclusivamente.",
+        distractorProfile: "wrong_diagnosis_missing_key_lab_pattern",
+        incorrectFeedback: "La Malaria no cursa característicamente con el patrón específico de hemoconcentración progresiva reflejando fuga capilar ni con la prueba del torniquete positiva; estos hallazgos son específicos y definitorios del Dengue con signos de alarma.",
       },
       {
         id: "C",
         label: "C",
-        text: "Malaria por Plasmodium falciparum; el signo de alarma principal es la parasitemia elevada; el pilar del manejo es Artesunato intravenoso exclusivamente.",
-        distractorProfile: "wrong_diagnosis_missing_key_lab_pattern",
-        incorrectFeedback: "La Malaria no cursa característicamente con el patrón específico de hemoconcentración progresiva reflejando fuga capilar ni con la prueba del torniquete positiva; estos hallazgos son específicos y definitorios del Dengue con signos de alarma.",
+        text: "Dengue con signos de alarma (progresando a Dengue Grave); el signo de alarma clave es la hemoconcentración (Hematocrito en ascenso) que refleja fuga capilar/plasmática; el pilar del manejo es la REPOSICIÓN CUIDADOSA Y MONITORIZADA de líquidos intravenosos, evitando tanto la hipovolemia como la sobrecarga.",
       },
       {
         id: "D",
@@ -218,8 +218,8 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay ictericia franca descrita en esta viñeta, y el patrón específico de deterioro coincidiendo con la defervescencia, junto con la hemoconcentración progresiva, es característico del Dengue, no de la Leptospirosis, que además no se maneja principalmente con reposición cuidadosa de líquidos guiada por hematocrito.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de medicina tropical porque evalúa los signos de alarma del dengue.\n\nLa clave no es pensar en tifoidea o malaria.\nLa clave es:\nDengue que, al bajar la fiebre, presenta dolor abdominal, vómito, sangrado de mucosas, hepatomegalia y hematocrito en aumento con plaquetas en descenso = dengue con signos de alarma; la hemoconcentración indica fuga de plasma y el manejo es la reposición cuidadosa de líquidos IV.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 28 años de zona endémica.\n- Fiebre de 4 días, dolor retroocular, mialgias, artralgias y exantema.\n- Al bajar la fiebre: dolor abdominal, vómito, sangrado de encías, petequias y equimosis.\n- Hepatomegalia dolorosa.\n- Prueba del torniquete positiva.\n- Hematocrito en aumento y plaquetas de 35.000.\n\nEsto corresponde a:\nDengue con signos de alarma que progresa hacia dengue grave.\n\nRecordemos la enfermedad:\n• Fase crítica: al bajar la fiebre aumenta la permeabilidad de los capilares.\n• El plasma sale de los vasos: hemoconcentración, derrames y ascitis.\n• Sin tratamiento, la fuga lleva al choque.\n• Signos de alarma: dolor abdominal, vómito persistente, acumulación de líquidos, sangrado de mucosas, letargia, hepatomegalia y hematocrito en aumento con plaquetas en descenso.\n\nPor lo tanto:\nSe hospitaliza y se dan cristaloides IV con reevaluaciones frecuentes del hematocrito, la diuresis y los signos vitales, ajustando para evitar tanto la hipovolemia como la sobrecarga. Se evitan los AINE. Si hay choque, bolos y UCI.\n\n¿Por qué la opción B es la respuesta correcta?\nLa hemoconcentración refleja la fuga de plasma, y la reposición controlada de líquidos es lo que previene el choque.\n\n¿Por qué fallan las otras opciones?\n- Opción A (fiebre tifoidea): no explica la hemoconcentración con plaquetas bajas.\n- Opción C (malaria): no tiene este patrón.\n- Opción D (leptospirosis): no hay ictericia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Plaquetas bajas = transfundir plaquetas.\"\nPero el examen exige priorizar:\nLa fuga de plasma.\nEl dato decisivo es:\nHematocrito en aumento con plaquetas en descenso al bajar la fiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Clasificar el dengue.\n2. Con signos de alarma: hospitalizar.\n3. Cristaloides IV controlados.\n4. Hematocrito seriado.\n5. Evitar AINE y notificar.\n\nPerlas de examen\n✅ Fase crítica al bajar la fiebre.\n✅ Hemoconcentración: fuga de plasma.\n✅ Líquidos controlados.\n✅ No transfundir plaquetas de rutina.\n✅ Evitar AINE.\n\nReferencias\n• OPS/OMS: Dengue: guías para la atención de enfermos en la Región de las Américas (2016).\n• Ministerio de Salud de Colombia: Guía de práctica clínica del dengue.\n• Instituto Nacional de Salud de Colombia: Protocolo de vigilancia de dengue.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de medicina tropical porque evalúa los signos de alarma del dengue.\n\nLa clave no es pensar en tifoidea o malaria.\nLa clave es:\nDengue que, al bajar la fiebre, presenta dolor abdominal, vómito, sangrado de mucosas, hepatomegalia y hematocrito en aumento con plaquetas en descenso = dengue con signos de alarma; la hemoconcentración indica fuga de plasma y el manejo es la reposición cuidadosa de líquidos IV.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 28 años de zona endémica.\n- Fiebre de 4 días, dolor retroocular, mialgias, artralgias y exantema.\n- Al bajar la fiebre: dolor abdominal, vómito, sangrado de encías, petequias y equimosis.\n- Hepatomegalia dolorosa.\n- Prueba del torniquete positiva.\n- Hematocrito en aumento y plaquetas de 35.000.\n\nEsto corresponde a:\nDengue con signos de alarma que progresa hacia dengue grave.\n\nRecordemos la enfermedad:\n• Fase crítica: al bajar la fiebre aumenta la permeabilidad de los capilares.\n• El plasma sale de los vasos: hemoconcentración, derrames y ascitis.\n• Sin tratamiento, la fuga lleva al choque.\n• Signos de alarma: dolor abdominal, vómito persistente, acumulación de líquidos, sangrado de mucosas, letargia, hepatomegalia y hematocrito en aumento con plaquetas en descenso.\n\nPor lo tanto:\nSe hospitaliza y se dan cristaloides IV con reevaluaciones frecuentes del hematocrito, la diuresis y los signos vitales, ajustando para evitar tanto la hipovolemia como la sobrecarga. Se evitan los AINE. Si hay choque, bolos y UCI.\n\n¿Por qué la opción C es la respuesta correcta?\nLa hemoconcentración refleja la fuga de plasma, y la reposición controlada de líquidos es lo que previene el choque.\n\n¿Por qué fallan las otras opciones?\n- Opción A (fiebre tifoidea): no explica la hemoconcentración con plaquetas bajas.\n- Opción B (malaria): no tiene este patrón.\n- Opción D (leptospirosis): no hay ictericia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Plaquetas bajas = transfundir plaquetas.\"\nPero el examen exige priorizar:\nLa fuga de plasma.\nEl dato decisivo es:\nHematocrito en aumento con plaquetas en descenso al bajar la fiebre.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Clasificar el dengue.\n2. Con signos de alarma: hospitalizar.\n3. Cristaloides IV controlados.\n4. Hematocrito seriado.\n5. Evitar AINE y notificar.\n\nPerlas de examen\n✅ Fase crítica al bajar la fiebre.\n✅ Hemoconcentración: fuga de plasma.\n✅ Líquidos controlados.\n✅ No transfundir plaquetas de rutina.\n✅ Evitar AINE.\n\nReferencias\n• OPS/OMS: Dengue: guías para la atención de enfermos en la Región de las Américas (2016).\n• Ministerio de Salud de Colombia: Guía de práctica clínica del dengue.\n• Instituto Nacional de Salud de Colombia: Protocolo de vigilancia de dengue.",
+    correctOptionId: "C",
     explanation: "El paciente presenta **Dengue**, una infección viral transmitida por el mosquito *Aedes aegypti*, endémica en múltiples regiones tropicales y subtropicales (incluyendo Colombia). El cuadro inicial de fiebre alta, cefalea retroocular, mialgias/artralgias intensas (\"fiebre rompehuesos\") y exantema es característico de la **fase febril**. La transición hacia la **fase crítica**, que clásicamente coincide con la **caída de la fiebre** (un momento engañoso en el que el paciente y a veces el médico pueden pensar erróneamente que está mejorando), es cuando aparecen los **signos de alarma**: dolor abdominal intenso, vómito persistente, sangrado de mucosas, letargia, hepatomegalia dolorosa, y el hallazgo de laboratorio más importante: el **aumento del Hematocrito (hemoconcentración) junto con la caída de plaquetas**, que refleja el fenómeno fisiopatológico central del dengue grave: el **aumento de la permeabilidad vascular con fuga de plasma** hacia el espacio extravascular. Este es el momento crítico donde el manejo debe intensificarse con **reposición de líquidos intravenosos cuidadosamente calculada y monitorizada** (guiada por el hematocrito seriado, la diuresis, y signos vitales), buscando el equilibrio delicado entre corregir la hipovolemia intravascular (por la fuga de plasma) sin causar sobrecarga de volumen (que puede precipitar derrames pleurales/ascitis sintomáticos o edema pulmonar), siendo esta la piedra angular del manejo del dengue con signos de alarma.",
     keyPoints: [
     "Fiebre alta + Cefalea retroocular + Mialgias/artralgias severas + Exantema, en zona endémica; que al CAER LA FIEBRE desarrolla: Dolor abdominal + Vómito persistente + Sangrado + Prueba del torniquete positiva.",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Isquemia Mesentérica Aguda (embólica); el dolor desproporcionado precede a los signos peritoneales porque estos aparecen solo cuando ya hay necrosis transmural establecida; conducta: laparotomía exploratoria urgente con embolectomía/revascularización y resección del intestino no viable si ya existe necrosis.",
+        text: "Colitis Isquémica leve del colon izquierdo; manejo conservador exclusivamente con hidratación, sin necesidad de estudios angiográficos ni cirugía.",
+        distractorProfile: "wrong_diagnosis_wrong_territory_and_severity",
+        incorrectFeedback: "La Colitis Isquémica del colon izquierdo típicamente tiene un curso más leve e involucra la circulación mesentérica inferior, no la oclusión embólica de la arteria mesentérica superior confirmada angiográficamente en esta viñeta, que representa una emergencia quirúrgica de mayor severidad.",
       },
       {
         id: "C",
@@ -258,12 +260,10 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Colitis Isquémica leve del colon izquierdo; manejo conservador exclusivamente con hidratación, sin necesidad de estudios angiográficos ni cirugía.",
-        distractorProfile: "wrong_diagnosis_wrong_territory_and_severity",
-        incorrectFeedback: "La Colitis Isquémica del colon izquierdo típicamente tiene un curso más leve e involucra la circulación mesentérica inferior, no la oclusión embólica de la arteria mesentérica superior confirmada angiográficamente en esta viñeta, que representa una emergencia quirúrgica de mayor severidad.",
+        text: "Isquemia Mesentérica Aguda (embólica); el dolor desproporcionado precede a los signos peritoneales porque estos aparecen solo cuando ya hay necrosis transmural establecida; conducta: laparotomía exploratoria urgente con embolectomía/revascularización y resección del intestino no viable si ya existe necrosis.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta una **Isquemia Mesentérica Aguda** de origen **embólico**, precipitada por su Fibrilación Auricular no anticoagulada adecuadamente (fuente clásica de émbolos, frecuentemente originados en la aurícula izquierda, que viajan hacia la arteria mesentérica superior, la cual tiene un origen aórtico relativamente directo que favorece la embolización hacia ese territorio). La clave clínica **más importante en las etapas tempranas**, y que representa una de las \"perlas\" más repetidas en toda la medicina de urgencias, es el **dolor abdominal desproporcionado en relación con los hallazgos relativamente benignos del examen físico**: esto ocurre porque, en las primeras horas, el intestino isquémico duele intensamente (el dolor visceral por isquemia es extremo) pero **aún no ha progresado a necrosis transmural**, que es precisamente lo que genera los signos de irritación peritoneal (rigidez, rebote, defensa) al comprometer también la serosa; por eso, un abdomen que se examina \"relativamente blando\" en un paciente que grita de dolor NO debe tranquilizar al clínico, sino alarmarlo aún más sobre la posibilidad de isquemia mesentérica en etapa temprana, potencialmente reversible. El lactato elevado y la acidosis metabólica reflejan el sufrimiento tisular isquémico ya en curso. Ante la confirmación angiográfica, la conducta es la **laparotomía exploratoria urgente**, con el objetivo de restaurar el flujo sanguíneo (embolectomía quirúrgica o revascularización) y resecar cualquier segmento intestinal ya necrótico e irreversiblemente dañado.",
     keyPoints: [
       "Paciente con factor de riesgo embólico (Fibrilación Auricular) + Dolor abdominal SÚBITO e intenso, DESPROPORCIONADO a un examen físico relativamente benigno (sin peritonismo claro en etapa temprana).",
@@ -283,14 +283,14 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Adrenalina en altas dosis exclusivamente, ya que actúa directamente sobre los mismos receptores Beta ya bloqueados.",
-        distractorProfile: "ineffective_treatment_same_blocked_receptor",
-        incorrectFeedback: "La Adrenalina actúa precisamente sobre los mismos receptores Beta-adrenérgicos que ya están bloqueados por el Propranolol en sobredosis, por lo que su efectividad puede estar significativamente reducida; el Glucagón es superior porque actúa por una vía completamente independiente de ese receptor bloqueado.",
+        text: "Glucagón intravenoso en bolo, que aumenta el AMP cíclico intracelular por una vía INDEPENDIENTE del receptor Beta-adrenérgico (bloqueado por el fármaco), mejorando la contractilidad y frecuencia cardíaca.",
       },
       {
         id: "B",
         label: "B",
-        text: "Glucagón intravenoso en bolo, que aumenta el AMP cíclico intracelular por una vía INDEPENDIENTE del receptor Beta-adrenérgico (bloqueado por el fármaco), mejorando la contractilidad y frecuencia cardíaca.",
+        text: "Adrenalina en altas dosis exclusivamente, ya que actúa directamente sobre los mismos receptores Beta ya bloqueados.",
+        distractorProfile: "ineffective_treatment_same_blocked_receptor",
+        incorrectFeedback: "La Adrenalina actúa precisamente sobre los mismos receptores Beta-adrenérgicos que ya están bloqueados por el Propranolol en sobredosis, por lo que su efectividad puede estar significativamente reducida; el Glucagón es superior porque actúa por una vía completamente independiente de ese receptor bloqueado.",
       },
       {
         id: "C",
@@ -307,7 +307,7 @@ export const UCC_CONV_2026_09_06_91_100_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "No hay antecedente ni hallazgos que sugieran uso concomitante de benzodiacepinas, y el Flumazenil no tiene ningún efecto sobre la bradicardia e hipotensión causadas específicamente por el bloqueo Beta-adrenérgico, que requiere el antídoto específico Glucagón.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presenta una **Intoxicación por Betabloqueadores (Propranolol)**, causando bradicardia e hipotensión severas por el bloqueo excesivo de los receptores Beta-adrenérgicos cardíacos, con la particularidad adicional de que el Propranolol (un betabloqueador lipofílico no selectivo) puede también causar depresión del sistema nervioso central e **hipoglucemia** (por bloqueo de la respuesta simpática normal que promueve la glucogenólisis). Cuando la bradicardia/hipotensión no responden adecuadamente a las medidas iniciales estándar (Atropina, líquidos IV), el antídoto específico de elección es el **Glucagón intravenoso**, que tiene la ventaja farmacológica única de **aumentar la producción de AMP cíclico intracelular en el miocardio a través de un receptor completamente distinto e independiente del receptor Beta-adrenérgico** (que está bloqueado por el fármaco tóxico); al activar esta vía alternativa, el Glucagón logra mejorar la contractilidad cardíaca (efecto inotrópico) y la frecuencia cardíaca (efecto cronotrópico) sin necesidad de que el receptor Beta bloqueado esté funcional, esencialmente \"evitando\" el sitio de bloqueo del fármaco tóxico por completo.",
     keyPoints: [
     "Sobredosis de Betabloqueadores + Bradicardia + Hipotensión REFRACTARIA a Atropina y líquidos + posible Hipoglucemia asociada.",

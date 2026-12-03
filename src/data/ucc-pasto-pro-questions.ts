@@ -18,10 +18,7 @@ export const UCC_PASTO_PRO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Infusión de nitroprusiato de sodio intravenoso de inmediato para reducir agresivamente la poscarga y disminuir la fracción regurgitante valvular.",
-        distractorProfile: "nitroprusiato_choque_franco",
-        incorrectFeedback:
-          "El nitroprusiato es vasodilatador potente; en choque franco (PA 75/45) puede provocar colapso hemodinámico y parada cardíaca.",
+        text: "Intubación orotraqueal, soporte vasopresor/inotrópico y colocación urgente de balón de contrapulsación intraaórtico (BCIA) como puente a cirugía cardiovascular.",
       },
       {
         id: "B",
@@ -34,7 +31,10 @@ export const UCC_PASTO_PRO_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Intubación orotraqueal, soporte vasopresor/inotrópico y colocación urgente de balón de contrapulsación intraaórtico (BCIA) como puente a cirugía cardiovascular.",
+        text: "Infusión de nitroprusiato de sodio intravenoso de inmediato para reducir agresivamente la poscarga y disminuir la fracción regurgitante valvular.",
+        distractorProfile: "nitroprusiato_choque_franco",
+        incorrectFeedback:
+          "El nitroprusiato es vasodilatador potente; en choque franco (PA 75/45) puede provocar colapso hemodinámico y parada cardíaca.",
       },
       {
         id: "D",
@@ -45,7 +45,7 @@ export const UCC_PASTO_PRO_QUESTIONS: TrainingQuestion[] = [
           "El volumen masivo en edema pulmonar cardiogénico severo empeora el intercambio gaseoso y puede colapsar el ventrículo derecho.",
       },
     ],
-    correctOptionId: "C",
+    correctOptionId: "A",
     explanation:
       "Choque cardiogénico por insuficiencia mitral aguda secundaria a ruptura del músculo papilar posteromedial (IAM inferior tardío). Terapia definitiva quirúrgica; puente: vía aérea, vasopresores y BCIA (clase I) para reducir poscarga y mejorar perfusión coronaria sin hipotensión fatal.",
     keyPoints: [
@@ -149,7 +149,10 @@ Trampa de examen: iniciar insulina con K+ 3.1 → arritmia/paro.`,
       {
         id: "B",
         label: "B",
-        text: "Terapia de reperfusión farmacológica sistémica inmediata con trombolíticos (ej. Alteplasa) ante el choque de etiología obstructiva, al sopesar el riesgo vital contra el riesgo de sangrado.",
+        text: "Inicio de infusión de nitroprusiato de sodio para causar vasodilatación del lecho vascular pulmonar y reducir la resistencia vascular pulmonar agudamente.",
+        distractorProfile: "nitroprusiato_hipotension",
+        incorrectFeedback:
+          "Con PA 70/40, un vasodilatador sistémico provoca vasoplejía y colapso hemodinámico.",
       },
       {
         id: "C",
@@ -162,13 +165,10 @@ Trampa de examen: iniciar insulina con K+ 3.1 → arritmia/paro.`,
       {
         id: "D",
         label: "D",
-        text: "Inicio de infusión de nitroprusiato de sodio para causar vasodilatación del lecho vascular pulmonar y reducir la resistencia vascular pulmonar agudamente.",
-        distractorProfile: "nitroprusiato_hipotension",
-        incorrectFeedback:
-          "Con PA 70/40, un vasodilatador sistémico provoca vasoplejía y colapso hemodinámico.",
+        text: "Terapia de reperfusión farmacológica sistémica inmediata con trombolíticos (ej. Alteplasa) ante el choque de etiología obstructiva, al sopesar el riesgo vital contra el riesgo de sangrado.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "TEP de alto riesgo (choque + falla VD): trombolisis sistémica de primera línea (ESC). El riesgo de muerte por obstrucción supera la contraindicación relativa de sangrado postoperatorio.",
     keyPoints: [
@@ -251,15 +251,15 @@ Fluidos: usar con extrema cautela; preferir vasopresores/inotrópicos selectivos
       {
         id: "A",
         label: "A",
-        text: "Mantener hipertensión permisiva, absteniéndose de utilizar antihipertensivos a menos que la PA supere los 220/120 mmHg, para asegurar la perfusión en la penumbra isquémica del hematoma.",
-        distractorProfile: "permisiva_hic",
-        incorrectFeedback:
-          "La hipertensión permisiva aplica al ACV isquémico, no a la HIC: PA elevada expande el hematoma.",
+        text: "Reducción controlada e inmediata de la presión arterial sistólica con agentes intravenosos titulables (ej. nicardipino o labetalol) a un objetivo terapéutico de 140 mmHg.",
       },
       {
         id: "B",
         label: "B",
-        text: "Reducción controlada e inmediata de la presión arterial sistólica con agentes intravenosos titulables (ej. nicardipino o labetalol) a un objetivo terapéutico de 140 mmHg.",
+        text: "Mantener hipertensión permisiva, absteniéndose de utilizar antihipertensivos a menos que la PA supere los 220/120 mmHg, para asegurar la perfusión en la penumbra isquémica del hematoma.",
+        distractorProfile: "permisiva_hic",
+        incorrectFeedback:
+          "La hipertensión permisiva aplica al ACV isquémico, no a la HIC: PA elevada expande el hematoma.",
       },
       {
         id: "C",
@@ -278,7 +278,7 @@ Fluidos: usar con extrema cautela; preferir vasopresores/inotrópicos selectivos
           "Los corticoides están proscritos en HIC aguda (sin beneficio, más infecciones).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation:
       "HIC espontánea con PAS 150–220: reducción aguda de PAS a 140 mmHg con IV titulable es segura y puede limitar expansión del hematoma (AHA/ASA, evidencia I).",
     keyPoints: [
@@ -314,7 +314,10 @@ Corticoides no indicados en hematoma intraparenquimatoso.`,
       {
         id: "B",
         label: "B",
-        text: "Iniciar infusión de vasopresores (norepinefrina de elección) inmediatamente de forma periférica o central, titulando para alcanzar una Presión Arterial Media (PAM) igual o superior a 65 mmHg.",
+        text: "Administrar una transfusión empírica de dos unidades de glóbulos rojos empacados para mejorar la entrega de oxígeno (DO2) a nivel tisular ante la hiperlactatemia severa.",
+        distractorProfile: "transfusion_lactato",
+        incorrectFeedback:
+          "SSC no recomienda transfundir solo por lactato; umbral típico Hb <7 g/dL sin sangrado activo.",
       },
       {
         id: "C",
@@ -327,13 +330,10 @@ Corticoides no indicados en hematoma intraparenquimatoso.`,
       {
         id: "D",
         label: "D",
-        text: "Administrar una transfusión empírica de dos unidades de glóbulos rojos empacados para mejorar la entrega de oxígeno (DO2) a nivel tisular ante la hiperlactatemia severa.",
-        distractorProfile: "transfusion_lactato",
-        incorrectFeedback:
-          "SSC no recomienda transfundir solo por lactato; umbral típico Hb <7 g/dL sin sangrado activo.",
+        text: "Iniciar infusión de vasopresores (norepinefrina de elección) inmediatamente de forma periférica o central, titulando para alcanzar una Presión Arterial Media (PAM) igual o superior a 65 mmHg.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "Choque séptico con hipotensión persistente tras 30 cc/kg: iniciar norepinefrina de inmediato (SSC 2021), PAM ≥65 mmHg; puede iniciarse por vía periférica mientras se logra acceso central.",
     keyPoints: [
@@ -361,15 +361,15 @@ Hidrocortisona si necesidad de dosis altas sostenidas de vasopresores.`,
       {
         id: "A",
         label: "A",
-        text: "La gasometría evidencia un patrón gasométrico equilibrado y normalizado (PaCO2 dentro de límites); se debe intensificar únicamente la terapia con inhaladores beta-agonistas.",
-        distractorProfile: "paco2_normal_mejora",
-        incorrectFeedback:
-          "PaCO2 \"normal\" con taquipnea extrema y tórax silente indica fatiga respiratoria inminente, no mejoría.",
+        text: "La retención de dióxido de carbono en valores \"pseudonormales\" (42 mmHg) en un paciente con taquipnea extrema (40 rpm) indica fatiga muscular inminente, fallo ventilatorio grave y necesidad de preparación inmediata para manejo avanzado de la vía aérea.",
       },
       {
         id: "B",
         label: "B",
-        text: "La retención de dióxido de carbono en valores \"pseudonormales\" (42 mmHg) en un paciente con taquipnea extrema (40 rpm) indica fatiga muscular inminente, fallo ventilatorio grave y necesidad de preparación inmediata para manejo avanzado de la vía aérea.",
+        text: "La gasometría evidencia un patrón gasométrico equilibrado y normalizado (PaCO2 dentro de límites); se debe intensificar únicamente la terapia con inhaladores beta-agonistas.",
+        distractorProfile: "paco2_normal_mejora",
+        incorrectFeedback:
+          "PaCO2 \"normal\" con taquipnea extrema y tórax silente indica fatiga respiratoria inminente, no mejoría.",
       },
       {
         id: "C",
@@ -388,7 +388,7 @@ Hidrocortisona si necesidad de dosis altas sostenidas de vasopresores.`,
           "Aminofilina está obsoleta en exacerbación grave; VNI puede retrasar intubación en asma crítica agotada.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation:
       "Asma grave: PaCO2 normal o elevada con FR muy alta = bandera roja de falla ventilatoria (GINA). Tórax silente confirma. Preparar intubación, MgSO4 IV y esteroides.",
     keyPoints: [
@@ -477,7 +477,10 @@ Control de frecuencia solo si estable.`,
       {
         id: "B",
         label: "B",
-        text: "Intubación orotraqueal expedita de protección de vía aérea, seguido de reanimación hídrica restrictiva/juiciosa e inicio temprano de agentes vasoactivos esplácnicos (ej. terlipresina u octreótido) y antibioticoterapia profiláctica.",
+        text: "Administrar ácido tranexámico a dosis de choque intravenoso para inhibir la fibrinólisis masiva y posponer maniobras de vía aérea para evitar picos de presión torácica que exacerben la ruptura variceal.",
+        distractorProfile: "txa_variceal",
+        incorrectFeedback:
+          "Tranexámico no está indicado en sangrado variceal (HALT-IT); riesgo trombótico sin beneficio.",
       },
       {
         id: "C",
@@ -490,13 +493,10 @@ Control de frecuencia solo si estable.`,
       {
         id: "D",
         label: "D",
-        text: "Administrar ácido tranexámico a dosis de choque intravenoso para inhibir la fibrinólisis masiva y posponer maniobras de vía aérea para evitar picos de presión torácica que exacerben la ruptura variceal.",
-        distractorProfile: "txa_variceal",
-        incorrectFeedback:
-          "Tranexámico no está indicado en sangrado variceal (HALT-IT); riesgo trombótico sin beneficio.",
+        text: "Intubación orotraqueal expedita de protección de vía aérea, seguido de reanimación hídrica restrictiva/juiciosa e inicio temprano de agentes vasoactivos esplácnicos (ej. terlipresina u octreótido) y antibioticoterapia profiláctica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation:
       "HDA variceal masiva: intubación por riesgo de aspiración (A), reanimación restrictiva (B), terlipresina/octreótido + ceftriaxona profiláctica (Baveno VII/AASLD), luego endoscopia <12 h.",
     keyPoints: [

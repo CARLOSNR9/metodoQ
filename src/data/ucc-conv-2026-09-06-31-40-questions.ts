@@ -17,14 +17,14 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Celulitis; tratamiento con Clindamicina exclusivamente por su cobertura contra Staphylococcus aureus resistente a meticilina.",
-        distractorProfile: "wrong_diagnosis_similar_presentation",
-        incorrectFeedback: "Los bordes netamente demarcados y sobreelevados, junto con el aspecto brillante de la lesión, son característicos de la Erisipela (compromiso dérmico superficial por Streptococcus), no de la Celulitis, que típicamente presenta bordes difusos mal definidos por compromiso más profundo del tejido.",
+        text: "Erisipela; tratamiento de primera línea con Penicilina (o Amoxicilina), dirigido principalmente contra Streptococcus pyogenes.",
       },
       {
         id: "B",
         label: "B",
-        text: "Erisipela; tratamiento de primera línea con Penicilina (o Amoxicilina), dirigido principalmente contra Streptococcus pyogenes.",
+        text: "Celulitis; tratamiento con Clindamicina exclusivamente por su cobertura contra Staphylococcus aureus resistente a meticilina.",
+        distractorProfile: "wrong_diagnosis_similar_presentation",
+        incorrectFeedback: "Los bordes netamente demarcados y sobreelevados, junto con el aspecto brillante de la lesión, son característicos de la Erisipela (compromiso dérmico superficial por Streptococcus), no de la Celulitis, que típicamente presenta bordes difusos mal definidos por compromiso más profundo del tejido.",
       },
       {
         id: "C",
@@ -41,7 +41,7 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La fiebre alta de inicio súbito, los escalofríos intensos y la leucocitosis con neutrofilia son indicadores claros de un proceso infeccioso bacteriano sistémico, hallazgos ausentes en la dermatitis de contacto alérgica, que no cursa con toxicidad sistémica ni fiebre significativa.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con **Erisipela**, una infección superficial de la piel que compromete la dermis superior y los linfáticos cutáneos superficiales, causada casi exclusivamente por **Streptococcus pyogenes (Estreptococo Beta-hemolítico del grupo A)**. La clave diagnóstica diferencial frente a la celulitis (que compromete tejido más profundo, incluyendo la dermis profunda y el tejido subcutáneo, y es causada más frecuentemente por Staphylococcus aureus además de Streptococcus) es la presentación característica de la erisipela: una placa **brillante, indurada, con bordes netamente demarcados y sobreelevados** respecto a la piel sana adyacente (a diferencia de la celulitis, cuyos bordes son típicamente difusos y mal definidos), acompañada de fiebre alta de inicio súbito y toxicidad sistémica marcada desde el comienzo. La micosis interdigital crónica es un factor predisponente clásico, ya que crea una puerta de entrada para el estreptococo. El tratamiento de primera línea es la **Penicilina** (o Amoxicilina en su forma oral), dado que el estreptococo del grupo A mantiene sensibilidad universal a este antibiótico.",
     keyPoints: [
       "Placa eritematosa BRILLANTE, INDURADA, con bordes NETOS y sobreelevados, claramente demarcados de la piel sana.",
@@ -68,14 +68,14 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome Nefrótico de Cambios Mínimos; tratamiento de primera línea con Corticoides sistémicos (Prednisona), dada la alta probabilidad de respuesta.",
+        text: "Nefropatía por IgA; tratamiento con Inhibidores de la Enzima Convertidora de Angiotensina como única terapia inicial.",
+        distractorProfile: "wrong_diagnosis_wrong_presentation_pattern",
+        incorrectFeedback: "La Nefropatía por IgA típicamente se presenta con hematuria macroscópica recurrente asociada temporalmente a infecciones respiratorias altas (días, no semanas después), un patrón nefrítico distinto al síndrome puramente nefrótico descrito en esta viñeta.",
       },
       {
         id: "C",
         label: "C",
-        text: "Nefropatía por IgA; tratamiento con Inhibidores de la Enzima Convertidora de Angiotensina como única terapia inicial.",
-        distractorProfile: "wrong_diagnosis_wrong_presentation_pattern",
-        incorrectFeedback: "La Nefropatía por IgA típicamente se presenta con hematuria macroscópica recurrente asociada temporalmente a infecciones respiratorias altas (días, no semanas después), un patrón nefrítico distinto al síndrome puramente nefrótico descrito en esta viñeta.",
+        text: "Síndrome Nefrótico de Cambios Mínimos; tratamiento de primera línea con Corticoides sistémicos (Prednisona), dada la alta probabilidad de respuesta.",
       },
       {
         id: "D",
@@ -85,8 +85,8 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Dado el perfil clínico clásico de un niño en este grupo etario con síndrome nefrótico puro, la conducta estándar es iniciar corticoides sin biopsia previa, ya que la mayoría corresponde a Cambios Mínimos con excelente respuesta esteroidea; la Ciclofosfamida se reserva para casos corticorresistentes confirmados histológicamente, no como tratamiento empírico inicial.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología pediátrica porque evalúa el síndrome nefrótico en el niño.\n\nLa clave no es pensar en la glomerulonefritis postestreptocócica.\nLa clave es:\nNiño de 1 a 10 años con edema, proteinuria masiva, albúmina baja, colesterol alto, sin hematuria ni hipertensión y con complemento normal = síndrome nefrótico de cambios mínimos: prednisona.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 6 años con edema que empieza en los párpados y se generaliza.\n- Ascitis leve y orina espumosa.\n- Faringitis hace 3 semanas.\n- Sin hipertensión.\n- Proteinuria nefrótica, albúmina de 1,8 y colesterol de 380.\n- Sin hematuria ni cilindros.\n- C3 normal.\n\nEsto corresponde a:\nSíndrome nefrótico idiopático, probablemente de cambios mínimos.\n\nRecordemos la diferencia:\n• Nefrótico: proteinuria masiva, albúmina baja, edema e hiperlipidemia.\n• Nefrítico: hematuria, hipertensión, oliguria y cilindros hemáticos.\n• Cambios mínimos: la causa más frecuente en niños; responde a corticoides.\n• Postestreptocócica: nefrítica con C3 bajo.\n• Biopsia solo en casos atípicos o resistentes a corticoides.\n\nPor lo tanto:\nSe inicia prednisona 60 mg/m² al día por 4-6 semanas y luego en días alternos. Se restringe la sal, se vigilan las infecciones y la trombosis, y se hace biopsia si no responde.\n\n¿Por qué la opción B es la respuesta correcta?\nEl cuadro es un síndrome nefrótico puro en la edad típica, con alta probabilidad de respuesta a corticoides.\n\n¿Por qué fallan las otras opciones?\n- Opción A (postestreptocócica): es nefrítica con C3 bajo.\n- Opción C (nefropatía por IgA): produce hematuria recurrente.\n- Opción D (glomeruloesclerosis con ciclofosfamida): no es la primera línea en el niño típico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Faringitis previa = postestreptocócica.\"\nPero el examen exige priorizar:\nSi el síndrome es nefrótico o nefrítico.\nEl dato decisivo es:\nProteinuria masiva sin hematuria y con C3 normal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Diferenciar nefrótico de nefrítico.\n2. Niño típico: corticoides.\n3. Restricción de sal.\n4. Vigilar infecciones y trombosis.\n5. Biopsia si no responde.\n\nPerlas de examen\n✅ Niños: cambios mínimos.\n✅ Prednisona: primera línea.\n✅ Biopsia solo si es atípico.\n✅ Riesgo de peritonitis por neumococo.\n✅ Postestreptocócica: C3 bajo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• IPNA Clinical Practice Recommendations for Steroid-Sensitive Nephrotic Syndrome (2022).\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología pediátrica porque evalúa el síndrome nefrótico en el niño.\n\nLa clave no es pensar en la glomerulonefritis postestreptocócica.\nLa clave es:\nNiño de 1 a 10 años con edema, proteinuria masiva, albúmina baja, colesterol alto, sin hematuria ni hipertensión y con complemento normal = síndrome nefrótico de cambios mínimos: prednisona.\n\n¿Qué está ocurriendo realmente?\nEl niño presenta:\n- 6 años con edema que empieza en los párpados y se generaliza.\n- Ascitis leve y orina espumosa.\n- Faringitis hace 3 semanas.\n- Sin hipertensión.\n- Proteinuria nefrótica, albúmina de 1,8 y colesterol de 380.\n- Sin hematuria ni cilindros.\n- C3 normal.\n\nEsto corresponde a:\nSíndrome nefrótico idiopático, probablemente de cambios mínimos.\n\nRecordemos la diferencia:\n• Nefrótico: proteinuria masiva, albúmina baja, edema e hiperlipidemia.\n• Nefrítico: hematuria, hipertensión, oliguria y cilindros hemáticos.\n• Cambios mínimos: la causa más frecuente en niños; responde a corticoides.\n• Postestreptocócica: nefrítica con C3 bajo.\n• Biopsia solo en casos atípicos o resistentes a corticoides.\n\nPor lo tanto:\nSe inicia prednisona 60 mg/m² al día por 4-6 semanas y luego en días alternos. Se restringe la sal, se vigilan las infecciones y la trombosis, y se hace biopsia si no responde.\n\n¿Por qué la opción C es la respuesta correcta?\nEl cuadro es un síndrome nefrótico puro en la edad típica, con alta probabilidad de respuesta a corticoides.\n\n¿Por qué fallan las otras opciones?\n- Opción A (postestreptocócica): es nefrítica con C3 bajo.\n- Opción B (nefropatía por IgA): produce hematuria recurrente.\n- Opción D (glomeruloesclerosis con ciclofosfamida): no es la primera línea en el niño típico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Faringitis previa = postestreptocócica.\"\nPero el examen exige priorizar:\nSi el síndrome es nefrótico o nefrítico.\nEl dato decisivo es:\nProteinuria masiva sin hematuria y con C3 normal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Diferenciar nefrótico de nefrítico.\n2. Niño típico: corticoides.\n3. Restricción de sal.\n4. Vigilar infecciones y trombosis.\n5. Biopsia si no responde.\n\nPerlas de examen\n✅ Niños: cambios mínimos.\n✅ Prednisona: primera línea.\n✅ Biopsia solo si es atípico.\n✅ Riesgo de peritonitis por neumococo.\n✅ Postestreptocócica: C3 bajo.\n\nReferencias\n• KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021).\n• IPNA Clinical Practice Recommendations for Steroid-Sensitive Nephrotic Syndrome (2022).\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con un **Síndrome Nefrótico**, definido por la tétrada de proteinuria masiva, hipoalbuminemia, edema e hiperlipidemia. En niños entre 1 y 10 años, la causa más frecuente por amplio margen es la **Enfermedad de Cambios Mínimos**, caracterizada histológicamente por glomérulos de aspecto normal en microscopía de luz, con fusión difusa de los podocitos visible solo en microscopía electrónica. Es clave notar que este cuadro cursa característicamente **sin hipertensión significativa, sin hematuria relevante ni compromiso de la función renal**, y con **complemento (C3) normal**, lo que lo diferencia de patologías glomerulares con componente nefrítico o de causa postinfecciosa/inmunocomplejo. Dada la altísima probabilidad (>90%) de respuesta favorable a esteroides en niños de este grupo etario con presentación clásica, el tratamiento de primera línea, sin necesidad de biopsia renal inicial, es un **curso de Corticoides sistémicos (Prednisona)**, reservándose la biopsia renal para los casos que no responden adecuadamente al tratamiento esteroideo (corticorresistentes) o que presentan características atípicas.",
     keyPoints: [
     "Niño de 1-10 años con edema + proteinuria masiva + hipoalbuminemia + hiperlipidemia, SIN hipertensión ni hematuria significativa, Complemento normal.",
@@ -113,7 +113,9 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Reanimación hídrica, antibioticoterapia de amplio espectro, y laparotomía (o laparoscopia) exploratoria de urgencia para reparación quirúrgica.",
+        text: "Sonda nasogástrica en aspiración continua exclusivamente, con reevaluación en 6 horas antes de decidir cualquier intervención.",
+        distractorProfile: "incomplete_management_dangerous_delay",
+        incorrectFeedback: "Aunque la sonda nasogástrica es una medida complementaria útil para descomprimir el estómago y reducir la fuga continua, de ninguna manera reemplaza ni retrasa la necesidad de reparación quirúrgica urgente de la perforación confirmada.",
       },
       {
         id: "C",
@@ -125,12 +127,10 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Sonda nasogástrica en aspiración continua exclusivamente, con reevaluación en 6 horas antes de decidir cualquier intervención.",
-        distractorProfile: "incomplete_management_dangerous_delay",
-        incorrectFeedback: "Aunque la sonda nasogástrica es una medida complementaria útil para descomprimir el estómago y reducir la fuga continua, de ninguna manera reemplaza ni retrasa la necesidad de reparación quirúrgica urgente de la perforación confirmada.",
+        text: "Reanimación hídrica, antibioticoterapia de amplio espectro, y laparotomía (o laparoscopia) exploratoria de urgencia para reparación quirúrgica.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una **Perforación de Úlcera Péptica** (probablemente precipitada por la suspensión abrupta del inhibidor de bomba de protones que protegía la mucosa gástrica/duodenal), generando una **Peritonitis Generalizada** por salida de contenido gástrico ácido y posteriormente bacteriano hacia la cavidad peritoneal. Los hallazgos clásicos son dolor epigástrico súbito e intensísimo que se generaliza rápidamente, abdomen \"en tabla\" (rigidez involuntaria generalizada), signos de irritación peritoneal difusa, y el hallazgo radiológico confirmatorio de **neumoperitoneo (aire libre subdiafragmático)**. Esta es una emergencia quirúrgica absoluta: la conducta correcta es la **reanimación hemodinámica inmediata, inicio de antibióticos de amplio espectro** (cubriendo flora entérica) **y laparotomía o laparoscopia exploratoria de urgencia** para localizar y reparar quirúrgicamente la perforación (típicamente con parche de epiplón o \"parche de Graham\" en perforaciones duodenales), además de lavado exhaustivo de la cavidad peritoneal.",
     keyPoints: [
     "Dolor abdominal súbito intensísimo que se generaliza rápidamente + abdomen \"en tabla\" + neumoperitoneo (aire libre subdiafragmático).",
@@ -150,14 +150,14 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Corioamnionitis; manejo exclusivamente con antibióticos IV, con el objetivo de prolongar el embarazo el mayor tiempo posible hasta término.",
-        distractorProfile: "dangerous_prolongation_of_infected_pregnancy",
-        incorrectFeedback: "Intentar prolongar un embarazo con corioamnionitis confirmada, incluso con cobertura antibiótica, expone tanto a la madre como al feto a mayor riesgo de sepsis y complicaciones neurológicas; el manejo estándar es la finalización inmediata del embarazo junto con los antibióticos, no solo estos últimos.",
+        text: "Corioamnionitis; inicio inmediato de antibióticos de amplio espectro IV y finalización del embarazo (inducción del parto o cesárea según indicación obstétrica), independientemente de la edad gestacional.",
       },
       {
         id: "B",
         label: "B",
-        text: "Corioamnionitis; inicio inmediato de antibióticos de amplio espectro IV y finalización del embarazo (inducción del parto o cesárea según indicación obstétrica), independientemente de la edad gestacional.",
+        text: "Corioamnionitis; manejo exclusivamente con antibióticos IV, con el objetivo de prolongar el embarazo el mayor tiempo posible hasta término.",
+        distractorProfile: "dangerous_prolongation_of_infected_pregnancy",
+        incorrectFeedback: "Intentar prolongar un embarazo con corioamnionitis confirmada, incluso con cobertura antibiótica, expone tanto a la madre como al feto a mayor riesgo de sepsis y complicaciones neurológicas; el manejo estándar es la finalización inmediata del embarazo junto con los antibióticos, no solo estos últimos.",
       },
       {
         id: "C",
@@ -174,7 +174,7 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los tocolíticos están formalmente contraindicados en presencia de corioamnionitis confirmada o fuertemente sospechada, ya que retrasar el nacimiento en este contexto aumenta el riesgo de sepsis materna y neonatal en lugar de beneficiar al feto.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente cursa con **Corioamnionitis**, una infección intraamniótica que constituye una emergencia obstétrica, típicamente asociada a ruptura prolongada de membranas. Los criterios clínicos clave incluyen fiebre materna, taquicardia materna y/o fetal, sensibilidad uterina, y líquido amniótico purulento o de mal olor, apoyados por marcadores inflamatorios elevados. A diferencia de otras causas de amenaza de parto pretérmino donde el objetivo es prolongar el embarazo (con tocolíticos), en la **corioamnionitis confirmada el objetivo cambia radicalmente**: prolongar el embarazo expone tanto a la madre (riesgo de sepsis materna, endometritis, bacteriemia) como al feto (sepsis neonatal, daño neurológico) a mayor daño cuanto más tiempo permanezcan en un ambiente intraamniótico infectado. Por lo tanto, la conducta es el inicio inmediato de **antibióticos de amplio espectro intravenosos** y la **finalización del embarazo**, independientemente de la edad gestacional, mediante inducción del trabajo de parto o cesárea según las indicaciones obstétricas específicas del caso.",
     keyPoints: [
     "Gestante con Ruptura Prematura de Membranas prolongada + fiebre + taquicardia materna/fetal + líquido amniótico fétido/purulento + útero doloroso.",
@@ -201,14 +201,14 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Gluconato de Calcio intravenoso, administrado de inmediato para estabilizar la membrana miocárdica.",
+        text: "Resina de intercambio catiónico (Kayexalato) oral, como tratamiento inicial más rápido y efectivo.",
+        distractorProfile: "too_slow_for_emergency",
+        incorrectFeedback: "Las resinas de intercambio catiónico actúan de forma muy lenta (horas) y no tienen ningún efecto protector inmediato sobre el miocardio; en un paciente con cambios electrocardiográficos ya presentes, esta terapia es demasiado lenta para ser la primera medida.",
       },
       {
         id: "C",
         label: "C",
-        text: "Resina de intercambio catiónico (Kayexalato) oral, como tratamiento inicial más rápido y efectivo.",
-        distractorProfile: "too_slow_for_emergency",
-        incorrectFeedback: "Las resinas de intercambio catiónico actúan de forma muy lenta (horas) y no tienen ningún efecto protector inmediato sobre el miocardio; en un paciente con cambios electrocardiográficos ya presentes, esta terapia es demasiado lenta para ser la primera medida.",
+        text: "Gluconato de Calcio intravenoso, administrado de inmediato para estabilizar la membrana miocárdica.",
       },
       {
         id: "D",
@@ -218,8 +218,8 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "En un paciente con Enfermedad Renal Crónica, la respuesta a diuréticos de asa para excretar potasio es poco confiable y lenta; además, ninguna medida que solo busque eliminar potasio debe preceder a la estabilización inmediata de la membrana cardíaca con Calcio cuando ya hay cambios electrocardiográficos.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa el primer paso en la hiperpotasemia con cambios en el ECG.\n\nLa clave no es empezar por la insulina.\nLa clave es:\nHiperpotasemia con cambios en el ECG = gluconato de calcio IV de inmediato para estabilizar el corazón; luego medidas para meter el potasio en las células y eliminarlo.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 68 años con diabetes y enfermedad renal crónica.\n- Suplemento de potasio autoformulado.\n- Debilidad y palpitaciones.\n- ECG con T picudas, QRS ensanchado y P aplanadas.\n- Potasio de 7,8.\n\nEsto corresponde a:\nHiperpotasemia grave con cambios en el ECG.\n\nRecordemos el tratamiento:\n• Estabilizar la membrana: calcio IV (minutos, no baja el potasio).\n• Meter el potasio a la célula: insulina con dextrosa, salbutamol y bicarbonato si hay acidosis.\n• Eliminarlo: diuréticos, resinas o patiromer, y diálisis.\n• Cambios del ECG: T picudas, PR largo, pérdida de la P, QRS ancho, patrón sinusoidal y paro.\n\nPor lo tanto:\nSe da gluconato de calcio 10 % 10 mL IV (repetir si persisten los cambios), luego insulina con dextrosa y salbutamol, se suspende el suplemento y se prepara la diálisis si es necesario.\n\n¿Por qué la opción B es la respuesta correcta?\nEl calcio protege el corazón en minutos mientras se baja el potasio.\n\n¿Por qué fallan las otras opciones?\n- Opción A (insulina primero): tarda 15-30 minutos y no protege el corazón de inmediato.\n- Opción C (resinas): tardan horas.\n- Opción D (furosemida): poco eficaz en la falla renal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lo primero es bajar el potasio.\"\nPero el examen exige priorizar:\nProteger el corazón.\nEl dato decisivo es:\nQRS ensanchado con potasio de 7,8.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. ECG.\n2. Calcio IV.\n3. Insulina con dextrosa y salbutamol.\n4. Eliminar el potasio.\n5. Suspender la causa.\n\nPerlas de examen\n✅ Primero: calcio IV.\n✅ El calcio no baja el potasio.\n✅ Insulina + dextrosa.\n✅ Diálisis en la falla renal.\n✅ Patrón sinusoidal: paro inminente.\n\nReferencias\n• KDIGO: Potassium Disorders Controversies Conference (2020).\n• AHA: Guidelines for CPR and ECC, electrolyte abnormalities.\n• Brenner y Rector. El riñón.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de urgencias porque evalúa el primer paso en la hiperpotasemia con cambios en el ECG.\n\nLa clave no es empezar por la insulina.\nLa clave es:\nHiperpotasemia con cambios en el ECG = gluconato de calcio IV de inmediato para estabilizar el corazón; luego medidas para meter el potasio en las células y eliminarlo.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 68 años con diabetes y enfermedad renal crónica.\n- Suplemento de potasio autoformulado.\n- Debilidad y palpitaciones.\n- ECG con T picudas, QRS ensanchado y P aplanadas.\n- Potasio de 7,8.\n\nEsto corresponde a:\nHiperpotasemia grave con cambios en el ECG.\n\nRecordemos el tratamiento:\n• Estabilizar la membrana: calcio IV (minutos, no baja el potasio).\n• Meter el potasio a la célula: insulina con dextrosa, salbutamol y bicarbonato si hay acidosis.\n• Eliminarlo: diuréticos, resinas o patiromer, y diálisis.\n• Cambios del ECG: T picudas, PR largo, pérdida de la P, QRS ancho, patrón sinusoidal y paro.\n\nPor lo tanto:\nSe da gluconato de calcio 10 % 10 mL IV (repetir si persisten los cambios), luego insulina con dextrosa y salbutamol, se suspende el suplemento y se prepara la diálisis si es necesario.\n\n¿Por qué la opción C es la respuesta correcta?\nEl calcio protege el corazón en minutos mientras se baja el potasio.\n\n¿Por qué fallan las otras opciones?\n- Opción A (insulina primero): tarda 15-30 minutos y no protege el corazón de inmediato.\n- Opción B (resinas): tardan horas.\n- Opción D (furosemida): poco eficaz en la falla renal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lo primero es bajar el potasio.\"\nPero el examen exige priorizar:\nProteger el corazón.\nEl dato decisivo es:\nQRS ensanchado con potasio de 7,8.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. ECG.\n2. Calcio IV.\n3. Insulina con dextrosa y salbutamol.\n4. Eliminar el potasio.\n5. Suspender la causa.\n\nPerlas de examen\n✅ Primero: calcio IV.\n✅ El calcio no baja el potasio.\n✅ Insulina + dextrosa.\n✅ Diálisis en la falla renal.\n✅ Patrón sinusoidal: paro inminente.\n\nReferencias\n• KDIGO: Potassium Disorders Controversies Conference (2020).\n• AHA: Guidelines for CPR and ECC, electrolyte abnormalities.\n• Brenner y Rector. El riñón.",
+    correctOptionId: "C",
     explanation: "El paciente cursa con **Hiperkalemia Severa con Cambios Electrocardiográficos** (ondas T picudas, ensanchamiento del QRS, aplanamiento de onda P), una emergencia metabólica que puede progresar rápidamente a arritmias ventriculares fatales o asistolia si no se trata de inmediato. Cuando ya existen cambios electrocardiográficos, la prioridad absoluta NO es bajar el nivel de potasio (eso viene después), sino **proteger al corazón del efecto tóxico inmediato del potasio elevado sobre la conducción cardíaca**. El **Gluconato de Calcio intravenoso** actúa en minutos estabilizando el potencial de membrana del miocardio (antagonizando el efecto del potasio a nivel de los canales rápidos de sodio), reduciendo el riesgo de arritmias letales, aunque **no modifica el nivel sérico de potasio en absoluto**. Posteriormente, se procede con medidas que sí desplazan el potasio hacia el intracelular (Insulina + Dextrosa, Beta-agonistas nebulizados, Bicarbonato si hay acidosis) y finalmente con medidas que remueven el potasio del cuerpo (resinas de intercambio, diuréticos si hay función renal, o diálisis en casos refractarios/falla renal avanzada).",
     keyPoints: [
     "Hiperkalemia + Cambios electrocardiográficos (ondas T picudas, QRS ancho, aplanamiento de onda P).",
@@ -246,7 +246,9 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Escarlatina; el tratamiento con Penicilina no solo trata la infección aguda, sino que previene complicaciones no supurativas graves como la Fiebre Reumática y la Glomerulonefritis.",
+        text: "Rubéola; manejo sintomático exclusivamente, ya que es una infección viral autolimitada sin indicación de antibióticos.",
+        distractorProfile: "wrong_diagnosis_missing_bacterial_features",
+        incorrectFeedback: "La Rubéola cursa con un exantema maculopapular fino (no áspero \"en lija\") y adenopatías retroauriculares/occipitales características, sin el exudado amigdalino purulento ni la lengua aframbuesada descritos aquí, que apuntan a una etiología bacteriana estreptocócica tratable.",
       },
       {
         id: "C",
@@ -258,12 +260,10 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Rubéola; manejo sintomático exclusivamente, ya que es una infección viral autolimitada sin indicación de antibióticos.",
-        distractorProfile: "wrong_diagnosis_missing_bacterial_features",
-        incorrectFeedback: "La Rubéola cursa con un exantema maculopapular fino (no áspero \"en lija\") y adenopatías retroauriculares/occipitales características, sin el exudado amigdalino purulento ni la lengua aframbuesada descritos aquí, que apuntan a una etiología bacteriana estreptocócica tratable.",
+        text: "Escarlatina; el tratamiento con Penicilina no solo trata la infección aguda, sino que previene complicaciones no supurativas graves como la Fiebre Reumática y la Glomerulonefritis.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con **Escarlatina**, causada por cepas de *Streptococcus pyogenes* (Estreptococo Beta-hemolítico del grupo A) productoras de toxina eritrogénica, generalmente en el contexto de una faringoamigdalitis estreptocócica. Los hallazgos clásicos son el exantema \"en lija\" (áspero al tacto) con palidez perioral relativa, la lengua \"aframbuesada\", y las Líneas de Pastia (hiperpigmentación acentuada en pliegues de flexión). Más allá de aliviar los síntomas agudos de la faringoamigdalitis, la razón fundamental para tratar esta infección con **Penicilina** (o Amoxicilina) es la **prevención de complicaciones no supurativas graves**: la **Fiebre Reumática Aguda** (que puede causar daño valvular cardíaco permanente) y, en menor medida discutida como prevenible completamente, la **Glomerulonefritis Postestreptocócica**. El tratamiento antibiótico oportuno, incluso iniciado hasta 9 días después del inicio de los síntomas, sigue siendo eficaz para prevenir la Fiebre Reumática.",
     keyPoints: [
     "Niño con faringoamigdalitis + exantema \"en lija\" + lengua aframbuesada + palidez perioral + Líneas de Pastia.",
@@ -283,14 +283,14 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Anafilaxia refractaria primaria; debió haberse repetido la dosis de Epinefrina inmediatamente tras la primera mejoría, independientemente de los síntomas.",
-        distractorProfile: "wrong_terminology_and_unnecessary_treatment",
-        incorrectFeedback: "La anafilaxia refractaria se refiere a la persistencia de síntomas a pesar de múltiples dosis de epinefrina durante el episodio agudo inicial, no a una recurrencia tardía tras resolución completa; repetir epinefrina sin síntomas activos no está indicado ni hubiera prevenido este fenómeno específico.",
+        text: "Reacción Bifásica; el paciente debió haber permanecido en observación médica por al menos 4-6 horas (o más, según factores de riesgo) tras la resolución de los síntomas iniciales, antes del alta.",
       },
       {
         id: "B",
         label: "B",
-        text: "Reacción Bifásica; el paciente debió haber permanecido en observación médica por al menos 4-6 horas (o más, según factores de riesgo) tras la resolución de los síntomas iniciales, antes del alta.",
+        text: "Anafilaxia refractaria primaria; debió haberse repetido la dosis de Epinefrina inmediatamente tras la primera mejoría, independientemente de los síntomas.",
+        distractorProfile: "wrong_terminology_and_unnecessary_treatment",
+        incorrectFeedback: "La anafilaxia refractaria se refiere a la persistencia de síntomas a pesar de múltiples dosis de epinefrina durante el episodio agudo inicial, no a una recurrencia tardía tras resolución completa; repetir epinefrina sin síntomas activos no está indicado ni hubiera prevenido este fenómeno específico.",
       },
       {
         id: "C",
@@ -307,7 +307,7 @@ export const UCC_CONV_2026_09_06_31_40_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El angioedema hereditario es una entidad genética distinta relacionada con deficiencia del inhibidor de C1-esterasa, que no se desencadena por alérgenos alimentarios ni responde a epinefrina de la misma manera; esta viñeta describe claramente una anafilaxia IgE-mediada clásica con reacción bifásica posterior.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente presentó una **Reacción Anafiláctica Bifásica**, un fenómeno en el que los síntomas de anafilaxia recurren horas después (típicamente entre 1 y 8-12 horas, aunque se han descrito casos hasta 72 horas) de la resolución aparente del episodio inicial, SIN una nueva exposición al alérgeno desencadenante. Ocurre en un subgrupo de pacientes (estimaciones variables, hasta 20% en algunas series) y su mecanismo no está completamente esclarecido, aunque se relaciona con la liberación tardía de mediadores inflamatorios. Debido a este riesgo, las guías recomiendan que todo paciente que haya presentado una anafilaxia, especialmente si fue **severa** (compromiso respiratorio o cardiovascular, como en este caso), permanezca en **observación médica por un periodo prolongado, generalmente de 4 a 6 horas como mínimo** (y hasta 24 horas o ingreso hospitalario en casos de mayor riesgo: anafilaxia severa, respuesta incompleta a la epinefrina, o necesidad de múltiples dosis), antes de considerar el alta segura, precisamente para detectar y tratar oportunamente una posible reacción bifásica.",
     keyPoints: [
     "Recurrencia de síntomas anafilácticos HORAS después de la resolución inicial, SIN nueva exposición al alérgeno.",

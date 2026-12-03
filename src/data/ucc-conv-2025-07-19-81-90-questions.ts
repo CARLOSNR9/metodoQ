@@ -70,7 +70,9 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Atresia esofágica con fístula traqueoesofágica distal (Tipo C); alto riesgo de neumonitis química por reflujo de ácido gástrico hacia los pulmones."
+        text: "Atresia esofágica con fístula traqueoesofágica proximal (Tipo B); el aire abdominal refleja perforación gástrica intrauterina.",
+        distractorProfile: "rare_variant_and_wrong_physiopathology",
+        incorrectFeedback: "La variante Tipo B tiene fístula desde la tráquea hacia el bolsón esofágico SUPERIOR. Al igual que el Tipo A, carece de conexión traqueal con el estómago inferior, por lo que su radiografía también sería un \"abdomen sin gas\"."
       },
       {
         id: "C",
@@ -82,12 +84,10 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Atresia esofágica con fístula traqueoesofágica proximal (Tipo B); el aire abdominal refleja perforación gástrica intrauterina.",
-        distractorProfile: "rare_variant_and_wrong_physiopathology",
-        incorrectFeedback: "La variante Tipo B tiene fístula desde la tráquea hacia el bolsón esofágico SUPERIOR. Al igual que el Tipo A, carece de conexión traqueal con el estómago inferior, por lo que su radiografía también sería un \"abdomen sin gas\"."
+        text: "Atresia esofágica con fístula traqueoesofágica distal (Tipo C); alto riesgo de neumonitis química por reflujo de ácido gástrico hacia los pulmones."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con una Atresia Esofágica, evidenciada por la sialorrea masiva (incapacidad para tragar la propia saliva), el atragantamiento inmediato al comer y la imposibilidad de pasar una sonda orogástrica (se enrolla en el fondo de saco ciego superior). Existen 5 tipos de Atresia Esofágica. La presencia masiva de AIRE EN EL ESTÓMAGO y los intestinos (burbuja gástrica en la radiografía) en un niño que tiene el esófago superior totalmente cerrado, indica que el aire respirado está llegando al estómago a través de una comunicación (fístula) entre la tráquea y el esófago inferior. Esta es la **Atresia Esofágica Tipo C (Atresia proximal con fístula distal)**, la variante más común (85% de los casos). El mayor peligro letal de esta configuración no es la desnutrición, sino que el ácido gástrico del estómago refluye libremente por el esófago inferior, cruza la fístula y entra directamente al árbol traqueobronquial, causando una neumonitis química y sepsis pulmonar masiva.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** La clínica es de libro, pero la radiografía deprime los errores. Si el esófago está cerrado arriba (la sonda se enrolla), la única forma física en el universo para que haya gas en el estómago es que haya un tubo conectando los pulmones (llenos de aire) con el estómago. Esa es la fístula traqueoesofágica distal (Tipo C). Si marcas la Atresia pura (Opción A), el abdomen en la radiografía se vería completamente blanco, opaco, sin una sola burbuja de gas, porque nada conecta al estómago con el exterior. La prevención es posicionar al bebé con la cabeza elevada a 45 grados para que la gravedad mantenga el ácido gástrico abajo y no inunde los pulmones a través de la fístula.",
     keyPoints: [
       "Polihidramnios materno + Neonato con babeo espumoso y atragantamiento con la primera toma.",
@@ -116,7 +116,9 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Borramiento extenso, fusión o fusión de los pedicelos (procesos podocitarios) de las células epiteliales viscerales."
+        text: "Presencia de semilunas celulares y fibrinosas en el espacio de Bowman.",
+        distractorProfile: "rp_glomerulonephritis_trap",
+        incorrectFeedback: "Las semilunas (crescentes) son el marcador de la Glomerulonefritis Rápidamente Progresiva; se evidencian claramente en la microscopía óptica y cursan con hematuria, sedimento activo y falla renal terminal en semanas, cuadro ausente en este paciente."
       },
       {
         id: "C",
@@ -128,13 +130,11 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Presencia de semilunas celulares y fibrinosas en el espacio de Bowman.",
-        distractorProfile: "rp_glomerulonephritis_trap",
-        incorrectFeedback: "Las semilunas (crescentes) son el marcador de la Glomerulonefritis Rápidamente Progresiva; se evidencian claramente en la microscopía óptica y cursan con hematuria, sedimento activo y falla renal terminal en semanas, cuadro ausente en este paciente."
+        text: "Borramiento extenso, fusión o fusión de los pedicelos (procesos podocitarios) de las células epiteliales viscerales."
       }
     ],
-    correctOptionId: "B",
-    explanation: "El paciente cursa con un Síndrome Nefrótico puro (proteinuria masiva >3.5g, hipoalbuminemia severa y edema, sin hematuria). La asociación clásica, peculiar y altamente evaluada entre el uso crónico o abusivo de Antiinflamatorios No Esteroideos (AINEs) y el síndrome nefrótico masivo en adultos es el desarrollo de la **Enfermedad de Cambios Mínimos (ECM)**, a menudo coexistiendo con episodios de Nefritis Intersticial Aguda. En la Enfermedad de Cambios Mínimos, la microscopía óptica (convencional) y la inmunofluorescencia son, por definición, completamente NORMALES. La única alteración patológica reside a nivel ultramicroscópico: la microscopía electrónica demuestra la pérdida, borramiento, fusión o retracción (effacement) de los pedicelos de los podocitos, lo que arruina la barrera de filtración de cargas negativas y deja escapar masivamente la albúmina a la orina.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, la trampa aquí es creer que la Enfermedad de Cambios Mínimos es exclusiva de la pediatría. Si bien es el 90% de los nefróticos en niños, en adultos suele presentarse asociada a dos grandes gatillos (y a los examinadores les encanta preguntarlos): Los AINEs a dosis tóxicas y el Linfoma de Hodgkin. Fíjate en los distractores: las \"jorobas\" o humps (Opción A) son el sello de la Glomerulonefritis Postestreptocócica, la cual daría hematuria y C3 bajo. Las semilunas (Opción D) dan falla renal rápida y hematuria. Si el riñón se ve \"sano\" en el microscopio normal pero bota 9 gramos de proteínas, el daño es subcelular (podocitario).",
+    correctOptionId: "D",
+    explanation: "El paciente cursa con un Síndrome Nefrótico puro (proteinuria masiva >3.5g, hipoalbuminemia severa y edema, sin hematuria). La asociación clásica, peculiar y altamente evaluada entre el uso crónico o abusivo de Antiinflamatorios No Esteroideos (AINEs) y el síndrome nefrótico masivo en adultos es el desarrollo de la **Enfermedad de Cambios Mínimos (ECM)**, a menudo coexistiendo con episodios de Nefritis Intersticial Aguda. En la Enfermedad de Cambios Mínimos, la microscopía óptica (convencional) y la inmunofluorescencia son, por definición, completamente NORMALES. La única alteración patológica reside a nivel ultramicroscópico: la microscopía electrónica demuestra la pérdida, borramiento, fusión o retracción (effacement) de los pedicelos de los podocitos, lo que arruina la barrera de filtración de cargas negativas y deja escapar masivamente la albúmina a la orina.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, la trampa aquí es creer que la Enfermedad de Cambios Mínimos es exclusiva de la pediatría. Si bien es el 90% de los nefróticos en niños, en adultos suele presentarse asociada a dos grandes gatillos (y a los examinadores les encanta preguntarlos): Los AINEs a dosis tóxicas y el Linfoma de Hodgkin. Fíjate en los distractores: las \"jorobas\" o humps (Opción A) son el sello de la Glomerulonefritis Postestreptocócica, la cual daría hematuria y C3 bajo. Las semilunas (Opción B) dan falla renal rápida y hematuria. Si el riñón se ve \"sano\" en el microscopio normal pero bota 9 gramos de proteínas, el daño es subcelular (podocitario).",
     keyPoints: [
       "Adulto con Síndrome Nefrótico masivo (>8 gramos de proteínas) DE INICIO ABRUPTO, sin hematuria.",
       "Fuerte antecedente de consumo de AINEs (Naproxeno, Ibuprofeno) o antecedente de Linfoma de Hodgkin.",
@@ -155,14 +155,14 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Embolización aséptica por endocarditis trombótica no bacteriana (marántica); no requiere antibióticos, solo anticoagulación y cirugía cardíaca.",
-        distractorProfile: "wrong_pathology_oncologic_overlap",
-        incorrectFeedback: "La endocarditis marántica se asocia a estados de hipercoagulabilidad en neoplasias malignas avanzadas (adenocarcinomas) o lupus, pero produce infartos cerebrales isquémicos múltiples sin fiebre alta, no una gran lesión purulenta con realce en anillo y edema masivo."
+        text: "Diseminación hematógena de un embolismo bacteriano paradójico (Absceso Cerebral); la terapia empírica de elección es Ceftriaxona o Cefotaxima asociada a Metronidazol."
       },
       {
         id: "B",
         label: "B",
-        text: "Diseminación hematógena de un embolismo bacteriano paradójico (Absceso Cerebral); la terapia empírica de elección es Ceftriaxona o Cefotaxima asociada a Metronidazol."
+        text: "Embolización aséptica por endocarditis trombótica no bacteriana (marántica); no requiere antibióticos, solo anticoagulación y cirugía cardíaca.",
+        distractorProfile: "wrong_pathology_oncologic_overlap",
+        incorrectFeedback: "La endocarditis marántica se asocia a estados de hipercoagulabilidad en neoplasias malignas avanzadas (adenocarcinomas) o lupus, pero produce infartos cerebrales isquémicos múltiples sin fiebre alta, no una gran lesión purulenta con realce en anillo y edema masivo."
       },
       {
         id: "C",
@@ -179,7 +179,7 @@ export const UCC_CONV_2025_07_19_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La ruptura de un aneurisma micótico causa una hemorragia intracerebral o subaracnoidea catastrófica, la cual se vería hiperdensa/blanca en la TAC simple, en lugar del patrón quístico-purulento con realce en anillo periférico propio del absceso parenquimatoso."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "El paciente cursa con un Absceso Cerebral agudo. Los niños con Cardiopatías Congénitas Cianógenas (como la Tetralogía de Fallot, que cursa con un cortocircuito de derecha a izquierda intracardíaco masivo) tienen un riesgo astronómicamente alto de desarrollar abscesos cerebrales. Fisiopatológicamente, las bacterias transitorias en la sangre venosa (usualmente flora oral como *Streptococcus spp.* o anaerobios tras el cepillado dental) cruzan la comunicación interventricular directamente hacia la circulación sistémica y el cerebro, **saltándose o esquivando el lecho capilar pulmonar** (el cual normalmente actúa como un filtro fagocítico gigantesco que esteriliza la sangre venosa). La imagen de \"realce en anillo\" con edema y focalización es la firma del absceso. La punción lumbar está contraindicada por riesgo de herniación. El tratamiento empírico mandatorio requiere penetración de la barrera hematoencefálica y cobertura para flora oral/anaerobios y bacilos entéricos: Cefalosporina de 3ª generación (Ceftriaxona) + Metronidazol (asociando Vancomicina si hay sospecha de S. aureus o trauma/cirugía previa).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un escenario fascinante donde la cardiología explica la infectología. ¿Por qué un niño sano rara vez hace un absceso cerebral de la nada, pero el niño con Fallot sí? Porque en el niño sano, cualquier bacteria que entra por una encía sangrante viaja por las venas hasta los pulmones; allí, los macrófagos alveolares se la comen antes de que llegue a la aorta. En el Fallot, la bacteria llega al ventrículo derecho y, debido a la estenosis pulmonar, cruza por el hueco del tabique (CIV) directo a la aorta y sube al cerebro sin haber tocado los pulmones. Esa es la embolia paradójica. Cubrir los anaerobios (Metronidazol) es la clave porque las bacterias provienen mayormente de hendiduras gingivales sin oxígeno.",
     keyPoints: [
       "Niño con Cardiopatía Cianógena (Tetralogía de Fallot, TGA) o MAV pulmonar.",

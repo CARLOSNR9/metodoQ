@@ -65,7 +65,8 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Esófago de Barrett (sustitución del epitelio escamoso estratificado por epitelio cilíndrico de tipo intestinal con células caliciformes).",
+        text: "Divertículo de Zenker con degeneración sarcomatosa distal.",
+        incorrectFeedback: "El divertículo de Zenker es una lesión faringoesofágica proximal y no es precursor del adenocarcinoma distal. El adenocarcinoma del tercio distal se origina en el esófago de Barrett.",
       },
       {
         id: "C",
@@ -76,11 +77,10 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Divertículo de Zenker con degeneración sarcomatosa distal.",
-        incorrectFeedback: "El divertículo de Zenker es una lesión faringoesofágica proximal y no es precursor del adenocarcinoma distal. El adenocarcinoma del tercio distal se origina en el esófago de Barrett.",
+        text: "Esófago de Barrett (sustitución del epitelio escamoso estratificado por epitelio cilíndrico de tipo intestinal con células caliciformes).",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente presenta las dos grandes entidades del cáncer de esófago. Para los exámenes de residencia, la diferenciación entre los dos subtipos histológicos principales de cáncer esofágico es un clásico ineludible:\nAdenocarcinoma esofágico: Típico del tercio distal/inferior, fuertemente vinculado al reflujo ácido crónico (ERGE), la obesidad y la lesión precursora denominada Esófago de Barrett. En el Esófago de Barrett, el epitelio escamoso estratificado normal del esófago no soporta el ácido y cambia a un epitelio cilíndrico metaplásico de tipo intestinal con células caliciformes (goblet cells). Esta metaplasia progresa a displasia y finalmente a adenocarcinoma.\nCarcinoma Escamocelular (Epidermoide): Típico del tercio medio y superior, fuertemente vinculado al consumo crónico de alcohol, cigarrillo, bebidas muy calientes y achalasia.",
     keyPoints: [
       "Disfagia progresiva + masa en el tercio distal del esófago + antecedente de reflujo crónico.",
@@ -189,13 +189,13 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Corticosteroides a altas dosis (Pulsos de Metilprednisolona o Prednisona 1 mg/kg/día) asociados o no a Inmunoglobulina IV (IGIV).",
+        text: "Esplenectomía laparoscópica de urgencia en las primeras 24 horas.",
+        incorrectFeedback: "La esplenectomía se considera en la trombocitopenia refractaria a varias líneas de tratamiento, no como manejo inicial urgente.",
       },
       {
         id: "C",
         label: "C",
-        text: "Esplenectomía laparoscópica de urgencia en las primeras 24 horas.",
-        incorrectFeedback: "La esplenectomía se considera en la trombocitopenia refractaria a varias líneas de tratamiento, no como manejo inicial urgente.",
+        text: "Corticosteroides a altas dosis (Pulsos de Metilprednisolona o Prednisona 1 mg/kg/día) asociados o no a Inmunoglobulina IV (IGIV).",
       },
       {
         id: "D",
@@ -204,7 +204,7 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "El rituximab es una opción de segunda línea en casos refractarios y tarda semanas en actuar. La primera línea, rápida, son los corticoides en dosis altas ± IGIV.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "C",
     explanation: "La paciente cursa con un Lupus Eritematoso Sistémico (LES) activo manifestado con una Trombocitopenia Inmune Secundaria (PTI lúpica) severa (< 20,000/mm³ con sangrado mucoso). La destrucción de las plaquetas ocurre en el bazo mediada por autoanticuerpos IgG dirigidos contra las glicoproteínas de membrana plaquetaria (GPIIb/IIIa). En el LES, la trombocitopenia grave es un criterio de severidad clínica que requiere intervención rápida. La piedra angular y primera línea de tratamiento indiscutida son los Corticosteroides a altas dosis (Pulsos de Metilprednisolona IV o Prednisona oral), los cuales frenan la producción de anticuerpos y bloquean los receptores Fc de los macrófagos esplénicos. Si hay sangrado activo grave o riesgo inminente del SNC, se adiciona Inmunoglobulina G Intravenosa (IGIV) para saturar los macrófagos de forma inmediata.",
     keyPoints: [
       "Lupus activo (ANA, anti-dsDNA, complemento bajo) + plaquetas < 20.000 con sangrado mucoso.",
@@ -230,7 +230,8 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Ibuprofeno o Indometacina intravenosa (o Paracetamol IV).",
+        text: "Milrinona en infusión continua con Furosemida.",
+        incorrectFeedback: "La milrinona y la furosemida pueden usarse como soporte de la falla cardíaca, pero no cierran el ductus. El cierre farmacológico se logra con ibuprofeno, indometacina o paracetamol.",
       },
       {
         id: "C",
@@ -241,12 +242,11 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Milrinona en infusión continua con Furosemida.",
-        incorrectFeedback: "La milrinona y la furosemida pueden usarse como soporte de la falla cardíaca, pero no cierran el ductus. El cierre farmacológico se logra con ibuprofeno, indometacina o paracetamol.",
+        text: "Ibuprofeno o Indometacina intravenosa (o Paracetamol IV).",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neonatología porque evalúa el ductus arterioso persistente en el prematuro.\n\nLa clave no es la prostaglandina.\nLa clave es:\nPrematuro con soplo continuo en maquinaria + pulsos saltones + presión diferencial amplia + cortocircuito de izquierda a derecha = ductus arterioso persistente: ibuprofeno, indometacina o paracetamol IV para cerrarlo.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- Prematuro de 30 semanas y 1.200 g.\n- Membrana hialina tratada con surfactante.\n- Al cuarto día: apneas, taquipnea y más necesidad de oxígeno.\n- Pulsos saltones.\n- Soplo continuo en maquinaria en el borde esternal superior izquierdo.\n- Presión de 65/20.\n- Cortocircuito de izquierda a derecha en la ecografía.\n\nEsto corresponde a:\nDuctus arterioso persistente con repercusión hemodinámica.\n\nRecordemos la fisiopatología:\n• El ductus une la aorta y la arteria pulmonar en el feto.\n• Las prostaglandinas lo mantienen abierto.\n• En el prematuro no se cierra bien.\n• La sangre pasa de la aorta a la pulmonar: los pulmones se llenan y el cuerpo recibe menos sangre.\n• Presión diastólica baja y pulsos saltones.\n• Riesgos: edema pulmonar, enterocolitis, hemorragia intraventricular y falla renal.\n\nPor lo tanto:\nSe usan inhibidores de las prostaglandinas: ibuprofeno o indometacina IV (o paracetamol IV). Se restringen los líquidos con cuidado. Si fracasan o están contraindicados, se cierra con cateterismo o cirugía.\n\n¿Por qué la opción B es la respuesta correcta?\nLos inhibidores de la síntesis de prostaglandinas permiten que el ductus se cierre.\n\n¿Por qué fallan las otras opciones?\n- Opción A (alprostadil): mantiene abierto el ductus.\n- Opción C (sildenafil): aumenta el cortocircuito.\n- Opción D (milrinona y furosemida): son de soporte, no cierran el ductus.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cardiopatía en el neonato = prostaglandina.\"\nPero el examen exige priorizar:\nSi se necesita abrir o cerrar el ductus.\nEl dato decisivo es:\nSoplo en maquinaria con pulsos saltones en un prematuro.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante soplo continuo y pulsos saltones.\n2. Ecocardiograma.\n3. Ductus con repercusión: ibuprofeno, indometacina o paracetamol.\n4. Manejo de líquidos.\n5. Cierre por catéter o cirugía si falla.\n\nPerlas de examen\n✅ Soplo en maquinaria (Gibson).\n✅ Pulsos saltones y presión diferencial amplia.\n✅ Cerrar: ibuprofeno, indometacina o paracetamol.\n✅ Mantener abierto: prostaglandina E1.\n✅ Más frecuente en prematuros.\n\nReferencias\n• American Academy of Pediatrics: Patent Ductus Arteriosus in Preterm Infants (2016).\n• Park. Cardiología pediátrica.\n• Nelson. Tratado de pediatría.",
-    correctOptionId: "B",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neonatología porque evalúa el ductus arterioso persistente en el prematuro.\n\nLa clave no es la prostaglandina.\nLa clave es:\nPrematuro con soplo continuo en maquinaria + pulsos saltones + presión diferencial amplia + cortocircuito de izquierda a derecha = ductus arterioso persistente: ibuprofeno, indometacina o paracetamol IV para cerrarlo.\n\n¿Qué está ocurriendo realmente?\nEl neonato presenta:\n- Prematuro de 30 semanas y 1.200 g.\n- Membrana hialina tratada con surfactante.\n- Al cuarto día: apneas, taquipnea y más necesidad de oxígeno.\n- Pulsos saltones.\n- Soplo continuo en maquinaria en el borde esternal superior izquierdo.\n- Presión de 65/20.\n- Cortocircuito de izquierda a derecha en la ecografía.\n\nEsto corresponde a:\nDuctus arterioso persistente con repercusión hemodinámica.\n\nRecordemos la fisiopatología:\n• El ductus une la aorta y la arteria pulmonar en el feto.\n• Las prostaglandinas lo mantienen abierto.\n• En el prematuro no se cierra bien.\n• La sangre pasa de la aorta a la pulmonar: los pulmones se llenan y el cuerpo recibe menos sangre.\n• Presión diastólica baja y pulsos saltones.\n• Riesgos: edema pulmonar, enterocolitis, hemorragia intraventricular y falla renal.\n\nPor lo tanto:\nSe usan inhibidores de las prostaglandinas: ibuprofeno o indometacina IV (o paracetamol IV). Se restringen los líquidos con cuidado. Si fracasan o están contraindicados, se cierra con cateterismo o cirugía.\n\n¿Por qué la opción D es la respuesta correcta?\nLos inhibidores de la síntesis de prostaglandinas permiten que el ductus se cierre.\n\n¿Por qué fallan las otras opciones?\n- Opción A (alprostadil): mantiene abierto el ductus.\n- Opción B (milrinona y furosemida): son de soporte, no cierran el ductus.\n- Opción C (sildenafil): aumenta el cortocircuito.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cardiopatía en el neonato = prostaglandina.\"\nPero el examen exige priorizar:\nSi se necesita abrir o cerrar el ductus.\nEl dato decisivo es:\nSoplo en maquinaria con pulsos saltones en un prematuro.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar ante soplo continuo y pulsos saltones.\n2. Ecocardiograma.\n3. Ductus con repercusión: ibuprofeno, indometacina o paracetamol.\n4. Manejo de líquidos.\n5. Cierre por catéter o cirugía si falla.\n\nPerlas de examen\n✅ Soplo en maquinaria (Gibson).\n✅ Pulsos saltones y presión diferencial amplia.\n✅ Cerrar: ibuprofeno, indometacina o paracetamol.\n✅ Mantener abierto: prostaglandina E1.\n✅ Más frecuente en prematuros.\n\nReferencias\n• American Academy of Pediatrics: Patent Ductus Arteriosus in Preterm Infants (2016).\n• Park. Cardiología pediátrica.\n• Nelson. Tratado de pediatría.",
+    correctOptionId: "D",
     explanation: "El paciente presenta un Ductus Arterioso Permeable (PDA - Persistencia del Conducto Arterioso) sintomático con repercusión hemodinámica, la cardiopatía más común en el prematuro extremo. Fisiológicamente, el ductus debe cerrarse tras el nacimiento al caer las prostaglandinas placentarias y subir el O2. En el prematuro, el ductus no responde al O2 y se queda abierto. Al caer las resistencias pulmonares, la sangre oxigenada de la aorta se fuga masivamente hacia la arteria pulmonar (shunt I-D). Esto \"roba\" sangre a la aorta diastólica (causando la presión diastólica muy baja, la presión diferencial amplia y los pulsos saltones/híperdinámicos) y sobrecarga de volumen los pulmones. El soplo patognomónico es el soplo continuo en maquinaria (Gibson). Dado que las Prostaglandinas E2 mantienen el ductus abierto en la vida fetal, el tratamiento médico farmacológico para forzar su cierre consiste en administrar Inhibidores de la Ciclooxigenasa (AINEs intravenosos como Ibuprofeno o Indometacina, o Paracetamol IV), los cuales bloquean la síntesis de prostaglandinas permitiendo que el músculo ductal se contraiga y se cierre.",
     keyPoints: [
       "Prematuro con soplo continuo, pulsos saltones, precordio hiperdinámico y presión diferencial amplia.",
@@ -266,13 +266,13 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Hiponatremia por diuréticos tiazídicos pura; límite de corrección 15 mEq/L/24h.",
-        incorrectFeedback: "Las tiazidas pueden dar hiponatremia, pero el límite de 15 mEq/L en 24 horas es peligroso: la corrección no debe superar 8-10 mEq/L/día (e incluso menos en pacientes de alto riesgo) para evitar la desmielinización osmótica.",
+        text: "Síndrome de Secreción Inadecuada de Hormona Antidiurética (SIADH) inducido por ISRS (Sertralina) y/o Tiazidas; límite de corrección MÁXIMO de 8 a 10 mEq/L en 24 horas.",
       },
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Secreción Inadecuada de Hormona Antidiurética (SIADH) inducido por ISRS (Sertralina) y/o Tiazidas; límite de corrección MÁXIMO de 8 a 10 mEq/L en 24 horas.",
+        text: "Hiponatremia por diuréticos tiazídicos pura; límite de corrección 15 mEq/L/24h.",
+        incorrectFeedback: "Las tiazidas pueden dar hiponatremia, pero el límite de 15 mEq/L en 24 horas es peligroso: la corrección no debe superar 8-10 mEq/L/día (e incluso menos en pacientes de alto riesgo) para evitar la desmielinización osmótica.",
       },
       {
         id: "C",
@@ -287,7 +287,7 @@ export const UCC_CONV_2026_08_23_81_90_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La función adrenal es normal. Además, 18 mEq/L/24h excede con mucho el límite seguro y la dextrosa al 5% (agua libre) empeora la hiponatremia.",
       },
     ],
-    correctOptionId: "B",
+    correctOptionId: "A",
     explanation: "La paciente presenta un SIADH (Síndrome de Secreción Inadecuada de ADH), la causa más común de hiponatremia normovolémica (euvolémica) en ancianos. En la población geriátrica, dos grupos de medicamentos son los culpables principales de desencadenar SIADH: los Inhibidores Selectivos de la Recaptación de Serotonina (ISRS como la Sertralina) y los Diuréticos Tiazídicos (Hidroclorotiazida). Fisiopatológicamente, la ADH (vasopresina) se secreta sin control, reteniendo agua pura en el túbulo colector. Criterios de SIADH: Hiponatremia + Hiposmolaridad plasmática + Euvolemia clínica + Osmolaridad urinaria concentrada (>100 mOsm/kg) + Sodio urinario alto (>30 mEq/L) con tiroides y suprarrenales normales. La regla de oro absoluta en la corrección de la hiponatremia crónica es el límite de corrección: la velocidad de ascenso del sodio sérico NUNCA debe superar los 8 a 10 mEq/L en las primeras 24 horas (o 18 mEq/L en 48 horas). Si se corrige demasiado rápido (ej. infundiendo solución hipertónica a ciegas), la deshidratación osmótica destruirá la mielina del puente de Varolio causando Mielinólisis Pontina Central (Síndrome de Desmielinización Osmótica), dejando a la paciente con cuadriplejía irreversible y síndrome de cautiverio.",
     keyPoints: [
       "Adulto mayor euvolémico con sodio bajo, osmolalidad plasmática baja, orina concentrada y sodio urinario alto, que toma ISRS y/o tiazidas.",

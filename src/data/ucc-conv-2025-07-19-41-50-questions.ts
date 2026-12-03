@@ -17,7 +17,9 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Solicitar una Tomografía por Emisión de Positrones (PET-CT) con FDG para estadificación regional y caracterización metabólica previa a la intervención tisular."
+        text: "Realizar una broncoscopia flexible con lavado broncoalveolar para citología, difiriendo técnicas invasivas transtorácicas.",
+        distractorProfile: "low_yield_diagnostic_tool",
+        incorrectFeedback: "La broncoscopia flexible convencional sin navegación electromagnética falla en alcanzar la inmensa mayoría de nódulos periféricos, generando falsos negativos que retrasan la atención."
       },
       {
         id: "B",
@@ -36,13 +38,11 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Realizar una broncoscopia flexible con lavado broncoalveolar para citología, difiriendo técnicas invasivas transtorácicas.",
-        distractorProfile: "low_yield_diagnostic_tool",
-        incorrectFeedback: "La broncoscopia flexible convencional sin navegación electromagnética falla en alcanzar la inmensa mayoría de nódulos periféricos, generando falsos negativos que retrasan la atención."
+        text: "Solicitar una Tomografía por Emisión de Positrones (PET-CT) con FDG para estadificación regional y caracterización metabólica previa a la intervención tisular."
       }
     ],
-    correctOptionId: "A",
-    explanation: "El paciente presenta un Nódulo Pulmonar Solitario (NPS) con características de alto riesgo de malignidad (tamaño >8 mm, espiculado, retracción pleural, paciente añoso, fumador pesado). La probabilidad pretest de cáncer supera el 65%. Según las directrices para nódulos sólidos > 8 mm de alto riesgo, la conducta mandatoria es la evaluación metabólica y de estadificación ganglionar mediante PET-CT antes de proceder a una biopsia (o resección quirúrgica directa si el PET es captante). El PET-CT es vital para descartar enfermedad metastásica oculta o compromiso ganglionar mediastínico (N2/N3) no visible en la TC simple, lo cual cambiaría radicalmente el enfoque de quirúrgico curativo a oncológico sistémico.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** En oncología torácica, Colega, \"nunca cortes sin iluminar primero\". Aunque el nódulo grita cáncer (16 mm, espiculado), someter al paciente a una lobectomía inmediata (Opción B) es un error gravísimo si no sabes si el tumor ya sembró micrometástasis en los ganglios paratraqueales. Si operas y el ganglio sale positivo, operaste en vano y sometiste al paciente a morbilidad sin beneficio curativo. El PET-CT te traza el mapa de guerra. La broncoscopia sola (Opción D) tiene un rendimiento diagnóstico paupérrimo (<30%) para nódulos periféricos menores a 2 cm.",
+    correctOptionId: "D",
+    explanation: "El paciente presenta un Nódulo Pulmonar Solitario (NPS) con características de alto riesgo de malignidad (tamaño >8 mm, espiculado, retracción pleural, paciente añoso, fumador pesado). La probabilidad pretest de cáncer supera el 65%. Según las directrices para nódulos sólidos > 8 mm de alto riesgo, la conducta mandatoria es la evaluación metabólica y de estadificación ganglionar mediante PET-CT antes de proceder a una biopsia (o resección quirúrgica directa si el PET es captante). El PET-CT es vital para descartar enfermedad metastásica oculta o compromiso ganglionar mediastínico (N2/N3) no visible en la TC simple, lo cual cambiaría radicalmente el enfoque de quirúrgico curativo a oncológico sistémico.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** En oncología torácica, Colega, \"nunca cortes sin iluminar primero\". Aunque el nódulo grita cáncer (16 mm, espiculado), someter al paciente a una lobectomía inmediata (Opción B) es un error gravísimo si no sabes si el tumor ya sembró micrometástasis en los ganglios paratraqueales. Si operas y el ganglio sale positivo, operaste en vano y sometiste al paciente a morbilidad sin beneficio curativo. El PET-CT te traza el mapa de guerra. La broncoscopia sola (Opción A) tiene un rendimiento diagnóstico paupérrimo (<30%) para nódulos periféricos menores a 2 cm.",
     keyPoints: [
       "Nódulo pulmonar sólido mayor a 8 mm con factores radiológicos de alto riesgo (espiculado, lóbulo superior, no calcificado).",
       "Paciente con factores demográficos de riesgo (tabaquismo, edad > 50 años).",
@@ -70,7 +70,9 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "B",
         label: "B",
-        text: "Síndrome de Enterocolitis Inducida por Proteínas de los Alimentos (FPIES); el fármaco de elección es el Ondansetrón intravenoso."
+        text: "Sepsis fulminante de origen entérico; requiere administración empírica de Ceftriaxona.",
+        distractorProfile: "sepsis_mimic_trap",
+        incorrectFeedback: "La sepsis es el principal diagnóstico diferencial, pero la relación temporal estricta (1-4h) con la introducción de un alimento específico (arroz) en un lactante previamente perfecto sin fiebre apunta a una reacción inmune entérica aguda."
       },
       {
         id: "C",
@@ -82,12 +84,10 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Sepsis fulminante de origen entérico; requiere administración empírica de Ceftriaxona.",
-        distractorProfile: "sepsis_mimic_trap",
-        incorrectFeedback: "La sepsis es el principal diagnóstico diferencial, pero la relación temporal estricta (1-4h) con la introducción de un alimento específico (arroz) en un lactante previamente perfecto sin fiebre apunta a una reacción inmune entérica aguda."
+        text: "Síndrome de Enterocolitis Inducida por Proteínas de los Alimentos (FPIES); el fármaco de elección es el Ondansetrón intravenoso."
       }
     ],
-    correctOptionId: "B",
+    correctOptionId: "D",
     explanation: "El paciente cursa con un Síndrome de Enterocolitis Inducida por Proteínas de los Alimentos (FPIES, por sus siglas en inglés), una alergia alimentaria **no mediada por IgE** (mediada por células T). La presentación aguda patognomónica es hiperaguda y brutal: vómitos profusos, letargia profunda, palidez y choque hipotensivo (en el 15-20% de los casos) que inicia estrictamente de 1 a 4 horas tras la ingesta del alimento agresor (clásicamente leche de vaca, soya o cereales como el arroz o la avena en la fase de ablactación). La clave clínica es la AUSENCIA de síntomas cutáneos (urticaria) o respiratorios, diferenciándolo de la anafilaxia típica. El manejo de urgencia exige reanimación hídrica intensiva y el uso de **Ondansetrón** IV (antagonista 5-HT3), el cual ejerce un efecto casi milagroso al detener los vómitos y revertir la cascada neuroentérica que sostiene el choque.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** El FPIES es el \"gran simulador de la sepsis\" en urgencias pediátricas. El residente novato ve un bebé pálido, hipotenso y letárgico e inicia el protocolo de sepsis con punción lumbar y antibióticos. El residente astuto interroga: \"¿qué comió hace dos horas?\". Si es arroz, avena o fórmula nueva, y no tiene ronchas, es FPIES. La trampa (Opción A) es pensar que toda reacción alérgica severa es anafilaxia. En el FPIES no hay IgE, no hay histamina libre, por lo que la Epinefrina y los corticoides no sirven para detener el mecanismo de base; el secreto está en bloquear la serotonina intestinal masiva con Ondansetrón.",
     keyPoints: [
       "Lactante que inicia alimentación complementaria (típicamente arroz o avena).",
@@ -200,14 +200,14 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Cardioversión eléctrica sincronizada (iniciando a 100 Joules)."
+        text: "Desfibrilación eléctrica no sincronizada de alta energía (200 Joules bifásicos o 360 monofásicos).",
+        distractorProfile: "wrong_electrical_mode",
+        incorrectFeedback: "La desfibrilación NO sincronizada se reserva estrictamente para pacientes en parada cardíaca (Fibrilación Ventricular o TV sin pulso). En la TV monomórfica con pulso, un choque no sincronizado corre el altísimo riesgo de generar un fenómeno R sobre T y matar al paciente."
       },
       {
         id: "B",
         label: "B",
-        text: "Desfibrilación eléctrica no sincronizada de alta energía (200 Joules bifásicos o 360 monofásicos).",
-        distractorProfile: "wrong_electrical_mode",
-        incorrectFeedback: "La desfibrilación NO sincronizada se reserva estrictamente para pacientes en parada cardíaca (Fibrilación Ventricular o TV sin pulso). En la TV monomórfica con pulso, un choque no sincronizado corre el altísimo riesgo de generar un fenómeno R sobre T y matar al paciente."
+        text: "Cardioversión eléctrica sincronizada (iniciando a 100 Joules)."
       },
       {
         id: "C",
@@ -224,8 +224,8 @@ export const UCC_CONV_2025_07_19_41_50_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "La Adenosina es útil solo en taquicardias de QRS ancho regulares si el paciente está ESTABLE y el QRS es monomórfico, para desenmascarar taquicardias supraventriculares aberrantes. En choque, la adenosina es fútil y peligrosa."
       }
     ],
-    correctOptionId: "A",
-    explanation: "La paciente presenta una Taquicardia Ventricular (TV) Monomórfica, evidenciada por la taquicardia regular de QRS ancho en el contexto de una cardiopatía isquémica estructural previa. La decisión clínica pivote en las taquicardias radica en el estado de perfusión del paciente. Al presentar PA 85/55 mmHg (hipotensión), opresión torácica, síncope previo y alteración del sensorio (obnubilada), cumple los criterios estrictos de INESTABILIDAD HEMODINÁMICA. El protocolo de Soporte Vital Cardiovascular Avanzado (ACLS) dicta que cualquier taquicardia (ancha o estrecha) que cause inestabilidad debe tratarse con Cardioversión Eléctrica Sincronizada inmediata (el desfibrilador debe buscar la onda R para entregar el choque y no caer en el período vulnerable de la onda T, lo cual causaría fibrilación ventricular).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Regla inquebrantable de urgencias, Colega: paciente inestable por arritmia = electricidad. La amiodarona (Opción C) o la procainamida son excelentes para la Taquicardia Ventricular, pero SOLO si el paciente está estable (te saluda, presión normal, buena perfusión). Si pasas amiodarona a esta mujer que ya tiene 85 de sistólica, el efecto vasodilatador intrínseco de la infusión la pondrá en parada cardíaca. La desfibrilación no sincronizada (Opción B) solo se reserva para ritmos sin pulso (FV o TV sin pulso) o taquicardias polimórficas irregulares donde la máquina no logra leer la onda R.",
+    correctOptionId: "B",
+    explanation: "La paciente presenta una Taquicardia Ventricular (TV) Monomórfica, evidenciada por la taquicardia regular de QRS ancho en el contexto de una cardiopatía isquémica estructural previa. La decisión clínica pivote en las taquicardias radica en el estado de perfusión del paciente. Al presentar PA 85/55 mmHg (hipotensión), opresión torácica, síncope previo y alteración del sensorio (obnubilada), cumple los criterios estrictos de INESTABILIDAD HEMODINÁMICA. El protocolo de Soporte Vital Cardiovascular Avanzado (ACLS) dicta que cualquier taquicardia (ancha o estrecha) que cause inestabilidad debe tratarse con Cardioversión Eléctrica Sincronizada inmediata (el desfibrilador debe buscar la onda R para entregar el choque y no caer en el período vulnerable de la onda T, lo cual causaría fibrilación ventricular).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Regla inquebrantable de urgencias, Colega: paciente inestable por arritmia = electricidad. La amiodarona (Opción C) o la procainamida son excelentes para la Taquicardia Ventricular, pero SOLO si el paciente está estable (te saluda, presión normal, buena perfusión). Si pasas amiodarona a esta mujer que ya tiene 85 de sistólica, el efecto vasodilatador intrínseco de la infusión la pondrá en parada cardíaca. La desfibrilación no sincronizada (Opción A) solo se reserva para ritmos sin pulso (FV o TV sin pulso) o taquicardias polimórficas irregulares donde la máquina no logra leer la onda R.",
     keyPoints: [
       "Paciente con taquicardia sintomática (QRS ancho o estrecho).",
       "Signos de inestabilidad: Hipotensión, alteración aguda del sensorio, signos de choque, dolor isquémico o falla cardíaca aguda.",
