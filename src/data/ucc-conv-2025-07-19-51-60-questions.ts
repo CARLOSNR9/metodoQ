@@ -373,53 +373,7 @@ export const UCC_CONV_2025_07_19_51_60_QUESTIONS: TrainingQuestion[] = [
       "Nefritis Intersticial Aguda. El tratamiento primario es suspender la droga causante y administrar esteroides sistémicos tempranos.",
       "Tema: Lesión Renal Aguda / Nefritis Intersticial."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica de nefrología clínica porque evalúa la capacidad de identificar una etiología alérgica/inmunológica como causa de falla renal aguda.
-
-La clave no es asumir que todo riñón que falla en un anciano hipertenso es por daño crónico o isquémico.
-La clave es:
-Fiebre + Rash + Eosinofilia + Falla Renal reciente = Nefritis Intersticial Aguda (NIA).
-
-¿Qué está ocurriendo realmente?
-El paciente presenta:
-• Hombre de 70 años medicado crónicamente.
-• Aumento reciente de dosis de Alopurinol (gatillo clásico de NIA).
-• Lesión Renal Aguda severa (Creatinina sube de 1.5 a 3.8 mg/dL).
-• Clínica alérgica sistémica: Fiebre y exantema prurítico.
-• Laboratorio muy sugestivo: Eosinofilia periférica masiva (12%) y eosinofiluria.
-
-¿Por qué la opción B es la respuesta correcta?
-El cuadro es la tríada de oro (fiebre, rash, eosinofilia) de una reacción inmuno-alérgica renal. El Alopurinol es uno de los principales culpables de la Nefritis Intersticial Aguda mediada por linfocitos T. Identificarla es crucial, ya que el tratamiento no es dar líquidos (como en isquemia), sino suspender la droga inmediatamente y administrar esteroides sistémicos para evitar la diálisis.
-
-¿Por qué fallan las otras opciones?
-• Necrosis Tubular Aguda isquémica (A): La NTA isquémica cursa con cilindros "granulosos oscuros color barro" en la orina, pero NUNCA genera fiebre primaria, rash pruriginoso ni eosinofilia periférica o urinaria.
-• Síndrome de DRESS (C): El alopurinol puede causar DRESS, y en ese caso el daño renal también es una nefritis intersticial. Pero el DRESS suele comprometer otros órganos (hígado, adenopatías, pulmón), y lo que descarta esta opción es la microangiopatía trombótica: no hay esquizocitos ni trombocitopenia.
-• Nefropatía aguda por cristales de ácido úrico (D): Ocurre en Síndrome de Lisis Tumoral por destrucción masiva de células cancerígenas (Ej. quimioterapia en linfomas), no por alopurinol. De hecho, el alopurinol *previene* esta complicación bloqueando la síntesis de ácido úrico.
-
-¿Cuál es la trampa del examen?
-Muchos estudiantes ven un anciano deshidratado o polimedicado y asumen inmediatamente NTA (Necrosis Tubular Aguda) por hipoperfusión.
-Pero el dato decisivo es:
-Un sedimento urinario con eosinófilos (Hansel positivo) y un cuadro tipo alergia sistémica obligan a pensar en el intersticio renal inflamado por drogas.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Paciente desarrolla LRA tras iniciar Alopurinol, AINEs, IBPs (Omeprazol) o Antibióticos (Betalactámicos).
-2. Buscar signos de hipersensibilidad (Fiebre, Exantema).
-3. Solicitar Hemograma (Eosinofilia) y Sedimento Urinario (Eosinofiluria).
-4. Diagnosticar Nefritis Intersticial Aguda Inmuno-alérgica.
-5. Suspender el fármaco inmediatamente e iniciar Prednisona.
-
-Perlas de examen
-✅ Fármaco nuevo + Falla renal + Rash/Fiebre = Nefritis Intersticial Aguda.
-✅ Alopurinol, Omeprazol, AINEs y Penicilinas son los gatillos más preguntados.
-✅ La eosinofiluria (tinción de Hansel) apoya el diagnóstico, pero no es sensible ni específica: si es negativa no descarta la NIA.
-✅ El riñón de la NIA es de tamaño normal o grande por el edema inflamatorio, no está encogido.
-
-Referencias
-• Harrison's Principles of Internal Medicine: Acute Kidney Injury.
-• KDIGO Clinical Practice Guideline for Acute Kidney Injury.
-• UpToDate: Clinical manifestations and diagnosis of acute interstitial nephritis.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la nefritis intersticial aguda por fármacos.\n\nLa clave no es la necrosis tubular.\nLa clave es:\nFármaco nuevo + fiebre + exantema + eosinofilia + falla renal con cilindros leucocitarios y eosinofiluria = nefritis intersticial aguda alérgica.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 70 años, ERC 3b.\n- Aumento de alopurinol hace 2 semanas.\n- Fiebre.\n- Exantema.\n- Creatinina de 1,5 a 3,8.\n- Eosinofilia 12 %.\n- Cilindros leucocitarios.\n- Eosinofiluria.\n\nEsto corresponde a:\nNefritis intersticial aguda por alopurinol.\n\nRecordemos la enfermedad:\n• Fármacos: betalactámicos, AINE, IBP, alopurinol.\n• Tríada: fiebre, exantema, eosinofilia (pocas veces completa).\n• Suspender el fármaco.\n• Corticoide si no mejora.\n• Biopsia confirma.\n• Alopurinol: ajustar dosis en ERC.\n\nPor lo tanto:\nNefritis intersticial.\n\n¿Por qué la opción B es la respuesta correcta?\nEncaja todo.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no explica eosinofilia ni cilindros leucocitarios.\n- Opción C: no hay microangiopatía.\n- Opción D: el alopurinol baja el ácido úrico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Fiebre = deshidratación.\"\nPero el examen exige priorizar:\nEl fármaco.\nEl dato decisivo es:\nEosinofiluria.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Fármaco.\n2. Sedimento.\n3. Suspender.\n4. Corticoide.\n5. Biopsia si duda.\n\nPerlas de examen\n✅ Eosinofilia.\n✅ Cilindros leucocitarios.\n✅ Suspender.\n✅ Corticoide.\n✅ Alopurinol.\n\nReferencias\n• Perazella MA, Markowitz GS. Drug-induced acute interstitial nephritis. Nat Rev Nephrol (2010).\n• Brenner y Rector. El riñón.\n• KDIGO Clinical Practice Guideline for AKI (2012)."
   },
   {
     id: "ucc-conv-2025-07-19-59",
@@ -466,52 +420,7 @@ Referencias
       "Falla fagocítica por Enfermedad Granulomatosa Crónica. Se diagnostica mediante la prueba del estallido respiratorio con Dihidrorrodamina (DHR) 123.",
       "Tema: Inmunodeficiencias Primarias Pediátricas."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica de inmunodeficiencias porque evalúa la capacidad de reconocer un defecto fagocítico específico basándose en el tipo de infecciones (abscesos y hongos) y el microorganismo aislado.
-
-La clave no es perderse en el mar de las inmunodeficiencias combinadas severas.
-La clave es:
-Abscesos recurrentes + Staphylococcus/Aspergillus + Inmunidad humoral y celular conservada = Falla en el estallido respiratorio de los neutrófilos.
-
-¿Qué está ocurriendo realmente?
-El paciente presenta:
-• Lactante masculino de 14 meses de edad.
-• Abscesos subcutáneos profundos y recurrentes por Staphylococcus aureus meticilino-sensible.
-• Neumonía severa previa por Aspergillus fumigatus y antecedente de onfalitis.
-• Niveles de linfocitos (T, B, NK) y anticuerpos (IgG, IgA, IgM) totalmente normales.
-
-¿Por qué la opción A es la respuesta correcta?
-El cuadro es patognomónico de la Enfermedad Granulomatosa Crónica (EGC), un defecto de la enzima NADPH oxidasa de los fagocitos. Las células ingieren al patógeno, pero no pueden destruirlo con oxígeno reactivo ("estallido respiratorio"), predisponiendo a bacterias y hongos catalasa-positivos. Para confirmar que los neutrófilos están "disparando salvas en blanco", la prueba diagnóstica de elección es la Dihidrorrodamina (DHR) 123 por citometría de flujo.
-
-¿Por qué fallan las otras opciones?
-• Pruebas de hipersensibilidad retardada (Cándida/PPD) (B): Evalúan linfocitos T. Un defecto aquí (como SCID o DiGeorge) cursaría con candidiasis mucocutánea pertinaz o infecciones virales sistémicas, no abscesos estafilocócicos. Además, sus niveles de células T están documentados como normales.
-• Complemento total CH50 y C5-C9 (C): Las fallas de complemento, particularmente del complejo de ataque a la membrana, predisponen a bacteriemias y meningitis fulminantes casi exclusivamente por Neisseria, no a granulomas fúngicos por Aspergillus.
-• Búsqueda de cuerpos de Howell-Jolly (D): Indica asplenia (ausencia anatómica o funcional del bazo). La asplenia predispone a sepsis por bacterias encapsuladas (Neumococo, Meningococo, Haemophilus), no al desarrollo de múltiples abscesos profundos.
-
-¿Cuál es la trampa del examen?
-Muchos estudiantes se abruman con las inmunodeficiencias primarias y asumen que cualquier infección severa repetitiva indica un fallo en anticuerpos o linfocitos T.
-Pero el dato decisivo es:
-Infecciones en forma de ABSCESOS de pus y la presencia de Aspergillus o S. aureus en un niño con "laboratorios inmunológicos" normales obligan a estudiar a los fagocitos.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta para las inmunodeficiencias es:
-1. Infecciones virales y fúngicas superficiales desde el nacimiento = Falla de Linfocitos T.
-2. Neumonías o meningitis bacterianas a partir de los 6 meses = Falla de Linfocitos B (Anticuerpos).
-3. Bacteriemias fulminantes por Neisseria = Falla del Complemento tardío.
-4. Abscesos de piel/pulmón por S. aureus o Aspergillus = Falla Fagocítica (Enfermedad Granulomatosa Crónica).
-5. Diagnóstico de EGC = DHR 123 por citometría de flujo.
-
-Perlas de examen
-✅ EGC = Falla de NADPH oxidasa = Incapacidad de producir estallido respiratorio.
-✅ Microorganismos catalasa-positivos (S. aureus, Aspergillus, Burkholderia, Serratia, Nocardia) son su talón de Aquiles.
-✅ Prueba de NBT (Azul de nitroazul tetrazolio) es la antigua; la DHR 123 es el Gold Standard moderno.
-✅ Un niño con EGC tiene "anticuerpos de sobra", el problema está en los neutrófilos.
-
-Referencias
-• Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology.
-• Nelson Textbook of Pediatrics: Primary Immunodeficiency Diseases.
-• UpToDate: Chronic granulomatous disease: Pathogenesis, clinical manifestations, and diagnosis.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de inmunología porque evalúa la enfermedad granulomatosa crónica.\n\nLa clave no es el complemento.\nLa clave es:\nAbscesos recurrentes por S. aureus + Aspergillus + inmunoglobulinas y linfocitos normales = defecto del fagocito: enfermedad granulomatosa crónica; prueba de dihidrorrodamina (DHR).\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 14 meses.\n- Abscesos por S. aureus.\n- Neumonía por Aspergillus.\n- Onfalitis.\n- Linfocitos e inmunoglobulinas normales.\n\nEsto corresponde a:\nEnfermedad granulomatosa crónica.\n\nRecordemos la enfermedad:\n• Defecto de NADPH oxidasa.\n• Gérmenes catalasa positivos: S. aureus, Aspergillus, Serratia, Burkholderia, Nocardia.\n• DHR: estándar actual.\n• Profilaxis: TMP-SMX, itraconazol, interferón gamma.\n• Trasplante.\n\nPor lo tanto:\nDHR.\n\n¿Por qué la opción A es la respuesta correcta?\nMide el estallido respiratorio.\n\n¿Por qué fallan las otras opciones?\n- Opción B: evalúa células T.\n- Opción C: el complemento da Neisseria.\n- Opción D: asplenia da encapsulados.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Infecciones = inmunoglobulinas.\"\nPero el examen exige priorizar:\nEl tipo de germen.\nEl dato decisivo es:\nAspergillus con S. aureus.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Patrón.\n2. DHR.\n3. Genética.\n4. Profilaxis.\n5. Trasplante.\n\nPerlas de examen\n✅ DHR.\n✅ Catalasa positivos.\n✅ Aspergillus.\n✅ NADPH.\n✅ Itraconazol.\n\nReferencias\n• IUIS Classification of Inborn Errors of Immunity (2022).\n• Nelson. Tratado de pediatría.\n• Stiehm's Immune Deficiencies."
   },
   {
     id: "ucc-conv-2025-07-19-60",
@@ -557,56 +466,7 @@ Referencias
       "Regla de oro: Todo Incidentaloma Suprarrenal debe estudiarse hormonalmente (Cushing y Feocromocitoma por protocolo básico; Aldosterona solo si hay HTA o hipokalemia). La biopsia es la última y rara opción.",
       "Tema: Endocrinología / Incidentaloma Suprarrenal."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica porque evalúa el abordaje diagnóstico obligatorio de todo tumor adrenal mayor a 1 cm.
-
-La clave no es ignorar el tumor por ser asintomático.
-La clave es:
-Excluir hipercortisolismo autónomo (Cushing subclínico) y feocromocitoma obligatoriamente antes de cualquier procedimiento.
-
-¿Qué está ocurriendo realmente?
-La paciente presenta:
-• Masa suprarrenal descubierta incidentalmente (incidentaloma).
-• Apariencia benigna en TAC (8 Unidades Hounsfield indican contenido graso típico de adenoma).
-• Asintomática y normotensa (PA 118/72 mmHg).
-• Sin datos de hipokalemia o síndrome de Cushing clínico.
-
-¿Por qué la opción B es la respuesta correcta?
-Todo incidentaloma adrenal requiere descartar hipercortisolismo (Test de supresión con dexametasona) y feocromocitoma (Metanefrinas), independiente de los síntomas, ya que un porcentaje produce hormonas de forma silente.
-
-¿Por qué NO vigilancia expectante?
-El incidentaloma suprarrenal tiene dos preguntas vitales: "¿Es cáncer?" y "¿Produce hormonas?". La TAC responde la primera (es benigno por sus <10 HU), pero la segunda te obliga a evaluar la funcionalidad hormonal para evitar infartos u osteoporosis silentes.
-
-¿Por qué NO medición de Aldosterona-Renina (ARR)?
-El tamizaje para hiperaldosteronismo primario (Síndrome de Conn) solo se exige si la paciente asocia Hipertensión Arterial o Hipokalemia. Si es normotensa, se puede obviar de forma segura.
-
-¿Por qué NO biopsia percutánea?
-NUNCA ordenes una biopsia en un tumor suprarrenal sin antes descartar feocromocitoma. La aguja apretará el tumor y, si resulta ser un feocromocitoma, disparará una tormenta de catecolaminas causando crisis hipertensiva fatal en el tomógrafo.
-
-¿Cuál es la trampa de examen?
-Muchos estudiantes asumen que si un tumor radiológicamente benigno no da síntomas, el manejo es simplemente observarlo.
-Pero el dato decisivo es:
-Una lesión benigna grasa puede ser endocrinológicamente activa (Cushing subclínico) y debe descartarse su funcionalidad.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Identificar el incidentaloma suprarrenal.
-2. Evaluar riesgo de malignidad por imagen (Tamaño >4 cm o atenuación >10 HU sugieren malignidad).
-3. Solicitar cribado hormonal BÁSICO OBLIGATORIO: Dexametasona 1 mg y metanefrinas.
-4. Solicitar cribado EXTENDIDO (ARR) solo si hay HTA o hipokalemia.
-5. Evitar la biopsia a menos que haya sospecha fuerte de metástasis y se haya descartado feocromocitoma.
-
-Perlas de examen
-✅ Incidentaloma adrenal = Medir siempre Dexametasona 1 mg y Metanefrinas.
-✅ Atenuación < 10 HU en TAC simple = Adenoma benigno (rico en lípidos).
-✅ Nunca realizar biopsia suprarrenal sin descartar feocromocitoma.
-✅ Aldosterona solo se evalúa si hay HTA o hipokalemia.
-
-Referencias
-• Endocrine Society Clinical Practice Guidelines on the Management of Adrenal Incidentalomas.
-• European Society of Endocrinology (ESE) Guidelines.
-• Harrison's Principles of Internal Medicine.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de endocrinología porque evalúa el incidentaloma suprarrenal.\n\nLa clave no es la biopsia.\nLa clave es:\nTodo incidentaloma suprarrenal requiere descartar hipercortisolismo (supresión con 1 mg de dexametasona); las metanefrinas se piden según la imagen (guías clásicas: en todos).\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 48 años.\n- Masa suprarrenal de 3,8 cm.\n- 8 UH (rica en grasa, sugiere adenoma).\n- Asintomática.\n- Normotensa.\n- Sin hipokalemia.\n\nEsto corresponde a:\nIncidentaloma suprarrenal.\n\nRecordemos el abordaje:\n• Imagen: menos de 10 UH sugiere adenoma.\n• Dexametasona 1 mg: todos.\n• Metanefrinas: guías clásicas en todos; guía europea 2023 solo si más de 10 UH.\n• Aldosterona-renina: si hay hipertensión o hipokalemia.\n• Biopsia: casi nunca; riesgo si es feocromocitoma.\n• Cirugía: funcionante o mayor de 4 cm con imagen sospechosa.\n\nPor lo tanto:\nSupresión con dexametasona y metanefrinas.\n\n¿Por qué la opción B es la respuesta correcta?\nEs el estudio hormonal básico.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no se biopsia.\n- Opción C: la paciente es normotensa.\n- Opción D: siempre se evalúa función.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Asintomática = no estudiar.\"\nPero el examen exige priorizar:\nLa función hormonal.\nEl dato decisivo es:\nIncidentaloma.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Imagen.\n2. Dexametasona.\n3. Metanefrinas.\n4. Aldosterona si aplica.\n5. Seguimiento o cirugía.\n\nPerlas de examen\n✅ Dexametasona 1 mg.\n✅ Menos de 10 UH.\n✅ Sin biopsia.\n✅ Metanefrinas.\n✅ Mayor de 4 cm.\n\nReferencias\n• ESE/ENSAT Guideline on Adrenal Incidentaloma (2023).\n• AACE/AAES Medical Guidelines for Adrenal Incidentalomas (2009).\n• Williams. Tratado de endocrinología."
   }
 ];
 
