@@ -17,7 +17,7 @@ export const UCC_CONV_2025_07_19_61_70_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Administrar Ceftriaxona + Vancomicina a dosis meningeas debido a la alta celularidad en el líquido.",
+        text: "Administrar Ceftriaxona + Vancomicina a dosis meníngeas debido a la alta celularidad en el líquido.",
         distractorProfile: "bacterial_algorithm_misapplied",
         incorrectFeedback: "El perfil del LCR es claramente viral (pleocitosis linfocítica con glucosa normal); los antibióticos bactericidas no tienen acción sobre la encefalitis herpética y omitir el Aciclovir aumenta la mortalidad por encima del 70%."
       },
