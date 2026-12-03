@@ -121,7 +121,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Los expuestos al tabaco tienen 8.5 veces más probabilidad de ser casos que los no expuestos, comparados mediante odds.",
+        text: "No hay asociación porque el intervalo de confianza es amplio.",
+        distractorProfile: "ic_amplio_sin_asociacion",
+        incorrectFeedback:
+          "El IC 95% no incluye 1 (4.2–17.1), por lo que la asociación es estadísticamente significativa.",
       },
       {
         id: "B",
@@ -134,10 +137,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "No hay asociación porque el intervalo de confianza es amplio.",
-        distractorProfile: "ic_amplio_sin_asociacion",
-        incorrectFeedback:
-          "El IC 95% no incluye 1 (4.2–17.1), por lo que la asociación es estadísticamente significativa.",
+        text: "Los expuestos al tabaco tienen 8.5 veces más probabilidad de ser casos que los no expuestos, comparados mediante odds.",
       },
       {
         id: "D",
@@ -148,7 +148,7 @@ Referencias
           "El OR mide asociación; la causalidad requiere criterios adicionales (temporalidad, consistencia, etc.).",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "C",
     explanation:
       "En un **estudio de casos y controles** se parte de la enfermedad (casos con cáncer de pulmón y controles sin él) y se mira hacia atrás la exposición. Por eso no se puede calcular la incidencia ni el riesgo relativo: la medida de asociación es el **odds ratio (OR)**.\n\nInterpretación:\n- **OR de 8,5**: las odds de haber fumado son 8,5 veces mayores en los casos que en los controles. Como el cáncer de pulmón es raro, el OR se aproxima al riesgo relativo: los fumadores tienen unas 8,5 veces más riesgo.\n- **IC 95 % de 4,2 a 17,1**: **no incluye el 1**, así que la asociación es estadísticamente significativa. Que sea amplio solo indica menos precisión.\n- **Asociación no es causalidad**: para hablar de causa se necesitan otros criterios (Bradford Hill: temporalidad, fuerza, gradiente dosis-respuesta, consistencia, plausibilidad).\n\n**TRAMPA DEL EXAMEN:** Leer el OR como un porcentaje de riesgo absoluto. El OR es una medida relativa: compara grupos, no dice qué porcentaje de fumadores enfermará.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ante un OR, mire si el intervalo de confianza toca el 1. Si no lo toca, la asociación es significativa. Pero recuerde: un estudio de casos y controles muestra asociación, no prueba causa.",
     keyPoints: [
@@ -180,12 +180,12 @@ Recordemos qué mide el OR en casos y controles:
 Por lo tanto:
 El OR = 8.5 expresa cuántas veces más probables son las odds de exposición al tabaco entre los casos frente a los controles; el IC que excluye 1 confirma significancia estadística, pero no equivale a un riesgo absoluto ni demuestra causalidad por sí solo.
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción C es la respuesta correcta?
 Interpreta el OR como lo que realmente es: una comparación de odds de exposición entre casos y controles, sin convertirlo en riesgo absoluto ni en prueba definitiva de causa-efecto.
 
 ¿Por qué fallan las otras opciones?
 Opción B (8.5% de los fumadores...): confunde el OR con una incidencia o riesgo absoluto; el OR no da información directa sobre el riesgo absoluto individual, especialmente en casos y controles donde no se puede calcular incidencia.
-Opción C (no hay asociación por IC amplio): el IC 95% (4.2-17.1) no incluye 1, por lo que sí hay significancia estadística, aunque el intervalo sea amplio (indica menor precisión, no ausencia de asociación).
+Opción A (no hay asociación por IC amplio): el IC 95% (4.2-17.1) no incluye 1, por lo que sí hay significancia estadística, aunque el intervalo sea amplio (indica menor precisión, no ausencia de asociación).
 Opción D (el OR demuestra causalidad definitiva): la asociación estadística es un paso necesario pero no suficiente para causalidad; se requieren criterios adicionales (temporalidad, consistencia, plausibilidad biológica, relación dosis-respuesta).
 
 ¿Cuál es la trampa del examen?
@@ -228,7 +228,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "RAR = 3%; RR = 0.4 (reducción relativa del 60%).",
+        text: "RAR = 2%; RR = 0.6.",
+        distractorProfile: "rar_solo_riesgo_tratamiento",
+        incorrectFeedback:
+          "RAR es la diferencia absoluta entre grupos (5% − 2% = 3%), no el riesgo del tratamiento solo.",
       },
       {
         id: "B",
@@ -249,14 +252,11 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "RAR = 2%; RR = 0.6.",
-        distractorProfile: "rar_solo_riesgo_tratamiento",
-        incorrectFeedback:
-          "RAR es la diferencia absoluta entre grupos (5% − 2% = 3%), no el riesgo del tratamiento solo.",
+        text: "RAR = 3%; RR = 0.4 (reducción relativa del 60%).",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa las medidas de efecto.\n\nLa clave no es confundir absoluto con relativo.\nLa clave es:\nRAR = riesgo control − riesgo tratamiento = 5 % − 2 % = 3 %; RR = 2 % / 5 % = 0,4 (reducción relativa del 60 %).\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Riesgo en tratamiento: 2 %.\n- Riesgo en placebo: 5 %.\n\nEsto corresponde a:\nCálculo de RAR, RR y RRR.\n\nRecordemos las fórmulas:\n• RAR = Rc − Rt.\n• RR = Rt / Rc.\n• RRR = 1 − RR (o RAR / Rc).\n• NNT = 1 / RAR.\n• RR menor de 1: protector.\n\nPor lo tanto:\nRAR 3 %, RR 0,4, RRR 60 %.\n\n¿Por qué la opción A es la respuesta correcta?\nLos cálculos son correctos.\n\n¿Por qué fallan las otras opciones?\n- Opción B: confunde RRR con RAR e invierte el RR.\n- Opción C: RR invertido.\n- Opción D: valores errados.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"60 % de reducción = RAR.\"\nPero el examen exige priorizar:\nLa diferencia absoluta.\nEl dato decisivo es:\n5 − 2 = 3.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar riesgos.\n2. RAR.\n3. RR.\n4. RRR.\n5. NNT.\n\nPerlas de examen\n✅ RAR = resta.\n✅ RR = división.\n✅ RRR = 1 − RR.\n✅ NNT = 1/RAR.\n✅ RR menor de 1 protege.\n\nReferencias\n• Gordis L. Epidemiología.\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).\n• Hernández-Ávila M. Epidemiología: diseño y análisis de estudios.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa las medidas de efecto.\n\nLa clave no es confundir absoluto con relativo.\nLa clave es:\nRAR = riesgo control − riesgo tratamiento = 5 % − 2 % = 3 %; RR = 2 % / 5 % = 0,4 (reducción relativa del 60 %).\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Riesgo en tratamiento: 2 %.\n- Riesgo en placebo: 5 %.\n\nEsto corresponde a:\nCálculo de RAR, RR y RRR.\n\nRecordemos las fórmulas:\n• RAR = Rc − Rt.\n• RR = Rt / Rc.\n• RRR = 1 − RR (o RAR / Rc).\n• NNT = 1 / RAR.\n• RR menor de 1: protector.\n\nPor lo tanto:\nRAR 3 %, RR 0,4, RRR 60 %.\n\n¿Por qué la opción D es la respuesta correcta?\nLos cálculos son correctos.\n\n¿Por qué fallan las otras opciones?\n- Opción A: valores errados.\n- Opción B: confunde RRR con RAR e invierte el RR.\n- Opción C: RR invertido.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"60 % de reducción = RAR.\"\nPero el examen exige priorizar:\nLa diferencia absoluta.\nEl dato decisivo es:\n5 − 2 = 3.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar riesgos.\n2. RAR.\n3. RR.\n4. RRR.\n5. NNT.\n\nPerlas de examen\n✅ RAR = resta.\n✅ RR = división.\n✅ RRR = 1 − RR.\n✅ NNT = 1/RAR.\n✅ RR menor de 1 protege.\n\nReferencias\n• Gordis L. Epidemiología.\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).\n• Hernández-Ávila M. Epidemiología: diseño y análisis de estudios.",
+    correctOptionId: "D",
     explanation:
       "Las medidas de efecto de un ensayo se calculan a partir del riesgo en cada grupo:\n- **Riesgo en tratamiento (Rt)** = 2 % y **riesgo en control (Rc)** = 5 %.\n- **Reducción absoluta del riesgo (RAR)** = Rc − Rt = 5 % − 2 % = **3 %**.\n- **Riesgo relativo (RR)** = Rt / Rc = 0,02 / 0,05 = **0,4**: los tratados tienen el 40 % del riesgo de los no tratados.\n- **Reducción relativa del riesgo (RRR)** = 1 − RR = **60 %** (o RAR / Rc = 3 / 5).\n- **NNT** = 1 / RAR = 1 / 0,03 ≈ **33** pacientes tratados para evitar un infarto.\n\nLa RAR y el NNT dicen cuánto beneficio real obtiene el paciente; la RRR suena más impresionante (60 %) aunque el beneficio absoluto sea pequeño.\n\n**TRAMPA DEL EXAMEN:** Invertir el riesgo relativo (dividir control entre tratamiento y obtener 2,5) o confundir la reducción relativa (60 %) con la absoluta (3 %).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el riesgo relativo es siempre \"tratados sobre controles\". Si es menor de 1, el tratamiento protege. Y para saber cuánto ayuda de verdad, mire la RAR y el NNT, no la reducción relativa.",
     keyPoints: [
@@ -328,15 +328,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "El VPP será bajo (~16%) porque, aunque la especificidad es alta, la baja prevalencia genera muchos falsos positivos relativos.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "El VPP será ~99% porque la sensibilidad de la prueba es 99%.",
         distractorProfile: "vpp_igual_sensibilidad",
         incorrectFeedback:
           "El VPP depende de sensibilidad, especificidad y prevalencia; no es igual a la sensibilidad.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "El VPP será bajo (~16%) porque, aunque la especificidad es alta, la baja prevalencia genera muchos falsos positivos relativos.",
       },
       {
         id: "C",
@@ -355,8 +355,8 @@ Referencias
           "El VPP no es igual a la prevalencia; debe calcularse con sensibilidad y especificidad (Bayes).",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa el valor predictivo positivo.\n\nLa clave no es la sensibilidad.\nLa clave es:\nCon prevalencia baja, aun una prueba muy buena tiene VPP bajo por los falsos positivos: aquí cerca del 16 %.\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Sensibilidad 99 %.\n- Especificidad 95 %.\n- Prevalencia 1 %.\n\nEsto corresponde a:\nEfecto de la prevalencia sobre el VPP.\n\nRecordemos el cálculo (10.000 personas):\n• Enfermos: 100; verdaderos positivos: 99.\n• Sanos: 9.900; falsos positivos: 5 % = 495.\n• VPP = 99 / (99 + 495) ≈ 16,7 %.\n• Sensibilidad y especificidad no cambian con la prevalencia; los valores predictivos sí.\n\nPor lo tanto:\nEl VPP es bajo.\n\n¿Por qué la opción A es la respuesta correcta?\nExplica el efecto de la prevalencia.\n\n¿Por qué fallan las otras opciones?\n- Opción B: confunde VPP con sensibilidad.\n- Opción C: confunde VPP con especificidad.\n- Opción D: cálculo errado.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Prueba de 99 % = resultado positivo es 99 % seguro.\"\nPero el examen exige priorizar:\nLa prevalencia.\nEl dato decisivo es:\nPrevalencia del 1 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Tabla 2x2.\n2. Verdaderos positivos.\n3. Falsos positivos.\n4. VPP.\n5. Confirmar.\n\nPerlas de examen\n✅ VPP depende de prevalencia.\n✅ Baja prevalencia: VPP bajo.\n✅ Confirmatoria.\n✅ Tabla 2x2.\n✅ Sensibilidad fija.\n\nReferencias\n• Gordis L. Epidemiología.\n• Fletcher RH, Fletcher SW. Epidemiología clínica.\n• Sackett DL, et al. Evidence-Based Medicine.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa el valor predictivo positivo.\n\nLa clave no es la sensibilidad.\nLa clave es:\nCon prevalencia baja, aun una prueba muy buena tiene VPP bajo por los falsos positivos: aquí cerca del 16 %.\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Sensibilidad 99 %.\n- Especificidad 95 %.\n- Prevalencia 1 %.\n\nEsto corresponde a:\nEfecto de la prevalencia sobre el VPP.\n\nRecordemos el cálculo (10.000 personas):\n• Enfermos: 100; verdaderos positivos: 99.\n• Sanos: 9.900; falsos positivos: 5 % = 495.\n• VPP = 99 / (99 + 495) ≈ 16,7 %.\n• Sensibilidad y especificidad no cambian con la prevalencia; los valores predictivos sí.\n\nPor lo tanto:\nEl VPP es bajo.\n\n¿Por qué la opción B es la respuesta correcta?\nExplica el efecto de la prevalencia.\n\n¿Por qué fallan las otras opciones?\n- Opción A: confunde VPP con sensibilidad.\n- Opción C: confunde VPP con especificidad.\n- Opción D: cálculo errado.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Prueba de 99 % = resultado positivo es 99 % seguro.\"\nPero el examen exige priorizar:\nLa prevalencia.\nEl dato decisivo es:\nPrevalencia del 1 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Tabla 2x2.\n2. Verdaderos positivos.\n3. Falsos positivos.\n4. VPP.\n5. Confirmar.\n\nPerlas de examen\n✅ VPP depende de prevalencia.\n✅ Baja prevalencia: VPP bajo.\n✅ Confirmatoria.\n✅ Tabla 2x2.\n✅ Sensibilidad fija.\n\nReferencias\n• Gordis L. Epidemiología.\n• Fletcher RH, Fletcher SW. Epidemiología clínica.\n• Sackett DL, et al. Evidence-Based Medicine.",
+    correctOptionId: "B",
     explanation:
       "El **valor predictivo positivo (VPP)** es la probabilidad de que una persona con prueba positiva realmente tenga la enfermedad. A diferencia de la sensibilidad y la especificidad, **depende de la prevalencia**.\n\nCálculo con 10.000 personas y prevalencia de 1%:\n- Enfermos: 100. Con sensibilidad de 99%, salen positivos 99 (verdaderos positivos).\n- Sanos: 9.900. Con especificidad de 95%, salen negativos 9.405 y positivos 495 (falsos positivos).\n- VPP = 99 / (99 + 495) = 99 / 594 ≈ **16,7%**.\n\nEs decir, de cada 6 personas con resultado positivo, solo 1 tiene VIH. Por eso toda prueba de tamizaje positiva en población de baja prevalencia necesita una prueba confirmatoria.\n\n**TRAMPA DEL EXAMEN:** Confundir el VPP con la sensibilidad (99%) o con la especificidad (95%). Son cosas distintas: la sensibilidad y la especificidad son propiedades de la prueba; el VPP depende además de cuántos enfermos hay en la población.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., cuando la enfermedad es rara, hasta una prueba muy buena da más falsos positivos que verdaderos. Haga siempre la tabla de 2 × 2 con un número redondo de personas: en un minuto tiene el VPP y no se deja engañar por los porcentajes de la prueba.",
     keyPoints: [
@@ -378,7 +378,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Punto A, porque en tamizaje se prioriza alta sensibilidad para minimizar falsos negativos.",
+        text: "Cualquier punto es equivalente si el área bajo la curva ROC es la misma.",
+        distractorProfile: "auc_unico_criterio",
+        incorrectFeedback:
+          "Misma AUC no implica mismo rendimiento clínico; el punto de corte define sensibilidad/especificidad según objetivo (tamizaje vs confirmación).",
       },
       {
         id: "B",
@@ -391,10 +394,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Cualquier punto es equivalente si el área bajo la curva ROC es la misma.",
-        distractorProfile: "auc_unico_criterio",
-        incorrectFeedback:
-          "Misma AUC no implica mismo rendimiento clínico; el punto de corte define sensibilidad/especificidad según objetivo (tamizaje vs confirmación).",
+        text: "Punto A, porque en tamizaje se prioriza alta sensibilidad para minimizar falsos negativos.",
       },
       {
         id: "D",
@@ -405,8 +405,8 @@ Referencias
           "Ninguna prueba real alcanza perfección; el tamizaje busca sensibilidad alta aceptando más falsos positivos confirmables.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los puntos de corte.\n\nLa clave no es la especificidad en el tamizaje.\nLa clave es:\nEn tamizaje se prioriza la sensibilidad (pocos falsos negativos); los positivos se confirman después con una prueba más específica.\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Punto A: sensibilidad 98 %, especificidad 70 %.\n- Punto B: sensibilidad 75 %, especificidad 95 %.\n- Objetivo: tamizaje.\n\nEsto corresponde a:\nElección del punto de corte.\n\nRecordemos el principio:\n• Tamizaje: sensible (SnNout: negativo descarta).\n• Confirmación: específica (SpPin: positivo confirma).\n• Curva ROC: compromiso entre ambas.\n• Mover el corte cambia ambas.\n\nPor lo tanto:\nSe elige el punto A.\n\n¿Por qué la opción A es la respuesta correcta?\nAplica el principio.\n\n¿Por qué fallan las otras opciones?\n- Opción B: invierte el principio.\n- Opción C: el punto sí importa.\n- Opción D: irreal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Especificidad alta = mejor prueba.\"\nPero el examen exige priorizar:\nEl objetivo.\nEl dato decisivo es:\nTamizaje poblacional.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Objetivo.\n2. Tamizaje: sensible.\n3. Confirmación: específica.\n4. ROC.\n5. Combinar pruebas.\n\nPerlas de examen\n✅ SnNout.\n✅ SpPin.\n✅ Tamizaje sensible.\n✅ Confirmación específica.\n✅ ROC.\n\nReferencias\n• Gordis L. Epidemiología.\n• Fletcher RH, Fletcher SW. Epidemiología clínica.\n• Wilson JMG, Jungner G. Principles and practice of screening for disease. OMS (1968).",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los puntos de corte.\n\nLa clave no es la especificidad en el tamizaje.\nLa clave es:\nEn tamizaje se prioriza la sensibilidad (pocos falsos negativos); los positivos se confirman después con una prueba más específica.\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Punto A: sensibilidad 98 %, especificidad 70 %.\n- Punto B: sensibilidad 75 %, especificidad 95 %.\n- Objetivo: tamizaje.\n\nEsto corresponde a:\nElección del punto de corte.\n\nRecordemos el principio:\n• Tamizaje: sensible (SnNout: negativo descarta).\n• Confirmación: específica (SpPin: positivo confirma).\n• Curva ROC: compromiso entre ambas.\n• Mover el corte cambia ambas.\n\nPor lo tanto:\nSe elige el punto A.\n\n¿Por qué la opción C es la respuesta correcta?\nAplica el principio.\n\n¿Por qué fallan las otras opciones?\n- Opción A: el punto sí importa.\n- Opción B: invierte el principio.\n- Opción D: irreal.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Especificidad alta = mejor prueba.\"\nPero el examen exige priorizar:\nEl objetivo.\nEl dato decisivo es:\nTamizaje poblacional.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Objetivo.\n2. Tamizaje: sensible.\n3. Confirmación: específica.\n4. ROC.\n5. Combinar pruebas.\n\nPerlas de examen\n✅ SnNout.\n✅ SpPin.\n✅ Tamizaje sensible.\n✅ Confirmación específica.\n✅ ROC.\n\nReferencias\n• Gordis L. Epidemiología.\n• Fletcher RH, Fletcher SW. Epidemiología clínica.\n• Wilson JMG, Jungner G. Principles and practice of screening for disease. OMS (1968).",
+    correctOptionId: "C",
     explanation:
       "En **tamizaje poblacional** el objetivo es no dejar escapar enfermos. Por eso se prioriza la **sensibilidad**: una prueba muy sensible tiene pocos falsos negativos, y un resultado negativo descarta la enfermedad con confianza (regla **SnNout**: sensibilidad alta, negativo descarta).\n\nEl punto A (sensibilidad 98%, especificidad 70%) detecta casi a todos los diabéticos. El costo es que da más falsos positivos, pero esos se filtran con una prueba confirmatoria (glucosa en ayunas repetida, HbA1c o curva de tolerancia).\n\nEl punto B (especificidad 95%) es mejor para **confirmar**: un resultado positivo con alta especificidad casi asegura la enfermedad (regla **SpPin**: especificidad alta, positivo confirma). Pero en tamizaje dejaría sin detectar a 1 de cada 4 diabéticos.\n\n**TRAMPA DEL EXAMEN:** Pensar que la mejor prueba es siempre la más específica, o que dos puntos con la misma área bajo la curva ROC son equivalentes. El punto de corte se elige según el objetivo: tamizar o confirmar.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., para tamizar use una red de huecos pequeños (alta sensibilidad), aunque atrape algunos peces que no buscaba. Después, a esos peces los revisa uno por uno con una prueba confirmatoria de alta especificidad.",
     keyPoints: [
@@ -428,7 +428,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Permite controlar los factores de confusión mediante la asignación aleatoria de la intervención.",
+        text: "Elimina el sesgo de memoria porque siempre es retrospectivo.",
+        distractorProfile: "eca_retrospectivo",
+        incorrectFeedback:
+          "Los ECA son prospectivos, no retrospectivos: se asigna la intervención y luego se sigue a los participantes. El sesgo de memoria es típico de los estudios de casos y controles.",
       },
       {
         id: "B",
@@ -449,13 +452,10 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Elimina el sesgo de memoria porque siempre es retrospectivo.",
-        distractorProfile: "eca_retrospectivo",
-        incorrectFeedback:
-          "Los ECA son prospectivos, no retrospectivos: se asigna la intervención y luego se sigue a los participantes. El sesgo de memoria es típico de los estudios de casos y controles.",
+        text: "Permite controlar los factores de confusión mediante la asignación aleatoria de la intervención.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation:
       "En un estudio de cohorte observacional el investigador no decide quién recibe la intervención: los pacientes que la reciben pueden ser distintos (más jóvenes, menos enfermos, con más acceso a salud), y esas diferencias confunden el resultado. En un ensayo clínico aleatorizado el azar decide quién recibe la intervención y quién el control, así que los grupos quedan parecidos en las variables conocidas y también en las desconocidas. Por eso la diferencia en los resultados se puede atribuir a la intervención: esa es la principal ventaja del ECA.",
     keyPoints: [
@@ -485,13 +485,13 @@ Recordemos ECA vs. cohorte observacional:
 Por lo tanto:
 La principal ventaja del ECA es controlar la confusión mediante la aleatorización, permitiendo una inferencia causal más robusta que un estudio de cohorte observacional.
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción D es la respuesta correcta?
 Identifica correctamente que la aleatorización distribuye de forma equitativa los factores de confusión (medidos y no medidos) entre los grupos comparados, lo que constituye la fortaleza metodológica central del ECA.
 
 ¿Por qué fallan las otras opciones?
 Opción B (requiere menos participantes): los ECA suelen requerir muestras grandes calculadas por poder estadístico y son costosos y prolongados; no son el diseño con menor tamaño muestral.
 Opción C (garantiza el mejor tratamiento a todos): en un ECA los participantes se asignan a intervención o control/placebo precisamente porque no se sabe de antemano cuál es superior; no hay garantía de recibir el "mejor" tratamiento.
-Opción D (elimina sesgo de memoria porque es retrospectivo): los ECA son diseños prospectivos, no retrospectivos; el control de la confusión se logra por aleatorización, no por evitar el recall bias (propio de diseños retrospectivos como casos y controles).
+Opción A (elimina sesgo de memoria porque es retrospectivo): los ECA son diseños prospectivos, no retrospectivos; el control de la confusión se logra por aleatorización, no por evitar el recall bias (propio de diseños retrospectivos como casos y controles).
 
 ¿Cuál es la trampa del examen?
 Muchos estudiantes asocian "ECA = mejor diseño" con ventajas genéricas (menor muestra, mejor tratamiento garantizado) sin identificar el mecanismo real de su superioridad.
@@ -637,15 +637,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Confusión por tabaquismo; se aborda estratificando o ajustando por consumo de tabaco en el análisis.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "Sesgo de selección; se aborda aumentando el tamaño muestral únicamente.",
         distractorProfile: "tamano_muestral_confusion",
         incorrectFeedback:
           "El tabaco es un factor de confusión porque se asocia con exposición y desenlace; aumentar n no elimina confusión.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "Confusión por tabaquismo; se aborda estratificando o ajustando por consumo de tabaco en el análisis.",
       },
       {
         id: "C",
@@ -664,8 +664,8 @@ Referencias
           "Las cohortes observacionales siguen susceptibles a confusión si no se ajusta por covariables.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la confusión.\n\nLa clave no es aumentar la muestra.\nLa clave es:\nEl tabaquismo se asocia a la exposición (sílice) y al desenlace pulmonar sin estar en la vía causal = confusor: se controla estratificando o ajustando.\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Cohorte prospectiva.\n- Expuestos a sílice.\n- Más fumadores entre expuestos.\n\nEsto corresponde a:\nConfusión por tabaquismo.\n\nRecordemos la confusión:\n• Asociada a la exposición.\n• Asociada al desenlace.\n• No está en la vía causal.\n• Diseño: aleatorizar, restringir, parear.\n• Análisis: estratificar, ajustar (multivariado).\n\nPor lo tanto:\nSe ajusta por tabaco.\n\n¿Por qué la opción A es la respuesta correcta?\nNombra y corrige la amenaza.\n\n¿Por qué fallan las otras opciones?\n- Opción B: más muestra no quita confusión.\n- Opción C: no es sesgo de información.\n- Opción D: las cohortes sí tienen confusión.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cohorte prospectiva = sin sesgos.\"\nPero el examen exige priorizar:\nLa tercera variable.\nEl dato decisivo es:\nFumaban más.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la variable.\n2. Verificar asociaciones.\n3. Estratificar.\n4. Ajustar.\n5. Interpretar.\n\nPerlas de examen\n✅ Confusión.\n✅ Estratificar.\n✅ Ajustar.\n✅ Aleatorizar.\n✅ No es vía causal.\n\nReferencias\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.\n• Szklo M, Nieto FJ. Epidemiología intermedia.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la confusión.\n\nLa clave no es aumentar la muestra.\nLa clave es:\nEl tabaquismo se asocia a la exposición (sílice) y al desenlace pulmonar sin estar en la vía causal = confusor: se controla estratificando o ajustando.\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Cohorte prospectiva.\n- Expuestos a sílice.\n- Más fumadores entre expuestos.\n\nEsto corresponde a:\nConfusión por tabaquismo.\n\nRecordemos la confusión:\n• Asociada a la exposición.\n• Asociada al desenlace.\n• No está en la vía causal.\n• Diseño: aleatorizar, restringir, parear.\n• Análisis: estratificar, ajustar (multivariado).\n\nPor lo tanto:\nSe ajusta por tabaco.\n\n¿Por qué la opción B es la respuesta correcta?\nNombra y corrige la amenaza.\n\n¿Por qué fallan las otras opciones?\n- Opción A: más muestra no quita confusión.\n- Opción C: no es sesgo de información.\n- Opción D: las cohortes sí tienen confusión.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Cohorte prospectiva = sin sesgos.\"\nPero el examen exige priorizar:\nLa tercera variable.\nEl dato decisivo es:\nFumaban más.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la variable.\n2. Verificar asociaciones.\n3. Estratificar.\n4. Ajustar.\n5. Interpretar.\n\nPerlas de examen\n✅ Confusión.\n✅ Estratificar.\n✅ Ajustar.\n✅ Aleatorizar.\n✅ No es vía causal.\n\nReferencias\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.\n• Szklo M, Nieto FJ. Epidemiología intermedia.",
+    correctOptionId: "B",
     explanation:
       "El **tabaquismo** es un **factor de confusión** en la relación entre sílice y silicosis, porque cumple las tres condiciones:\n1. Se asocia con la **exposición** (los expuestos a sílice fuman más).\n2. Es un factor de riesgo del **desenlace** (daña el pulmón).\n3. **No está en la vía causal** entre la sílice y la silicosis.\n\nSi no se controla, parte del exceso de enfermedad atribuido a la sílice puede deberse en realidad al tabaco.\n\nLa confusión se controla:\n- **En el diseño**: aleatorización (en ensayos), **restricción** (solo no fumadores) o **pareamiento** por tabaquismo.\n- **En el análisis**: **estratificación** (fumadores y no fumadores por separado) o **regresión multivariable** ajustando por tabaco.\n\nAumentar el tamaño de la muestra mejora la precisión, pero **no elimina** la confusión ni otros sesgos.\n\n**TRAMPA DEL EXAMEN:** Pensar que, por ser una cohorte prospectiva, el estudio está libre de confusión. Solo la aleatorización reparte por igual los factores de confusión conocidos y desconocidos.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., un confusor va de la mano con la exposición y también causa la enfermedad. Se combate en el diseño (restringir, parear) o en el análisis (estratificar, ajustar), nunca solo con más pacientes.",
     keyPoints: [
@@ -687,7 +687,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Hay heterogeneidad clínica/metodológica sustancial; explorar fuentes (subgrupos, calidad, dosis) y considerar no presentar un efecto combinado único sin análisis de sensibilidad.",
+        text: "Descartar todos los estudios porque I² alto invalida necesariamente cada ensayo individual.",
+        distractorProfile: "invalidar_estudios_individuales",
+        incorrectFeedback:
+          "I² alto indica variabilidad entre estudios, no invalida automáticamente cada ensayo.",
       },
       {
         id: "B",
@@ -700,10 +703,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Descartar todos los estudios porque I² alto invalida necesariamente cada ensayo individual.",
-        distractorProfile: "invalidar_estudios_individuales",
-        incorrectFeedback:
-          "I² alto indica variabilidad entre estudios, no invalida automáticamente cada ensayo.",
+        text: "Hay heterogeneidad clínica/metodológica sustancial; explorar fuentes (subgrupos, calidad, dosis) y considerar no presentar un efecto combinado único sin análisis de sensibilidad.",
       },
       {
         id: "D",
@@ -714,8 +714,8 @@ Referencias
           "Heterogeneidad sugiere que el efecto varía entre subpoblaciones o diseños, no ausencia universal de efecto.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la heterogeneidad en metaanálisis.\n\nLa clave no es ignorar la heterogeneidad.\nLa clave es:\nI² mayor del 75 % = heterogeneidad alta: explorar las fuentes (subgrupos, calidad, dosis) y ser prudente con el efecto combinado.\n\n¿Qué está ocurriendo realmente?\nEl metaanálisis presenta:\n- 12 ensayos.\n- Beneficio global.\n- I² de 78 %.\n- Intervalos poco superpuestos.\n\nEsto corresponde a:\nHeterogeneidad sustancial.\n\nRecordemos el I²:\n• 25 %: baja.\n• 50 %: moderada.\n• 75 %: alta.\n• Explorar: subgrupos, metarregresión, sensibilidad.\n• Modelo de efectos aleatorios.\n\nPor lo tanto:\nSe exploran las fuentes.\n\n¿Por qué la opción A es la respuesta correcta?\nEs la conducta metodológica.\n\n¿Por qué fallan las otras opciones?\n- Opción B: ignora el problema.\n- Opción C: no invalida cada estudio.\n- Opción D: conclusión excesiva.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Significativo = concluyente.\"\nPero el examen exige priorizar:\nLa consistencia.\nEl dato decisivo es:\nI² de 78 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Medir I².\n2. Buscar causas.\n3. Subgrupos.\n4. Sensibilidad.\n5. Interpretar con cautela.\n\nPerlas de examen\n✅ I² mayor de 75 %.\n✅ Explorar.\n✅ Efectos aleatorios.\n✅ Subgrupos.\n✅ Cautela.\n\nReferencias\n• Higgins JPT, et al. Measuring inconsistency in meta-analyses. BMJ (2003).\n• Cochrane Handbook for Systematic Reviews of Interventions (versión 6).\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la heterogeneidad en metaanálisis.\n\nLa clave no es ignorar la heterogeneidad.\nLa clave es:\nI² mayor del 75 % = heterogeneidad alta: explorar las fuentes (subgrupos, calidad, dosis) y ser prudente con el efecto combinado.\n\n¿Qué está ocurriendo realmente?\nEl metaanálisis presenta:\n- 12 ensayos.\n- Beneficio global.\n- I² de 78 %.\n- Intervalos poco superpuestos.\n\nEsto corresponde a:\nHeterogeneidad sustancial.\n\nRecordemos el I²:\n• 25 %: baja.\n• 50 %: moderada.\n• 75 %: alta.\n• Explorar: subgrupos, metarregresión, sensibilidad.\n• Modelo de efectos aleatorios.\n\nPor lo tanto:\nSe exploran las fuentes.\n\n¿Por qué la opción C es la respuesta correcta?\nEs la conducta metodológica.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no invalida cada estudio.\n- Opción B: ignora el problema.\n- Opción D: conclusión excesiva.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Significativo = concluyente.\"\nPero el examen exige priorizar:\nLa consistencia.\nEl dato decisivo es:\nI² de 78 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Medir I².\n2. Buscar causas.\n3. Subgrupos.\n4. Sensibilidad.\n5. Interpretar con cautela.\n\nPerlas de examen\n✅ I² mayor de 75 %.\n✅ Explorar.\n✅ Efectos aleatorios.\n✅ Subgrupos.\n✅ Cautela.\n\nReferencias\n• Higgins JPT, et al. Measuring inconsistency in meta-analyses. BMJ (2003).\n• Cochrane Handbook for Systematic Reviews of Interventions (versión 6).\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).",
+    correctOptionId: "C",
     explanation:
       "El **I² mide qué porcentaje de la variabilidad entre los estudios se debe a diferencias reales y no al azar**. Como referencia: 25% es baja, 50% moderada y más de 75% alta. Un I² de 78% con p < 0,001 indica **heterogeneidad alta**: los estudios no están midiendo el mismo efecto.\n\nAnte esto, no se debe presentar un único efecto combinado como si fuera la verdad. Lo correcto es **explorar de dónde viene la heterogeneidad**: análisis por subgrupos (tipo de paciente, dosis, duración), meta-regresión, calidad metodológica de los estudios y análisis de sensibilidad (excluir estudios atípicos). Si se combinan, debe usarse un modelo de efectos aleatorios y explicarse la limitación.\n\nLa heterogeneidad no significa que el fármaco no funcione ni que los ensayos sean inválidos: puede indicar que funciona en unos subgrupos y no en otros.\n\n**TRAMPA DEL EXAMEN:** Quedarse con que el resultado global es estadísticamente significativo e ignorar el I². Un efecto combinado de estudios muy distintos puede ser engañoso.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., un metaanálisis es como sacar el promedio de las notas de varios cursos: si unos sacaron 1 y otros 5, el promedio de 3 no describe a nadie. Con un I² alto, primero averigüe por qué los estudios dan resultados tan distintos.",
     keyPoints: [
@@ -737,7 +737,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Sesgo de selección: la muestra no representa la población general (personas más saludables/conscientes), subestimando la asociación.",
+        text: "Sesgo de publicación porque solo se publican estudios negativos.",
+        distractorProfile: "publicacion_estudio_unico",
+        incorrectFeedback:
+          "Sesgo de publicación afecta revisiones sistemáticas, no explica un diseño de reclutamiento sesgado en un estudio.",
       },
       {
         id: "B",
@@ -758,14 +761,11 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Sesgo de publicación porque solo se publican estudios negativos.",
-        distractorProfile: "publicacion_estudio_unico",
-        incorrectFeedback:
-          "Sesgo de publicación afecta revisiones sistemáticas, no explica un diseño de reclutamiento sesgado en un estudio.",
+        text: "Sesgo de selección: la muestra no representa la población general (personas más saludables/conscientes), subestimando la asociación.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa el sesgo de selección.\n\nLa clave no es la confusión.\nLa clave es:\nReclutar en un gimnasio de barrio alto = muestra no representativa (sesgo de selección) que subestima la asociación.\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Reclutamiento en gimnasio.\n- Población de alto nivel.\n- Asociación más baja que en estudios poblacionales.\n\nEsto corresponde a:\nSesgo de selección.\n\nRecordemos los sesgos:\n• Selección: cómo se eligen los participantes.\n• Información: cómo se miden los datos.\n• Confusión: tercera variable.\n• Ejemplos de selección: voluntario sano, Berkson, pérdidas.\n\nPor lo tanto:\nEs sesgo de selección.\n\n¿Por qué la opción A es la respuesta correcta?\nIdentifica el sesgo.\n\n¿Por qué fallan las otras opciones?\n- Opción B: no hay encuesta telefónica.\n- Opción C: no hay datos de edad.\n- Opción D: no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Resultado distinto = confusión.\"\nPero el examen exige priorizar:\nLa forma de reclutar.\nEl dato decisivo es:\nGimnasio de barrio alto.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Fuente de participantes.\n2. Representatividad.\n3. Dirección del sesgo.\n4. Corrección en diseño.\n5. Validez externa.\n\nPerlas de examen\n✅ Selección.\n✅ Voluntario sano.\n✅ Representatividad.\n✅ Diseño.\n✅ Subestima.\n\nReferencias\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.\n• Sackett DL. Bias in analytic research. J Chronic Dis (1979).",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa el sesgo de selección.\n\nLa clave no es la confusión.\nLa clave es:\nReclutar en un gimnasio de barrio alto = muestra no representativa (sesgo de selección) que subestima la asociación.\n\n¿Qué está ocurriendo realmente?\nEl estudio presenta:\n- Reclutamiento en gimnasio.\n- Población de alto nivel.\n- Asociación más baja que en estudios poblacionales.\n\nEsto corresponde a:\nSesgo de selección.\n\nRecordemos los sesgos:\n• Selección: cómo se eligen los participantes.\n• Información: cómo se miden los datos.\n• Confusión: tercera variable.\n• Ejemplos de selección: voluntario sano, Berkson, pérdidas.\n\nPor lo tanto:\nEs sesgo de selección.\n\n¿Por qué la opción D es la respuesta correcta?\nIdentifica el sesgo.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no corresponde.\n- Opción B: no hay encuesta telefónica.\n- Opción C: no hay datos de edad.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Resultado distinto = confusión.\"\nPero el examen exige priorizar:\nLa forma de reclutar.\nEl dato decisivo es:\nGimnasio de barrio alto.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Fuente de participantes.\n2. Representatividad.\n3. Dirección del sesgo.\n4. Corrección en diseño.\n5. Validez externa.\n\nPerlas de examen\n✅ Selección.\n✅ Voluntario sano.\n✅ Representatividad.\n✅ Diseño.\n✅ Subestima.\n\nReferencias\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.\n• Sackett DL. Bias in analytic research. J Chronic Dis (1979).",
+    correctOptionId: "D",
     explanation:
       "El **sesgo de selección** ocurre cuando la forma de reclutar a los participantes hace que la muestra no represente a la población de interés, y eso distorsiona la asociación.\n\nAquí se reclutó mediante un anuncio en un **gimnasio de barrio alto**: los participantes son más activos, con mejor nivel socioeconómico, mejor acceso a salud y hábitos más saludables. En ellos, la obesidad y la diabetes son menos frecuentes y menos graves, y la relación entre ambas se ve **más débil** que en la población general. El resultado: **subestimación** de la asociación.\n\nDiferencias con otros sesgos:\n- **Sesgo de información**: error al **medir** la exposición o el desenlace (por ejemplo, autorreporte del peso).\n- **Confusión**: una tercera variable que distorsiona la relación.\n- **Sesgo de publicación**: afecta a las revisiones, porque los estudios con resultados negativos se publican menos.\n\n**TRAMPA DEL EXAMEN:** Pensar en un sesgo de medición. El problema no es cómo se midió, sino a quién se incluyó.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., cuando el problema está en quién entra al estudio, es sesgo de selección. Si recluta en un gimnasio, va a encontrar gente más sana que la población general.",
     keyPoints: [
@@ -837,15 +837,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Los criterios de Hill apoyan relación causal probable; la fuerza de asociación, temporalidad, dosis-respuesta y plausibilidad biológica convergen.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "No puede haber causalidad porque mesotelioma es raro.",
         distractorProfile: "rareza_impide_causalidad",
         incorrectFeedback:
           "La rareza del desenlace no impide causalidad; de hecho refuerza la especificidad de la asociación con asbesto.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "Los criterios de Hill apoyan relación causal probable; la fuerza de asociación, temporalidad, dosis-respuesta y plausibilidad biológica convergen.",
       },
       {
         id: "C",
@@ -864,8 +864,8 @@ Referencias
           "El tabaco no explica la especificidad mesotelioma-asbesto; múltiples líneas de evidencia sustentan causalidad.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los criterios de Hill.\n\nLa clave no es exigir un ensayo clínico.\nLa clave es:\nFuerza, temporalidad, dosis-respuesta y plausibilidad convergen = causalidad probable (asbesto y mesotelioma).\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Asociación fuerte.\n- Gradiente dosis-respuesta.\n- Temporalidad.\n- Plausibilidad biológica.\n- Enfermedad rara en no expuestos.\n\nEsto corresponde a:\nEvaluación de causalidad.\n\nRecordemos los criterios de Hill:\n• Fuerza.\n• Consistencia.\n• Especificidad.\n• Temporalidad (el único indispensable).\n• Gradiente biológico.\n• Plausibilidad.\n• Coherencia.\n• Experimento.\n• Analogía.\n\nPor lo tanto:\nHay causalidad probable.\n\n¿Por qué la opción A es la respuesta correcta?\nAplica los criterios.\n\n¿Por qué fallan las otras opciones?\n- Opción B: rareza no impide causalidad.\n- Opción C: no se puede aleatorizar una exposición dañina.\n- Opción D: sin fundamento.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo un ensayo prueba causa.\"\nPero el examen exige priorizar:\nLos criterios.\nEl dato decisivo es:\nDosis-respuesta y temporalidad.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Asociación.\n2. Descartar sesgos.\n3. Temporalidad.\n4. Criterios.\n5. Juicio.\n\nPerlas de examen\n✅ Temporalidad indispensable.\n✅ Dosis-respuesta.\n✅ Fuerza.\n✅ Asbesto.\n✅ Sin ensayo.\n\nReferencias\n• Hill AB. The environment and disease: association or causation? Proc R Soc Med (1965).\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los criterios de Hill.\n\nLa clave no es exigir un ensayo clínico.\nLa clave es:\nFuerza, temporalidad, dosis-respuesta y plausibilidad convergen = causalidad probable (asbesto y mesotelioma).\n\n¿Qué está ocurriendo realmente?\nEl escenario presenta:\n- Asociación fuerte.\n- Gradiente dosis-respuesta.\n- Temporalidad.\n- Plausibilidad biológica.\n- Enfermedad rara en no expuestos.\n\nEsto corresponde a:\nEvaluación de causalidad.\n\nRecordemos los criterios de Hill:\n• Fuerza.\n• Consistencia.\n• Especificidad.\n• Temporalidad (el único indispensable).\n• Gradiente biológico.\n• Plausibilidad.\n• Coherencia.\n• Experimento.\n• Analogía.\n\nPor lo tanto:\nHay causalidad probable.\n\n¿Por qué la opción B es la respuesta correcta?\nAplica los criterios.\n\n¿Por qué fallan las otras opciones?\n- Opción A: rareza no impide causalidad.\n- Opción C: no se puede aleatorizar una exposición dañina.\n- Opción D: sin fundamento.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Solo un ensayo prueba causa.\"\nPero el examen exige priorizar:\nLos criterios.\nEl dato decisivo es:\nDosis-respuesta y temporalidad.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Asociación.\n2. Descartar sesgos.\n3. Temporalidad.\n4. Criterios.\n5. Juicio.\n\nPerlas de examen\n✅ Temporalidad indispensable.\n✅ Dosis-respuesta.\n✅ Fuerza.\n✅ Asbesto.\n✅ Sin ensayo.\n\nReferencias\n• Hill AB. The environment and disease: association or causation? Proc R Soc Med (1965).\n• Rothman KJ, Greenland S, Lash TL. Modern Epidemiology.\n• Gordis L. Epidemiología.",
+    correctOptionId: "B",
     explanation:
       "Los **criterios de Bradford Hill** ayudan a juzgar si una asociación observacional es causal:\n- **Fuerza** de la asociación.\n- **Consistencia** entre estudios.\n- **Especificidad** (una exposición, un efecto).\n- **Temporalidad**: la exposición precede al efecto (el único criterio indispensable).\n- **Gradiente biológico** (dosis-respuesta).\n- **Plausibilidad** biológica y **coherencia** con lo conocido.\n- **Evidencia experimental** y **analogía**.\n\nLa relación entre **asbesto y mesotelioma** cumple casi todos: asociación muy fuerte, temporalidad, dosis-respuesta, mecanismo biológico y gran especificidad (el mesotelioma es raro en no expuestos). Por eso se acepta como **causal**, aunque nunca se haya hecho un ensayo clínico: sería antiético exponer personas a un carcinógeno.\n\n**TRAMPA DEL EXAMEN:** Pensar que la causalidad solo se demuestra con un ensayo aleatorizado. Para exposiciones dañinas, la causalidad se establece con estudios observacionales consistentes que cumplen los criterios de Hill.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., nadie va a aleatorizar personas a respirar asbesto. Cuando la asociación es fuerte, la exposición va primero, hay dosis-respuesta y un mecanismo, se acepta la causa sin ensayo clínico.",
     keyPoints: [
@@ -887,7 +887,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Establecer una definición de caso (clínica y/o confirmación laboratorial) y contar casos que la cumplan.",
+        text: "Publicar conclusiones sobre el agente causal antes de recolectar datos.",
+        distractorProfile: "conclusion_antes_datos",
+        incorrectFeedback:
+          "Sin definición de caso y recolección sistemática, las conclusiones serían especulativas.",
       },
       {
         id: "B",
@@ -900,10 +903,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Publicar conclusiones sobre el agente causal antes de recolectar datos.",
-        distractorProfile: "conclusion_antes_datos",
-        incorrectFeedback:
-          "Sin definición de caso y recolección sistemática, las conclusiones serían especulativas.",
+        text: "Establecer una definición de caso (clínica y/o confirmación laboratorial) y contar casos que la cumplan.",
       },
       {
         id: "D",
@@ -914,8 +914,8 @@ Referencias
           "La encuesta de exposición viene después de definir casos y confirmar el brote; incluir todos los casos definidos.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la investigación de brotes.\n\nLa clave no son los antibióticos masivos.\nLa clave es:\nEn un brote, tras confirmar su existencia, se establece una definición de caso y se cuentan los casos.\n\n¿Qué está ocurriendo realmente?\nLa situación presenta:\n- 15 casos de diarrea y fiebre.\n- 72 horas.\n- Almuerzo comunitario.\n\nEsto corresponde a:\nInvestigación de brote.\n\nRecordemos los pasos:\n• Confirmar el brote y el diagnóstico.\n• Definición de caso.\n• Búsqueda y conteo.\n• Tiempo, lugar y persona (curva epidémica).\n• Hipótesis y estudio analítico.\n• Control y comunicación.\n\nPor lo tanto:\nSe define el caso.\n\n¿Por qué la opción A es la respuesta correcta?\nEs el paso metodológico.\n\n¿Por qué fallan las otras opciones?\n- Opción B: sin fundamento.\n- Opción C: antes de los datos.\n- Opción D: muestra sesgada.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Primero tratar a todos.\"\nPero el examen exige priorizar:\nLa metodología.\nEl dato decisivo es:\nBrote en investigación.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Definir caso.\n3. Contar.\n4. Describir.\n5. Controlar.\n\nPerlas de examen\n✅ Definición de caso.\n✅ Curva epidémica.\n✅ Tiempo, lugar, persona.\n✅ Hipótesis.\n✅ Control.\n\nReferencias\n• CDC: Principles of Epidemiology in Public Health Practice (3.ª ed.).\n• Instituto Nacional de Salud de Colombia: Protocolo de enfermedad transmitida por alimentos.\n• Gordis L. Epidemiología.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la investigación de brotes.\n\nLa clave no son los antibióticos masivos.\nLa clave es:\nEn un brote, tras confirmar su existencia, se establece una definición de caso y se cuentan los casos.\n\n¿Qué está ocurriendo realmente?\nLa situación presenta:\n- 15 casos de diarrea y fiebre.\n- 72 horas.\n- Almuerzo comunitario.\n\nEsto corresponde a:\nInvestigación de brote.\n\nRecordemos los pasos:\n• Confirmar el brote y el diagnóstico.\n• Definición de caso.\n• Búsqueda y conteo.\n• Tiempo, lugar y persona (curva epidémica).\n• Hipótesis y estudio analítico.\n• Control y comunicación.\n\nPor lo tanto:\nSe define el caso.\n\n¿Por qué la opción C es la respuesta correcta?\nEs el paso metodológico.\n\n¿Por qué fallan las otras opciones?\n- Opción A: antes de los datos.\n- Opción B: sin fundamento.\n- Opción D: muestra sesgada.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Primero tratar a todos.\"\nPero el examen exige priorizar:\nLa metodología.\nEl dato decisivo es:\nBrote en investigación.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Definir caso.\n3. Contar.\n4. Describir.\n5. Controlar.\n\nPerlas de examen\n✅ Definición de caso.\n✅ Curva epidémica.\n✅ Tiempo, lugar, persona.\n✅ Hipótesis.\n✅ Control.\n\nReferencias\n• CDC: Principles of Epidemiology in Public Health Practice (3.ª ed.).\n• Instituto Nacional de Salud de Colombia: Protocolo de enfermedad transmitida por alimentos.\n• Gordis L. Epidemiología.",
+    correctOptionId: "C",
     explanation:
       "La investigación de un brote sigue una secuencia (CDC):\n1. Prepararse para el trabajo de campo.\n2. **Confirmar que existe un brote** (más casos de los esperados) y **verificar el diagnóstico**.\n3. **Establecer una definición de caso**: criterios de persona, lugar, tiempo y clínica (por ejemplo, \"persona que asistió al almuerzo y presentó diarrea y fiebre en las 72 horas siguientes\"), con categorías de caso sospechoso, probable y confirmado.\n4. **Buscar y contar los casos** que cumplen la definición.\n5. Describir los casos en **tiempo, lugar y persona** (curva epidémica).\n6. Formular y **probar hipótesis** (encuesta de exposición alimentaria a todos los asistentes, estudio analítico).\n7. Aplicar **medidas de control** y comunicar los resultados.\n\nSin una definición de caso no se puede contar, comparar ni analizar. Por eso, entre las opciones, es el primer paso metodológico.\n\n**TRAMPA DEL EXAMEN:** Saltar directamente a tratar a todos o a encuestar solo a los casos graves. Sin definir y contar los casos, el resto del análisis no tiene base.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., en un brote primero se define qué es un caso y se cuentan todos. Con eso se arma la curva epidémica y se busca el alimento culpable.",
     keyPoints: [
@@ -937,7 +937,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Exposición a fuente común puntual (common source), típica de intoxicación alimentaria por toxina preformada.",
+        text: "Exposición continua a fuente común durante meses.",
+        distractorProfile: "continua_pico_estrecho",
+        incorrectFeedback:
+          "Fuente común continua produce curva extendida en el tiempo, no pico estrecho.",
       },
       {
         id: "B",
@@ -958,14 +961,11 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Exposición continua a fuente común durante meses.",
-        distractorProfile: "continua_pico_estrecho",
-        incorrectFeedback:
-          "Fuente común continua produce curva extendida en el tiempo, no pico estrecho.",
+        text: "Exposición a fuente común puntual (common source), típica de intoxicación alimentaria por toxina preformada.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la curva epidémica.\n\nLa clave no es la transmisión persona a persona.\nLa clave es:\nPico único y estrecho con todos los casos en pocas horas = fuente común puntual (típica de toxina preformada).\n\n¿Qué está ocurriendo realmente?\nLa curva presenta:\n- Pico único.\n- Estrecho.\n- Casos en 6 horas.\n\nEsto corresponde a:\nBrote de fuente común puntual.\n\nRecordemos los patrones:\n• Fuente común puntual: un pico estrecho.\n• Fuente común continua: meseta prolongada.\n• Propagada: picos sucesivos separados por un período de incubación.\n• Toxinas preformadas (S. aureus, B. cereus): incubación corta.\n\nPor lo tanto:\nEs fuente común puntual.\n\n¿Por qué la opción A es la respuesta correcta?\nInterpreta la curva.\n\n¿Por qué fallan las otras opciones?\n- Opción B: daría picos sucesivos.\n- Opción C: no hay brote.\n- Opción D: daría meseta.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Muchos casos = contagio.\"\nPero el examen exige priorizar:\nLa forma de la curva.\nEl dato decisivo es:\nPico de 6 horas.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Graficar.\n2. Forma.\n3. Incubación.\n4. Agente probable.\n5. Fuente.\n\nPerlas de examen\n✅ Pico estrecho.\n✅ Fuente común.\n✅ Toxina preformada.\n✅ Propagada: picos.\n✅ Continua: meseta.\n\nReferencias\n• CDC: Principles of Epidemiology in Public Health Practice (3.ª ed.).\n• Gordis L. Epidemiología.\n• Heymann DL. El control de las enfermedades transmisibles (OPS).",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la curva epidémica.\n\nLa clave no es la transmisión persona a persona.\nLa clave es:\nPico único y estrecho con todos los casos en pocas horas = fuente común puntual (típica de toxina preformada).\n\n¿Qué está ocurriendo realmente?\nLa curva presenta:\n- Pico único.\n- Estrecho.\n- Casos en 6 horas.\n\nEsto corresponde a:\nBrote de fuente común puntual.\n\nRecordemos los patrones:\n• Fuente común puntual: un pico estrecho.\n• Fuente común continua: meseta prolongada.\n• Propagada: picos sucesivos separados por un período de incubación.\n• Toxinas preformadas (S. aureus, B. cereus): incubación corta.\n\nPor lo tanto:\nEs fuente común puntual.\n\n¿Por qué la opción D es la respuesta correcta?\nInterpreta la curva.\n\n¿Por qué fallan las otras opciones?\n- Opción A: daría meseta.\n- Opción B: daría picos sucesivos.\n- Opción C: no hay brote.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Muchos casos = contagio.\"\nPero el examen exige priorizar:\nLa forma de la curva.\nEl dato decisivo es:\nPico de 6 horas.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Graficar.\n2. Forma.\n3. Incubación.\n4. Agente probable.\n5. Fuente.\n\nPerlas de examen\n✅ Pico estrecho.\n✅ Fuente común.\n✅ Toxina preformada.\n✅ Propagada: picos.\n✅ Continua: meseta.\n\nReferencias\n• CDC: Principles of Epidemiology in Public Health Practice (3.ª ed.).\n• Gordis L. Epidemiología.\n• Heymann DL. El control de las enfermedades transmisibles (OPS).",
+    correctOptionId: "D",
     explanation:
       "La **curva epidémica** (casos según el tiempo de inicio de síntomas) permite inferir el tipo de transmisión:\n- **Fuente común puntual**: todos se exponen a la vez (un almuerzo). La curva tiene **un solo pico, estrecho**, que dura aproximadamente un periodo de incubación.\n- **Fuente común continua**: la exposición se mantiene (agua contaminada durante semanas). La curva sube y se mantiene en meseta.\n- **Propagada (persona a persona)**: varios picos sucesivos separados por un periodo de incubación.\n\nUn pico único con todos los casos en **6 horas** indica fuente común puntual y un periodo de incubación **muy corto**, típico de **toxinas preformadas** en el alimento: *Staphylococcus aureus* (1–6 horas) o *Bacillus cereus* (forma emética, 1–6 horas).\n\n**TRAMPA DEL EXAMEN:** Confundir un pico único estrecho con transmisión de persona a persona. La transmisión propagada da varios picos, cada uno separado por un periodo de incubación.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., un pico único y estrecho es una sola fuente en un solo momento. Si además los síntomas aparecen en pocas horas, piense en una toxina preformada, como la del estafilococo.",
     keyPoints: [
@@ -1037,15 +1037,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Endemia: presencia constante en región; epidemia: incremento claro sobre lo esperado en región; pandemia: epidemia extendida a múltiples países/continentes.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "Endemia siempre es más grave que pandemia.",
         distractorProfile: "endemia_mas_grave",
         incorrectFeedback:
           "Endemia describe frecuencia basal en región, no gravedad clínica.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "Endemia: presencia constante en región; epidemia: incremento claro sobre lo esperado en región; pandemia: epidemia extendida a múltiples países/continentes.",
       },
       {
         id: "C",
@@ -1064,7 +1064,7 @@ Referencias
           "Endemia es basal; epidemia es exceso sobre lo endémico esperado.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "B",
     explanation:
       "Tres términos que describen la frecuencia de una enfermedad en una población:\n- **Endemia**: presencia **constante** o habitual de una enfermedad en un área geográfica (por ejemplo, la malaria en el Pacífico colombiano).\n- **Epidemia**: aumento de casos **claramente por encima de lo esperado** para un lugar y un tiempo. Un **brote** es una epidemia localizada (un colegio, un barrio).\n- **Pandemia**: epidemia que se extiende a **varios países o continentes**, con transmisión sostenida (por ejemplo, la COVID-19).\n\nNinguno de estos términos habla de **gravedad**: una enfermedad endémica puede ser más mortal que una pandémica. Tampoco existe un número fijo de casos que defina una epidemia; se compara con lo esperado (canal endémico).\n\n**TRAMPA DEL EXAMEN:** Pensar que la pandemia se define por el número de casos o por su gravedad. Lo que la define es la extensión geográfica.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., endemia es lo de siempre, epidemia es más de lo esperado y pandemia es una epidemia que cruzó fronteras. Ninguna de las tres palabras dice qué tan grave es la enfermedad.",
     keyPoints: [
@@ -1086,7 +1086,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Determinantes sociales de la salud: condiciones estructurales (vivienda, empleo, acceso a servicios) que modulan exposición, vulnerabilidad y desenlaces.",
+        text: "Confusión biológica porque el virus afecta genéticamente distinto a cada barrio.",
+        distractorProfile: "genetica_por_barrio",
+        incorrectFeedback:
+          "Las disparidades por barrio se explican por condiciones sociales y acceso, no por genética poblacional por vecindario.",
       },
       {
         id: "B",
@@ -1099,10 +1102,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Confusión biológica porque el virus afecta genéticamente distinto a cada barrio.",
-        distractorProfile: "genetica_por_barrio",
-        incorrectFeedback:
-          "Las disparidades por barrio se explican por condiciones sociales y acceso, no por genética poblacional por vecindario.",
+        text: "Determinantes sociales de la salud: condiciones estructurales (vivienda, empleo, acceso a servicios) que modulan exposición, vulnerabilidad y desenlaces.",
       },
       {
         id: "D",
@@ -1113,8 +1113,8 @@ Referencias
           "Diferencias marcadas entre barrios reflejan inequidad en determinantes sociales, no solo endemia homogénea.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa los determinantes sociales.\n\nLa clave no es la genética.\nLa clave es:\nMás mortalidad en barrios con hacinamiento, sin agua y con trabajo informal = determinantes sociales de la salud.\n\n¿Qué está ocurriendo realmente?\nLa situación presenta:\n- Mortalidad 3 veces mayor.\n- Hacinamiento.\n- Poca agua potable.\n- Trabajo informal.\n\nEsto corresponde a:\nInequidad en salud por determinantes sociales.\n\nRecordemos el concepto:\n• Condiciones donde las personas nacen, crecen, viven, trabajan y envejecen.\n• Estructurales: ingreso, educación, empleo.\n• Intermedios: vivienda, servicios.\n• Inequidad: diferencia injusta y evitable.\n\nPor lo tanto:\nExplican la disparidad.\n\n¿Por qué la opción A es la respuesta correcta?\nNombra el concepto.\n\n¿Por qué fallan las otras opciones?\n- Opción B: no lo explica.\n- Opción C: sin fundamento.\n- Opción D: ignora la equidad.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Es por el virus.\"\nPero el examen exige priorizar:\nLas condiciones sociales.\nEl dato decisivo es:\nHacinamiento y empleo informal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la diferencia.\n2. Condiciones sociales.\n3. Inequidad.\n4. Intervenir.\n5. Política pública.\n\nPerlas de examen\n✅ Determinantes sociales.\n✅ Inequidad.\n✅ Vivienda.\n✅ Empleo.\n✅ OMS.\n\nReferencias\n• OMS: Comisión sobre Determinantes Sociales de la Salud. Subsanar las desigualdades en una generación (2008).\n• Ministerio de Salud de Colombia: Plan Decenal de Salud Pública 2022-2031.\n• Marmot M. Social determinants of health inequalities. Lancet (2005).",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa los determinantes sociales.\n\nLa clave no es la genética.\nLa clave es:\nMás mortalidad en barrios con hacinamiento, sin agua y con trabajo informal = determinantes sociales de la salud.\n\n¿Qué está ocurriendo realmente?\nLa situación presenta:\n- Mortalidad 3 veces mayor.\n- Hacinamiento.\n- Poca agua potable.\n- Trabajo informal.\n\nEsto corresponde a:\nInequidad en salud por determinantes sociales.\n\nRecordemos el concepto:\n• Condiciones donde las personas nacen, crecen, viven, trabajan y envejecen.\n• Estructurales: ingreso, educación, empleo.\n• Intermedios: vivienda, servicios.\n• Inequidad: diferencia injusta y evitable.\n\nPor lo tanto:\nExplican la disparidad.\n\n¿Por qué la opción C es la respuesta correcta?\nNombra el concepto.\n\n¿Por qué fallan las otras opciones?\n- Opción A: sin fundamento.\n- Opción B: no lo explica.\n- Opción D: ignora la equidad.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Es por el virus.\"\nPero el examen exige priorizar:\nLas condiciones sociales.\nEl dato decisivo es:\nHacinamiento y empleo informal.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Identificar la diferencia.\n2. Condiciones sociales.\n3. Inequidad.\n4. Intervenir.\n5. Política pública.\n\nPerlas de examen\n✅ Determinantes sociales.\n✅ Inequidad.\n✅ Vivienda.\n✅ Empleo.\n✅ OMS.\n\nReferencias\n• OMS: Comisión sobre Determinantes Sociales de la Salud. Subsanar las desigualdades en una generación (2008).\n• Ministerio de Salud de Colombia: Plan Decenal de Salud Pública 2022-2031.\n• Marmot M. Social determinants of health inequalities. Lancet (2005).",
+    correctOptionId: "C",
     explanation:
       "Los **determinantes sociales de la salud** (OMS) son las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen: vivienda, empleo, ingresos, educación, acceso a agua y a servicios de salud.\n\nEn este caso explican la mayor mortalidad por COVID-19:\n- El **hacinamiento** aumenta la **exposición** y la transmisión dentro del hogar.\n- La **falta de agua potable** dificulta la higiene.\n- El **trabajo informal** impide quedarse en casa y obliga a usar transporte masivo.\n- Estas poblaciones tienen más **comorbilidades** (diabetes, obesidad, hipertensión) y **acceso tardío** a la atención.\n\nEstas diferencias evitables e injustas son **inequidades en salud**. No se explican por diferencias genéticas entre barrios ni por errores de registro.\n\n**TRAMPA DEL EXAMEN:** Buscar una explicación biológica o de registro. Cuando la mortalidad cambia con el barrio, el empleo y el acceso al agua, la causa está en las condiciones sociales.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el virus es el mismo en todos los barrios; lo que cambia es cómo vive la gente. Hacinamiento, trabajo informal y falta de agua son determinantes sociales, y explican por qué unos mueren más que otros.",
     keyPoints: [
@@ -1136,7 +1136,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Tamizaje de cáncer de cuello uterino con citología en mujeres asintomáticas en edad objetivo.",
+        text: "Educación sobre dieta saludable en escolares sin enfermedad.",
+        distractorProfile: "promocion_primaria",
+        incorrectFeedback:
+          "Enseñar hábitos saludables a niños sanos busca que la enfermedad no aparezca: es promoción de la salud y prevención primaria, no detección precoz.",
       },
       {
         id: "B",
@@ -1157,13 +1160,10 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Educación sobre dieta saludable en escolares sin enfermedad.",
-        distractorProfile: "promocion_primaria",
-        incorrectFeedback:
-          "Enseñar hábitos saludables a niños sanos busca que la enfermedad no aparezca: es promoción de la salud y prevención primaria, no detección precoz.",
+        text: "Tamizaje de cáncer de cuello uterino con citología en mujeres asintomáticas en edad objetivo.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "D",
     explanation:
       "La prevención secundaria busca encontrar la enfermedad temprano, cuando ya existe pero todavía no da síntomas, para tratarla antes de que avance. La citología en mujeres asintomáticas hace exactamente eso: detecta lesiones precancerosas o cáncer inicial. La prevención primaria actúa antes de que la enfermedad aparezca (vacunas, educación en sanos) y la terciaria actúa sobre una enfermedad ya establecida para reducir sus secuelas (rehabilitación).",
     keyPoints: [
@@ -1194,13 +1194,13 @@ Recordemos los niveles de prevención:
 Por lo tanto:
 El tamizaje de cáncer de cuello uterino con citología en mujeres asintomáticas es el único ejemplo de prevención secundaria; los demás corresponden a prevención primaria (vacunación, educación en sanos) o terciaria (rehabilitación post-infarto).
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción D es la respuesta correcta?
 Corresponde a la detección precoz de una enfermedad en fase asintomática mediante una prueba de tamizaje poblacional, definición exacta de prevención secundaria.
 
 ¿Por qué fallan las otras opciones?
 Opción B (vacunación hepatitis B en recién nacidos): evita la aparición de la enfermedad antes de la exposición; es prevención primaria.
 Opción C (rehabilitación cardíaca post-infarto): interviene sobre una enfermedad ya establecida para reducir complicaciones y mejorar el pronóstico funcional; es prevención terciaria.
-Opción D (educación sobre dieta en escolares sanos): promueve hábitos saludables en población sin enfermedad, para evitar su aparición futura; es prevención primaria.
+Opción A (educación sobre dieta en escolares sanos): promueve hábitos saludables en población sin enfermedad, para evitar su aparición futura; es prevención primaria.
 
 ¿Cuál es la trampa del examen?
 Muchos estudiantes asumen que cualquier actividad "de salud pública" o "programada" equivale a prevención secundaria.
@@ -1348,15 +1348,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Aplicar vacuna contra influenza estacional anual y evaluar esquema de neumococo conjugada según edad y condiciones de riesgo.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "No vacunar adultos mayores si no viajan al extranjero.",
         distractorProfile: "no_vacunar_adulto_mayor",
         incorrectFeedback:
           "Adultos mayores son prioridad para influenza y neumococo por mayor riesgo de complicaciones.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "Aplicar vacuna contra influenza estacional anual y evaluar esquema de neumococo conjugada según edad y condiciones de riesgo.",
       },
       {
         id: "C",
@@ -1375,7 +1375,7 @@ Referencias
           "El esquema adulto incluye influenza anual y neumococo según edad/riesgo, además de otras según condición.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "B",
     explanation:
       "En el adulto mayor la vacunación busca prevenir las infecciones respiratorias que más hospitalizan y matan a esta edad. Para un hombre de 65 años sin contraindicaciones, según el esquema del adulto en Colombia:\n- **Influenza estacional cada año**: el virus cambia (deriva antigénica) y la protección dura pocos meses. Los mayores de 60 años son población prioritaria.\n- **Neumococo**: se aplica según la edad y las comorbilidades, con el esquema vigente del Ministerio de Salud (vacuna conjugada y, en algunos casos, polisacárida).\n- **Tétanos-difteria (Td)**: completar el esquema si no está documentado y refuerzo cada 10 años.\n- **COVID-19** según los lineamientos vigentes, y **hepatitis B** u otras según el riesgo.\n\nLa triple viral (sarampión, rubéola y paperas) no se aplica de rutina a los mayores de 65 años: la mayoría nació antes de la vacunación masiva y ya es inmune por exposición natural.\n\n**TRAMPA DEL EXAMEN:** Pensar que la vacunación del adulto depende de los viajes, o que el adulto mayor solo necesita la vacuna de COVID-19.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., al adulto mayor que llega sin vacunas: influenza cada año, neumococo según el esquema y Td al día. Son las vacunas que más hospitalizaciones y muertes evitan a esa edad.",
     keyPoints: [
@@ -1383,7 +1383,7 @@ Referencias
       "Neumococo según esquema PAI y factores de riesgo.",
       "Vacunación adulto no depende de viajes.",
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la vacunación del adulto mayor.\n\nLa clave no es vacunar solo a viajeros.\nLa clave es:\nAdulto de 65 años = influenza anual y neumococo según edad y riesgo.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años.\n- Sin vacunas documentadas.\n- Sin contraindicaciones.\n\nEsto corresponde a:\nActualización del esquema del adulto mayor.\n\nRecordemos las vacunas:\n• Influenza: anual.\n• Neumococo: 60-65 años o más, según lineamiento.\n• Td/Tdap: refuerzo.\n• COVID-19: según lineamiento.\n• SRP: no de rutina en mayores sin indicación.\n\nPor lo tanto:\nSe aplican influenza y neumococo.\n\n¿Por qué la opción A es la respuesta correcta?\nSigue el lineamiento.\n\n¿Por qué fallan las otras opciones?\n- Opción B: falso.\n- Opción C: no de rutina.\n- Opción D: incompleto.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Los adultos no necesitan vacunas.\"\nPero el examen exige priorizar:\nEl grupo de riesgo.\nEl dato decisivo es:\n65 años.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Revisar carné.\n2. Influenza.\n3. Neumococo.\n4. Td.\n5. Registrar.\n\nPerlas de examen\n✅ Influenza anual.\n✅ Neumococo.\n✅ Td.\n✅ Adulto mayor.\n✅ PAI.\n\nReferencias\n• Ministerio de Salud de Colombia: Lineamientos técnicos del Programa Ampliado de Inmunizaciones (PAI).\n• OPS: Vacunación del adulto en las Américas.\n• CDC/ACIP: Adult Immunization Schedule (2024).",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la vacunación del adulto mayor.\n\nLa clave no es vacunar solo a viajeros.\nLa clave es:\nAdulto de 65 años = influenza anual y neumococo según edad y riesgo.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 65 años.\n- Sin vacunas documentadas.\n- Sin contraindicaciones.\n\nEsto corresponde a:\nActualización del esquema del adulto mayor.\n\nRecordemos las vacunas:\n• Influenza: anual.\n• Neumococo: 60-65 años o más, según lineamiento.\n• Td/Tdap: refuerzo.\n• COVID-19: según lineamiento.\n• SRP: no de rutina en mayores sin indicación.\n\nPor lo tanto:\nSe aplican influenza y neumococo.\n\n¿Por qué la opción B es la respuesta correcta?\nSigue el lineamiento.\n\n¿Por qué fallan las otras opciones?\n- Opción A: falso.\n- Opción C: no de rutina.\n- Opción D: incompleto.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Los adultos no necesitan vacunas.\"\nPero el examen exige priorizar:\nEl grupo de riesgo.\nEl dato decisivo es:\n65 años.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Revisar carné.\n2. Influenza.\n3. Neumococo.\n4. Td.\n5. Registrar.\n\nPerlas de examen\n✅ Influenza anual.\n✅ Neumococo.\n✅ Td.\n✅ Adulto mayor.\n✅ PAI.\n\nReferencias\n• Ministerio de Salud de Colombia: Lineamientos técnicos del Programa Ampliado de Inmunizaciones (PAI).\n• OPS: Vacunación del adulto en las Américas.\n• CDC/ACIP: Adult Immunization Schedule (2024).",
   },
   {
     id: "ucc-conv-2025-06-21-72",
@@ -1398,7 +1398,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Tamizaje anual con fondo de ojo, microalbuminuria en orina y evaluación de pies para detectar complicaciones en fase preclínica.",
+        text: "Evitar todo control glucémico para no generar hipoglucemias.",
+        distractorProfile: "omitir_control_dm",
+        incorrectFeedback:
+          "El control glucémico y PA/lípidos es esencial; omitirlo aumenta complicaciones.",
       },
       {
         id: "B",
@@ -1411,10 +1414,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Evitar todo control glucémico para no generar hipoglucemias.",
-        distractorProfile: "omitir_control_dm",
-        incorrectFeedback:
-          "El control glucémico y PA/lípidos es esencial; omitirlo aumenta complicaciones.",
+        text: "Tamizaje anual con fondo de ojo, microalbuminuria en orina y evaluación de pies para detectar complicaciones en fase preclínica.",
       },
       {
         id: "D",
@@ -1425,8 +1425,8 @@ Referencias
           "La amputación es tratamiento de complicación avanzada, no prevención rutinaria.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa los niveles de prevención.\n\nLa clave no es la campaña escolar.\nLa clave es:\nTamizaje de complicaciones en un diabético (fondo de ojo, albuminuria, pies) = prevención secundaria de complicaciones.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- DM2 de 5 años.\n- Sin complicaciones conocidas.\n\nEsto corresponde a:\nDetección temprana de complicaciones.\n\nRecordemos los niveles:\n• Primaria: evitar la enfermedad.\n• Secundaria: detección temprana.\n• Terciaria: limitar secuelas.\n• Cuaternaria: evitar sobreintervención.\n\nPor lo tanto:\nSe tamizan las complicaciones.\n\n¿Por qué la opción A es la respuesta correcta?\nEs detección preclínica.\n\n¿Por qué fallan las otras opciones?\n- Opción B: primaria y en otra población.\n- Opción C: dañino.\n- Opción D: absurdo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ya tiene diabetes = terciaria.\"\nPero el examen exige priorizar:\nLa complicación aún no aparece.\nEl dato decisivo es:\nFase preclínica.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Fondo de ojo.\n2. Albuminuria.\n3. Pies.\n4. Control.\n5. Educación.\n\nPerlas de examen\n✅ Fondo de ojo.\n✅ Albuminuria.\n✅ Pie diabético.\n✅ Anual.\n✅ Secundaria.\n\nReferencias\n• ADA: Standards of Care in Diabetes (2024).\n• Leavell HR, Clark EG. Preventive Medicine for the Doctor in his Community.\n• Ministerio de Salud de Colombia: Resolución 3280 de 2018.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa los niveles de prevención.\n\nLa clave no es la campaña escolar.\nLa clave es:\nTamizaje de complicaciones en un diabético (fondo de ojo, albuminuria, pies) = prevención secundaria de complicaciones.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- DM2 de 5 años.\n- Sin complicaciones conocidas.\n\nEsto corresponde a:\nDetección temprana de complicaciones.\n\nRecordemos los niveles:\n• Primaria: evitar la enfermedad.\n• Secundaria: detección temprana.\n• Terciaria: limitar secuelas.\n• Cuaternaria: evitar sobreintervención.\n\nPor lo tanto:\nSe tamizan las complicaciones.\n\n¿Por qué la opción C es la respuesta correcta?\nEs detección preclínica.\n\n¿Por qué fallan las otras opciones?\n- Opción A: dañino.\n- Opción B: primaria y en otra población.\n- Opción D: absurdo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ya tiene diabetes = terciaria.\"\nPero el examen exige priorizar:\nLa complicación aún no aparece.\nEl dato decisivo es:\nFase preclínica.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Fondo de ojo.\n2. Albuminuria.\n3. Pies.\n4. Control.\n5. Educación.\n\nPerlas de examen\n✅ Fondo de ojo.\n✅ Albuminuria.\n✅ Pie diabético.\n✅ Anual.\n✅ Secundaria.\n\nReferencias\n• ADA: Standards of Care in Diabetes (2024).\n• Leavell HR, Clark EG. Preventive Medicine for the Doctor in his Community.\n• Ministerio de Salud de Colombia: Resolución 3280 de 2018.",
+    correctOptionId: "C",
     explanation:
       "Los **niveles de prevención** según la historia natural de la enfermedad:\n- **Primaria**: evitar que la enfermedad aparezca (vacunas, alimentación saludable en población sana).\n- **Secundaria**: detectar la enfermedad o sus complicaciones en **fase preclínica** para tratarlas a tiempo (tamizaje).\n- **Terciaria**: limitar el daño y la discapacidad de una enfermedad o complicación ya establecida (rehabilitación, cuidado del pie amputado).\n\nEn un paciente con diabetes ya diagnosticada, sin complicaciones, el **tamizaje anual de complicaciones** es prevención secundaria de esas complicaciones:\n- **Fondo de ojo** (retinopatía).\n- **Relación albúmina/creatinina en orina** y creatinina (nefropatía).\n- **Examen de los pies** con monofilamento (neuropatía y riesgo de úlcera).\n\nDetectarlas temprano permite intervenir antes de que lleguen a la ceguera, la enfermedad renal terminal o la amputación.\n\n**TRAMPA DEL EXAMEN:** Confundir la educación de población sana (prevención primaria) con la prevención de complicaciones en quien ya tiene diabetes.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., al diabético se le buscan las complicaciones antes de que den síntomas: ojo, riñón y pie, cada año. Eso es prevención secundaria y evita ceguera, diálisis y amputaciones.",
     keyPoints: [
@@ -1448,7 +1448,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Control estricto de presión arterial con meta <130/80 mmHg según guías, evaluación de riesgo cardiovascular global y modificación de estilo de vida.",
+        text: "Limitar sodio solo el día de la consulta sin medicación ni control.",
+        distractorProfile: "dieta_puntual_sin_medicacion",
+        incorrectFeedback:
+          "Modificación de estilo de vida complementa pero no reemplaza tratamiento antihipertensivo cuando PA persistentemente elevada.",
       },
       {
         id: "B",
@@ -1469,14 +1472,11 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "Limitar sodio solo el día de la consulta sin medicación ni control.",
-        distractorProfile: "dieta_puntual_sin_medicacion",
-        incorrectFeedback:
-          "Modificación de estilo de vida complementa pero no reemplaza tratamiento antihipertensivo cuando PA persistentemente elevada.",
+        text: "Control estricto de presión arterial con meta <130/80 mmHg según guías, evaluación de riesgo cardiovascular global y modificación de estilo de vida.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la prevención cardiovascular en HTA.\n\nLa clave no es esperar síntomas.\nLa clave es:\nHipertensión = controlar la presión (meta menor de 130/80 en la mayoría), calcular el riesgo cardiovascular global y cambiar el estilo de vida.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años.\n- HTA esencial.\n- 158/96.\n- Sin eventos previos.\n\nEsto corresponde a:\nPrevención primaria cardiovascular.\n\nRecordemos el manejo:\n• Estilo de vida: sal, peso, ejercicio, alcohol.\n• Fármacos: IECA/ARA II, calcioantagonista, tiazida.\n• Riesgo global (Framingham ajustado para Colombia).\n• Estatinas según riesgo.\n\nPor lo tanto:\nSe trata y se estratifica.\n\n¿Por qué la opción A es la respuesta correcta?\nEs el enfoque completo.\n\n¿Por qué fallan las otras opciones?\n- Opción B: la HTA es silenciosa.\n- Opción C: sin evidencia.\n- Opción D: insuficiente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Asintomático = no tratar.\"\nPero el examen exige priorizar:\nEl riesgo.\nEl dato decisivo es:\n158/96.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Riesgo global.\n3. Estilo de vida.\n4. Fármaco.\n5. Seguimiento.\n\nPerlas de examen\n✅ Menor de 130/80.\n✅ Riesgo global.\n✅ Silenciosa.\n✅ Sal.\n✅ Estatinas.\n\nReferencias\n• ACC/AHA Guideline for High Blood Pressure in Adults (2017).\n• ESC/ESH Guidelines for the management of arterial hypertension (2023).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de hipertensión arterial primaria.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de salud pública porque evalúa la prevención cardiovascular en HTA.\n\nLa clave no es esperar síntomas.\nLa clave es:\nHipertensión = controlar la presión (meta menor de 130/80 en la mayoría), calcular el riesgo cardiovascular global y cambiar el estilo de vida.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 58 años.\n- HTA esencial.\n- 158/96.\n- Sin eventos previos.\n\nEsto corresponde a:\nPrevención primaria cardiovascular.\n\nRecordemos el manejo:\n• Estilo de vida: sal, peso, ejercicio, alcohol.\n• Fármacos: IECA/ARA II, calcioantagonista, tiazida.\n• Riesgo global (Framingham ajustado para Colombia).\n• Estatinas según riesgo.\n\nPor lo tanto:\nSe trata y se estratifica.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el enfoque completo.\n\n¿Por qué fallan las otras opciones?\n- Opción A: insuficiente.\n- Opción B: la HTA es silenciosa.\n- Opción C: sin evidencia.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Asintomático = no tratar.\"\nPero el examen exige priorizar:\nEl riesgo.\nEl dato decisivo es:\n158/96.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Confirmar.\n2. Riesgo global.\n3. Estilo de vida.\n4. Fármaco.\n5. Seguimiento.\n\nPerlas de examen\n✅ Menor de 130/80.\n✅ Riesgo global.\n✅ Silenciosa.\n✅ Sal.\n✅ Estatinas.\n\nReferencias\n• ACC/AHA Guideline for High Blood Pressure in Adults (2017).\n• ESC/ESH Guidelines for the management of arterial hypertension (2023).\n• Ministerio de Salud de Colombia: Guía de práctica clínica de hipertensión arterial primaria.",
+    correctOptionId: "D",
     explanation:
       "Paciente con **hipertensión arterial** (158/96 mmHg) sin eventos cardiovasculares previos. El objetivo es **prevenir el ACV y el infarto**, que son las complicaciones de una hipertensión no controlada (prevención primaria de eventos cardiovasculares).\n\nEstrategia:\n- **Confirmar** el diagnóstico con mediciones repetidas o monitoreo ambulatorio.\n- **Estimar el riesgo cardiovascular global** (edad, tabaquismo, lípidos, diabetes, función renal) para definir la intensidad del tratamiento y la necesidad de estatina.\n- **Cambios en el estilo de vida**: reducir sal, dieta DASH, actividad física, control de peso, moderar el alcohol, dejar de fumar.\n- **Tratamiento farmacológico** (IECA o ARA II, calcioantagonista o tiazida), con meta habitual de **menos de 130/80 mmHg** si se tolera.\n\nLa hipertensión casi nunca da síntomas, y precisamente por eso se trata: cada 10 mmHg de reducción de la sistólica disminuye cerca de un 20 % los eventos cardiovasculares.\n\n**TRAMPA DEL EXAMEN:** No tratar porque el paciente se siente bien. La hipertensión es asintomática hasta que produce un ACV o un infarto.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., la hipertensión no duele, pero mata. Calcule el riesgo global, cambie los hábitos y dé medicamento para llevar la presión por debajo de 130/80.",
     keyPoints: [
@@ -1605,15 +1605,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "La asociación es estadísticamente significativa al 95% porque el intervalo de confianza no incluye 1.",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "No hay significancia porque el OR es solo 2.4.",
         distractorProfile: "or_magnitud_sin_ic",
         incorrectFeedback:
           "La significancia se evalúa con el IC respecto al valor nulo (OR=1), no con la magnitud del OR sola.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "La asociación es estadísticamente significativa al 95% porque el intervalo de confianza no incluye 1.",
       },
       {
         id: "C",
@@ -1632,7 +1632,7 @@ Referencias
           "El IC sugiere rango plausible para el OR verdadero, no certeza del valor puntual 2.4.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "B",
     explanation:
       "Para interpretar un **odds ratio (OR)** o un riesgo relativo con su **intervalo de confianza del 95 %**:\n- El valor que indica **ausencia de asociación** es **1**.\n- Si el IC **no incluye el 1**, la asociación es **estadísticamente significativa** (p < 0,05).\n- Si el IC **incluye el 1**, no es significativa.\n\nAquí el OR es de **2,4** con IC de **1,1 a 5,2**: el intervalo no toca el 1, así que el sedentarismo se asocia significativamente con diabetes (unas 2,4 veces más odds).\n\nEl intervalo es **amplio** (de 1,1 a 5,2): el estimado es **poco preciso**, probablemente por una muestra pequeña. El efecto real podría ser casi nulo (1,1) o muy grande (5,2).\n\n**TRAMPA DEL EXAMEN:** Juzgar la significancia por el tamaño del OR, o pensar que un límite inferior cercano a 1 la invalida. Lo que importa es si el intervalo cruza el 1.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., para saber si un OR es significativo no mire el número, mire el intervalo: si no toca el 1, es significativo. Y si es muy ancho, desconfíe de la precisión.",
     keyPoints: [
@@ -1664,11 +1664,11 @@ Recordemos la interpretación del IC en medidas de asociación (OR/RR):
 Por lo tanto:
 Como el IC 95% (1.1-5.2) no incluye 1, la asociación entre sedentarismo y diabetes es estadísticamente significativa al 95%, aunque la estimación sea relativamente imprecisa (intervalo amplio).
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción B es la respuesta correcta?
 Aplica correctamente la regla de interpretación: IC 95% que excluye 1 en una medida de asociación tipo OR indica significancia estadística.
 
 ¿Por qué fallan las otras opciones?
-Opción B (no hay significancia por la magnitud del OR): la significancia estadística no depende del tamaño del OR en sí, sino de si el IC excluye el valor nulo 1; un OR de 2.4 con IC que excluye 1 sí es significativo.
+Opción A (no hay significancia por la magnitud del OR): la significancia estadística no depende del tamaño del OR en sí, sino de si el IC excluye el valor nulo 1; un OR de 2.4 con IC que excluye 1 sí es significativo.
 Opción C (el límite inferior está "cerca de 1", por lo que no hay significancia real): mientras el IC no cruce el valor 1, la asociación se considera significativa al nivel de confianza elegido, independientemente de qué tan cerca esté el límite inferior de 1.
 Opción D (el IC indica certeza del valor exacto 2.4): el IC no afirma que el valor verdadero sea exactamente 2.4 con 95% de certeza; describe un rango de valores plausibles para el parámetro poblacional dado el muestreo.
 
@@ -1712,7 +1712,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "La diferencia es estadísticamente significativa pero clínicamente puede ser de poco impacto; evaluar NNT y relevancia clínica además del valor p.",
+        text: "El valor p demuestra causalidad y obliga a adoptar la intervención en toda la población.",
+        distractorProfile: "p_implica_causalidad_obligatoria",
+        incorrectFeedback:
+          "p mide evidencia contra hipótesis nula, no magnitud clínica ni obligatoriedad universal.",
       },
       {
         id: "B",
@@ -1725,10 +1728,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "El valor p demuestra causalidad y obliga a adoptar la intervención en toda la población.",
-        distractorProfile: "p_implica_causalidad_obligatoria",
-        incorrectFeedback:
-          "p mide evidencia contra hipótesis nula, no magnitud clínica ni obligatoriedad universal.",
+        text: "La diferencia es estadísticamente significativa pero clínicamente puede ser de poco impacto; evaluar NNT y relevancia clínica además del valor p.",
       },
       {
         id: "D",
@@ -1739,8 +1739,8 @@ Referencias
           "Muestras grandes detectan diferencias pequeñas significativas sin relevancia clínica (RAR 0.5%).",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la significancia clínica.\n\nLa clave no es el valor p.\nLa clave es:\np menor de 0,05 indica significancia estadística, no relevancia clínica; con diferencia absoluta de 0,5 % el NNT es 200.\n\n¿Qué está ocurriendo realmente?\nEl ensayo presenta:\n- p = 0,03.\n- Mortalidad 20,0 % vs 19,5 %.\n- RAR de 0,5 %.\n\nEsto corresponde a:\nSignificancia estadística con impacto clínico pequeño.\n\nRecordemos el concepto:\n• p: probabilidad del resultado si H0 fuera cierta.\n• Muestras grandes detectan diferencias pequeñas.\n• Evaluar RAR, NNT e intervalo de confianza.\n• Considerar costos y efectos adversos.\n\nPor lo tanto:\nHay que evaluar la relevancia clínica.\n\n¿Por qué la opción A es la respuesta correcta?\nDistingue estadística de clínica.\n\n¿Por qué fallan las otras opciones?\n- Opción B: el umbral habitual es 0,05.\n- Opción C: p no prueba causalidad.\n- Opción D: falso.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Significativo = importante.\"\nPero el examen exige priorizar:\nEl tamaño del efecto.\nEl dato decisivo es:\n0,5 % de diferencia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Valor p.\n2. RAR.\n3. NNT.\n4. Intervalo.\n5. Relevancia.\n\nPerlas de examen\n✅ p no es relevancia.\n✅ NNT 200.\n✅ Intervalo de confianza.\n✅ Tamaño del efecto.\n✅ Muestra grande.\n\nReferencias\n• Wasserstein RL, Lazar NA. The ASA Statement on p-Values. Am Stat (2016).\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).\n• Gordis L. Epidemiología.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa la significancia clínica.\n\nLa clave no es el valor p.\nLa clave es:\np menor de 0,05 indica significancia estadística, no relevancia clínica; con diferencia absoluta de 0,5 % el NNT es 200.\n\n¿Qué está ocurriendo realmente?\nEl ensayo presenta:\n- p = 0,03.\n- Mortalidad 20,0 % vs 19,5 %.\n- RAR de 0,5 %.\n\nEsto corresponde a:\nSignificancia estadística con impacto clínico pequeño.\n\nRecordemos el concepto:\n• p: probabilidad del resultado si H0 fuera cierta.\n• Muestras grandes detectan diferencias pequeñas.\n• Evaluar RAR, NNT e intervalo de confianza.\n• Considerar costos y efectos adversos.\n\nPor lo tanto:\nHay que evaluar la relevancia clínica.\n\n¿Por qué la opción C es la respuesta correcta?\nDistingue estadística de clínica.\n\n¿Por qué fallan las otras opciones?\n- Opción A: p no prueba causalidad.\n- Opción B: el umbral habitual es 0,05.\n- Opción D: falso.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Significativo = importante.\"\nPero el examen exige priorizar:\nEl tamaño del efecto.\nEl dato decisivo es:\n0,5 % de diferencia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Valor p.\n2. RAR.\n3. NNT.\n4. Intervalo.\n5. Relevancia.\n\nPerlas de examen\n✅ p no es relevancia.\n✅ NNT 200.\n✅ Intervalo de confianza.\n✅ Tamaño del efecto.\n✅ Muestra grande.\n\nReferencias\n• Wasserstein RL, Lazar NA. The ASA Statement on p-Values. Am Stat (2016).\n• Guyatt G, et al. Users' Guides to the Medical Literature (JAMA).\n• Gordis L. Epidemiología.",
+    correctOptionId: "C",
     explanation:
       "Un **valor p de 0,03** indica que la diferencia es **estadísticamente significativa**: es poco probable que se deba al azar. Pero no dice nada sobre **qué tan grande o importante** es el efecto.\n\nAquí la reducción absoluta del riesgo (RAR) es 20,0% − 19,5% = **0,5%**. El número necesario a tratar (NNT) es 1 / 0,005 = **200**: hay que tratar a 200 pacientes para evitar una muerte. Con esa magnitud, el beneficio clínico es pequeño y la decisión de usar la intervención depende de su costo, efectos adversos y del contexto.\n\nEstos resultados son típicos de ensayos con muestras muy grandes: con suficientes pacientes, incluso diferencias mínimas salen significativas.\n\n**TRAMPA DEL EXAMEN:** Confundir significancia estadística con relevancia clínica, o creer que un p bajo demuestra causalidad y obliga a usar la intervención en todos.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., el valor p le dice si la diferencia es real; el NNT le dice si vale la pena. Ante cualquier ensayo, calcule la reducción absoluta y el NNT: un NNT de 200 es un efecto real pero pequeño.",
     keyPoints: [
@@ -1762,7 +1762,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Error tipo II (falso negativo): no rechazar H₀ siendo falsa.",
+        text: "No hubo error porque p > 0.05 prueba ausencia de efecto.",
+        distractorProfile: "p_alto_prueba_ausencia",
+        incorrectFeedback:
+          "p>0.05 no prueba ausencia de efecto; puede ser falta de potencia (error tipo II).",
       },
       {
         id: "B",
@@ -1783,14 +1786,11 @@ Referencias
       {
         id: "D",
         label: "D",
-        text: "No hubo error porque p > 0.05 prueba ausencia de efecto.",
-        distractorProfile: "p_alto_prueba_ausencia",
-        incorrectFeedback:
-          "p>0.05 no prueba ausencia de efecto; puede ser falta de potencia (error tipo II).",
+        text: "Error tipo II (falso negativo): no rechazar H₀ siendo falsa.",
       },
     ],
-    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los errores tipo I y II.\n\nLa clave no es el error tipo I.\nLa clave es:\nNo encontrar diferencia cuando sí existe = error tipo II (falso negativo, β).\n\n¿Qué está ocurriendo realmente?\nEl ensayo presenta:\n- α = 0,05.\n- Potencia 80 %.\n- p = 0,12.\n- El fármaco sí funciona.\n\nEsto corresponde a:\nError tipo II.\n\nRecordemos los errores:\n• Tipo I (α): rechazar H0 verdadera (falso positivo).\n• Tipo II (β): no rechazar H0 falsa (falso negativo).\n• Potencia = 1 − β.\n• Más muestra: más potencia.\n\nPor lo tanto:\nEs error tipo II.\n\n¿Por qué la opción A es la respuesta correcta?\nDefine bien el error.\n\n¿Por qué fallan las otras opciones?\n- Opción B: es lo contrario.\n- Opción C: no corresponde.\n- Opción D: p mayor de 0,05 no prueba ausencia de efecto.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"No significativo = no funciona.\"\nPero el examen exige priorizar:\nLa potencia.\nEl dato decisivo es:\nEn realidad sí funciona.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. H0.\n2. Resultado.\n3. Realidad.\n4. Tipo de error.\n5. Potencia.\n\nPerlas de examen\n✅ Tipo II = falso negativo.\n✅ β.\n✅ Potencia = 1 − β.\n✅ Tipo I = α.\n✅ Ausencia de evidencia no es evidencia de ausencia.\n\nReferencias\n• Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ (1995).\n• Gordis L. Epidemiología.\n• Dawson B, Trapp RG. Bioestadística médica.",
-    correctOptionId: "A",
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de epidemiología porque evalúa los errores tipo I y II.\n\nLa clave no es el error tipo I.\nLa clave es:\nNo encontrar diferencia cuando sí existe = error tipo II (falso negativo, β).\n\n¿Qué está ocurriendo realmente?\nEl ensayo presenta:\n- α = 0,05.\n- Potencia 80 %.\n- p = 0,12.\n- El fármaco sí funciona.\n\nEsto corresponde a:\nError tipo II.\n\nRecordemos los errores:\n• Tipo I (α): rechazar H0 verdadera (falso positivo).\n• Tipo II (β): no rechazar H0 falsa (falso negativo).\n• Potencia = 1 − β.\n• Más muestra: más potencia.\n\nPor lo tanto:\nEs error tipo II.\n\n¿Por qué la opción D es la respuesta correcta?\nDefine bien el error.\n\n¿Por qué fallan las otras opciones?\n- Opción A: p mayor de 0,05 no prueba ausencia de efecto.\n- Opción B: es lo contrario.\n- Opción C: no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"No significativo = no funciona.\"\nPero el examen exige priorizar:\nLa potencia.\nEl dato decisivo es:\nEn realidad sí funciona.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. H0.\n2. Resultado.\n3. Realidad.\n4. Tipo de error.\n5. Potencia.\n\nPerlas de examen\n✅ Tipo II = falso negativo.\n✅ β.\n✅ Potencia = 1 − β.\n✅ Tipo I = α.\n✅ Ausencia de evidencia no es evidencia de ausencia.\n\nReferencias\n• Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ (1995).\n• Gordis L. Epidemiología.\n• Dawson B, Trapp RG. Bioestadística médica.",
+    correctOptionId: "D",
     explanation:
       "En una prueba de hipótesis hay dos errores posibles:\n- **Error tipo I (α)**: rechazar la hipótesis nula cuando es verdadera. Es un **falso positivo**: concluir que el fármaco funciona cuando no funciona. Se fija habitualmente en 5 %.\n- **Error tipo II (β)**: no rechazar la hipótesis nula cuando es falsa. Es un **falso negativo**: concluir que el fármaco no funciona cuando sí funciona.\n- **Potencia** = 1 − β: la probabilidad de detectar un efecto que existe. Con potencia del 80 %, hay un 20 % de probabilidad de cometer un error tipo II.\n\nAquí el ensayo no encontró diferencia (p = 0,12), pero el fármaco sí reduce eventos: es un **error tipo II**. Suele deberse a una **muestra pequeña**, a un **efecto real menor** que el que se planeó detectar o a muchos abandonos.\n\nUn p mayor de 0,05 **no prueba que no haya efecto**: solo indica que el estudio no tuvo evidencia suficiente para demostrarlo.\n\n**TRAMPA DEL EXAMEN:** Leer un p no significativo como prueba de que el fármaco no sirve. \"Ausencia de evidencia no es evidencia de ausencia\".\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., error tipo I es ver un efecto que no existe; error tipo II es no ver un efecto que sí existe. Cuando un ensayo pequeño sale negativo, piense en falta de potencia antes de descartar el tratamiento.",
     keyPoints: [
@@ -1862,15 +1862,15 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "OR ≈ 6.0 (odds exposición en casos / odds en controles = 2.0 / 0.33).",
-      },
-      {
-        id: "B",
-        label: "B",
         text: "OR ≈ 2.0 porque 40/20 = 2.",
         distractorProfile: "or_solo_casos",
         incorrectFeedback:
           "OR compara odds de exposición en casos vs controles: (40/10)/(20/30), no solo casos expuestos/no expuestos.",
+      },
+      {
+        id: "B",
+        label: "B",
+        text: "OR ≈ 6.0 (odds exposición en casos / odds en controles = 2.0 / 0.33).",
       },
       {
         id: "C",
@@ -1889,7 +1889,7 @@ Referencias
           "Casos-controles estiman OR mediante tabla 2×2: (a×d)/(b×c).",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "B",
     explanation:
       "Se arma la **tabla 2×2** (filas: exposición; columnas: enfermedad):\n- **a** = expuestos con la enfermedad (casos expuestos) = 40.\n- **b** = expuestos sin la enfermedad (controles expuestos) = 20.\n- **c** = no expuestos con la enfermedad (casos no expuestos) = 10.\n- **d** = no expuestos sin la enfermedad (controles no expuestos) = 30.\n\nEl **odds ratio** en casos y controles compara las odds de exposición:\n- Odds de exposición en **casos** = a / c = 40 / 10 = **4**.\n- Odds de exposición en **controles** = b / d = 20 / 30 = **0,67**.\n- **OR** = 4 / 0,67 = **6**. Atajo: OR = (a × d) / (b × c) = (40 × 30) / (20 × 10) = 1200 / 200 = **6**.\n\nInterpretación: las odds de haber estado expuesto son 6 veces mayores en los enfermos que en los sanos. Un OR mayor de 1 indica que la exposición se asocia con la enfermedad.\n\n**TRAMPA DEL EXAMEN:** Ubicar mal las celdas de la tabla o invertir el cociente. Organice siempre expuestos y no expuestos en filas, y casos y controles en columnas, y use (a × d) / (b × c).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., ante cualquier tabla 2×2, dibújela antes de calcular. El odds ratio es \"producto cruzado\": a por d, sobre b por c.",
     keyPoints: [
@@ -1923,11 +1923,11 @@ Enfermedad (−): Expuesto b = 20, No expuesto d = 30.
 Por lo tanto:
 El OR ≈ 6.0, indicando que las odds de exposición son 6 veces mayores entre los casos que entre los controles, lo que sugiere una asociación fuerte entre la exposición y la enfermedad.
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción B es la respuesta correcta?
 Aplica correctamente la fórmula del OR en casos y controles, comparando las odds de exposición en casos (40/10) frente a las odds de exposición en controles (20/30), obteniendo un resultado de aproximadamente 6.0.
 
 ¿Por qué fallan las otras opciones?
-Opción B (OR ≈ 2.0 porque 40/20 = 2): esto calcula erróneamente la razón entre expuestos y no expuestos dentro del grupo de casos únicamente, ignorando por completo el grupo control, lo cual no corresponde a la definición de OR.
+Opción A (OR ≈ 2.0 porque 40/20 = 2): esto calcula erróneamente la razón entre expuestos y no expuestos dentro del grupo de casos únicamente, ignorando por completo el grupo control, lo cual no corresponde a la definición de OR.
 Opción C (OR ≈ 0.17): esta es la inversa del cálculo correcto (1/6 ≈ 0.17); surge de invertir el orden de los productos cruzados, cambiando el sentido de la asociación.
 Opción D (el OR no puede calcularse en casos y controles): es falso; el OR es precisamente la medida de asociación estándar y apropiada para estudios de casos y controles, calculada mediante la tabla 2×2.
 
@@ -1970,7 +1970,10 @@ Referencias
       {
         id: "A",
         label: "A",
-        text: "Sesgo de publicación; puede sobreestimar el efecto del tratamiento al omitir estudios pequeños negativos.",
+        text: "Sesgo de memoria en estudios retrospectivos incluidos.",
+        distractorProfile: "recall_metaanalisis",
+        incorrectFeedback:
+          "Recall bias afecta estudios primarios retrospectivos, no explica ausencia de estudios pequeños negativos en literatura.",
       },
       {
         id: "B",
@@ -1983,10 +1986,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Sesgo de memoria en estudios retrospectivos incluidos.",
-        distractorProfile: "recall_metaanalisis",
-        incorrectFeedback:
-          "Recall bias afecta estudios primarios retrospectivos, no explica ausencia de estudios pequeños negativos en literatura.",
+        text: "Sesgo de publicación; puede sobreestimar el efecto del tratamiento al omitir estudios pequeños negativos.",
       },
       {
         id: "D",
@@ -1997,7 +1997,7 @@ Referencias
           "Sesgo de publicación distorsiona el efecto combinado independientemente de heterogeneidad.",
       },
     ],
-    correctOptionId: "A",
+    correctOptionId: "C",
     explanation:
       "El **sesgo de publicación** ocurre porque los estudios con resultados positivos o significativos se publican más, más rápido y en mejores revistas que los negativos, sobre todo cuando son estudios pequeños. Si un metaanálisis solo incluye la literatura publicada, le faltan los estudios pequeños negativos y el **efecto combinado se sobreestima**.\n\nSe detecta con el **gráfico de embudo (funnel plot)**: cada estudio se ubica según su efecto y su tamaño. Sin sesgo, los puntos forman un embudo **simétrico** (los estudios pequeños se dispersan a ambos lados). Si faltan los estudios pequeños de un lado, el embudo queda **asimétrico**. También se usan pruebas estadísticas (Egger) y la búsqueda de estudios no publicados (registros de ensayos, tesis, congresos).\n\nUn test de heterogeneidad no significativo **no descarta** el sesgo de publicación: son problemas distintos.\n\n**TRAMPA DEL EXAMEN:** Confundirlo con el sesgo de selección de participantes. Aquí lo que falta no son pacientes, sino estudios completos que no se publicaron.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:**\nDr., si en el funnel plot falta una esquina, alguien dejó estudios sin publicar. Y casi siempre son los negativos: por eso el metaanálisis termina mostrando un efecto mayor que el real.",
     keyPoints: [
@@ -2029,12 +2029,12 @@ Recordemos el sesgo de publicación y el funnel plot:
 Por lo tanto:
 La ausencia de estudios pequeños negativos en la literatura revisada es característica del sesgo de publicación, que puede sobreestimar el efecto real del tratamiento evaluado en el metaanálisis.
 
-¿Por qué la opción A es la respuesta correcta?
+¿Por qué la opción C es la respuesta correcta?
 Identifica correctamente el sesgo de publicación como la explicación del funnel plot asimétrico y reconoce su efecto esperado: sobreestimación del efecto del tratamiento al excluir sistemáticamente estudios pequeños negativos.
 
 ¿Por qué fallan las otras opciones?
 Opción B (sesgo de selección en el reclutamiento de participantes): ese sesgo ocurre dentro de los estudios primarios al seleccionar sujetos, no explica la ausencia de estudios completos negativos en la literatura publicada.
-Opción C (sesgo de memoria en estudios retrospectivos incluidos): el recall bias afecta la recolección de datos de exposición en estudios primarios retrospectivos, no la decisión editorial de publicar o no un estudio completo.
+Opción A (sesgo de memoria en estudios retrospectivos incluidos): el recall bias afecta la recolección de datos de exposición en estudios primarios retrospectivos, no la decisión editorial de publicar o no un estudio completo.
 Opción D (no afecta si la heterogeneidad no es significativa): el sesgo de publicación distorsiona la estimación combinada independientemente del resultado de las pruebas de heterogeneidad entre los estudios incluidos.
 
 ¿Cuál es la trampa del examen?
