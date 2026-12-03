@@ -50,45 +50,7 @@ export const UCC_CONV_2025_07_19_11_20_QUESTIONS: TrainingQuestion[] = [
       "SAF Catastrófico (CAPS). El manejo es siempre combinado: Anticoagulación + Corticoides + Plasmaféresis/IGIV.",
       "Tema: Síndrome Antifosfolípido Catastrófico."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta pregunta es de nivel superior en hematología y reumatología. Evalúa si el médico sabe identificar la variante más mortífera de un síndrome trombótico y si conoce el protocolo heroico de rescate.
-
-La clave no es asustarse por las plaquetas bajas e intentar subirlas.
-La clave es:
-Falla multiorgánica aguda + Trombosis + Esquizocitos en un paciente con Lupus/SAF = SAF Catastrófico. El tratamiento es la Terapia Triple (Anticoagulación + Corticoides + Plasmaféresis/IGIV).
-
-### ¿Qué está ocurriendo realmente?
-La paciente sufre un Síndrome Antifosfolípido Catastrófico (CAPS). Esta es una condición rara pero fulminante (mortalidad >50%), en la cual los anticuerpos antifosfolípidos (como el anticoagulante lúpico o anti-cardiolipina) desencadenan una "tormenta trombótica" masiva en la microcirculación.
-Se diagnostica cuando hay trombosis simultánea en 3 o más órganos (aquí: pulmón/disnea, riñón/anuria, piel/necrosis) en menos de 1 semana, acompañado de Microangiopatía Trombótica (MAT).
-La MAT se manifiesta en el laboratorio por:
-- Esquizocitos (glóbulos rojos cortados por las redes de fibrina intravascular).
-- Trombocitopenia (las plaquetas están bajas porque se están consumiendo masivamente para formar trombos en todo el cuerpo).
-
-Si ves que las plaquetas bajan a 35,000, el instinto básico es "peligro de sangrado, hay que parar la anticoagulación". ¡GRAVE ERROR! En el CAPS, las plaquetas bajas indican que la coagulación intravascular está descontrolada. El pilar del tratamiento es mantener y optimizar la anticoagulación parenteral de inmediato para detener el consumo, asociado a pulsos de esteroides y plasmaféresis para limpiar los anticuerpos destructivos.
-
-### ¿Por qué la opción A es la respuesta correcta?
-La Task Force internacional para el Síndrome Antifosfolípido Catastrófico establece que el único manejo que ha demostrado mejorar la supervivencia es la Terapia Triple: Anticoagulación completa (Heparina), Inmunosupresión severa (Corticoides a dosis altas) y recambio inmunológico (Plasmaféresis o Inmunoglobulina Intravenosa).
-
-### ¿Por qué fallan las otras opciones?
-• Opción B (Suspender anticoagulación): Es el error más frecuente y letal. La trombocitopenia en este contexto es por consumo trombótico, no por sangrado activo. Suspender la heparina acelerará los infartos de los órganos.
-• Opción C (Transfusión de plaquetas): Echarle plaquetas nuevas a un paciente con CAPS (o cualquier MAT como PTT/SUH) es "echar leña al fuego", pues provees más sustrato fresco para formar más trombos y empeorar la isquemia.
-• Opción D (Pasar a Rivaroxabán): Los Anticoagulantes Orales Directos (DOACs) han demostrado ser inferiores e inseguros en pacientes con SAF de alto riesgo (triple positividad o historia de trombosis arterial/CAPS). El manejo inicial debe ser siempre parenteral.
-
-### La trampa del examen
-Muchos estudiantes piensan:
-"Plaquetas < 50.000 = Contraindicación absoluta para anticoagular".
-En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no aplica. Las plaquetas están bajas porque están atrapadas en trombos microscópicos. Tratar la causa base (anticoagulación y plasmaféresis) es lo que hará subir las plaquetas.
-
-### Perlas de examen
-• Criterios de CAPS: Trombosis en ≥3 órganos, desarrollo en <1 semana, confirmación histológica de oclusión microvascular (esquizocitos), y anticuerpos SAF fuertemente positivos.
-• Desencadenante clásico: Infección, cirugía o suspensión abrupta de la anticoagulación crónica.
-• Terapia de Rescate: Rituximab o Eculizumab en casos refractarios a la terapia triple.
-
-### Referencias
-• The catastrophic antiphospholipid syndrome (CAPS) registry.
-• EULAR recommendations for the management of antiphospholipid syndrome in adults.
-• UpToDate: Catastrophic antiphospholipid syndrome (CAPS).`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa el síndrome antifosfolípido catastrófico.\n\nLa clave no es suspender la anticoagulación.\nLa clave es:\nSAF con trombosis en varios órganos en días (riñón, pulmón, piel) y microangiopatía = SAF catastrófico: triple terapia con anticoagulación, corticoides en pulsos y plasmaféresis y/o IGIV.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- SAF con mala adherencia.\n- INR 1,2.\n- Falla renal.\n- Distrés respiratorio.\n- Lesiones necróticas en piel.\n- Plaquetas 35.000.\n- Esquizocitos.\n\nEsto corresponde a:\nSAF catastrófico.\n\nRecordemos la enfermedad:\n• 3 o más órganos en menos de 1 semana.\n• Microtrombosis.\n• Triple terapia.\n• Rituximab o eculizumab si es refractario.\n• Mortalidad alta.\n\nPor lo tanto:\nTriple terapia.\n\n¿Por qué la opción A es la respuesta correcta?\nEs la estrategia de primera línea.\n\n¿Por qué fallan las otras opciones?\n- Opción B: suspender empeora la trombosis.\n- Opción C: los ACOD no se recomiendan en SAF de alto riesgo.\n- Opción D: no es TEP masivo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Plaquetas bajas = no anticoagular.\"\nPero el examen exige priorizar:\nLa trombosis.\nEl dato decisivo es:\nVarios órganos a la vez.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar.\n2. Heparina.\n3. Pulsos.\n4. Plasmaféresis o IGIV.\n5. Rituximab si falla.\n\nPerlas de examen\n✅ 3 órganos.\n✅ Triple terapia.\n✅ Sin ACOD.\n✅ Esquizocitos.\n✅ Heparina.\n\nReferencias\n• EULAR Recommendations for Antiphospholipid Syndrome in Adults (2019).\n• Cervera R, et al. CAPS Registry.\n• Kelley y Firestein. Tratado de reumatología."
   },
   {
     id: "ucc-conv-2025-07-19-12",
@@ -126,6 +88,7 @@ En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no 
         incorrectFeedback: "El bicarbonato de sodio genera CO2 intracelular que cruza libremente la barrera hematoencefálica, empeorando la acidosis del LCR e incrementando drásticamente el edema del cerebro."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa el edema cerebral en la cetoacidosis.\n\nLa clave no es esperar la TAC.\nLa clave es:\nNiño con CAD que presenta cefalea, somnolencia, hipertensión y bradicardia = edema cerebral: manitol o salina hipertónica de inmediato, cabecera a 30 grados, sin esperar imagen.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 8 años.\n- CAD grave de debut.\n- 6 horas de tratamiento.\n- Cefalea, irritabilidad, somnolencia.\n- PA 145/95, FC 55.\n\nEsto corresponde a:\nEdema cerebral (Cushing).\n\nRecordemos la enfermedad:\n• Primeras 12 horas.\n• Factores: debut, pH muy bajo, BUN alto, bicarbonato.\n• Manitol 0,5-1 g/kg o salina 3 %.\n• Reducir líquidos.\n• TAC después de estabilizar.\n\nPor lo tanto:\nManitol o salina hipertónica.\n\n¿Por qué la opción C es la respuesta correcta?\nBaja la presión intracraneal.\n\n¿Por qué fallan las otras opciones?\n- Opción A: retrasa.\n- Opción B: la hiperventilación agresiva empeora la isquemia.\n- Opción D: el bicarbonato aumenta el riesgo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Confirmar con TAC.\"\nPero el examen exige priorizar:\nEl tratamiento.\nEl dato decisivo es:\nBradicardia con hipertensión.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reconocer.\n2. Manitol.\n3. Cabecera.\n4. Reducir líquidos.\n5. TAC.\n\nPerlas de examen\n✅ Cushing.\n✅ Manitol.\n✅ Salina 3 %.\n✅ Sin bicarbonato.\n✅ Primeras horas.\n\nReferencias\n• ISPAD Clinical Practice Consensus Guidelines: DKA (2022).\n• Nelson. Tratado de pediatría.\n• Glaser N, et al. N Engl J Med (2001).",
     correctOptionId: "C",
     explanation: "El paciente cursa con un Edema Cerebral clínico, la principal causa de mortalidad pediátrica en la CAD (usualmente ocurre entre las 4 y 12 horas del inicio del tratamiento). Los signos clásicos de herniación inminente incluyen la Tríada de Cushing (hipertensión, bradicardia, alteración respiratoria) asociada a deterioro súbito del sensorio y cefalea. Las guías de ISPAD (International Society for Pediatric and Adolescent Diabetes) establecen categóricamente que el tratamiento hiperosmolar (Manitol o Solución Salina al 3%) debe iniciarse DE INMEDIATO ante la sola sospecha clínica, a la cabecera del paciente. Retrasar el manejo para confirmar el edema mediante una Tomografía Computarizada de cráneo acarrea un altísimo riesgo de enclavamiento amigdalino irreversible y muerte.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** En la CAD pediátrica, el cerebro es una bomba de tiempo osmolar. El TAC de cráneo (Opción A) es el asesino silencioso en esta pregunta: el niño se te hernia y hace paro respiratorio en el pasillo de radiología. Actúa como intensivista: si el niño se duerme y hace bradicardia con hipertensión, pones el manitol y luego haces las preguntas. El uso de bicarbonato de sodio en la CAD (Opción D) está casi proscrito porque paradójicamente cruza la barrera hematoencefálica como CO2, empeorando la acidosis del LCR e induciendo aún más edema cerebral.",
     keyPoints: [
@@ -171,6 +134,7 @@ En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no 
         incorrectFeedback: "La Acidosis Tubular Renal Tipo 2 (falla en reabsorber bicarbonato proximal) también cursa con HIPOkalemia y se asocia a menudo con Síndrome de Fanconi (glucosuria, fosfaturia, aminoaciduria)."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la acidosis tubular renal tipo 4.\n\nLa clave no es la ATR distal.\nLa clave es:\nDiabético con ERC, acidosis con anión gap normal e hiperkalemia, con pH urinario menor de 5,5 = ATR tipo 4 (hipoaldosteronismo hiporreninémico), agravada por losartán.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- DM2 de 15 años.\n- ERC 3a.\n- Losartán.\n- K 5,8.\n- pH 7,31, HCO3 17.\n- Anión gap normal.\n- pH urinario 5,5.\n\nEsto corresponde a:\nATR tipo 4.\n\nRecordemos las ATR:\n• Tipo 1: K bajo, pH urinario mayor de 5,5, cálculos.\n• Tipo 2: K bajo, pérdida de bicarbonato, Fanconi.\n• Tipo 4: K alto, pH urinario ácido, diabetes.\n• Manejo: dieta, diurético, revisar fármacos.\n\nPor lo tanto:\nTipo 4.\n\n¿Por qué la opción C es la respuesta correcta?\nEncaja el potasio alto.\n\n¿Por qué fallan las otras opciones?\n- Opción A: anión gap normal, sin cetonas.\n- Opción B: K bajo.\n- Opción D: K bajo.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"ATR = K bajo.\"\nPero el examen exige priorizar:\nEl potasio.\nEl dato decisivo es:\nHiperkalemia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Anión gap.\n2. Potasio.\n3. pH urinario.\n4. Clasificar.\n5. Tratar.\n\nPerlas de examen\n✅ Tipo 4 = K alto.\n✅ Diabetes.\n✅ Hiporreninémico.\n✅ ARA II.\n✅ pH urinario ácido.\n\nReferencias\n• Brenner y Rector. El riñón.\n• Rose BD. Clinical Physiology of Acid-Base and Electrolyte Disorders.\n• Harrison. Principios de medicina interna.",
     correctOptionId: "C",
     explanation: "El paciente presenta una acidosis metabólica de brecha aniónica (Anión Gap) NORMAL (hiperclorémica) asociada a **hiperkalemia** persistente en el contexto de nefropatía diabética. Este es el perfil bioquímico clásico de la Acidosis Tubular Renal (ATR) Tipo 4. Se produce por un hipoaldosteronismo hiporeninémico (típico de la diabetes por daño en el aparato yuxtaglomerular) o por resistencia a la aldosterona. La falta de aldosterona impide la secreción de potasio y de hidrogeniones en el túbulo distal, generando retención de potasio (hiperkalemia) y acidosis. El pH urinario suele ser < 5.5 porque el riñón aún puede acidificar la orina mínimamente (a diferencia de la ATR tipo 1).\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** No le tengas miedo a las Acidosis Tubulares Renales, Colega, la clave es el Potasio. La ATR Tipo 1 (Distal) y la ATR Tipo 2 (Proximal) cursan casi siempre con HIPOkalemia (Potasio bajo). Si el paciente tiene el potasio alto (5.8 mEq/L) y una acidosis hiperclorémica, el problema es el eje aldosterona. Al ser diabético y tomar un ARA-II (Losartán), su eje está doblemente bloqueado, configurando la clásica ATR tipo 4.",
     keyPoints: [
@@ -225,55 +189,7 @@ En las microangiopatías trombóticas mediadas inmunológicamente, esa regla no 
       "Adenosina intravenosa rápida con técnica de doble jeringa. Cardioversión eléctrica solo si hay inestabilidad.",
       "Tema: Taquicardia Supraventricular Pediátrica."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica porque evalúa el manejo escalonado de la TSV en pediatría y el peligro de los calcioantagonistas.
-
-La clave no es saltar directamente al choque eléctrico.
-La clave es:
-Adenosina en bolo rápido como primera línea farmacológica tras fallo de maniobras vagales en paciente estable.
-
-¿Qué está ocurriendo realmente?
-La paciente presenta:
-• Lactante de 3 meses con pobre succión, irritabilidad y palidez.
-• FC de 250 lpm, QRS estrecho, sin ondas P.
-• Paciente hemodinámicamente estable (PA y llenado capilar adecuados).
-• Fallo de maniobras vagales (hielo en el rostro).
-
-¿Por qué la opción A es la respuesta correcta?
-La adenosina intravenosa en bolo rápido (técnica de doble jeringa) es el fármaco de elección indiscutible para la TSV estable en pediatría que no revierte con maniobras vagales.
-
-¿Por qué NO amiodarona?
-Es un antiarrítmico de segunda línea, requiere infusión lenta, no es de rescate ultra-rápido para este contexto.
-
-¿Por qué NO verapamilo?
-Contraindicación absoluta y letal en menores de 1 año. El miocardio inmaduro depende en extremo de los canales de calcio; usar verapamilo producirá colapso cardiovascular irreversible.
-
-¿Por qué NO cardioversión eléctrica?
-Solo está indicada como primer paso si hay inestabilidad hemodinámica clara (choque, hipotensión profunda, mala perfusión severa). Esta paciente está estable.
-
-¿Cuál es la trampa de examen?
-Muchos estudiantes se asustan por la FC de 250 lpm y responden cardioversión eléctrica de inmediato.
-Pero el dato decisivo es la estabilidad hemodinámica relativa y el fallo vagal previo.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Identificar TSV estable vs inestable.
-2. Si está inestable → Cardioversión eléctrica sincronizada.
-3. Si está estable → Maniobras vagales (hielo en lactantes).
-4. Si fallan las maniobras → Adenosina IV rápida con doble jeringa.
-5. Evitar a toda costa Verapamilo en menores de 1 año.
-
-Perlas de examen
-✅ TSV en lactantes = FC > 220 lpm.
-✅ Adenosina siempre en técnica de doble jeringa por su vida media <10 segundos.
-✅ Verapamilo = PROSCRITO en menores de 1 año.
-✅ Estabilidad hemodinámica define el uso de fármacos vs electricidad.
-
-Referencias
-• PALS (Pediatric Advanced Life Support) AHA Guidelines.
-• Nelson Textbook of Pediatrics.
-• UpToDate: Management of supraventricular tachycardia in children.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de cardiología pediátrica porque evalúa la taquicardia supraventricular.\n\nLa clave no es el verapamilo.\nLa clave es:\nLactante con TSV estable que no responde a maniobras vagales = adenosina IV en bolo rápido con lavado de salina.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 3 meses.\n- FC de 250.\n- QRS estrecho, regular, sin P.\n- Perfusión conservada.\n- Hielo sin respuesta.\n\nEsto corresponde a:\nTSV estable.\n\nRecordemos el algoritmo PALS:\n• Vagales.\n• Adenosina 0,1 mg/kg (máx 6 mg), luego 0,2 mg/kg.\n• Inestable: cardioversión 0,5-1 J/kg.\n• Verapamilo: contraindicado en menores de 1 año.\n\nPor lo tanto:\nAdenosina.\n\n¿Por qué la opción A es la respuesta correcta?\nEs la primera línea.\n\n¿Por qué fallan las otras opciones?\n- Opción B: no es primera línea.\n- Opción C: colapso en lactantes.\n- Opción D: para inestable.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Taquicardia en lactante = cardioversión.\"\nPero el examen exige priorizar:\nLa estabilidad.\nEl dato decisivo es:\nPerfusión conservada.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Estabilidad.\n2. Vagales.\n3. Adenosina.\n4. Repetir.\n5. Cardioversión si falla.\n\nPerlas de examen\n✅ Hielo.\n✅ Adenosina.\n✅ Doble jeringa.\n✅ Sin verapamilo.\n✅ 0,5-1 J/kg.\n\nReferencias\n• AHA PALS Guidelines (2020).\n• Nelson. Tratado de pediatría.\n• Park MK. Cardiología pediátrica."
   },
   {
     id: "ucc-conv-2025-07-19-15",
@@ -311,6 +227,7 @@ Referencias
         text: "Manejo médico empírico exclusivo con Metronidazol vía oral o intravenoso durante 7 a 10 días, seguido de un amebicida luminal."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de infectología porque evalúa el absceso hepático amebiano.\n\nLa clave no es drenar.\nLa clave es:\nAbsceso hepático único con serología positiva para E. histolytica, sin riesgo de ruptura = metronidazol 7-10 días seguido de amebicida luminal.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 35 años.\n- Viaje al Chocó.\n- Fiebre.\n- Dolor en hipocondrio derecho.\n- Lesión única de 6 cm.\n- Lejos de la cápsula.\n- Serología positiva.\n\nEsto corresponde a:\nAbsceso hepático amebiano.\n\nRecordemos la enfermedad:\n• Metronidazol: más del 90 % responde.\n• Luminal: paromomicina.\n• Drenaje: sin respuesta en 3-5 días, riesgo de ruptura, lóbulo izquierdo.\n• Tamaño solo no obliga drenaje.\n\nPor lo tanto:\nMetronidazol.\n\n¿Por qué la opción D es la respuesta correcta?\nEs la primera línea.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no es piógeno.\n- Opción B: no es hidatídico.\n- Opción C: innecesario.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Absceso = drenar.\"\nPero el examen exige priorizar:\nEl metronidazol.\nEl dato decisivo es:\nSerología positiva.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Imagen.\n2. Serología.\n3. Metronidazol.\n4. Luminal.\n5. Drenaje si falla.\n\nPerlas de examen\n✅ Metronidazol.\n✅ Luminal.\n✅ Sin drenaje.\n✅ Serología.\n✅ Lóbulo derecho.\n\nReferencias\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.\n• Stanley SL. Amoebiasis. Lancet (2003).\n• Harrison. Principios de medicina interna.",
     correctOptionId: "D",
     explanation: "El paciente cursa con un Absceso Hepático Amebiano clásico (AHA). Las características clínicas (fiebre, dolor en CSD, viaje a zona endémica del trópico), radiológicas (lesión única en lóbulo derecho) y la serología positiva confirman el diagnóstico. A diferencia del absceso piógeno (bacteriano), el AHA responde espectacularmente bien al manejo médico exclusivo. Las guías recomiendan terapia con nitroimidazoles (Metronidazol o Tinidazol) como primera línea, con resolución de la fiebre usualmente en 72 horas, seguido de un agente luminal (Paromomicina o Iodoquinol) para erradicar los quistes intestinales. El drenaje percutáneo NO se realiza de rutina y se reserva para excepciones absolutas: alto riesgo de ruptura (lesiones >10 cm o muy cerca de la cápsula hepática), ubicación en el lóbulo izquierdo (riesgo de ruptura al pericardio), embarazo, o falta de respuesta médica tras 3 a 5 días de metronidazol.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** No dejes que tu instinto de cirujano te gane aquí. En el absceso piógeno (el que hacen los ancianos diabéticos, con múltiples microabscesos o por colecistitis), el drenaje más antibióticos es la norma. Pero en el amebiano (el joven viajero con lesión única derecha), meterle una aguja es un riesgo innecesario. El metronidazol llega al hígado a niveles tan altos que licúa a la Entamoeba en días. La lesión descrita tiene 6 cm y está lejos de la cápsula; no cumple ningún criterio de drenaje intervencionista.",
     keyPoints: [
@@ -356,6 +273,7 @@ Referencias
         text: "Vancomicina o Clindamicina intravenosa de forma inmediata, asociado a una cefalosporina de tercera generación."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la neumonía necrotizante postinfluenza.\n\nLa clave no es la amoxicilina.\nLa clave es:\nNeumonía grave tras influenza con neumatoceles, hemoptisis y choque = S. aureus (posiblemente SAMR productor de PVL): vancomicina o clindamicina más cefalosporina de tercera generación.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 5 años.\n- Influenza 6 días antes.\n- Deterioro rápido.\n- Fiebre de 40.\n- Hemoptisis.\n- Choque.\n- Neumatoceles.\n\nEsto corresponde a:\nNeumonía necrotizante por S. aureus.\n\nRecordemos la enfermedad:\n• Postinfluenza: S. aureus.\n• Neumatoceles.\n• Vancomicina o clindamicina (anti-toxina).\n• Linezolid alternativa.\n\nPor lo tanto:\nCubrir S. aureus.\n\n¿Por qué la opción D es la respuesta correcta?\nCubre el patógeno.\n\n¿Por qué fallan las otras opciones?\n- Opción A: no cubre SAMR.\n- Opción B: no es aspiración.\n- Opción C: no es atípica.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Neumonía = neumococo.\"\nPero el examen exige priorizar:\nEl S. aureus.\nEl dato decisivo es:\nNeumatoceles postinfluenza.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Hemocultivos.\n2. Vancomicina.\n3. Cefalosporina.\n4. UCI.\n5. Drenaje si hay empiema.\n\nPerlas de examen\n✅ Postinfluenza.\n✅ Neumatoceles.\n✅ S. aureus.\n✅ Vancomicina.\n✅ Clindamicina.\n\nReferencias\n• IDSA/PIDS Guideline: Pediatric Community-Acquired Pneumonia (2011).\n• IDSA Guideline for MRSA Infections (2011).\n• Nelson. Tratado de pediatría.",
     correctOptionId: "D",
     explanation: "El paciente presenta una Neumonía Necrosante o Cavitada clásica de presentación hiperaguda. El antecedente de una infección por Influenza reciente seguida de un deterioro fulminante con hemoptisis, choque y neumatoceles es la \"huella digital\" clínica de una sobreinfección por *Staphylococcus aureus* resistente a meticilina (SAMR) adquirido en la comunidad, específicamente productor de la toxina Leucocidina de Panton-Valentine (PVL). La toxina PVL destruye los neutrófilos, causando necrosis masiva del parénquima pulmonar y la formación de neumatoceles sangrantes. El régimen empírico debe incluir un agente con acción contra SAMR comunitaria y preferiblemente con capacidad para inhibir la producción de toxinas en el ribosoma (como Clindamicina o Linezolid), asociado a Vancomicina o una cefalosporina (Ceftriaxona) para cubrir cocos clásicos.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** ¡Anota esta secuencia! Influenza que se complica a la semana = Neumococo o Estafilococo. Si la placa muestra un consolidado simple, puede ser neumococo. Pero si la viñeta menciona \"neumatoceles\", \"cavitaciones\" o \"hemoptisis masiva\", el estafilococo con su toxina Panton-Valentine le hizo huecos literales al pulmón. La amoxicilina (Opción A) se quedará corta porque el SAMR la destruye con sus betalactamasas. Necesitas artillería pesada que bloquee la proteína tóxica (Clindamicina) y rompa la pared del MRSA (Vancomicina).",
     keyPoints: [
@@ -409,43 +327,7 @@ Referencias
       "Mantener estricto soporte farmacológico con IBP intravenoso en infusión continua a 8 mg/hora durante las primeras 72 horas (el periodo de máximo riesgo de caída de la escara).",
       "Tema: Hemorragia Digestiva No Variceal."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta pregunta es de altísima frecuencia en gastroenterología porque evalúa qué sucede *después* del manejo agudo de una hemorragia digestiva grave. Salvar al paciente de morir desangrado en urgencias no sirve de nada si se vuelve a desangrar al tercer día en hospitalización.
-
-La clave no es solo hacer la endoscopia con éxito.
-La clave es:
-Úlcera sangrante manejada (Forrest I, IIa, IIb) requiere pH gástrico > 6.0 ininterrumpido. El omeprazol intravenoso en infusión continua a altas dosis es mandatorio por 72 horas.
-
-### ¿Qué está ocurriendo realmente?
-El paciente sobrevivió a una Hemorragia Digestiva Alta No Variceal (por una úlcera péptica). El endoscopista encontró estigmas de alto riesgo (como un sangrado a chorro/babeante - Forrest I, un vaso visible no sangrante - Forrest IIa, o un coágulo adherido - Forrest IIb) y logró sellar el defecto (terapia hemostática combinada).
-En la mucosa del estómago quedó un coágulo plaquetario nuevo, taponando la arteria ulcerada.
-El problema es que el ambiente gástrico es hostil. El ácido clorhídrico y la pepsina se encargan de digerir las proteínas. Si el pH gástrico cae por debajo de 5.0, la pepsina se activa y destruye las redes de fibrina del coágulo recién formado. Si cae por debajo de 6.0, las plaquetas se desagregan.
-Para garantizar que el coágulo sobreviva y se organice, se necesita suprimir la secreción ácida a niveles donde la pepsina sea inútil (pH consistentemente > 6.0) durante los primeros 3 días (72 horas), que es el periodo de máximo riesgo de resangrado.
-La única forma de asegurar esto, evitando los valles nocturnos de pH, es mediante un Inhibidor de la Bomba de Protones (IBP) en infusión continua (dosis de carga 80 mg + 8 mg/h).
-
-### ¿Por qué la opción A es la respuesta correcta?
-Las guías internacionales (ACG, ESGE, Baveno) son categóricas: tras la hemostasia endoscópica de úlceras pépticas de alto riesgo, se debe administrar infusión intravenosa continua de IBP a 8 mg/h durante 72 horas para estabilizar el coágulo y prevenir el resangrado mortal.
-
-### ¿Por qué fallan las otras opciones?
-• Opción B (Pasar a Vía Oral): En las úlceras de alto riesgo, los IBPs orales (o en bolo IV intermitente) permiten "escapes ácidos" en la madrugada (el pH cae a 2-3). En ese momento, la pepsina destruye el coágulo y el paciente sufre una hemorragia masiva.
-• Opción C (Terlipresina u Octreótide IV): Estos son los análogos de somatostatina/vasopresina que se usan para reducir la presión portal en la **hemorragia digestiva por várices esofágicas** en pacientes cirróticos, no tienen ninguna eficacia comprobada en la úlcera péptica.
-• Opción D (Transfusión rutinaria): Las transfusiones en hemorragia digestiva no son rutinarias. La estrategia es restrictiva (transfundir solo si Hb < 7 g/dL, o < 9 g/dL con cardiopatía). Transfundir en exceso aumenta la presión arterial y puede empujar el coágulo, provocando resangrado.
-
-### La trampa del examen
-Muchos estudiantes piensan:
-"Hemorragia detenida = el paciente puede comer y tomar pastillas al día siguiente".
-El periodo de 72 horas es crítico. Dar de alta tempranamente con IBP oral a una úlcera con vaso visible es una trampa mortal de las pruebas clínicas.
-
-### Perlas de examen
-• Clasificación de Forrest (Alto Riesgo): Ia (chorro), Ib (babeante), IIa (vaso visible), IIb (coágulo adherido). Manejo: Endoscopia + IBP Infusión.
-• Clasificación de Forrest (Bajo Riesgo): IIc (mancha de hematina), III (base limpia). Manejo: No requiere terapia endoscópica, IBP oral, alta precoz.
-• Umbral transfusional: Estrategia restrictiva (Hb < 7 g/dL) mejora la supervivencia respecto a la estrategia liberal (Hb < 9 g/dL) en hemorragias digestivas no masivas.
-
-### Referencias
-• ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding.
-• ESGE Guideline: Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage.
-• UpToDate: Medical management of bleeding peptic ulcers.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de gastroenterología porque evalúa el IBP tras hemostasia de úlcera.\n\nLa clave no es el IBP oral simple.\nLa clave es:\nÚlcera de alto riesgo (vaso visible, Forrest IIa) tratada por endoscopia = IBP IV en dosis altas por 72 horas (bolo + infusión de 8 mg/h o dosis altas intermitentes).\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 60 años.\n- Naproxeno.\n- Hematemesis y melenas.\n- Úlcera con vaso visible.\n- Hemostasia endoscópica.\n\nEsto corresponde a:\nÚlcera péptica de alto riesgo.\n\nRecordemos el manejo:\n• Forrest Ia, Ib, IIa: tratamiento endoscópico.\n• IBP en dosis altas 72 horas.\n• Luego oral cada 12 horas.\n• Suspender AINE.\n• H. pylori.\n\nPor lo tanto:\nIBP en infusión.\n\n¿Por qué la opción A es la respuesta correcta?\nReduce el resangrado.\n\n¿Por qué fallan las otras opciones?\n- Opción B: es la fase posterior.\n- Opción C: es para várices.\n- Opción D: inferior.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ya se hizo hemostasia.\"\nPero el examen exige priorizar:\nEl IBP.\nEl dato decisivo es:\nVaso visible.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Reanimar.\n2. Endoscopia.\n3. IBP 72 horas.\n4. H. pylori.\n5. Suspender AINE.\n\nPerlas de examen\n✅ Forrest IIa.\n✅ 72 horas.\n✅ 8 mg/h.\n✅ H. pylori.\n✅ Sin AINE.\n\nReferencias\n• ACG Clinical Guideline: Upper GI and Ulcer Bleeding (2021).\n• ESGE Guideline: Non-variceal Upper GI Hemorrhage (2021).\n• Sleisenger y Fordtran. Enfermedades gastrointestinales y hepáticas."
   },
   {
     id: "ucc-conv-2025-07-19-18",
