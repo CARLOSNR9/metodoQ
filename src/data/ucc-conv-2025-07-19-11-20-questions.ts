@@ -373,53 +373,7 @@ export const UCC_CONV_2025_07_19_11_20_QUESTIONS: TrainingQuestion[] = [
       "Peligro inminente de muerte por colapso de vía aérea (Síndrome de Masa Mediastínica). Contraindicación absoluta de sedación y bloqueo neuromuscular.",
       "Tema: Urgencias Oncológicas Pediátricas."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica de pediatría oncológica porque evalúa una trampa muy frecuente en el mundo quirúrgico: intentar asegurar el diagnóstico histológico poniendo en riesgo inminente la vida del paciente.
-
-La clave no es obtener el diagnóstico perfecto enseguida.
-La clave es:
-No aplicar anestesia general a un paciente con gran masa mediastínica que ya tiene estridor y ortopnea (Signos de compresión crítica de la vía aérea).
-
-¿Qué está ocurriendo realmente?
-
-El paciente presenta:
-• Adolescente de 14 años.
-• Síndrome de Vena Cava Superior (edema en esclavina, ingurgitación yugular sin colapso).
-• Compresión crítica de la vía aérea (estridor inspiratorio, ortopnea, masa comprimiendo >60% de la tráquea).
-• Sospecha de Linfoma T o LLA T.
-
-¿Por qué la opción B es la respuesta correcta?
-
-Ante una masa mediastínica gigante que ya estrecha severamente la tráquea, el simple hecho de aplicar anestesia general, relajar los músculos respiratorios y de la pared torácica y perder la presión negativa de la respiración espontánea provoca que el tumor colapse completamente la tráquea y vasos adyacentes. El paciente puede quedar imposible de ventilar y el paro puede ser refractario a la reanimación. El manejo empírico de rescate con esteroides (Metilprednisolona) o radioterapia salva la vida al reducir el tumor drásticamente en 12-24h para entonces proceder a la biopsia de manera segura.
-
-¿Por qué fallan las otras opciones?
-
-• Aceptar propuesta quirúrgica (A): Como se explicó, es la crónica de una muerte anunciada en el quirófano.
-• Intubación orotraqueal previa (C): La compresión frecuentemente es a nivel de la tráquea distal o carina. Aunque intubes, la masa aplasta la vía aérea distal, haciendo la ventilación imposible.
-• Drenaje pleural y pericárdico (D): Drenar líquido periférico no alivia el efecto mecánico de una masa tumoral sólida masiva aplastando el mediastino central.
-
-¿Cuál es la trampa del examen?
-
-Muchos estudiantes se aferran al dogma médico de "primero diagnosticar, después tratar" y piensan que tratar "a ciegas" con quimioterapia/esteroides es mala práctica. Pero el dato decisivo es: En urgencias oncológicas, cuando el colapso de la vía aérea es inminente por tumor, el dogma se invierte y los esteroides empíricos son mandatorios como rescate vital.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Identificar la masa mediastínica con estridor/ortopnea.
-2. Evitar sedación y anestesia general por completo.
-3. Intentar biopsia de ganglios periféricos bajo anestesia local si es factible y rápido.
-4. Si no hay tejido accesible o el colapso es inminente: iniciar esteroides empíricos.
-5. Biopsiar de manera formal solo cuando la masa mediastínica haya disminuido de tamaño.
-
-Perlas de examen
-✅ Masa mediastínica grande + ortopnea = Prohibida la anestesia general.
-✅ La relajación muscular y la ventilación con presión positiva permiten que el tumor aplaste la tráquea y los grandes vasos.
-✅ En pediatría, Linfoma/Leucemia T mediastinal son altamente respondedores rápidos a esteroides.
-✅ Ningún tubo orotraqueal vence el peso de un tumor sobre la tráquea distal.
-
-Referencias
-• Nelson Textbook of Pediatrics: Oncologic Emergencies.
-• UpToDate: Clinical presentation and management of anterior mediastinal masses.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de oncología pediátrica porque evalúa la masa mediastínica anterior.\n\nLa clave no es la biopsia con anestesia general.\nLa clave es:\nMasa mediastínica anterior con compresión traqueal mayor de 50 % y síndrome de vena cava superior = la anestesia general puede causar colapso total de la vía aérea: biopsia con anestesia local (o de otro sitio menos riesgoso) o tratamiento empírico con esteroides.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 14 años.\n- Ortopnea.\n- Estridor.\n- Posición de trípode.\n- Edema en esclavina.\n- Circulación colateral.\n- Tráquea comprimida 60 %.\n\nEsto corresponde a:\nSíndrome de mediastino superior (linfoma o leucemia T).\n\nRecordemos el principio:\n• La anestesia general relaja la musculatura y pierde el tono que mantiene la vía aérea abierta.\n• Riesgo de colapso y paro.\n• Diagnóstico menos invasivo: sangre periférica, médula ósea, derrame pleural, ganglio periférico con anestesia local.\n• Esteroides empíricos si hay riesgo vital (pueden afectar el diagnóstico).\n\nPor lo tanto:\nEvitar anestesia general.\n\n¿Por qué la opción B es la respuesta correcta?\nProtege la vía aérea.\n\n¿Por qué fallan las otras opciones?\n- Opción A: riesgo de muerte.\n- Opción C: el tubo no evita la compresión distal.\n- Opción D: no aborda la causa.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Primero la histología.\"\nPero el examen exige priorizar:\nLa vía aérea.\nEl dato decisivo es:\nCompresión traqueal mayor de 50 %.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Evaluar la vía aérea.\n2. Diagnóstico menos invasivo.\n3. Anestesia local.\n4. Esteroides si hay riesgo.\n5. Quimioterapia.\n\nPerlas de examen\n✅ Mediastino anterior.\n✅ Sin anestesia general.\n✅ Esclavina.\n✅ Linfoma.\n✅ Esteroides.\n\nReferencias\n• Nelson. Tratado de pediatría.\n• Pizzo y Poplack. Principles and Practice of Pediatric Oncology.\n• Hack HA, et al. Anaesthesia for anterior mediastinal mass. Anaesthesia (2008)."
   },
   {
     id: "ucc-conv-2025-07-19-19",
@@ -457,6 +411,7 @@ Referencias
         incorrectFeedback: "En la crisis adrenal, hay una depleción profunda de los receptores alfa-adrenérgicos vasculares; la norepinefrina no funcionará (el vaso no aprieta) si no se repone primero el cortisol sérico que es quien mantiene activo al receptor."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de endocrinología porque evalúa la crisis suprarrenal.\n\nLa clave no es esperar la prueba de ACTH.\nLa clave es:\nChoque refractario + hiperpigmentación + Na bajo + K alto + hipoglucemia = crisis addisoniana: tomar cortisol y ACTH y dar hidrocortisona 100 mg IV de inmediato con líquidos.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 30 años.\n- Dolor abdominal, vómito, fatiga.\n- Choque refractario.\n- Hiperpigmentación en mucosas y pliegues.\n- Na 126, K 6,2, glucosa 55.\n\nEsto corresponde a:\nCrisis suprarrenal por insuficiencia primaria.\n\nRecordemos el manejo:\n• Muestra basal, sin retrasar.\n• Hidrocortisona 100 mg IV, luego 200 mg/día.\n• Salina con dextrosa.\n• Dosis alta de hidrocortisona cubre mineralocorticoide.\n• Prueba de ACTH después.\n\nPor lo tanto:\nHidrocortisona ya.\n\n¿Por qué la opción B es la respuesta correcta?\nSalva la vida sin perder el diagnóstico.\n\n¿Por qué fallan las otras opciones?\n- Opción A: retrasa.\n- Opción C: lenta; la levotiroxina antes del cortisol empeora.\n- Opción D: el choque no responde sin cortisol.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Confirmar antes de tratar.\"\nPero el examen exige priorizar:\nLa hidrocortisona.\nEl dato decisivo es:\nChoque refractario con hiperpigmentación.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Muestra.\n2. Hidrocortisona.\n3. Líquidos.\n4. Glucosa.\n5. Confirmar.\n\nPerlas de examen\n✅ Hidrocortisona 100 mg.\n✅ No esperar.\n✅ Hiperpigmentación.\n✅ K alto.\n✅ Hipoglucemia.\n\nReferencias\n• Endocrine Society Clinical Practice Guideline: Primary Adrenal Insufficiency (2016).\n• Williams. Tratado de endocrinología.\n• Harrison. Principios de medicina interna.",
     correctOptionId: "B",
     explanation: "El cuadro de hiperpigmentación de mucosas/pliegues asocia el origen del problema a una Insuficiencia Adrenal Primaria (Enfermedad de Addison), donde la ACTH endógena se eleva compensatoriamente y estimula los melanocitos. El estrés del vómito desató una Crisis Adrenal Aguda, caracterizada por choque refractario a volumen, hiponatremia, hiperkalemia e hipoglucemia (déficit dual de glucocorticoides y mineralocorticoides). En una crisis adrenal, la administración de esteroides salva la vida y nunca debe demorarse. La técnica perfecta es: pinchar la vena, extraer el tubo rojo para medir los niveles de ACTH y cortisol basal (para que el endocrinólogo luego confirme el diagnóstico con tranquilidad) e inyectar por la misma vía 100 mg de Hidrocortisona IV instantáneamente. No se espera a realizar pruebas dinámicas.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Esta pregunta penaliza al médico pasivo. La prueba de estimulación con Cosintropina (Opción A) es el estándar de oro diagnóstico de la Enfermedad de Addison de manera ambulatoria, pero hacerla en la cama de urgencias mientras la paciente está chocada a 75/40 es absurdo. Tomas el nivel basal e infundes el esteroide. Y recuerda, la Hidrocortisona a altas dosis (>50 mg) ejerce efecto cruzado potente sobre el receptor mineralocorticoide, por lo que retendrá sodio y excretará potasio sin necesidad de dar Fludrocortisona aguda.",
     keyPoints: [
@@ -502,6 +457,7 @@ Referencias
         incorrectFeedback: "La púrpura fulminans febril de instauración hiperaguda en un niño previamente sano es un cuadro bacteriano séptico directo hasta que se demuestre lo contrario; la plasmaféresis como terapia autoinmune es errónea aquí."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la meningococcemia fulminante.\n\nLa clave no es esperar laboratorios.\nLa clave es:\nFiebre + choque + petequias que progresan a púrpura = meningococcemia: ceftriaxona IV o IO inmediata (con reanimación con líquidos), sin esperar punción.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 4 años, guardería.\n- Fiebre de 40,2.\n- Tóxico, estuporoso.\n- Choque.\n- Petequias que evolucionan a púrpura necrótica.\n\nEsto corresponde a:\nPúrpura fulminante por meningococo.\n\nRecordemos el manejo:\n• Antibiótico en minutos.\n• Bolos de líquidos.\n• Vasopresores.\n• Punción lumbar diferida si hay choque.\n• Profilaxis a contactos.\n\nPor lo tanto:\nCeftriaxona.\n\n¿Por qué la opción B es la respuesta correcta?\nReduce la mortalidad.\n\n¿Por qué fallan las otras opciones?\n- Opción A: retrasa.\n- Opción C: sin indicación.\n- Opción D: no es vasculitis.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Confirmar con punción.\"\nPero el examen exige priorizar:\nEl antibiótico.\nEl dato decisivo es:\nPúrpura progresiva.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Acceso.\n2. Ceftriaxona.\n3. Líquidos.\n4. Vasopresores.\n5. Profilaxis a contactos.\n\nPerlas de examen\n✅ Púrpura.\n✅ Ceftriaxona ya.\n✅ Intraósea.\n✅ Choque.\n✅ Profilaxis.\n\nReferencias\n• NICE Guideline NG240: Bacterial meningitis and meningococcal disease (2024).\n• Surviving Sepsis Campaign Pediatric Guidelines (2020).\n• Nelson. Tratado de pediatría.",
     correctOptionId: "B",
     explanation: "El paciente está cursando con Meningococcemia (Sepsis por *Neisseria meningitidis*) manifestada en su forma más letal: Púrpura Fulminans (Púrpura y necrosis cutánea masiva secundaria a CID y trombosis capilar) y choque distributivo profundo (Síndrome de Waterhouse-Friderichsen si compromete las suprarrenales). La mortalidad de la meningococcemia fulminante aumenta hora tras hora si no se inicia el tratamiento. El estándar de cuidado absoluto mundial exige la administración INMEDIATA de un antibiótico bactericida de amplio espectro (Ceftriaxona o Cefotaxime) por vía intravenosa, intraósea (o intramuscular si no hay acceso disponible aún), como primera orden en reanimación. Las neuroimágenes o punciones lumbares quedan en segundo plano en esta fase de inestabilidad masiva.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en pediatría la Púrpura Fulminans es la pesadilla del triaje. Si un niño entra con fiebre y le ves una sola petequia que no palidece a la presión, no lo sacas de tus ojos. El meningococo se multiplica a una velocidad asombrosa. Esperar laboratorios de coagulación (Opción A) es regalarle al meningococo el tiempo que necesita para necrosar las cuatro extremidades del niño y hacer que pierda los dedos o la vida. Se infunde Ceftriaxona mientras corren los cristaloides, y no importa si la punción lumbar se retrasa días.",
     keyPoints: [
