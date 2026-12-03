@@ -31,7 +31,7 @@ export const UCC_CONV_2025_07_19_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "C",
         label: "C",
-        text: "Mantener Aciclovir empírico a dosis meningeas por 14 días a pesar de la PCR negativa, por alta tasa de falsos negativos.",
+        text: "Mantener Aciclovir empírico a dosis meníngeas por 14 días a pesar de la PCR negativa, por alta tasa de falsos negativos.",
         distractorProfile: "stubborn_infectious_protocol",
         incorrectFeedback: "Mantener el Aciclovir tras un panel molecular viral exhaustivamente negativo retrasa el inicio de la inmunosupresión salvavidas, permitiendo el daño neurológico irreversible mediado por anticuerpos."
       },

@@ -36,7 +36,7 @@ export const UCC_CONV_2025_07_05_31_40_QUESTIONS: TrainingQuestion[] = [
       {
         id: "D",
         label: "D",
-        text: "Administrar Ceftriaxona intravenosa a dosis meningeas para cubrir E. coli enterohemorrágica y prevenir la progresión del daño renal.",
+        text: "Administrar Ceftriaxona intravenosa a dosis meníngeas para cubrir E. coli enterohemorrágica y prevenir la progresión del daño renal.",
         distractorProfile: "logical_but_deadly",
         incorrectFeedback: "Un beta-lactámico bactericida lisis-dependiente desencadena liberación letal de toxina Shiga al torrente sanguíneo.",
       },

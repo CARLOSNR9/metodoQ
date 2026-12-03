@@ -226,7 +226,7 @@ export const UCC_CONV_2026_08_09_01_10_QUESTIONS: TrainingQuestion[] = [
       {
         id: "A",
         label: "A",
-        text: "Ceftriaxona asociada a Vancomicina a dosis meningeas.",
+        text: "Ceftriaxona asociada a Vancomicina a dosis meníngeas.",
         incorrectFeedback: "La ceftriaxona se evita en neonatos (desplaza la bilirrubina de la albúmina y precipita con el calcio) y ninguna cefalosporina cubre Listeria monocytogenes. El esquema empírico neonatal debe incluir ampicilina.",
       },
       {
