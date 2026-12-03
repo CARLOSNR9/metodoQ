@@ -41,6 +41,7 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Mantener el fármaco no previene ningún \"rebote\" porque el problema primario es autoinmune (exceso de anticuerpos), y mantenerlo expone al paciente a neumonías asociadas al ventilador por secreciones espesas."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neurología porque evalúa la crisis miasténica.\n\nLa clave no es aumentar la piridostigmina.\nLa clave es:\nCrisis miasténica intubada = suspender temporalmente la piridostigmina (aumenta secreciones y confunde la evaluación) y dar IGIV o plasmaféresis.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 28 años con miastenia.\n- Gastroenteritis como desencadenante.\n- Ptosis, voz nasal, disfagia.\n- Respiración paradójica.\n- CVF de 10 mL/kg.\n\nEsto corresponde a:\nCrisis miasténica.\n\nRecordemos el manejo:\n• Intubar si CVF menor de 20 mL/kg.\n• IGIV o plasmaféresis.\n• Suspender anticolinesterásicos en ventilación.\n• Reiniciar antes de extubar.\n• Evitar fármacos que empeoran (aminoglucósidos, magnesio).\n\nPor lo tanto:\nSuspender.\n\n¿Por qué la opción A es la respuesta correcta?\nReduce secreciones y crisis colinérgica.\n\n¿Por qué fallan las otras opciones?\n- Opción B: riesgo de crisis colinérgica.\n- Opción C: aumenta secreciones.\n- Opción D: no aporta en ventilación.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Debilidad = más piridostigmina.\"\nPero el examen exige priorizar:\nLas secreciones.\nEl dato decisivo es:\nVentilación mecánica.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. CVF.\n2. Intubar.\n3. Suspender piridostigmina.\n4. IGIV o plasmaféresis.\n5. Corticoide.\n\nPerlas de examen\n✅ CVF.\n✅ Suspender.\n✅ IGIV.\n✅ Plasmaféresis.\n✅ Infecciones desencadenan.\n\nReferencias\n• International Consensus Guidance for Management of Myasthenia Gravis (2020).\n• Adams y Victor. Principios de neurología.\n• Harrison. Principios de medicina interna.",
     correctOptionId: "A",
     explanation: "La paciente cursa con una Crisis Miasténica (falla respiratoria inminente evidenciada por CVF < 15 mL/kg y síntomas bulbares severos). El tratamiento pilar en la UCI es el soporte ventilatorio invasivo y la inmunomodulación rápida (IGIV o Plasmaféresis). Una regla de oro en el cuidado intensivo neurocrítico es que, una vez el paciente con crisis miasténica está intubado, los inhibidores de la acetilcolinesterasa (Piridostigmina) DEBEN SUSPENDERSE. Esto se hace por dos razones: 1) Evitar la hipersecreción traqueobronquial colinérgica que complica el manejo del ventilador y favorece neumonías asociadas al ventilador, y 2) Descartar que el cuadro tenga un componente de \"Crisis Colinérgica\" por sobredosis acumulativa del fármaco, permitiendo que la placa neuromuscular se \"limpie\" y recupere su sensibilidad.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en neurología esta pregunta tumba a la mayoría. El instinto médico te dice \"si el paciente está débil por falta de acetilcolina, dale más medicina\". ¡Falso! En la crisis miasténica severa, la placa motora está tan tapada por anticuerpos que la piridostigmina ya no tiene dónde actuar. Si le das más dosis (opción B o C), solo vas a hiperestimular los receptores muscarínicos del pulmón, inundando el tubo endotraqueal de mocos espesos (broncorrea colinérgica) y causando un SDRA o atelectasias masivas. Intubas, suspendes la pastilla, lavas la sangre con plasmaféresis y, días después, cuando la vayas a extubar, reinicias la piridostigmina.",
     keyPoints: [
@@ -86,6 +87,7 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
         text: "Indicar de forma prioritaria la realización de una biopsia renal percutánea."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología pediátrica porque evalúa el síndrome nefrótico corticorresistente.\n\nLa clave no es seguir esperando.\nLa clave es:\nSíndrome nefrótico que no remite tras más de 6 semanas de prednisolona a dosis plena = corticorresistente: biopsia renal (y estudio genético).\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 4 años.\n- 8 semanas de prednisolona.\n- Edema persistente.\n- Albúmina 2,0.\n- Proteinuria masiva.\n- C3 y C4 normales.\n\nEsto corresponde a:\nSíndrome nefrótico corticorresistente.\n\nRecordemos la enfermedad:\n• Corticorresistencia: sin remisión tras 4-6 semanas.\n• Biopsia: GEFS frecuente.\n• Genética.\n• Inhibidores de calcineurina tras biopsia.\n• IECA para proteinuria.\n\nPor lo tanto:\nBiopsia.\n\n¿Por qué la opción D es la respuesta correcta?\nDefine el diagnóstico y el pronóstico.\n\n¿Por qué fallan las otras opciones?\n- Opción A: retrasa el diagnóstico.\n- Opción B: sin biopsia.\n- Opción C: más tóxico sin diagnóstico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Niño = cambios mínimos siempre.\"\nPero el examen exige priorizar:\nLa resistencia.\nEl dato decisivo es:\n8 semanas sin respuesta.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Prednisolona.\n2. Respuesta.\n3. Biopsia.\n4. Genética.\n5. Calcineurina.\n\nPerlas de examen\n✅ Corticorresistente.\n✅ Biopsia.\n✅ GEFS.\n✅ Genética.\n✅ Tacrolimus.\n\nReferencias\n• IPNA Clinical Practice Recommendations: Steroid-Resistant Nephrotic Syndrome (2020).\n• KDIGO Guideline for Glomerular Diseases (2021).\n• Nelson. Tratado de pediatría.",
     correctOptionId: "D",
     explanation: "El paciente presenta un Síndrome Nefrótico Corticorresistente (SNCR), definido formalmente por la persistencia de proteinuria en rango nefrótico a pesar de haber completado 4 a 6 semanas (dependiendo de la guía ISKDC o KDIGO) de tratamiento con corticosteroides a dosis plenas. En pediatría, el síndrome nefrótico típico (usualmente de Cambios Mínimos) no se biopsia de entrada porque asume una alta tasa de respuesta a esteroides. SIN EMBARGO, ante la instauración de corticorresistencia, el algoritmo cambia radicalmente: la indicación de biopsia renal percutánea se vuelve ABSOLUTA. Esto es debido a que la etiología probable deja de ser Cambios Mínimos y cambia hacia Glomeruloesclerosis Focal y Segmentaria (GEFS) o patologías genéticas podocitarias, las cuales requieren confirmación histológica antes de exponer al niño a inmunosupresores de alta toxicidad celular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, en pediatría, la aguja de biopsia se guarda celosamente hasta que el esteroide fracasa. Un niño de 4 años con síndrome nefrótico debe \"secarse\" (remitir la proteinuria) en menos de 4 semanas. Si llegas a la semana 6 y la orina sigue espumosa con proteínas altísimas, el diagnóstico ya no es una simple enfermedad de cambios mínimos benigna. Tiene alta probabilidad de ser una GEFS. No puedes empezar a darle Tacrolimus o Ciclosporina (Opción B) a ciegas sin ver primero bajo el microscopio electrónico si los podocitos están esclerosados o si hay una mutación genética, porque si es genético (mutación de nefrina/podocina), los inmunosupresores no le servirán de nada y solo le destrozarán la médula ósea.",
     keyPoints: [
@@ -131,6 +133,7 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
         incorrectFeedback: "Los corticosteroides sistémicos se reservan para pericarditis autoinmunes severas o refractarias (ej. Lupus) y no depuran la causa primaria de la inflamación tóxica urémica."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de nefrología porque evalúa la pericarditis urémica.\n\nLa clave no son los AINE con colchicina.\nLa clave es:\nPaciente en diálisis que faltó a sesiones, con pericarditis y BUN muy alto = pericarditis urémica: diálisis intensiva.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- ERC 5.\n- Faltó 4 sesiones.\n- Dolor pleurítico que mejora al inclinarse.\n- Frote pericárdico.\n- Derrame leve sin taponamiento.\n- BUN 145.\n\nEsto corresponde a:\nPericarditis urémica.\n\nRecordemos la enfermedad:\n• Uremia.\n• Diálisis intensiva: tratamiento.\n• Sin heparina o con poca heparina.\n• Pericardiocentesis solo con taponamiento.\n• AINE: tóxicos.\n\nPor lo tanto:\nDiálisis.\n\n¿Por qué la opción A es la respuesta correcta?\nTrata la causa.\n\n¿Por qué fallan las otras opciones?\n- Opción B: no es la primera línea y la colchicina se acumula.\n- Opción C: sin taponamiento.\n- Opción D: sin indicación.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Pericarditis = AINE y colchicina.\"\nPero el examen exige priorizar:\nLa causa.\nEl dato decisivo es:\nBUN de 145.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Eco.\n2. Taponamiento.\n3. Diálisis.\n4. Poca heparina.\n5. Vigilar.\n\nPerlas de examen\n✅ Uremia.\n✅ Diálisis.\n✅ Sin AINE.\n✅ Frote.\n✅ Taponamiento.\n\nReferencias\n• ESC Guidelines for the Diagnosis and Management of Pericardial Diseases (2015).\n• Brenner y Rector. El riñón.\n• Braunwald. Tratado de cardiología.",
     correctOptionId: "A",
     explanation: "El paciente cursa con una Pericarditis Urémica clásica, diagnosticada por la clínica (dolor pericárdico), el frote rudo patognomónico y el contexto de síndrome urémico severo (BUN > 100 mg/dL por abandono de diálisis). A diferencia de la pericarditis aguda viral/idiopática, la fisiopatología de la pericarditis urémica es puramente tóxica/inflamatoria por retención de toxinas nitrogenadas. Por lo tanto, NO responde al manejo convencional con AINEs o Colchicina. Las guías internacionales establecen que la presencia de frote o pericarditis clínica en un paciente con ERC es una INDICACIÓN ABSOLUTA de diálisis de urgencia (o intensificación del esquema dialítico si ya lo recibe). El derrame pericárdico es leve y no tiene signos ecográficos ni clínicos de taponamiento (no hay colapso de VD, no hay pulso paradójico), por lo que el drenaje invasivo no está indicado.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Mucho ojo con no actuar en modo \"piloto automático\", Colega. Si ves \"pericarditis\", el cerebro grita \"¡Ibuprofeno y Colchicina!\" (Opción B). Pero el paciente tiene la creatinina en 11 y el BUN en 145; los AINEs son inútiles contra las toxinas urémicas y agravarían el riesgo de sangrado pericárdico por la disfunción plaquetaria de la uremia. La diálisis es el único mecanismo capaz de \"lavar\" la urea de la sangre y desinflamar el pericardio. Tampoco debes puncionar (Opción C) un derrame de 8 mm en un paciente urémico estable; la aguja rozará el ventrículo y causarás una hemorragia miocárdica iatrogénica letal.",
     keyPoints: [
@@ -185,55 +188,7 @@ export const UCC_CONV_2025_07_19_21_30_QUESTIONS: TrainingQuestion[] = [
       "Terapia intravenosa DUAL obligatoria antipseudomónica (ej. Ceftazidima + Aminoglucósido). La monoterapia está proscrita en exacerbaciones severas de FQ.",
       "Tema: Fibrosis Quística / Exacerbación Pulmonar."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica porque evalúa la prevención de resistencia bacteriana en exacerbaciones pulmonares de FQ.
-
-La clave no es iniciar antibiótico de amplio espectro en monoterapia.
-La clave es:
-Terapia combinada intravenosa con dos antipseudomónicos de diferentes clases en pacientes con FQ colonizados por Pseudomonas.
-
-¿Qué está ocurriendo realmente?
-La paciente presenta:
-• Fibrosis Quística con mutación F508del.
-• Exacerbación aguda: caída del VEF1, esputo purulento, tos.
-• Colonización crónica por Pseudomonas aeruginosa mucoide.
-
-¿Por qué la opción D es la respuesta correcta?
-La combinación de Ceftazidima (beta-lactámico antipseudomónico) más Tobramicina (aminoglucósido) asegura un efecto sinérgico y previene la rápida resistencia que surge durante el tratamiento agudo hospitalario de cepas formadoras de biopelículas.
-
-¿Por qué NO cefepime en monoterapia?
-En la Fibrosis Quística, la Pseudomonas vive protegida bajo una biopelícula (biofilm) espesa de alginato. Si usas monoterapia, las bacterias mutarán sus porinas en menos de 48 horas creando cepas multirresistentes inmanejables. La monoterapia está proscrita en exacerbaciones severas de FQ.
-
-¿Por qué NO levofloxacino oral?
-Las quinolonas orales están reservadas para exacerbaciones muy leves de manejo estrictamente ambulatorio sin compromiso de la función pulmonar. Con caída del VEF1, se requiere la potencia de la vía intravenosa.
-
-¿Por qué NO tobramicina inhalada exclusiva?
-La terapia inhalada es el pilar de mantenimiento ambulatorio para frenar la colonización, pero no alcanza la penetración alveolar profunda necesaria para resolver un episodio inflamatorio consolidativo agudo.
-
-¿Cuál es la trampa de examen?
-Muchos estudiantes piensan:
-"Cefepime es un antibiótico de muy amplio espectro, con eso bastará."
-Pero el dato decisivo es:
-En fibrosis quística colonizada, la Pseudomonas siempre requiere DOS mecanismos de acción diferentes durante una crisis grave (uno para la pared y otro intracelular).
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Identificar paciente con FQ exacerbado y caída de función pulmonar.
-2. Confirmar antecedente de colonización por Pseudomonas.
-3. Iniciar manejo intrahospitalario intravenoso.
-4. Prescribir obligatoriamente DOBLE terapia antipseudomónica (Beta-lactámico + Aminoglucósido).
-
-Perlas de examen
-✅ FQ con caída de VEF1 = Exacerbación aguda grave = Manejo IV hospitalario.
-✅ Exacerbación por Pseudomonas = Siempre terapia combinada doble.
-✅ Monoterapia intravenosa antipseudomónica = Fracaso garantizado en FQ.
-✅ Tratamiento inhalado = Mantenimiento, NUNCA manejo de crisis aguda.
-
-Referencias
-• Cystic Fibrosis Foundation Pulmonary Exacerbations Guidelines.
-• Nelson Textbook of Pediatrics.
-• UpToDate: Treatment of acute pulmonary exacerbations in cystic fibrosis.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neumología pediátrica porque evalúa la exacerbación de fibrosis quística.\n\nLa clave no es la monoterapia.\nLa clave es:\nExacerbación pulmonar en fibrosis quística con Pseudomonas = dos antibióticos IV antipseudomona (betalactámico + aminoglucósido) por 14 días.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 10 años.\n- F508del homocigota.\n- Más tos y esputo purulento.\n- Caída del VEF1 15 %.\n- Pérdida de peso.\n- Pseudomonas mucoide crónica.\n\nEsto corresponde a:\nExacerbación pulmonar.\n\nRecordemos el manejo:\n• Ceftazidima + tobramicina.\n• 14 días.\n• Fisioterapia.\n• Nutrición.\n• Moduladores CFTR.\n\nPor lo tanto:\nDoble terapia IV.\n\n¿Por qué la opción D es la respuesta correcta?\nEs el estándar.\n\n¿Por qué fallan las otras opciones?\n- Opción A: monoterapia favorece resistencia.\n- Opción B: es para erradicación o supresión.\n- Opción C: insuficiente.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Estable = oral.\"\nPero el examen exige priorizar:\nLa Pseudomonas.\nEl dato decisivo es:\nCaída del VEF1.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Cultivo.\n2. Doble IV.\n3. 14 días.\n4. Fisioterapia.\n5. Nutrición.\n\nPerlas de examen\n✅ Doble terapia.\n✅ Ceftazidima.\n✅ Tobramicina.\n✅ 14 días.\n✅ Mucoide.\n\nReferencias\n• CF Foundation Pulmonary Guidelines: Treatment of Pulmonary Exacerbations (2009).\n• ECFS Standards of Care (2018).\n• Nelson. Tratado de pediatría."
   },
   {
     id: "ucc-conv-2025-07-19-25",
@@ -271,6 +226,7 @@ Referencias
         incorrectFeedback: "Un nódulo hiperfuncionante asintomático sin confirmación de malignidad no tiene indicación quirúrgica de urgencia; la cirugía inmediata es un sobretratamiento radical inaceptable."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de endocrinología porque evalúa el nódulo tiroideo con TSH suprimida.\n\nLa clave no es la PAAF primero.\nLa clave es:\nNódulo tiroideo con TSH baja = gammagrafía; si es caliente (hiperfuncionante), casi nunca es maligno y no requiere PAAF.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 42 años.\n- Nódulo de 2,2 cm.\n- Hipoecoico.\n- TSH 0,05.\n- T4 y T3 normales.\n\nEsto corresponde a:\nPosible adenoma tóxico (hipertiroidismo subclínico).\n\nRecordemos el abordaje ATA:\n• TSH baja: gammagrafía.\n• Caliente: no PAAF.\n• Frío o indeterminado: PAAF según ecografía.\n• TSH normal o alta: PAAF según ecografía.\n\nPor lo tanto:\nGammagrafía.\n\n¿Por qué la opción B es la respuesta correcta?\nDefine si hay que puncionar.\n\n¿Por qué fallan las otras opciones?\n- Opción A: puede ser innecesaria.\n- Opción C: sin diagnóstico.\n- Opción D: prematura.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Nódulo mayor de 1 cm = PAAF.\"\nPero el examen exige priorizar:\nLa TSH.\nEl dato decisivo es:\nTSH suprimida.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. TSH.\n2. Gammagrafía si es baja.\n3. Ecografía.\n4. PAAF si corresponde.\n5. Tratar.\n\nPerlas de examen\n✅ TSH primero.\n✅ Caliente = benigno.\n✅ Gammagrafía.\n✅ PAAF si frío.\n✅ Adenoma tóxico.\n\nReferencias\n• ATA Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer (2015).\n• ACR TI-RADS (2017).\n• Williams. Tratado de endocrinología.",
     correctOptionId: "B",
     explanation: "El abordaje del nódulo tiroideo está estrictamente protocolizado por las guías de la American Thyroid Association (ATA). El primer paso laboratorial absoluto ante un nódulo tiroideo clínico o ecográfico es medir la TSH sérica. Si la TSH es normal o alta, el nódulo se evalúa según sus características ecográficas (tamaño y sospecha) para decidir la biopsia (PAAF). SIN EMBARGO, si la TSH se encuentra **suprimida** (baja), indica que la glándula está produciendo hormona de forma autónoma. En este caso específico, el siguiente paso OBLIGATORIO es una Gammagrafía Tiroidea. Si el nódulo es \"caliente\" (hipercaptante/autónomo), el riesgo de malignidad es inferior al 1%, y la PAAF NO ESTÁ INDICADA, manejándose como un adenoma tóxico. Solo si el nódulo resulta ser \"frío\" (no captante), se procede a la PAAF.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Colega, aquí el algoritmo te tienta a equivocarte. Si ves un nódulo TIRADS 4 de 2.2 cm, tu mente grita \"¡punción a la aguja!\" (Opción A). Pero el nódulo es inteligente, el algoritmo te pone un \"peaje\" previo: la TSH. Si la TSH es de 0.05, significa que el nódulo es una fábrica hiperactiva de hormonas (un adenoma tóxico o nódulo caliente). El cáncer de tiroides es tejido desorganizado que casi nunca es capaz de producir hormona tiroidea funcionante. Por ende, los nódulos \"calientes\" en gammagrafía casi nunca son cáncer. Si lo puncionas sin necesidad, puedes inducir un sangrado intra-nodular masivo, además de desperdiciar recursos del sistema de salud.",
     keyPoints: [
@@ -325,53 +281,7 @@ Referencias
       "Leucoencefalopatía Multifocal Progresiva (Virus JC). Tratamiento: Iniciar o reiniciar el TARV inmediatamente (Inmunoreconstitución).",
       "Tema: Infecciones Oportunistas SNC / VIH."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Esta es una pregunta clásica de infectología neurológica porque evalúa la capacidad de diferenciar lesiones cerebrales en pacientes con VIH basándose en un patrón radiológico clave.
-
-La clave no es formular un antibiótico o antiviral específico.
-La clave es:
-Identificar las lesiones "silenciosas" (sin edema, sin realce) del Virus JC e iniciar urgentemente la Terapia Antirretroviral (TARV).
-
-¿Qué está ocurriendo realmente?
-El paciente presenta:
-• Hombre de 35 años con infección por VIH y abandono crónico del TARV.
-• Inmunosupresión profunda (CD4 = 35 cél/mm³).
-• Déficit neurológico focal subagudo (hemiparesia, ataxia, disartria) sin síntomas de hipertensión endocraneana ni fiebre.
-• RMN: Lesiones en la sustancia blanca asimétricas que NO captan contraste, NO tienen edema y NO generan efecto de masa.
-
-¿Por qué la opción C es la respuesta correcta?
-El cuadro clínico y el hallazgo radiológico "fantasma" son patognomónicos de la Leucoencefalopatía Multifocal Progresiva (LMP) causada por la reactivación del Virus JC. Dado que ningún antiviral ha demostrado eficacia probada contra este virus, la única intervención salvadora es reconstituir el sistema inmunitario del paciente reiniciando o ajustando rápidamente la Terapia Antirretroviral.
-
-¿Por qué fallan las otras opciones?
-• Linfoma Primario del SNC (A): Produce lesiones periventriculares que SÍ captan contraste (a menudo de forma sólida o en anillo irregular) y generan importante efecto de masa.
-• Toxoplasmosis cerebral (B): Cursa clásicamente con lesiones nodulares múltiples en ganglios basales que presentan intenso realce en anillo con gadolinio y abundante edema vasogénico.
-• Encefalitis por CMV (D): Genera una ventriculoencefalitis con realce ependimario, no un daño en la sustancia blanca profunda sin realce. Además, el paciente típico con CMV presenta más síntomas constitucionales.
-
-¿Cuál es la trampa del examen?
-Muchos estudiantes asumen que cualquier infección grave en el SNC requiere un tratamiento antimicrobiano directo (como Ganciclovir o Pirimetamina).
-Pero el dato decisivo es:
-Frente al Virus JC causando LMP, el único "fármaco" eficaz son los propios linfocitos CD4 del paciente, los cuales solo se recuperan reiniciando el TARV.
-
-Entonces, ¿qué debe recordarse?
-La secuencia correcta es:
-1. Paciente con VIH severamente inmunosuprimido y síntomas focales subagudos.
-2. Evaluar RMN cerebral.
-3. Si hay múltiples nódulos con realce en anillo y edema: Toxoplasmosis.
-4. Si hay lesión(es) focal(es) grande(s) con realce y efecto de masa: Linfoma.
-5. Si hay daño asimétrico en sustancia blanca SIN realce, SIN edema, SIN efecto de masa: LMP por Virus JC.
-6. Manejo de LMP: Reconstitución inmunológica con TARV lo antes posible.
-
-Perlas de examen
-✅ LMP (Virus JC) = Lesiones en RMN sin realce, sin edema y sin efecto de masa ("lesiones fantasma").
-✅ Toxoplasmosis = Múltiples nódulos con realce en anillo y edema periférico.
-✅ Linfoma = Masa periventricular única/pocas con realce y efecto de masa.
-✅ El único tratamiento para la LMP es el rescate inmunológico (TARV).
-
-Referencias
-• Harrison's Principles of Internal Medicine: HIV/AIDS.
-• Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV.
-• UpToDate: Progressive multifocal leukoencephalopathy (PML): Treatment and prognosis.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de infectología porque evalúa la leucoencefalopatía multifocal progresiva.\n\nLa clave no es tratar toxoplasma.\nLa clave es:\nVIH con CD4 muy bajos, déficit focal progresivo y lesiones de sustancia blanca sin realce, sin edema ni efecto de masa = LMP (virus JC): iniciar TARV.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- VIH sin TARV.\n- CD4 de 35.\n- Déficits progresivos en 3 semanas.\n- Sin fiebre ni cefalea.\n- Lesiones de sustancia blanca asimétricas, sin realce ni efecto de masa.\n\nEsto corresponde a:\nLMP.\n\nRecordemos la diferencia:\n• Toxoplasma: anillo, edema, efecto de masa.\n• Linfoma: lesión única que realza, periventricular.\n• LMP: sin realce, sin masa, sustancia blanca.\n• PCR de virus JC en LCR.\n• Sin antiviral específico: TARV.\n\nPor lo tanto:\nTARV.\n\n¿Por qué la opción C es la respuesta correcta?\nRestaurar la inmunidad es el único tratamiento.\n\n¿Por qué fallan las otras opciones?\n- Opción A: realzaría.\n- Opción B: realzaría en anillo.\n- Opción D: no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Lesiones cerebrales en VIH = toxoplasma.\"\nPero el examen exige priorizar:\nLa imagen.\nEl dato decisivo es:\nSin realce ni efecto de masa.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. RM.\n2. PCR JC.\n3. TARV.\n4. Vigilar reconstitución.\n5. Rehabilitación.\n\nPerlas de examen\n✅ Virus JC.\n✅ Sin realce.\n✅ Sustancia blanca.\n✅ TARV.\n✅ CD4 bajos.\n\nReferencias\n• NIH/CDC/IDSA: Guidelines for Opportunistic Infections in Adults with HIV.\n• Mandell, Douglas y Bennett. Enfermedades infecciosas.\n• Harrison. Principios de medicina interna."
   },
   {
     id: "ucc-conv-2025-07-19-27",
@@ -409,6 +319,7 @@ Referencias
         incorrectFeedback: "La atresia afecta de forma focal y progresiva al árbol biliar intra y extrahepático; el conducto pancreático drena de forma independiente hacia el duodeno en su mayoría, por lo que la insuficiencia pancreática no es la secuela primaria temida de este síndrome."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de pediatría porque evalúa la atresia de vías biliares.\n\nLa clave no es el kernícterus.\nLa clave es:\nLactante con ictericia colestásica, acolia, coluria, GGT alta y signo del cordón triangular = atresia de vías biliares: Kasai antes de 60 días para evitar cirrosis biliar y trasplante.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 5 semanas.\n- Ictericia desde la segunda semana.\n- Acolia y coluria.\n- Hepatomegalia firme.\n- Bilirrubina directa 9,8.\n- GGT 850.\n- Vesícula ausente.\n- Cordón triangular.\n\nEsto corresponde a:\nAtresia de vías biliares.\n\nRecordemos la enfermedad:\n• Ictericia más de 2 semanas: medir bilirrubina directa.\n• Acolia: alarma.\n• Kasai antes de 60 días: mejor resultado.\n• Sin cirugía: cirrosis en meses.\n• Principal causa de trasplante pediátrico.\n\nPor lo tanto:\nSe busca evitar la cirrosis.\n\n¿Por qué la opción C es la respuesta correcta?\nEs la consecuencia del retraso.\n\n¿Por qué fallan las otras opciones?\n- Opción A: la directa no causa kernícterus.\n- Opción B: no es el objetivo.\n- Opción D: no corresponde.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ictericia = kernícterus.\"\nPero el examen exige priorizar:\nLa bilirrubina directa.\nEl dato decisivo es:\nAcolia.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Bilirrubina directa.\n2. Ecografía.\n3. Gammagrafía o colangiografía.\n4. Kasai.\n5. Trasplante si falla.\n\nPerlas de examen\n✅ Acolia.\n✅ Cordón triangular.\n✅ Kasai.\n✅ Antes de 60 días.\n✅ Trasplante.\n\nReferencias\n• NASPGHAN/ESPGHAN Guideline: Cholestatic Jaundice in Infants (2017).\n• Nelson. Tratado de pediatría.\n• Holcomb y Ashcraft. Cirugía pediátrica.",
     correctOptionId: "C",
     explanation: "El lactante cursa con una Atresia de Vías Biliares (AVB), la causa número uno de ictericia neonatal colestásica (directa) y la indicación más frecuente de trasplante hepático infantil en el mundo. La presentación patognomónica involucra un niño que \"luce bien\" pero presenta acolia, coluria y un nivel altísimo de bilirrubina conjugada/directa y GGT. El hallazgo ecográfico del \"signo del cordón triangular\" (tejido fibroso hiper-ecogénico en el hilio) sella la alta sospecha. La urgencia absoluta en el diagnóstico de la AVB radica en que el tejido inflamatorio biliar destruye el parénquima hepático silenciosamente. Si el procedimiento quirúrgico corrector (Portoenterostomía de Kasai) se realiza tarde (típicamente después de los 60 a 90 días de vida), el daño parenquimatoso ya ha progresado a una Cirrosis Biliar Secundaria irreversible, haciendo que la cirugía de Kasai fracase y condenando al niño a requerir un trasplante hepático inmediato para no morir.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Un mito frecuente y trágico de la práctica clínica es ver un bebé amarillo al mes de vida y decirle a la mamá: \"Póngalo al sol que eso es leche materna\". La ictericia por leche materna SIEMPRE es indirecta y NUNCA hace caca blanca. Si el bebé defeca masilla blanca, su tubo biliar se tapó (atresia biliar). La bilirrubina directa no cruza la barrera hematoencefálica, por lo que NUNCA produce Kernicterus (eso destruye la trampa de la Opción A). Lo que sí hace el ácido biliar acumulado es carcomer el hígado hasta volverlo una piedra cirrótica. Por eso, el pediatra corre contra reloj: si el cirujano hace el Kasai a los 40 días, el niño salva su hígado propio; si lo operan a los 100 días, ya necesita un donante de hígado.",
     keyPoints: [
@@ -443,7 +354,7 @@ Referencias
       {
         id: "C",
         label: "C",
-        text: "Iniciar quimioterapia citotóxica endovenosa convencional con esquema 7+3 (Citarabina y Daunorrubicina) para frenar la proliferación blastica agudamente.",
+        text: "Iniciar quimioterapia citotóxica endovenosa convencional con esquema 7+3 (Citarabina y Daunorrubicina) para frenar la proliferación blástica agudamente.",
         distractorProfile: "harmful_initial_chemotherapy",
         incorrectFeedback: "La quimioterapia citotóxica lítica (como 7+3) rompe los blastos circulantes masivamente. Si los rompes antes de inducir su maduración con ATRA, liberarán toneladas de gránulos de proteasa a la sangre, empeorando catastróficamente la CID y matando al paciente."
       },
@@ -455,6 +366,7 @@ Referencias
         incorrectFeedback: "Aunque se debe dar soporte transfusional si hay sangrado activo masivo, el uso rutinario de heparina a dosis plenas en la coagulopatía de la LPA incrementa gravemente el riesgo de hemorragia fatal del SNC, no resolviendo la patogenia primaria tumoral."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de hematología porque evalúa la leucemia promielocítica aguda.\n\nLa clave no es esperar la citogenética.\nLa clave es:\nPancitopenia + CID (fibrinógeno bajo, dímero D alto) + promielocitos con múltiples cuerpos de Auer = leucemia promielocítica aguda: ATRA de inmediato, solo con la sospecha.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 30 años.\n- Sangrado de encías y equimosis.\n- Leucocitos 1.500.\n- Plaquetas 12.000.\n- TP y TPT prolongados.\n- Fibrinógeno 65.\n- Dímero D alto.\n- Células con múltiples cuerpos de Auer (astillas).\n\nEsto corresponde a:\nLPA con coagulopatía.\n\nRecordemos la enfermedad:\n• t(15;17), PML-RARA.\n• Muerte temprana por hemorragia.\n• ATRA ya.\n• Trióxido de arsénico.\n• Plaquetas, crioprecipitado y plasma.\n• Síndrome de diferenciación.\n\nPor lo tanto:\nATRA.\n\n¿Por qué la opción B es la respuesta correcta?\nReduce la mortalidad hemorrágica.\n\n¿Por qué fallan las otras opciones?\n- Opción A: el retraso mata.\n- Opción C: no es la primera línea en LPA.\n- Opción D: la heparina aumenta el sangrado.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Leucemia = esperar médula.\"\nPero el examen exige priorizar:\nEl ATRA.\nEl dato decisivo es:\nCuerpos de Auer con CID.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Sospechar.\n2. ATRA.\n3. Soporte transfusional.\n4. Confirmar.\n5. Arsénico.\n\nPerlas de examen\n✅ Cuerpos de Auer.\n✅ CID.\n✅ ATRA ya.\n✅ t(15;17).\n✅ Arsénico.\n\nReferencias\n• ELN Recommendations for APL (2019).\n• NCCN Guidelines: Acute Myeloid Leukemia.\n• Hoffman. Hematology: Basic Principles and Practice.",
     correctOptionId: "B",
     explanation: "El paciente cursa con una Leucemia Promielocítica Aguda (LPA, anteriormente Leucemia Mieloide Aguda variante M3). Se caracteriza por la clásica presentación hiperaguda de pancitopenia y un cuadro catastrófico de Coagulación Intravascular Diseminada (CID) fulminante. El frotis periférico es virtualmente diagnóstico: promielocitos hipergranulares atípicos agrupados con los inconfundibles \"Cuerpos de Auer\" (agregaciones cristalizadas de enzimas lisosomales). La LPA se produce por una translocación cromosómica t(15;17) que genera un receptor mutado de ácido retinoico, bloqueando la maduración celular. La regla de oro internacional de la hematología de urgencias es: ante la **sola sospecha morfológica o clínica de LPA**, el tratamiento con ATRA (derivado de vitamina A) DEBE INICIARSE DE INMEDIATO en urgencias, sin esperar el resultado de la médula ósea ni la confirmación genética. El ATRA fuerza la maduración terminal de los promielocitos en 24-48 horas, apagando la liberación de procoagulantes que causan la hemorragia intracraneana mortal.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** La Leucemia Promielocítica Aguda es la leucemia aguda más curable del mundo de la medicina moderna, pero tiene la mayor mortalidad pre-tratamiento de todas. Si retrasas el ATRA para el día de mañana buscando la cama en UCI o esperando al patólogo especialista, el paciente toserá, le sangrará el cerebro de forma difusa (por la CID) y fallecerá. El ATRA no es quimioterapia venenosa celular, es una simple vitamina dirigida que \"despierta\" genéticamente al blasto maligno y le permite convertirse en un neutrófilo sano y dejar de sangrar. ¡Dalo apenas veas el frotis!",
     keyPoints: [
@@ -508,43 +420,7 @@ Referencias
       "La Hidroxicloroquina SIEMPRE se continúa (es segura y salva embarazos lúpicos). El Micofenolato es TERATOGÉNICO absoluto y se sustituye inmediatamente por Azatioprina (que es segura).",
       "Tema: Lupus y Embarazo / Farmacología Autoinmune."
     ],
-    theoryContent: `EXPLICACIÓN DEL PROFE BY DR Q.
-
-Punto fundamental en el control prenatal de reumatología. El manejo farmacológico de la gestante lúpica exige conocer exactamente qué medicamentos salvan al feto y cuáles lo deforman.
-
-La clave no es suspender todas las medicinas por miedo a dañar al bebé.
-La clave es:
-La Hidroxicloroquina salva embarazos lúpicos (no se suspende). El Micofenolato es un teratógeno absoluto y debe sustituirse de inmediato por Azatioprina.
-
-### ¿Qué está ocurriendo realmente?
-Una paciente joven con Lupus Eritematoso Sistémico (LES) se embaraza estando bajo tratamiento de mantenimiento con Hidroxicloroquina y Micofenolato de Mofetilo (MMF).
-El Lupus en el embarazo es una enfermedad de alto riesgo: si la madre hace un brote lúpico (especialmente renal), el riesgo de preeclampsia severa, restricción del crecimiento y muerte fetal o materna se dispara a niveles catastróficos. Por ende, **abandonar el tratamiento inmunosupresor (la opción C) es una sentencia de muerte o complicaciones graves para ambos.**
-La **Hidroxicloroquina** es el pilar de la supervivencia: estabiliza la enfermedad, previene recaídas, disminuye bloqueos cardíacos congénitos y es completamente segura para el feto. ¡JAMÁS se suspende!
-Sin embargo, el **Micofenolato de Mofetilo**, la **Ciclofosfamida** y el **Metotrexato** son teratógenos humanos absolutos (Categoría X/D). Causan abortos espontáneos tempranos o malformaciones craneofaciales y viscerales graves. El Micofenolato DEBE suspenderse el mismo día que se confirma el embarazo (idealmente meses antes de la concepción).
-Para no dejar a la paciente sin protección renal, la alternativa inmunosupresora que ha demostrado ser segura durante todo el embarazo es la **Azatioprina**. El hígado fetal inmaduro carece de la enzima inosinato pirofosforilasa, protegiendo al bebé de los efectos tóxicos de la Azatioprina mientras el fármaco sí actúa inmunosuprimiendo a la madre.
-
-### ¿Por qué la opción B es la respuesta correcta?
-Porque retira inmediatamente el agente teratogénico comprobado (Micofenolato), lo reemplaza por una alternativa segura y probada (Azatioprina) para evitar el rebote de la enfermedad renal, y mantiene la Hidroxicloroquina protectora.
-
-### ¿Por qué fallan las otras opciones?
-• Opción A (Continuar ambos): Someter al feto al Micofenolato causará una embriopatía (ausencia de desarrollo de orejas, paladar hendido, defectos cardíacos).
-• Opción C (Suspender todo): Dejar a una paciente lúpica sin inmunosupresión durante el primer trimestre garantiza casi con certeza un brote severo de la enfermedad o pérdida gestacional autoinmune.
-• Opción D (Cambiar por Metotrexato): El Metotrexato es el inhibidor del ácido fólico más potente del arsenal reumatológico. Es un abortifaciente y teratógeno letal en el embarazo.
-
-### La trampa del examen
-Muchos estudiantes piensan:
-"Embarazo = cero fármacos químicos = suspenderlo todo por precaución".
-En reumatología, la enfermedad activa es mucho más letal para el embarazo que los fármacos permitidos. Suspender la Hidroxicloroquina es el error más castigado en los exámenes.
-
-### Perlas de examen
-• Fármacos SEGUROS en gestante Lúpica: Hidroxicloroquina, Corticosteroides a baja dosis, Azatioprina, Tacrolimus/Ciclosporina.
-• Fármacos PROHIBIDOS (Teratógenos absolutos): Micofenolato, Metotrexato, Ciclofosfamida, Leflunomida.
-• Prevención en gestante con Ac Antifosfolípidos: Añadir Aspirina a dosis bajas (81-150 mg) antes de la semana 16 para prevenir preeclampsia.
-
-### Referencias
-• EULAR recommendations for women's health and the management of family planning, assisted reproduction, pregnancy and menopause in patients with systemic lupus erythematosus.
-• ACR Guidelines for Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases.
-• UpToDate: Pregnancy in women with systemic lupus erythematosus.`
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de reumatología porque evalúa el lupus en el embarazo.\n\nLa clave no es suspender todo.\nLa clave es:\nEmbarazada con LES en micofenolato = suspender el micofenolato (teratogénico) y cambiar a azatioprina; mantener hidroxicloroquina.\n\n¿Qué está ocurriendo realmente?\nLa paciente presenta:\n- 26 años.\n- LES con nefritis previa.\n- 14 semanas.\n- Remisión.\n- Hidroxicloroquina y micofenolato.\n\nEsto corresponde a:\nFármaco teratogénico en el embarazo.\n\nRecordemos los fármacos:\n• Seguros: hidroxicloroquina, azatioprina, tacrolimus, prednisona baja.\n• Teratogénicos: micofenolato, metotrexato, ciclofosfamida, leflunomida.\n• Hidroxicloroquina reduce brotes.\n• Aspirina para preeclampsia.\n\nPor lo tanto:\nCambiar a azatioprina.\n\n¿Por qué la opción B es la respuesta correcta?\nProtege al feto y a la madre.\n\n¿Por qué fallan las otras opciones?\n- Opción A: teratogénico.\n- Opción C: riesgo de brote.\n- Opción D: el metotrexato es teratogénico.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Embarazo = suspender todo.\"\nPero el examen exige priorizar:\nEl control de la enfermedad.\nEl dato decisivo es:\nMicofenolato.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Revisar fármacos.\n2. Suspender teratogénicos.\n3. Azatioprina.\n4. Hidroxicloroquina.\n5. Aspirina.\n\nPerlas de examen\n✅ Sin micofenolato.\n✅ Azatioprina.\n✅ Hidroxicloroquina.\n✅ Aspirina.\n✅ Planificar.\n\nReferencias\n• EULAR Recommendations for Women's Health in SLE (2017).\n• ACR Guideline for Reproductive Health in Rheumatic Diseases (2020).\n• Kelley y Firestein. Tratado de reumatología."
   },
   {
     id: "ucc-conv-2025-07-19-30",
@@ -582,6 +458,7 @@ En reumatología, la enfermedad activa es mucho más letal para el embarazo que 
         incorrectFeedback: "Aumentar el volumen de líquidos circulantes es contraproducente, empeorará drásticamente el flujo de izquierda a derecha a través del ductus, expandiendo la sobrecarga hídrica hacia los pulmones e induciendo falla cardíaca congestiva intratable."
       }
     ],
+    theoryContent: "EXPLICACIÓN DEL PROFE BY DR Q.\nEsta es una pregunta clásica de neonatología porque evalúa el cierre del ductus.\n\nLa clave no es la indometacina.\nLa clave es:\nDuctus significativo en prematuro con plaquetas bajas y hemorragia intraventricular = acetaminofén IV (los AINE están contraindicados); ligadura si falla.\n\n¿Qué está ocurriendo realmente?\nEl paciente presenta:\n- 26 semanas.\n- Día 4.\n- Soplo en maquinaria.\n- Pulsos saltones.\n- Más requerimiento ventilatorio.\n- Plaquetas 38.000.\n- HIV grado III.\n\nEsto corresponde a:\nDuctus significativo con contraindicación de AINE.\n\nRecordemos el tratamiento:\n• Indometacina e ibuprofeno: afectan plaquetas y riñón.\n• Contraindicados: sangrado activo, HIV, plaquetas bajas, enterocolitis.\n• Acetaminofén: alternativa.\n• Ligadura o cierre percutáneo.\n\nPor lo tanto:\nAcetaminofén.\n\n¿Por qué la opción C es la respuesta correcta?\nEs seguro.\n\n¿Por qué fallan las otras opciones?\n- Opción A: contraindicada.\n- Opción B: contraindicado.\n- Opción D: los líquidos empeoran.\n\n¿Cuál es la trampa del examen?\nMuchos estudiantes piensan:\n\"Ductus = indometacina.\"\nPero el examen exige priorizar:\nLas contraindicaciones.\nEl dato decisivo es:\nHIV y plaquetas bajas.\n\nEntonces, ¿qué debe recordarse?\nLa secuencia correcta es:\n1. Eco.\n2. Contraindicaciones.\n3. Acetaminofén.\n4. Restringir líquidos.\n5. Ligadura.\n\nPerlas de examen\n✅ Acetaminofén.\n✅ Sin AINE.\n✅ HIV.\n✅ Plaquetas.\n✅ Ligadura.\n\nReferencias\n• AAP Clinical Report: Patent Ductus Arteriosus in Preterm Infants (2016).\n• Cochrane Review: Paracetamol for PDA (2022).\n• Cloherty. Manual de neonatología.",
     correctOptionId: "C",
     explanation: "El paciente cursa con un Conducto Arterioso Permeable (PDA) sintomático (genera sobrecarga izquierda, edema pulmonar y falla cardíaca derecha congestiva). Aunque los inhibidores no selectivos de la ciclooxigenasa (AINEs como la Indometacina y el Ibuprofeno) son el gold standard mundial clásico para el cierre farmacológico del ductus, están ABSOLUTAMENTE CONTRAINDICADOS en neonatos que presenten: 1) Sangrado activo importante (como la Hemorragia Intraventricular grado III documentada), 2) Trombocitopenia moderada/severa (< 50,000) o falla en la coagulación, 3) Lesión renal aguda oligúrica, o 4) Enterocolitis Necrotizante activa. Al estar vetados los AINEs, la terapia de rescate médica emergente y con creciente evidencia de seguridad es el Paracetamol (Acetaminofén) intravenoso, el cual no inhibe la agregación plaquetaria. Si el paracetamol no funciona (o no está disponible), la conducta final de salvamento es la ligadura mecánica toracoscópica o quirúrgica del ductus por cirugía cardiovascular.\n\n**EXPLICACIÓN DEL PROFE BY DR Q:** Con esta cerramos con broche de oro la neonatología, Colega. Saber tratar un Ductus abierto es esencial, pero saber CUÁNDO NO tratarlo con AINEs salva al prematuro. La Indometacina no solo cierra el ductus de maravilla, sino que también tumba el flujo sanguíneo de la arteria mesentérica superior (riesgo de NEC), cierra las arteriolas renales y paraliza a las plaquetas que tratan de taponar la sangre en el cerebro inmaduro. En un bebé prematuro con la cabeza llena de sangre y sin plaquetas de respaldo (38,000), ponerle Ibuprofeno o Indometacina transformará un sangrado local en una hemorragia parenquimatosa letal en horas. Usas Paracetamol IV o llamas al cirujano.",
     keyPoints: [
