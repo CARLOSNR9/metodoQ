@@ -17,6 +17,8 @@ export type UdeaQuestionInput = {
   correct: OptionLetter;
   explanation: string;
   keyPoints: string[];
+  /** Teoría completa estilo Dr Q. */
+  theoryContent?: string;
 };
 
 const LETTERS: OptionLetter[] = ["A", "B", "C", "D"];
@@ -56,5 +58,6 @@ export function buildUdeaQuestion(input: UdeaQuestionInput): TrainingQuestion {
     correctOptionId: input.correct,
     explanation: input.explanation,
     keyPoints: input.keyPoints,
+    ...(input.theoryContent ? { theoryContent: input.theoryContent } : {}),
   };
 }
