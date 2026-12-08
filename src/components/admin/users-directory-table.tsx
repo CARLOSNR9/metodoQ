@@ -14,6 +14,8 @@ import {
   type ActivityStatus,
 } from "@/lib/activity-status";
 import { ActivityBadge } from "@/components/admin/student-activity-view";
+import { BankCoverageBar } from "@/components/admin/bank-coverage-bar";
+import type { BankCoverage } from "@/lib/training/bank-coverage";
 import { Activity, ArrowDown, ArrowUp, ArrowUpDown, Pencil, Trash2 } from "lucide-react";
 import type { AdminUserRow, UserAcquisitionSource } from "@/lib/server/users-admin";
 
@@ -68,6 +70,7 @@ type SortKey =
   | "lastActive"
   | "streak"
   | "questions"
+  | "bank"
   | "source"
   | "plan"
   | "role";
@@ -82,6 +85,7 @@ const DEFAULT_SORT_DIR: Record<SortKey, SortDir> = {
   lastActive: "desc",
   streak: "desc",
   questions: "desc",
+  bank: "desc",
   source: "asc",
   plan: "desc",
   role: "asc",
@@ -95,6 +99,25 @@ const STATUS_ORDER: Record<ActivityStatus, number> = {
 };
 
 const PLAN_ORDER: Record<string, number> = { FREE: 0, BASICO: 1, PRO: 2, RESIDENTE: 3 };
+
+/** Banco principal del alumno: el de entrenamiento o, si solo usa MIR, el MIR. */
+function getPrimaryCoverage(user: AdminUserRow): { coverage: BankCoverage; isMir: boolean } {
+  const training = user.coverage;
+  const trainingUsed = training.seen > 0 || training.cycle > 1;
+  if (!trainingUsed && user.mirCoverage && user.mirCoverage.seen > 0) {
+    return { coverage: user.mirCoverage, isMir: true };
+  }
+  return { coverage: training, isMir: false };
+}
+
+/** Por agotarse: ya lo terminó, está a punto o se acerca. */
+function isBankRunningOut(user: AdminUserRow) {
+  return [user.coverage, user.mirCoverage].some(
+    (coverage) =>
+      coverage !== null &&
+      (coverage.level === "repitiendo" || coverage.level === "critico" || coverage.level === "atencion"),
+  );
+}
 
 function getDisplayName(user: AdminUserRow) {
   return user.displayName !== "—" ? user.displayName : user.email.split("@")[0];
@@ -123,6 +146,12 @@ function getSortValue(user: AdminUserRow, key: SortKey): string | number | null 
       return user.streakCount > 0 ? user.streakCount : null;
     case "questions":
       return user.totalQuestionsAnswered > 0 ? user.totalQuestionsAnswered : null;
+    case "bank": {
+      const { coverage } = getPrimaryCoverage(user);
+      if (coverage.seen === 0 && coverage.cycle === 1) return null;
+      // Quien ya terminó el banco va por delante de cualquier porcentaje.
+      return (coverage.cycle - 1) * 1000 + coverage.percent;
+    }
     case "source":
       return SOURCE_LABELS[user.source].toLowerCase();
     case "plan":
@@ -174,6 +203,7 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
   const [isPending, startTransition] = useTransition();
   const [filter, setFilter] = useState<FilterKey>("all");
   const [activityFilter, setActivityFilter] = useState<ActivityFilterKey>("all");
+  const [onlyRunningOut, setOnlyRunningOut] = useState(false);
   const [search, setSearch] = useState("");
   const [editingId, setEditingId] = useState<string | null>(null);
   const [editPlan, setEditPlan] = useState<UserPlan>("FREE");
@@ -199,6 +229,7 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
       if (filter === "paid" && user.plan === "FREE") return false;
       if (filter !== "all" && filter !== "paid" && user.source !== filter) return false;
       if (activityFilter !== "all" && user.activityStatus !== activityFilter) return false;
+      if (onlyRunningOut && !isBankRunningOut(user)) return false;
       if (!q) return true;
       return (
         user.email.toLowerCase().includes(q) ||
@@ -214,7 +245,9 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
     });
 
     return result;
-  }, [users, filter, activityFilter, search, sortKey, sortDir]);
+  }, [users, filter, activityFilter, onlyRunningOut, search, sortKey, sortDir]);
+
+  const runningOutCount = useMemo(() => users.filter(isBankRunningOut).length, [users]);
 
   const counts = useMemo(
     () => ({
@@ -355,6 +388,24 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
               {f.key === "all" ? f.label : getActivityStatusLabel(f.key)} ({activityCounts[f.key]})
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => setOnlyRunningOut((value) => !value)}
+            title="Alumnos que ya vieron el 70 % del banco, se les acaba en menos de 3 semanas o ya lo terminaron"
+            className={`rounded-full px-3 py-1 text-xs font-medium transition ${
+              onlyRunningOut
+                ? "border border-amber-500/60 bg-amber-500/10 text-amber-700"
+                : "border border-slate-200 text-slate-500 hover:text-slate-900"
+            }`}
+          >
+            Banco por agotarse ({runningOutCount})
+          </button>
+          <Link
+            href="/admin/banco"
+            className="rounded-full border border-mq-accent/40 px-3 py-1 text-xs font-medium text-mq-accent transition hover:bg-mq-accent/10"
+          >
+            Ver necesidades de contenido →
+          </Link>
         </div>
       </div>
 
@@ -374,6 +425,7 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
               <SortableHeader label="Últ. actividad" sortKey="lastActive" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
               <SortableHeader label="Racha" sortKey="streak" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
               <SortableHeader label="Preguntas" sortKey="questions" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
+              <SortableHeader label="Banco" sortKey="bank" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
               <SortableHeader label="Origen" sortKey="source" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
               <SortableHeader label="Plan" sortKey="plan" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
               <SortableHeader label="Rol" sortKey="role" activeKey={sortKey} dir={sortDir} onSort={toggleSort} />
@@ -383,7 +435,7 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
           <tbody>
             {filtered.length === 0 ? (
               <tr>
-                <td colSpan={11} className="py-8 text-center text-slate-500">
+                <td colSpan={12} className="py-8 text-center text-slate-500">
                   No hay usuarios con este filtro.
                 </td>
               </tr>
@@ -432,6 +484,9 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
                       ) : (
                         "—"
                       )}
+                    </td>
+                    <td className="py-2.5 pr-3 align-middle">
+                      <UserCoverageCell user={user} />
                     </td>
                     <td className="py-2.5 pr-2 whitespace-nowrap">
                       <span
@@ -638,6 +693,22 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
           </form>
         </div>
       ) : null}
+    </div>
+  );
+}
+
+function UserCoverageCell({ user }: { user: AdminUserRow }) {
+  const trainingUsed = user.coverage.seen > 0 || user.coverage.cycle > 1;
+  const mirUsed = user.mirCoverage !== null && user.mirCoverage.seen > 0;
+
+  if (!trainingUsed && !mirUsed) {
+    return <span className="text-slate-500">—</span>;
+  }
+
+  return (
+    <div className="space-y-1.5">
+      {trainingUsed ? <BankCoverageBar coverage={user.coverage} /> : null}
+      {mirUsed ? <BankCoverageBar coverage={user.mirCoverage!} tag="MIR" /> : null}
     </div>
   );
 }

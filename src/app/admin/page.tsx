@@ -28,6 +28,11 @@ const quickLinks = [
     href: "/admin/metricas",
   },
   {
+    title: "Banco y contenido",
+    description: "Quién se está quedando sin preguntas y qué materias o simulacros crear.",
+    href: "/admin/banco",
+  },
+  {
     title: "Vista previa de preguntas",
     description: "Revisa enunciado, opciones y retroalimentación como la ve el estudiante.",
     href: "/admin/preguntas",

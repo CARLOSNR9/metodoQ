@@ -1,5 +1,12 @@
 import { getFirebaseAdminDb } from "@/lib/server/firebase-admin";
 import { resolveActivityStatus, type ActivityStatus } from "@/lib/activity-status";
+import type { BankCoverage } from "@/lib/training/bank-coverage";
+import {
+  computeUserMirCoverage,
+  computeUserTrainingCoverage,
+  getRecentTrainingAnswersByUser,
+  getTrainingBankForCoverage,
+} from "@/lib/server/bank-coverage-admin";
 
 export type UserAcquisitionSource = "free" | "stripe" | "manual";
 
@@ -22,6 +29,10 @@ export type AdminUserRow = {
   activityStatus: ActivityStatus;
   university: string | null;
   mirAccessActive: boolean;
+  /** Cuánto del banco de entrenamiento ha visto y cuándo lo agotará. */
+  coverage: BankCoverage;
+  /** Igual para el banco MIR (null si no usa el módulo MIR). */
+  mirCoverage: BankCoverage | null;
 };
 
 function resolveSource(data: Record<string, unknown>): UserAcquisitionSource {
@@ -39,11 +50,12 @@ function resolveSource(data: Record<string, unknown>): UserAcquisitionSource {
 }
 
 export async function getAdminUserDirectory(limit = 150): Promise<AdminUserRow[]> {
-  const snap = await getFirebaseAdminDb()
-    .collection("users")
-    .orderBy("createdAt", "desc")
-    .limit(limit)
-    .get();
+  const [snap, trainingBank, recentByUser] = await Promise.all([
+    getFirebaseAdminDb().collection("users").orderBy("createdAt", "desc").limit(limit).get(),
+    getTrainingBankForCoverage(),
+    getRecentTrainingAnswersByUser(),
+  ]);
+  const bankIds = new Set(trainingBank.map((question) => question.id));
 
   return snap.docs.map((doc) => {
     const data = doc.data();
@@ -90,6 +102,8 @@ export async function getAdminUserDirectory(limit = 150): Promise<AdminUserRow[]
       mirAccessActive: Boolean(
         (data.mirAccess as { active?: boolean } | undefined)?.active,
       ),
+      coverage: computeUserTrainingCoverage(data, bankIds, recentByUser.get(doc.id) ?? 0),
+      mirCoverage: computeUserMirCoverage(data),
     };
   });
 }
