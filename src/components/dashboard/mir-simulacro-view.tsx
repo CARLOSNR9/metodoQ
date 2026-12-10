@@ -317,6 +317,15 @@ export function MirSimulacroView({ userId, editionCode }: { userId: string; edit
   function handleResume() {
     if (!savedProgress) return;
     const restored = restoreMirSimulacro(activeEdition, savedProgress);
+    if (restored.questions.length === 0) {
+      // Ninguna de las preguntas guardadas sigue en el banco: no hay nada que retomar.
+      window.alert("No se pudo recuperar este simulacro porque sus preguntas se actualizaron. Empieza uno nuevo.");
+      setSavedProgress(null);
+      void clearMirSimulacroProgress(userId, activeEdition.code).catch((error) =>
+        console.error("No se pudo borrar el avance guardado del simulacro MIR.", error),
+      );
+      return;
+    }
     submittedRef.current = false;
     setQuestions(restored.questions);
     setAnswers(restored.answers);

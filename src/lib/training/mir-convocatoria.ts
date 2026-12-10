@@ -602,10 +602,11 @@ export function restoreMirSimulacro(
   const byId = new Map(edition.questions.map((question) => [question.id, question]));
   const saved = progress.questionIds.flatMap((id) => byId.get(id) ?? []);
   const savedIds = new Set(saved.map((question) => question.id));
-  const questions = shuffleMirQuestionsOptions([
-    ...saved,
-    ...edition.questions.filter((question) => !savedIds.has(question.id)),
-  ]);
+  // En las ediciones sorteadas (simulacro rápido) el intento son solo las
+  // preguntas que salieron; en las fijas se añaden al final las que se hayan
+  // incorporado a la edición después de guardar.
+  const added = edition.sampleSize ? [] : edition.questions.filter((question) => !savedIds.has(question.id));
+  const questions = shuffleMirQuestionsOptions([...saved, ...added]);
   const answers = Object.fromEntries(
     Object.entries(progress.answersByQuestionId ?? {}).filter(([id]) => byId.has(id)),
   );
