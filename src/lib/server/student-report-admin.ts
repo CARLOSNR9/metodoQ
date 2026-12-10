@@ -132,6 +132,14 @@ function buildSimulacroItems(
   });
 }
 
+/** Una racha sigue vigente solo si el último día con actividad fue hoy o ayer. */
+function isStreakAlive(lastActiveKey: string | null | undefined, now: number): boolean {
+  if (!lastActiveKey) return false;
+  const today = getStudentDateKey(new Date(now));
+  const yesterday = getStudentDateKey(new Date(now - 24 * 60 * 60 * 1000));
+  return lastActiveKey === today || lastActiveKey === yesterday;
+}
+
 function readMirHabit(data: Record<string, unknown>, now: number): MirHabit {
   const last14 = getRecentDateKeys(14, now);
   const last7 = last14.slice(-7);
@@ -143,10 +151,8 @@ function readMirHabit(data: Record<string, unknown>, now: number): MirHabit {
     if (Number(answeredByDay[key] ?? 0) > 0) activeDates.add(key);
   }
 
-  const today = getStudentDateKey(new Date(now));
-  const yesterday = getStudentDateKey(new Date(now - 24 * 60 * 60 * 1000));
   const lastActive = typeof data.mirStreakLastActiveDate === "string" ? data.mirStreakLastActiveDate : null;
-  const streakAlive = lastActive === today || lastActive === yesterday;
+  const streakAlive = isStreakAlive(lastActive, now);
 
   const correctByDay = data.mirCorrectByDay as Record<string, unknown> | undefined;
   const hasCorrect = Boolean(correctByDay) && last14.some((key) => key in (correctByDay ?? {}));
@@ -264,7 +270,7 @@ export async function getStudentReportMarkdown(uid: string): Promise<string | nu
     createdAt: student.createdAt,
     lastActiveAt: student.lastActiveAt,
     activityLabel: getActivityStatusLabel(student.activityStatus),
-    streakCount: student.streakCount,
+    streakCount: isStreakAlive(student.streakLastTrainingDate, now) ? student.streakCount : 0,
     studiedDaysLast30: student.studiedDaysLast30,
     questionsLast7Days: student.questionsLast7Days,
     totalQuestionsAnswered: student.totalQuestionsAnswered,

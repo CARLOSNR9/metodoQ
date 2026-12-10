@@ -74,6 +74,12 @@ describe("buildStudentReportMarkdown", () => {
     expect(text).toContain("# Informe de estudio · Juliana | Perez");
   });
 
+  it("usa singular para una racha de 1 día y explica el símbolo de hoy", () => {
+    const md = buildStudentReportMarkdown({ ...base, streakCount: 1 });
+    expect(md).toContain("- Racha actual: 1 día\n");
+    expect(buildStudentReportMarkdown(base)).toContain("- Racha actual: 0 días");
+  });
+
   it("explica cuando el alumno ya terminó el banco", () => {
     const repeating = buildStudentReportMarkdown({
       ...base,
