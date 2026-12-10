@@ -9,6 +9,7 @@ import { getPlanDisplayName } from "@/lib/plans/config";
 import { getRoleLabel, normalizeUserRole } from "@/lib/roles";
 import type { AdminStudentActivity } from "@/lib/server/student-activity";
 import type { DailyHabitDay } from "@/lib/training/daily-activity";
+import { ReportExportButton } from "@/components/admin/report-export-button";
 
 const STATUS_STYLES: Record<ActivityStatus, string> = {
   activo: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
@@ -254,7 +255,13 @@ export function StudentActivityView({ student }: StudentActivityViewProps) {
             ) : null}
           </div>
         </header>
-        <ActivityBadge status={student.activityStatus} />
+        <div className="flex flex-col items-end gap-3">
+          <ActivityBadge status={student.activityStatus} />
+          <ReportExportButton
+            target={{ kind: "student", userId: student.uid, name: displayName }}
+            label="Copiar / descargar informe para IA"
+          />
+        </div>
       </div>
 
       {student.convocatoria ? (
