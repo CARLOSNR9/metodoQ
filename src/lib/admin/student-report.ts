@@ -160,6 +160,10 @@ function areaRows(stats: ReportAreaStat[]): (string | number)[][] {
     .map((stat) => [stat.area, stat.total, stat.correct, stat.wrong, `${percent(stat.correct, stat.total)} %`]);
 }
 
+function pluralDays(count: number): string {
+  return `${count} ${count === 1 ? "día" : "días"}`;
+}
+
 function habitLine(days: DailyHabitDay[]): string {
   const symbol = (day: DailyHabitDay) => {
     switch (day.status) {
@@ -221,7 +225,7 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
 
   if (usesTraining) {
     out.push("", "## Hábito de estudio");
-    out.push(`- Racha actual: ${input.streakCount} días`);
+    out.push(`- Racha actual: ${pluralDays(input.streakCount)}`);
     out.push(`- Días con la meta cumplida en los últimos 30: ${input.studiedDaysLast30}`);
     out.push(`- Preguntas respondidas en los últimos 7 días: ${input.questionsLast7Days}`);
     out.push(`- Preguntas respondidas en total: ${input.totalQuestionsAnswered}`);
@@ -231,7 +235,7 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
     }
     if (input.habitDays.length > 0) {
       out.push(
-        `- Últimos ${input.habitDays.length} días (del más antiguo a hoy; ✓ meta cumplida, ½ parcial, ✗ sin estudiar, – antes del plan): ${habitLine(input.habitDays)}`,
+        `- Últimos ${input.habitDays.length} días (del más antiguo a hoy; ✓ meta cumplida, ½ parcial, ✗ sin estudiar, · hoy aún sin estudiar, – antes del plan): ${habitLine(input.habitDays)}`,
       );
     }
 
@@ -311,7 +315,7 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
     const { habit } = input.mir;
     out.push("", "## MIR");
     out.push("", "### Hábito de estudio MIR");
-    out.push(`- Racha MIR actual: ${habit.streakCount} días`);
+    out.push(`- Racha MIR actual: ${pluralDays(habit.streakCount)}`);
     out.push(`- Respuestas MIR en los últimos 7 días: ${habit.answersLast7}`);
     out.push(
       `- Respuestas MIR en los últimos 14 días: ${habit.answersLast14}${
