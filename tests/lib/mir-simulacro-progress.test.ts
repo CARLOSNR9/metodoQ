@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getMirEdition, restoreMirSimulacro, type MirSimulacroProgress } from "@/lib/training/mir-convocatoria";
+import { getMirEdition, restoreMirSimulacro, selectMirExamQuestions, type MirSimulacroProgress } from "@/lib/training/mir-convocatoria";
 
 const edition = getMirEdition("MIR-2016-OFICIAL")!;
 const ids = edition.questions.map((question) => question.id);
@@ -48,5 +48,20 @@ describe("retomar un simulacro MIR a medias", () => {
     const restored = restoreMirSimulacro(edition, progress({ doubtQuestionIds: [ids[5], "retirada"] }));
     expect(restored.doubtQuestionIds).toEqual([ids[5]]);
     expect(restoreMirSimulacro(edition, progress({})).doubtQuestionIds).toEqual([]);
+  });
+
+  it("en el simulacro rápido retoma solo las preguntas sorteadas", () => {
+    const quick = getMirEdition("MIR-RAPIDO")!;
+    const drawn = selectMirExamQuestions(quick).map((question) => question.id);
+    const restored = restoreMirSimulacro(quick, {
+      editionCode: quick.code,
+      questionIds: drawn,
+      answersByQuestionId: { [drawn[0]]: "1" },
+      currentIndex: 0,
+      secondsLeft: 600,
+      updatedAt: "2026-12-10T00:00:00.000Z",
+    });
+    expect(restored.questions.map((question) => question.id)).toEqual(drawn);
+    expect(restored.currentIndex).toBe(1);
   });
 });
