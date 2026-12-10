@@ -47,6 +47,7 @@ import { MirProgressChart } from "./mir-progress-chart";
 import { MirPearlOfTheDayCard } from "./mir-pearls";
 import { MirSpainRoadmap } from "./mir-spain-roadmap";
 import { MirWeeklyCard } from "./mir-weekly-card";
+import { MirBiostatWeekCard } from "./mir-biostat-week-view";
 import { MirWeeklyRankingCard } from "./mir-weekly-ranking";
 
 type MirDashboardViewProps = {
@@ -241,7 +242,10 @@ export function MirDashboardView({ userId, greetingName }: MirDashboardViewProps
             <ListChecks className="h-4 w-4 text-mq-premium-gold" />
             <h2 className="text-sm font-black uppercase tracking-wide text-white">Tu plan de hoy</h2>
           </div>
-          <MirDailyPlanCard plan={today?.plan ?? null} />
+          <div className="space-y-4">
+            <MirDailyPlanCard plan={today?.plan ?? null} />
+            <MirBiostatWeekCard userId={userId} />
+          </div>
         </section>
       ) : null}
 

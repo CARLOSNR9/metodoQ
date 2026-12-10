@@ -6,12 +6,17 @@ import {
   getBankCoverageReport,
   getConvocatoriaTrackForUniversity,
   getPublishedEditionCodes,
+  getRecentDateKeys,
+  getStudentDateKey,
   getTrainingBankForCoverage,
+  sumByDay,
   readSeenQuestionIds,
 } from "@/lib/server/bank-coverage-admin";
 import {
   buildGroupReportMarkdown,
   buildStudentReportMarkdown,
+  type MirChallengeSummary,
+  type MirHabit,
   type ReportAreaStat,
   type ReportSimulacro,
   type ReportSubjectProgress,
@@ -23,6 +28,13 @@ import {
   getSubjectKey,
 } from "@/lib/training/bank-coverage";
 import { getConvocatoriaDisplayTitle } from "@/lib/training/convocatorias";
+import { MIR_EXAM_EDITIONS, type MirExamAttempt } from "@/lib/training/mir-convocatoria";
+import {
+  BIOSTAT_WEEK_DAYS,
+  BIOSTAT_WEEK_ID,
+  parseBiostatProgress,
+  summarizeBiostatProgress,
+} from "@/lib/training/mir-biostat-week";
 import { formatSpecialtyLabel } from "@/lib/training/mir-practice";
 import { getActivityStatusLabel } from "@/lib/activity-status";
 import { getPlanDisplayName } from "@/lib/plans/config";
@@ -120,6 +132,80 @@ function buildSimulacroItems(
   });
 }
 
+function readMirHabit(data: Record<string, unknown>, now: number): MirHabit {
+  const last14 = getRecentDateKeys(14, now);
+  const last7 = last14.slice(-7);
+  const activeDates = new Set(
+    Array.isArray(data.mirActiveDates) ? data.mirActiveDates.filter((key): key is string => typeof key === "string") : [],
+  );
+  const answeredByDay = (data.mirAnsweredByDay ?? {}) as Record<string, unknown>;
+  for (const key of last14) {
+    if (Number(answeredByDay[key] ?? 0) > 0) activeDates.add(key);
+  }
+
+  const today = getStudentDateKey(new Date(now));
+  const yesterday = getStudentDateKey(new Date(now - 24 * 60 * 60 * 1000));
+  const lastActive = typeof data.mirStreakLastActiveDate === "string" ? data.mirStreakLastActiveDate : null;
+  const streakAlive = lastActive === today || lastActive === yesterday;
+
+  const correctByDay = data.mirCorrectByDay as Record<string, unknown> | undefined;
+  const hasCorrect = Boolean(correctByDay) && last14.some((key) => key in (correctByDay ?? {}));
+
+  return {
+    streakCount: streakAlive ? Number(data.mirStreakCount ?? 0) : 0,
+    activeDays: last14.map((key) => activeDates.has(key)),
+    answersLast7: sumByDay(answeredByDay, last7),
+    answersLast14: sumByDay(answeredByDay, last14),
+    correctLast14: hasCorrect ? sumByDay(correctByDay, last14) : null,
+    totalAnswered: Object.values(answeredByDay).reduce<number>((sum, value) => sum + Math.max(0, Number(value) || 0), 0),
+  };
+}
+
+function readMirAttempts(data: Record<string, unknown>): Map<string, MirExamAttempt> {
+  const attempts = new Map<string, MirExamAttempt>();
+  // Intentos antiguos quedaron en campos literales «mirAttempts.<código>».
+  for (const [field, value] of Object.entries(data)) {
+    if (field.startsWith("mirAttempts.") && value && typeof value === "object") {
+      attempts.set(field.slice("mirAttempts.".length), value as MirExamAttempt);
+    }
+  }
+  for (const [code, value] of Object.entries((data.mirAttempts ?? {}) as Record<string, MirExamAttempt>)) {
+    if (value && typeof value === "object") attempts.set(code, value);
+  }
+  return attempts;
+}
+
+function buildMirSimulacros(data: Record<string, unknown>): ReportSimulacro[] {
+  const attempts = readMirAttempts(data);
+  return MIR_EXAM_EDITIONS.map((edition) => {
+    const attempt = attempts.get(edition.code);
+    const completedAt = attempt ? toTime(attempt.completedAt) : null;
+    return {
+      label: edition.label,
+      completed: Boolean(attempt),
+      scorePercentage: attempt && typeof attempt.scorePercentage === "number" ? attempt.scorePercentage : null,
+      completedAt: completedAt !== null ? new Date(completedAt).toISOString() : null,
+    };
+  });
+}
+
+function buildMirChallenges(data: Record<string, unknown>): MirChallengeSummary[] {
+  const challenges = (data.mirChallenges ?? {}) as Record<string, unknown>;
+  const progress = parseBiostatProgress(challenges[BIOSTAT_WEEK_ID]);
+  const summary = summarizeBiostatProgress(progress);
+  return [
+    {
+      title: "Semana de Bioestadística",
+      completedDays: summary.completedDays,
+      totalDays: BIOSTAT_WEEK_DAYS,
+      correct: summary.correct,
+      total: summary.total,
+      percent: summary.percent,
+      startedOn: progress.startedOn,
+    },
+  ];
+}
+
 /** Informe de un alumno en Markdown, o null si no existe. */
 export async function getStudentReportMarkdown(uid: string): Promise<string | null> {
   const db = getFirebaseAdminDb();
@@ -193,7 +279,13 @@ export async function getStudentReportMarkdown(uid: string): Promise<string | nu
     simulacros,
     recentSessions: student.recentSessions.slice(0, 10),
     mir: mirCoverage
-      ? { coverage: mirCoverage, specialties: readMirSpecialtyStats(data.mirSpecialtyStats) }
+      ? {
+          coverage: mirCoverage,
+          specialties: readMirSpecialtyStats(data.mirSpecialtyStats),
+          habit: readMirHabit(data, now),
+          simulacros: buildMirSimulacros(data),
+          challenges: buildMirChallenges(data),
+        }
       : null,
   });
 }

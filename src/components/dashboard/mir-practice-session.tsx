@@ -97,8 +97,8 @@ type MirPracticeSessionProps = {
   /** Acción del botón principal al terminar (otro bloque, volver a elegir, etc.). */
   onRestart: () => void;
   restartLabel: string;
-  /** Se llama cuando las respuestas ya están guardadas. */
-  onSaved?: () => void;
+  /** Se llama cuando las respuestas ya están guardadas, con el resultado del bloque. */
+  onSaved?: (result: { correct: number; total: number }) => void;
 };
 
 function getSummaryMessage(correct: number, total: number, source: MirAnswerSource): string {
@@ -184,7 +184,10 @@ export function MirPracticeSession({
     setIsSaving(false);
     setReviewFilter(outcomes.some((outcome) => !outcome.correct) ? "wrong" : "all");
     setIsFinished(true);
-    onSaved?.();
+    onSaved?.({
+      correct: outcomes.filter((outcome) => outcome.correct).length,
+      total: outcomes.length,
+    });
   }
 
   function handleNext() {

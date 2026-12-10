@@ -41,6 +41,29 @@ export type ReportSession = {
   wrongAnswers: number;
 };
 
+export type MirHabit = {
+  /** Racha MIR vigente (0 si el último día con actividad no fue hoy ni ayer). */
+  streakCount: number;
+  /** Últimos 14 días, del más antiguo a hoy: ¿hubo actividad MIR? */
+  activeDays: boolean[];
+  answersLast7: number;
+  answersLast14: number;
+  /** Aciertos en los últimos 14 días (null si no hay registro de aciertos). */
+  correctLast14: number | null;
+  /** Respuestas MIR registradas en total (incluye repeticiones). */
+  totalAnswered: number;
+};
+
+export type MirChallengeSummary = {
+  title: string;
+  completedDays: number;
+  totalDays: number;
+  correct: number;
+  total: number;
+  percent: number | null;
+  startedOn: string | null;
+};
+
 export type StudentReportInput = {
   generatedAt: string;
   name: string;
@@ -68,7 +91,13 @@ export type StudentReportInput = {
   weaknesses: string[];
   simulacros: { track: string; items: ReportSimulacro[] } | null;
   recentSessions: ReportSession[];
-  mir: { coverage: BankCoverage; specialties: ReportAreaStat[] } | null;
+  mir: {
+    coverage: BankCoverage;
+    specialties: ReportAreaStat[];
+    habit: MirHabit;
+    simulacros: ReportSimulacro[];
+    challenges: MirChallengeSummary[];
+  } | null;
 };
 
 /** Mínimo de respuestas en un área para que su acierto cuente en el informe. */
@@ -149,8 +178,19 @@ function habitLine(days: DailyHabitDay[]): string {
   return days.map(symbol).join(" ");
 }
 
+/** ¿Usa el entrenamiento general? (los alumnos solo MIR no lo usan). */
+function usesGeneralTraining(input: StudentReportInput): boolean {
+  return (
+    input.totalQuestionsAnswered > 0 ||
+    input.coverage.seen > 0 ||
+    input.coverage.cycle > 1 ||
+    input.recentSessions.length > 0
+  );
+}
+
 export function buildStudentReportMarkdown(input: StudentReportInput): string {
   const out: string[] = [];
+  const usesTraining = usesGeneralTraining(input) || !input.mir;
   const planDaysLeft =
     input.isPaid ? daysBetween(input.generatedAt, input.planExpiresAt) : null;
 
@@ -172,41 +212,53 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
   out.push(`- Registro: ${formatDate(input.createdAt)}`);
   out.push(`- Última actividad: ${formatDate(input.lastActiveAt)} (${input.activityLabel})`);
 
-  out.push("", "## Hábito de estudio");
-  out.push(`- Racha actual: ${input.streakCount} días`);
-  out.push(`- Días con la meta cumplida en los últimos 30: ${input.studiedDaysLast30}`);
-  out.push(`- Preguntas respondidas en los últimos 7 días: ${input.questionsLast7Days}`);
-  out.push(`- Preguntas respondidas en total: ${input.totalQuestionsAnswered}`);
-  out.push(`- Acierto acumulado: ${input.cumulativeScore !== null ? `${input.cumulativeScore} %` : "—"}`);
-  if (input.avgResponseTime > 0) {
-    out.push(`- Tiempo medio por pregunta: ${Math.round(input.avgResponseTime)} s`);
-  }
-  if (input.habitDays.length > 0) {
+  if (!usesTraining) {
     out.push(
-      `- Últimos ${input.habitDays.length} días (del más antiguo a hoy; ✓ meta cumplida, ½ parcial, ✗ sin estudiar, – antes del plan): ${habitLine(input.habitDays)}`,
+      "",
+      "_Este alumno solo usa el módulo MIR: no ha respondido preguntas del entrenamiento general, por eso el informe se centra en el MIR._",
     );
   }
 
-  out.push("", "## Banco de entrenamiento");
-  out.push(...describeCoverage(input.coverage));
+  if (usesTraining) {
+    out.push("", "## Hábito de estudio");
+    out.push(`- Racha actual: ${input.streakCount} días`);
+    out.push(`- Días con la meta cumplida en los últimos 30: ${input.studiedDaysLast30}`);
+    out.push(`- Preguntas respondidas en los últimos 7 días: ${input.questionsLast7Days}`);
+    out.push(`- Preguntas respondidas en total: ${input.totalQuestionsAnswered}`);
+    out.push(`- Acierto acumulado: ${input.cumulativeScore !== null ? `${input.cumulativeScore} %` : "—"}`);
+    if (input.avgResponseTime > 0) {
+      out.push(`- Tiempo medio por pregunta: ${Math.round(input.avgResponseTime)} s`);
+    }
+    if (input.habitDays.length > 0) {
+      out.push(
+        `- Últimos ${input.habitDays.length} días (del más antiguo a hoy; ✓ meta cumplida, ½ parcial, ✗ sin estudiar, – antes del plan): ${habitLine(input.habitDays)}`,
+      );
+    }
 
-  const subjects = input.subjects
-    .filter((subject) => subject.questionCount >= MIN_SUBJECT_QUESTIONS)
-    .sort((a, b) => percent(b.seen, b.questionCount) - percent(a.seen, a.questionCount) || b.questionCount - a.questionCount);
-  if (subjects.length > 0) {
-    out.push("", `### Avance por materia (materias con ${MIN_SUBJECT_QUESTIONS} o más preguntas)`);
-    out.push(
-      table(
-        ["Materia", "Preguntas en el banco", "Vistas", "% visto", "Le quedan"],
-        subjects.map((subject) => [
-          subject.label,
-          subject.questionCount,
-          subject.seen,
-          `${percent(subject.seen, subject.questionCount)} %`,
-          subject.questionCount - subject.seen,
-        ]),
-      ),
-    );
+    out.push("", "## Banco de entrenamiento");
+    out.push(...describeCoverage(input.coverage));
+
+    const subjects = input.subjects
+      .filter((subject) => subject.questionCount >= MIN_SUBJECT_QUESTIONS)
+      .sort(
+        (a, b) =>
+          percent(b.seen, b.questionCount) - percent(a.seen, a.questionCount) || b.questionCount - a.questionCount,
+      );
+    if (subjects.length > 0) {
+      out.push("", `### Avance por materia (materias con ${MIN_SUBJECT_QUESTIONS} o más preguntas)`);
+      out.push(
+        table(
+          ["Materia", "Preguntas en el banco", "Vistas", "% visto", "Le quedan"],
+          subjects.map((subject) => [
+            subject.label,
+            subject.questionCount,
+            subject.seen,
+            `${percent(subject.seen, subject.questionCount)} %`,
+            subject.questionCount - subject.seen,
+          ]),
+        ),
+      );
+    }
   }
 
   const areas = areaRows(input.areaStats);
@@ -256,11 +308,65 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
   }
 
   if (input.mir) {
+    const { habit } = input.mir;
     out.push("", "## MIR");
+    out.push("", "### Hábito de estudio MIR");
+    out.push(`- Racha MIR actual: ${habit.streakCount} días`);
+    out.push(`- Respuestas MIR en los últimos 7 días: ${habit.answersLast7}`);
+    out.push(
+      `- Respuestas MIR en los últimos 14 días: ${habit.answersLast14}${
+        habit.correctLast14 !== null && habit.answersLast14 > 0
+          ? ` (${percent(habit.correctLast14, habit.answersLast14)} % de acierto)`
+          : ""
+      }`,
+    );
+    out.push(`- Respuestas MIR registradas en total (con repeticiones): ${habit.totalAnswered}`);
+    if (habit.activeDays.length > 0) {
+      out.push(
+        `- Últimos ${habit.activeDays.length} días (del más antiguo a hoy; ✓ estudió MIR, ✗ no): ${habit.activeDays
+          .map((active) => (active ? "✓" : "✗"))
+          .join(" ")}`,
+      );
+    }
+
+    out.push("", "### Banco MIR");
     out.push(...describeCoverage(input.mir.coverage));
+
+    if (input.mir.simulacros.length > 0) {
+      const done = input.mir.simulacros.filter((item) => item.completed).length;
+      out.push("", `### Simulacros MIR: ${done} de ${input.mir.simulacros.length} hechos`);
+      out.push(
+        table(
+          ["Simulacro", "Estado", "Puntaje", "Fecha"],
+          input.mir.simulacros.map((item) => [
+            item.label,
+            item.completed ? "Hecho" : "Pendiente",
+            item.scorePercentage !== null ? `${item.scorePercentage} %` : "—",
+            formatDate(item.completedAt),
+          ]),
+        ),
+      );
+    }
+
+    for (const challenge of input.mir.challenges) {
+      out.push("", `### Reto: ${challenge.title}`);
+      out.push(
+        challenge.completedDays === 0
+          ? "- No lo ha empezado."
+          : `- ${challenge.completedDays} de ${challenge.totalDays} días hechos (empezó el ${formatDate(
+              challenge.startedOn ? `${challenge.startedOn}T12:00:00` : null,
+            )}); ${challenge.correct}/${challenge.total} aciertos${
+              challenge.percent !== null ? ` (${challenge.percent} %)` : ""
+            }`,
+      );
+    }
+
     const mirAreas = areaRows(input.mir.specialties);
     if (mirAreas.length > 0) {
       out.push("", "### Acierto MIR por especialidad (de menor a mayor)");
+      out.push(
+        "_Una pregunta de varias especialidades cuenta en cada una, y las repetidas suman cada vez: sirve para comparar áreas, no son conteos exactos._",
+      );
       out.push(table(["Especialidad", "Respondidas", "Aciertos", "Fallos", "% acierto"], mirAreas));
     }
   }
