@@ -127,8 +127,42 @@ export function readMirSeenIds(data: Record<string, unknown>): string[] {
   return log && typeof log === "object" ? Object.keys(log as Record<string, unknown>) : [];
 }
 
-/** Preguntas MIR cuya última respuesta cae en la ventana de ritmo. */
+/**
+ * Fecha YYYY-MM-DD en Colombia: la misma clave diaria que usa el navegador de
+ * los alumnos (`getLocalDateKey`) para `mirAnsweredByDay` y `mirActiveDates`.
+ */
+export function getStudentDateKey(date: Date): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Bogota",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(date);
+}
+
+/** Claves de los últimos `days` días, de la más antigua a hoy. */
+export function getRecentDateKeys(days: number, now = Date.now()): string[] {
+  return Array.from({ length: days }, (_, index) =>
+    getStudentDateKey(new Date(now - (days - 1 - index) * 24 * 60 * 60 * 1000)),
+  );
+}
+
+/** Suma un mapa día → número sobre las fechas dadas. */
+export function sumByDay(raw: unknown, keys: readonly string[]): number {
+  if (!raw || typeof raw !== "object") return 0;
+  const map = raw as Record<string, unknown>;
+  return keys.reduce((sum, key) => sum + Math.max(0, Number(map[key] ?? 0) || 0), 0);
+}
+
+/**
+ * Preguntas MIR respondidas en la ventana de ritmo. Usa el conteo diario
+ * (`mirAnsweredByDay`); sin él, cuenta las preguntas cuya última respuesta
+ * cae en la ventana («Mi estudio»).
+ */
 export function countRecentMirAnswers(data: Record<string, unknown>, now = Date.now()): number {
+  if (data.mirAnsweredByDay && typeof data.mirAnsweredByDay === "object") {
+    return sumByDay(data.mirAnsweredByDay, getRecentDateKeys(COVERAGE_PACE_WINDOW_DAYS, now));
+  }
   const log = data.mirStudyLog as Record<string, { answeredAt?: unknown }> | undefined;
   if (!log || typeof log !== "object") return 0;
   const from = paceWindowStart(now);

@@ -83,6 +83,52 @@ describe("buildStudentReportMarkdown", () => {
   });
 });
 
+describe("alumno que solo usa el MIR", () => {
+  const mirOnly = buildStudentReportMarkdown({
+    ...base,
+    isPaid: false,
+    plan: "Gratis",
+    totalQuestionsAnswered: 0,
+    coverage: computeBankCoverage({ seenIds: [], bankIds, recentAnswered: 0 }),
+    simulacros: null,
+    mir: {
+      coverage: computeBankCoverage({ seenIds: Array.from({ length: 48 }, (_, i) => `q${i}`), bankIds, recentAnswered: 588 }),
+      specialties: [{ area: "Estadística y epidemiología", correct: 11, wrong: 31 }],
+      habit: {
+        streakCount: 5,
+        activeDays: [false, true, true, true, true, true, true, false, true, true, true, true, true, true],
+        answersLast7: 290,
+        answersLast14: 588,
+        correctLast14: 353,
+        totalAnswered: 1500,
+      },
+      simulacros: [
+        { label: "Simulacro 1", completed: true, scorePercentage: 61, completedAt: "2026-12-01T12:00:00.000Z" },
+        { label: "Simulacro 2", completed: false, scorePercentage: null, completedAt: null },
+      ],
+      challenges: [
+        { title: "Semana de Bioestadística", completedDays: 2, totalDays: 7, correct: 12, total: 20, percent: 60, startedOn: "2026-12-09" },
+      ],
+    },
+  });
+
+  it("oculta el entrenamiento general y muestra el hábito MIR", () => {
+    expect(mirOnly).toContain("solo usa el módulo MIR");
+    expect(mirOnly).not.toContain("## Banco de entrenamiento");
+    expect(mirOnly).not.toContain("## Hábito de estudio\n");
+    expect(mirOnly).toContain("- Racha MIR actual: 5 días");
+    expect(mirOnly).toContain("- Respuestas MIR en los últimos 14 días: 588 (60 % de acierto)");
+    expect(mirOnly).toContain("✗ ✓ ✓ ✓ ✓ ✓ ✓ ✗ ✓");
+  });
+
+  it("incluye simulacros MIR y el reto de bioestadística", () => {
+    expect(mirOnly).toContain("### Simulacros MIR: 1 de 2 hechos");
+    expect(mirOnly).toContain("| Simulacro 1 | Hecho | 61 % |");
+    expect(mirOnly).toContain("- 2 de 7 días hechos");
+    expect(mirOnly).toContain("12/20 aciertos (60 %)");
+  });
+});
+
 describe("buildGroupReportMarkdown", () => {
   it("lista los alumnos con su proyección", () => {
     const text = buildGroupReportMarkdown({
