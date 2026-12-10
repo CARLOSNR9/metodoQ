@@ -4,6 +4,7 @@ import { PanelSection } from "@/components/admin/panel-section";
 import { StaffDataPending } from "@/components/admin/staff-data-pending";
 import { ActivityBadge } from "@/components/admin/student-activity-view";
 import { BankCoverageBar } from "@/components/admin/bank-coverage-bar";
+import { ReportExportButton } from "@/components/admin/report-export-button";
 import { requireStaffArea } from "@/lib/server/staff-session";
 import {
   getBankCoverageReport,
@@ -51,6 +52,9 @@ export default async function AdminBankCoveragePage() {
           materias y simulacros conviene crear primero. El entrenamiento no repite preguntas hasta
           que el alumno termina el banco; a partir de ahí empieza a verlas de nuevo.
         </p>
+        <div className="mt-4">
+          <ReportExportButton target={{ kind: "group" }} label="Copiar / descargar informe general para IA" />
+        </div>
       </header>
 
       {loadError || !report ? (

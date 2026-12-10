@@ -15,6 +15,7 @@ import {
 } from "@/lib/activity-status";
 import { ActivityBadge } from "@/components/admin/student-activity-view";
 import { BankCoverageBar } from "@/components/admin/bank-coverage-bar";
+import { ReportExportButton } from "@/components/admin/report-export-button";
 import type { BankCoverage } from "@/lib/training/bank-coverage";
 import { Activity, ArrowDown, ArrowUp, ArrowUpDown, Pencil, Trash2 } from "lucide-react";
 import type { AdminUserRow, UserAcquisitionSource } from "@/lib/server/users-admin";
@@ -525,6 +526,10 @@ export function UsersDirectoryTable({ users }: UsersDirectoryTableProps) {
                         >
                           <Activity size={14} />
                         </Link>
+                        <ReportExportButton
+                          variant="icon"
+                          target={{ kind: "student", userId: user.uid, name: getDisplayName(user) }}
+                        />
                         <button
                           type="button"
                           disabled={isPending}

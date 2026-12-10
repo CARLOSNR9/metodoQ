@@ -189,14 +189,14 @@ export function getUniversityGroup(university: string | null | undefined): Unive
 }
 
 /** Misma regla que `/dashboard/convocatorias`: lo que no es Univalle, UdeA o UMNG usa la pista UCC. */
-const TRACK_LABELS: Record<ConvocatoriaTrack, string> = {
+export const TRACK_LABELS: Record<ConvocatoriaTrack, string> = {
   UCC: "UCC",
   UMNG: "UMNG",
   UNIVALLE: "Univalle",
   UDEA: "UdeA",
 };
 
-function getConvocatoriaTrackForUniversity(university: string | null | undefined): ConvocatoriaTrack {
+export function getConvocatoriaTrackForUniversity(university: string | null | undefined): ConvocatoriaTrack {
   if (isUnivalleUniversity(university)) return "UNIVALLE";
   if (isUdeaUniversity(university)) return "UDEA";
   if (isUmngUniversity(university)) return "UMNG";
@@ -256,13 +256,13 @@ export type BankCoverageReport = {
   mir: MirCoverageReport;
 };
 
-function getDisplayName(data: Record<string, unknown>): string {
+export function getDisplayName(data: Record<string, unknown>): string {
   const name = typeof data.displayName === "string" ? data.displayName.trim() : "";
   if (name && name !== "—") return name;
   return String(data.email ?? "").split("@")[0] || "Sin nombre";
 }
 
-function readUniversity(data: Record<string, unknown>): string | null {
+export function readUniversity(data: Record<string, unknown>): string | null {
   if (typeof data.goalUniversity === "string" && data.goalUniversity.trim()) return data.goalUniversity;
   if (typeof data.university === "string" && data.university.trim()) return data.university;
   return null;
@@ -278,7 +278,7 @@ function countCompletedSimulacros(
 }
 
 /** Ediciones con preguntas y ya habilitadas para el alumno. */
-function getPublishedEditionCodes(track: ConvocatoriaTrack, planStartedAt: string | null, now: number): string[] {
+export function getPublishedEditionCodes(track: ConvocatoriaTrack, planStartedAt: string | null, now: number): string[] {
   return getUserConvocatoriaSchedule(track, planStartedAt)
     .filter((edition) => {
       if (edition.questions.length === 0) return false;
