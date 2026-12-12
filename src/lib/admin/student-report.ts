@@ -84,6 +84,8 @@ export type StudentReportInput = {
   cumulativeScore: number | null;
   avgResponseTime: number;
   habitDays: DailyHabitDay[];
+  /** Respuestas que no llegaron a guardarse porque la sesión no se terminó. */
+  unfinished?: UnfinishedSessions | null;
   coverage: BankCoverage;
   subjects: ReportSubjectProgress[];
   areaStats: ReportAreaStat[];
@@ -182,11 +184,48 @@ function habitLine(days: DailyHabitDay[]): string {
   return days.map(symbol).join(" ");
 }
 
+export type UnfinishedSessions = {
+  /** Respondidas en sesiones que no se terminaron (aprox.); null si el banco ya se reinició. */
+  unsavedAnswers: number | null;
+  /** Fecha de la última respuesta, si es posterior a la última sesión guardada. */
+  lastUnfinishedAt: string | null;
+};
+
+/** Margen entre la última respuesta y el guardado de esa misma sesión. */
+const UNFINISHED_MARGIN_MS = 2 * 60 * 1000;
+
+/**
+ * Detecta sesiones dejadas a medias. Cada pregunta de entrenamiento, simulacro
+ * o convocatoria se marca como vista al responderla, pero la sesión solo se
+ * guarda al terminarla: lo visto que no aparece en ninguna sesión guardada se
+ * respondió en sesiones abandonadas. El diagnóstico, la píldora diaria y el
+ * repaso no marcan preguntas como vistas, así que no cuentan aquí.
+ */
+export function estimateUnfinishedSessions(input: {
+  seenCount: number;
+  savedTrackedAnswers: number;
+  completedCycles: number;
+  lastAnsweredAt: number | null;
+  lastSavedAt: number | null;
+}): UnfinishedSessions | null {
+  // Tras reiniciar el banco la lista de vistas se vacía y la resta deja de tener sentido.
+  const unsavedAnswers =
+    input.completedCycles === 0 ? Math.max(0, input.seenCount - input.savedTrackedAnswers) : null;
+  const lastUnfinishedAt =
+    input.lastAnsweredAt !== null &&
+    (input.lastSavedAt === null || input.lastAnsweredAt > input.lastSavedAt + UNFINISHED_MARGIN_MS)
+      ? new Date(input.lastAnsweredAt).toISOString()
+      : null;
+  if (!unsavedAnswers && !lastUnfinishedAt) return null;
+  return { unsavedAnswers, lastUnfinishedAt };
+}
+
 /** ¿Usa el entrenamiento general? (los alumnos solo MIR no lo usan). */
 function usesGeneralTraining(input: StudentReportInput): boolean {
   return (
     input.totalQuestionsAnswered > 0 ||
     input.coverage.seen > 0 ||
+    Boolean(input.unfinished) ||
     input.coverage.cycle > 1 ||
     input.recentSessions.length > 0
   );
@@ -232,6 +271,16 @@ export function buildStudentReportMarkdown(input: StudentReportInput): string {
     out.push(`- Acierto acumulado: ${input.cumulativeScore !== null ? `${input.cumulativeScore} %` : "—"}`);
     if (input.avgResponseTime > 0) {
       out.push(`- Tiempo medio por pregunta: ${Math.round(input.avgResponseTime)} s`);
+    }
+    if (input.unfinished?.unsavedAnswers) {
+      out.push(
+        `- Respuestas que no quedaron guardadas (sesiones dejadas a medias, aprox.): ${input.unfinished.unsavedAnswers}`,
+      );
+    }
+    if (input.unfinished?.lastUnfinishedAt) {
+      out.push(
+        `- Última sesión dejada a medias: ${formatDate(input.unfinished.lastUnfinishedAt)} (respondió preguntas después de su última sesión guardada)`,
+      );
     }
     if (input.habitDays.length > 0) {
       out.push(

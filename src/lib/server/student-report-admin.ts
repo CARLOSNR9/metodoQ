@@ -15,6 +15,7 @@ import {
 import {
   buildGroupReportMarkdown,
   buildStudentReportMarkdown,
+  estimateUnfinishedSessions,
   type MirChallengeSummary,
   type MirHabit,
   type ReportAreaStat,
@@ -41,6 +42,8 @@ import { getPlanDisplayName } from "@/lib/plans/config";
 
 /** Tipos de sesión que gastan preguntas del banco de entrenamiento. */
 const TRAINING_SESSION_TYPES = new Set(["training", "simulacro", "diagnostico"]);
+/** Sesiones que marcan sus preguntas como vistas al responderlas (ver shouldTrackQuestionCycle). */
+const SEEN_TRACKED_SESSION_TYPES = new Set(["training", "simulacro", "convocatoria"]);
 
 type ResultLite = {
   id: string;
@@ -239,6 +242,18 @@ export async function getStudentReportMarkdown(uid: string): Promise<string | nu
     completedCycles: Number(data.questionCycleCount ?? 0),
   });
 
+  const trackedResults = results.filter((result) => SEEN_TRACKED_SESSION_TYPES.has(result.sessionType));
+  const unfinished = estimateUnfinishedSessions({
+    seenCount: seen.size,
+    savedTrackedAnswers: trackedResults.reduce((sum, result) => sum + result.answered, 0),
+    completedCycles: Number(data.questionCycleCount ?? 0),
+    lastAnsweredAt: toTime(data.lastQuestionSeenAt),
+    lastSavedAt: trackedResults.reduce<number | null>(
+      (latest, result) => (result.time !== null && (latest === null || result.time > latest) ? result.time : latest),
+      null,
+    ),
+  });
+
   const subjects = new Map<string, ReportSubjectProgress>();
   for (const question of trainingBank) {
     const key = getSubjectKey(question.topic);
@@ -277,6 +292,7 @@ export async function getStudentReportMarkdown(uid: string): Promise<string | nu
     cumulativeScore: student.cumulativeScore,
     avgResponseTime: student.avgResponseTime,
     habitDays: student.habitDays,
+    unfinished,
     coverage,
     subjects: [...subjects.values()],
     areaStats: readAreaStats(data.topicStats),

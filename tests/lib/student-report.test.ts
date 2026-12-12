@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { buildGroupReportMarkdown, buildStudentReportMarkdown, type StudentReportInput } from "@/lib/admin/student-report";
+import {
+  buildGroupReportMarkdown,
+  buildStudentReportMarkdown,
+  estimateUnfinishedSessions,
+  type StudentReportInput,
+} from "@/lib/admin/student-report";
 import { computeBankCoverage } from "@/lib/training/bank-coverage";
 
 const bankIds = new Set(Array.from({ length: 100 }, (_, i) => `q${i}`));
@@ -148,5 +153,53 @@ describe("buildGroupReportMarkdown", () => {
     });
     expect(text).toContain("| Juliana | Univalle | Pro | Activo | 90/100 (90 %) | 5/día | ≈ 2 días | 1/2 |");
     expect(text).toContain("Alumnos con el banco agotado o casi: 1");
+  });
+});
+
+describe("sesiones dejadas a medias", () => {
+  const dec6 = Date.parse("2026-12-06T15:00:00Z");
+  const nov30 = Date.parse("2026-11-30T15:00:00Z");
+
+  it("cuenta lo respondido que no aparece en ninguna sesión guardada", () => {
+    const result = estimateUnfinishedSessions({
+      seenCount: 17,
+      savedTrackedAnswers: 0,
+      completedCycles: 0,
+      lastAnsweredAt: dec6,
+      lastSavedAt: null,
+    });
+    expect(result).toEqual({ unsavedAnswers: 17, lastUnfinishedAt: new Date(dec6).toISOString() });
+  });
+
+  it("no avisa si la última respuesta pertenece a la última sesión guardada", () => {
+    expect(
+      estimateUnfinishedSessions({
+        seenCount: 15,
+        savedTrackedAnswers: 15,
+        completedCycles: 0,
+        lastAnsweredAt: dec6,
+        lastSavedAt: dec6 + 30_000,
+      }),
+    ).toBeNull();
+  });
+
+  it("tras reiniciar el banco solo usa la fecha", () => {
+    const result = estimateUnfinishedSessions({
+      seenCount: 3,
+      savedTrackedAnswers: 900,
+      completedCycles: 1,
+      lastAnsweredAt: dec6,
+      lastSavedAt: nov30,
+    });
+    expect(result).toEqual({ unsavedAnswers: null, lastUnfinishedAt: new Date(dec6).toISOString() });
+  });
+
+  it("lo muestra en el hábito de estudio", () => {
+    const md = buildStudentReportMarkdown({
+      ...base,
+      unfinished: { unsavedAnswers: 17, lastUnfinishedAt: new Date(dec6).toISOString() },
+    });
+    expect(md).toContain("- Respuestas que no quedaron guardadas (sesiones dejadas a medias, aprox.): 17");
+    expect(md).toContain("- Última sesión dejada a medias: 6 de dic de 2026");
   });
 });
